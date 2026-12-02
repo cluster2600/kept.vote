@@ -21,8 +21,12 @@ CREATE TABLE IF NOT EXISTS scout_candidates (
   attempts INTEGER NOT NULL DEFAULT 0,
   added_at TEXT NOT NULL,
   updated_at TEXT NOT NULL,
-  seen_at TEXT
+  seen_at TEXT,
+  -- Wikidata P569 at day precision; the profile's birth_date comes from here.
+  birth_date TEXT
 );
+-- For databases created before birth_date existed:
+-- ALTER TABLE scout_candidates ADD COLUMN birth_date TEXT;
 CREATE INDEX IF NOT EXISTS scout_candidates_queue ON scout_candidates (status, priority, added_at);
 
 -- Workers AI neurons used per UTC day (capped by DAILY_NEURONS).

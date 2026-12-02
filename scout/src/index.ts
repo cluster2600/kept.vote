@@ -16,10 +16,10 @@ import { WorkflowEntrypoint, type WorkflowEvent, type WorkflowStep } from "cloud
 
 import { assemble, recordsToCheck, slugify, type Candidate, type Drafts, type Verdicts } from "./assemble.ts";
 import { COUNTRIES, leadersQuery, ministersQuery } from "./candidates.sparql.ts";
-import { commitFiles, existingSlugs, type Repo } from "./github.ts";
-import { CHECK_SCHEMA, checkMessages, draftMessages, GROUPS, type GroupName, type Source } from "./prompts.ts";
+import { commitFiles, type Repo } from "./github.ts";
+import { CHECK_SCHEMA, checkMessages, draftMessages, GROUPS, repairMessages, type GroupName, type Source } from "./prompts.ts";
 import { validateProfile } from "./validate.ts";
-import { articleText, officialMatcher, rankSources, references, sections } from "./wikipedia.ts";
+import { articleText, careerText, inferRefs, officialMatcher, rankSources, references, refMarkers, sections } from "./wikipedia.ts";
 import officialSources from "../../harvest/official.json";
 
 const isOfficial = officialMatcher(officialSources as Parameters<typeof officialMatcher>[0]);
@@ -39,8 +39,10 @@ interface PageResult {
 interface Env {
   AI: { run(model: string, input: Record<string, unknown>): Promise<any> };
   DB: { prepare(sql: string): D1Statement; batch(statements: D1Statement[]): Promise<unknown> };
-  HARVEST: { page(url: string): Promise<PageResult> };
+  SITE_DB: { prepare(sql: string): D1Statement };
+  HARVEST: { page(url: string): Promise<PageResult>; allow(domain: string, reason: string): Promise<boolean> };
   GITHUB_TOKEN: { get(): Promise<string> };
+  SITE_DEPLOY_HOOK: { get(): Promise<string> };
   MODEL: string;
   DAILY_NEURONS: string;
   REPO: string;
@@ -89,18 +91,33 @@ async function waitForBudget(env: Env, step: WorkflowStep, label: string, estima
   }
 }
 
-async function ai(env: Env, messages: unknown[], schema: unknown, effort: "low" | "medium", maxTokens: number) {
-  const res = await env.AI.run(env.MODEL, {
-    messages,
-    response_format: { type: "json_schema", json_schema: schema },
-    reasoning_effort: effort,
-    max_tokens: maxTokens,
-  });
+// The schema goes in the prompt rather than in response_format: constrained
+// decoding let the model fill its whole output with whitespace (seen on
+// 2026-12-02), and gpt-oss follows a schema in the prompt reliably.
+async function ai(env: Env, messages: { role: string; content: string }[], schema: unknown, effort: "low" | "medium", maxTokens: number) {
+  const withSchema = messages.map((m, i) =>
+    i === 0 ? { ...m, content: `${m.content}\n\nReturn exactly one JSON object (no prose, no code fence) matching this JSON Schema:\n${JSON.stringify(schema)}` } : m,
+  );
+  const res = await env.AI.run(env.MODEL, { messages: withSchema, reasoning_effort: effort, max_tokens: maxTokens });
   await recordUsage(env, Number(res?.usage?.neurons ?? 0));
   const content = res?.choices?.[0]?.message?.content ?? res?.response;
-  const parsed = typeof content === "string" ? JSON.parse(content) : content;
-  if (!parsed || typeof parsed !== "object") throw new Error("model returned no JSON");
+  const parsed = typeof content === "string" ? parseJsonObject(content) : content;
+  if (!parsed || typeof parsed !== "object") {
+    throw new Error(`model returned no JSON (finish: ${res?.choices?.[0]?.finish_reason ?? "?"}, ${String(content).length} chars)`);
+  }
   return parsed as Record<string, any>;
+}
+
+/** The first top-level JSON object in a model answer (tolerates a code fence or a preamble). */
+export function parseJsonObject(text: string): Record<string, unknown> | null {
+  const start = text.indexOf("{");
+  const end = text.lastIndexOf("}");
+  if (start < 0 || end <= start) return null;
+  try {
+    return JSON.parse(text.slice(start, end + 1));
+  } catch {
+    return null;
+  }
 }
 
 // ---- Candidates ---------------------------------------------------------------
@@ -133,9 +150,10 @@ async function refreshCandidates(env: Env): Promise<number> {
   }
   const statements = rows.map((r) =>
     env.DB.prepare(
-      `INSERT INTO scout_candidates (qid, name, country_code, kind, position, article, priority, status, attempts, added_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, 'queued', 0, ?, ?)
+      `INSERT INTO scout_candidates (qid, name, country_code, kind, position, article, priority, status, attempts, added_at, updated_at, birth_date)
+       VALUES (?, ?, ?, ?, ?, ?, ?, 'queued', 0, ?, ?, ?)
        ON CONFLICT(qid) DO UPDATE SET position = COALESCE(excluded.position, scout_candidates.position),
+         birth_date = COALESCE(excluded.birth_date, scout_candidates.birth_date),
          priority = MIN(scout_candidates.priority, excluded.priority), seen_at = excluded.updated_at`,
     ).bind(
       r.person.value.split("/").pop(),
@@ -147,6 +165,8 @@ async function refreshCandidates(env: Env): Promise<number> {
       PRIORITY[r.kind.value] ?? 9,
       now(),
       now(),
+      // Day precision only (11): a year-precision value is not a birth date.
+      r.birth && Number(r.prec?.value) >= 11 ? r.birth.value.slice(0, 10) : null,
     ),
   );
   for (let i = 0; i < statements.length; i += 50) await env.DB.batch(statements.slice(i, i + 50));
@@ -170,40 +190,78 @@ function inSet(host: string, domains: Set<string>): boolean {
   return false;
 }
 
-async function gatherSources(env: Env, c: Candidate): Promise<Source[]> {
+interface Gathered {
+  pack: Source[];
+  /** S1 for the identity sections: the whole career in brief. */
+  career: string;
+  /** Wikipedia footnote number -> URL, for allowlisted references only. */
+  footnotes: Record<string, string>;
+}
+
+async function readSource(env: Env, id: string, url: string, official: boolean): Promise<Source | null> {
+  try {
+    const page = await env.HARVEST.page(url);
+    if (page.status !== "reachable" || !page.markdown || page.markdown.length < 400) return null;
+    return { id, url, title: page.title, text: page.markdown.slice(0, SOURCE_CHARS), official };
+  } catch {
+    return null; // a source that fails is simply not used
+  }
+}
+
+async function gatherSources(env: Env, c: Candidate): Promise<Gathered> {
   const article = await env.HARVEST.page(c.article);
   if (article.status !== "reachable" || !article.markdown) throw new Error(`Wikipedia article ${article.status}`);
-  const { text, chosen } = articleText(sections(article.markdown), WIKIPEDIA_CHARS);
+  const all = sections(article.markdown);
+  const { text, chosen } = articleText(all, WIKIPEDIA_CHARS);
   const pack: Source[] = [{ id: "S1", url: c.article, title: article.title, text, official: false }];
 
   const allowed = new Set(
     (await env.DB.prepare(`SELECT domain FROM allowed_domains`).all<{ domain: string }>()).results.map((r) => r.domain),
   );
-  const ranked = rankSources(
-    chosen,
-    references(article.markdown),
-    (h) => inSet(h, allowed),
-    isOfficial,
-    new Date().getUTCFullYear(),
-  );
+  const refs = references(article.markdown);
+  const footnotes: Record<string, string> = {};
+  for (const [n, ref] of refs) if (!NOT_CITABLE.test(hostOf(ref.url))) footnotes[String(n)] = ref.url;
 
+  const ranked = rankSources(chosen, refs, (h) => inSet(h, allowed), isOfficial, new Date().getUTCFullYear());
   for (const link of ranked.slice(0, MAX_SOURCES * 2)) {
     if (pack.length > MAX_SOURCES) break;
-    try {
-      const page = await env.HARVEST.page(link.url);
-      if (page.status !== "reachable" || !page.markdown || page.markdown.length < 400) continue;
-      pack.push({
-        id: `S${pack.length + 1}`,
-        url: link.url,
-        title: page.title,
-        text: page.markdown.slice(0, SOURCE_CHARS),
-        official: link.official,
-      });
-    } catch {
-      // A source that fails is simply not used.
-    }
+    const source = await readSource(env, `S${pack.length + 1}`, link.url, link.official);
+    if (source) pack.push(source);
   }
-  return pack;
+  return { pack, career: careerText(all, WIKIPEDIA_CHARS), footnotes };
+}
+
+const FOOTNOTES_PER_GROUP = 8;
+// Never added to the allowlist on the strength of a footnote: social media,
+// video, blogs and self-publishing platforms.
+const NOT_CITABLE = /(^|\.)(twitter\.com|x\.com|facebook\.com|instagram\.com|youtube\.com|youtu\.be|tiktok\.com|reddit\.com|medium\.com|substack\.com|blogspot\.[a-z.]+|wordpress\.com|linkedin\.com|t\.me|telegram\.org|threads\.net|bsky\.app|change\.org|quora\.com|pinterest\.[a-z.]+|imdb\.com|goodreads\.com|amazon\.[a-z.]+|academia\.edu|scribd\.com|wikipedia\.org|wikimedia\.org|wikidata\.org)$/;
+
+/** Read the footnoted pages the records rely on (most-cited first), as new sources. */
+async function readFootnotes(env: Env, records: { refs?: unknown }[], g: Gathered, known: Source[], why: string): Promise<Source[]> {
+  const count = new Map<string, number>();
+  for (const r of records) for (const n of refMarkers(r.refs)) {
+    const url = g.footnotes[String(n)];
+    if (url && !known.some((s) => s.url === url)) count.set(url, (count.get(url) ?? 0) + 1);
+  }
+  const out: Source[] = [];
+  for (const [url] of [...count].sort((a, b) => b[1] - a[1]).slice(0, FOOTNOTES_PER_GROUP)) {
+    // A footnote of the article is a source the scout chose: allowlist its domain, with the reason.
+    await env.HARVEST.allow(hostOf(url), why);
+    const source = await readSource(env, `S${known.length + out.length + 1}`, url, isOfficial(hostOf(url)));
+    if (source) out.push(source);
+  }
+  return out;
+}
+
+/** Each record also cites the footnoted pages that were read. */
+function attachFootnotes(records: { refs?: unknown; sources?: unknown }[], g: Gathered, read: Source[]) {
+  const idByUrl = new Map(read.map((s) => [s.url, s.id]));
+  for (const r of records) {
+    const ids = refMarkers(r.refs)
+      .map((n) => idByUrl.get(g.footnotes[String(n)] ?? ""))
+      .filter((id): id is string => !!id);
+    if (ids.length) r.sources = [...new Set([...(Array.isArray(r.sources) ? r.sources.map(String) : []), ...ids])];
+  }
 }
 
 // ---- Candidate state ----------------------------------------------------------
@@ -267,15 +325,21 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
     });
 
     const candidate = await step.do("pick", STEP, async () => {
-      const token = await githubToken(env);
-      const have = new Set(await existingSlugs(repoFor(env, token)));
+      // Published on the site, plus what the scout committed since the last build.
+      const site = await env.SITE_DB.prepare(
+        `SELECT DISTINCT politician AS slug FROM docs
+         WHERE version = (SELECT value FROM meta WHERE key = 'version') AND politician IS NOT NULL`,
+      ).all<{ slug: string }>();
+      const mine = await env.DB.prepare(`SELECT slug FROM scout_candidates WHERE status = 'published'`).all<{ slug: string }>();
+      const have = new Set([...site.results, ...mine.results].map((r) => r.slug));
+      if (site.results.length < 50) throw new Error(`site database lists only ${site.results.length} politicians`);
       for (;;) {
         const c = only
           ? await env.DB.prepare(
-              `SELECT qid, name, country_code, kind, position, article FROM scout_candidates WHERE qid = ?`,
+              `SELECT qid, name, country_code, kind, position, article, birth_date FROM scout_candidates WHERE qid = ?`,
             ).bind(only).first<Candidate>()
           : await env.DB.prepare(
-              `SELECT qid, name, country_code, kind, position, article FROM scout_candidates
+              `SELECT qid, name, country_code, kind, position, article, birth_date FROM scout_candidates
                WHERE status = 'queued' ORDER BY priority, added_at LIMIT 1`,
             ).first<Candidate>();
         if (!c) return null;
@@ -295,14 +359,20 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
     const date = today();
 
     try {
-      const pack = await step.do("sources", { ...STEP, timeout: "20 minutes" }, () => gatherSources(env, c));
+      const gathered = (await step.do("sources", { ...STEP, timeout: "20 minutes" }, () => gatherSources(env, c))) as Gathered;
+      // Drafts read `base`; footnoted pages read afterwards are added to `pack`
+      // for the check and the final URLs. Identity sections read the career view of S1.
+      const base = gathered.pack;
+      const pack: Source[] = [...base];
+      const viewFor = (group: GroupName, list: Source[]) =>
+        group === "identity" ? list.map((s) => (s.id === "S1" ? { ...s, text: gathered.career } : s)) : list;
 
       const drafts = {} as Drafts;
       const verdicts: Verdicts = {};
       for (const group of Object.keys(GROUPS) as GroupName[]) {
         await waitForBudget(env, step, `draft ${group}`, 1_500);
         const draft = await step.do(`draft ${group}`, STEP, () =>
-          ai(env, draftMessages(group, who, date, pack), GROUPS[group].schema, "low", 12_000),
+          ai(env, draftMessages(group, who, date, viewFor(group, base)), GROUPS[group].schema, "low", 12_000),
         );
         (drafts as any)[group] = draft;
 
@@ -312,20 +382,56 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
           return { candidate: c.name, skipped: reason };
         }
 
+        const records = GROUPS[group].sections.flatMap((s) => (Array.isArray(draft[s]) ? (draft[s] as Record<string, unknown>[]) : []));
+        if (group === "identity" && draft.bio) records.push(draft.bio);
+        // Records that lean on Wikipedia without naming its footnotes get the
+        // footnotes of the best-matching paragraph (checked like any source).
+        const s1 = viewFor(group, base)[0].text;
+        for (const r of records) {
+          const cites = Array.isArray(r.sources) ? r.sources.map(String) : [];
+          if (cites.includes("S1") && refMarkers(r.refs).length === 0) r.refs = inferRefs(r, s1);
+        }
+        const read = (await step.do(`footnotes ${group}`, { ...STEP, timeout: "20 minutes" }, () =>
+          readFootnotes(env, records, gathered, pack, `cited as a footnote by ${c.article} for the ${c.name} profile (kept-vote-scout, ${date})`),
+        )) as Source[];
+        pack.push(...read);
+        attachFootnotes(records, gathered, read);
+
         const toCheck = recordsToCheck(drafts, GROUPS[group].sections);
         if (group === "identity") {
-          const { sources, ...bio } = draft.bio ?? {};
+          const { sources, refs: _refs, ...bio } = draft.bio ?? {};
           toCheck.unshift({ key: "bio#0", record: bio, sources: Array.isArray(sources) ? sources.map(String) : [] });
         }
         for (let i = 0; i < toCheck.length; i += 12) {
           const batch = toCheck.slice(i, i + 12);
           await waitForBudget(env, step, `check ${group} ${i}`, 1_200);
           const result = await step.do(`check ${group} ${i}`, STEP, () =>
-            ai(env, checkMessages(batch, pack), CHECK_SCHEMA, "medium", 8_000),
+            ai(env, checkMessages(batch, viewFor(group, pack)), CHECK_SCHEMA, "medium", 8_000),
           );
           const keys = new Set(batch.map((b) => b.key));
           for (const v of (result.verdicts ?? []) as { key: string; supported: boolean; problem: string }[]) {
             if (keys.has(v.key)) verdicts[v.key] = { supported: v.supported === true, problem: v.problem ?? "" };
+          }
+        }
+
+        // The bio is required: give it one correction from the checker's objection, then check it again.
+        if (group === "identity" && verdicts["bio#0"] && !verdicts["bio#0"].supported) {
+          const view = viewFor(group, pack);
+          const { refs: _r, ...bio } = draft.bio ?? {};
+          await waitForBudget(env, step, "repair bio", 1_200);
+          const fixed = await step.do("repair bio", STEP, () =>
+            ai(env, repairMessages(bio, verdicts["bio#0"].problem, view, date), GROUPS.identity.schema.properties.bio, "medium", 6_000),
+          );
+          const sources = Array.isArray(fixed.sources) ? fixed.sources.map(String) : (bio.sources as string[]) ?? [];
+          const { sources: _s, ...record } = fixed;
+          await waitForBudget(env, step, "recheck bio", 800);
+          const again = await step.do("recheck bio", STEP, () =>
+            ai(env, checkMessages([{ key: "bio#0", record, sources }], view), CHECK_SCHEMA, "medium", 4_000),
+          );
+          const v = ((again.verdicts ?? []) as { key: string; supported: boolean; problem: string }[]).find((x) => x.key === "bio#0");
+          if (v) {
+            verdicts["bio#0"] = { supported: v.supported === true, problem: v.problem ?? "" };
+            if (v.supported === true) draft.bio = { ...fixed, sources };
           }
         }
       }
@@ -393,7 +499,13 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
         );
         await env.DB.batch(statements);
       });
-      return { candidate: c.name, published: outcome.slug, commit: sha };
+      const build = await step.do("build site", STEP, async () => {
+        const hook = (await env.SITE_DEPLOY_HOOK.get()).trim();
+        const res = await fetch(`https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/${hook}`, { method: "POST" });
+        if (!res.ok) throw new Error(`deploy hook ${res.status}`);
+        return res.status;
+      });
+      return { candidate: c.name, published: outcome.slug, commit: sha, build };
     } catch (error) {
       await step.do("fail", async () => setStatus(env, c.qid, "failed", String((error as Error)?.message ?? error)));
       throw error;

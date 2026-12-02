@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { assemble, recordsToCheck, slugify, urlsFor, type Candidate, type Drafts } from "../src/assemble.ts";
+import { assemble, dateMentioned, recordsToCheck, slugify, urlsFor, withoutEpGroup, type Candidate, type Drafts } from "../src/assemble.ts";
 import type { Source } from "../src/prompts.ts";
 import { validateProfile } from "../src/validate.ts";
 
@@ -51,7 +51,7 @@ test("urlsFor keeps only fetched sources", () => {
 test("assemble drops unsupported, unsourced and Wikipedia-only sensitive records, and validates", () => {
   const keys = recordsToCheck(drafts, ["work_history", "promises"]).map((r) => r.key);
   const verdicts = Object.fromEntries(keys.map((k) => [k, { supported: k !== "promises#3", problem: k === "promises#3" ? "no" : "" }]));
-  const a = assemble(candidate, drafts, verdicts, pack);
+  const a = assemble({ ...candidate, birth_date: "1970-01-31" }, drafts, verdicts, pack);
   assert.equal(a.slug, "jana-novakova");
   const titles = (a.files.promises as { title: string; id: number }[]).map((p) => p.title);
   // B: Wikipedia only; C: cites nothing fetched; D: failed the check.
@@ -67,4 +67,24 @@ test("assemble drops unsupported, unsourced and Wikipedia-only sensitive records
 test("records missing from the check are dropped", () => {
   const a = assemble(candidate, drafts, {}, pack);
   assert.equal((a.files.work_history as unknown[]).length, 0);
+});
+
+test("birth date: Wikidata first, else only a date a source writes out", () => {
+  assert.ok(dateMentioned("1960-08-25", "Støre (born 25 August 1960) is"));
+  assert.ok(dateMentioned("1960-08-25", "born August 25, 1960 in Oslo"));
+  assert.ok(!dateMentioned("1960-08-01", "born 25 August 1960"));
+  const verdicts = { "work_history#0": { supported: true, problem: "" }, "work_history#1": { supported: true, problem: "" } };
+  const wikidata = assemble({ ...candidate, birth_date: "1970-01-30" }, drafts, verdicts, pack);
+  assert.equal((wikidata.files.bio as { birth_date: string }).birth_date, "1970-01-30");
+  const unsupported = assemble(candidate, drafts, verdicts, pack); // drafted 1970-01-31, no source text
+  assert.equal("birth_date" in (unsupported.files.bio as object), false);
+  const written = assemble(candidate, drafts, verdicts, [{ ...pack[0], text: "born 31 January 1970" }, ...pack.slice(1)]);
+  assert.equal((written.files.bio as { birth_date: string }).birth_date, "1970-01-31");
+});
+
+test("no European Parliament group outside the EU", () => {
+  assert.equal(withoutEpGroup("Arbeiderpartiet (AP) – Progressive Alliance of Socialists and Democrats (S&D)"), "Arbeiderpartiet (AP)");
+  assert.equal(withoutEpGroup("Sozialdemokratische Partei (SP)"), "Sozialdemokratische Partei (SP)");
+  const no = assemble({ ...candidate, country_code: "NO", birth_date: "1960-08-25" }, { ...drafts, identity: { ...drafts.identity, bio: { ...drafts.identity.bio, party: "Ap – S&D" } } }, {}, pack);
+  assert.equal((no.files.bio as { party: string }).party, "Ap");
 });

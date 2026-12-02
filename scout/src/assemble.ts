@@ -31,6 +31,36 @@ export interface Candidate {
   kind: "head_of_state" | "head_of_government" | "minister";
   position: string | null;
   article: string;
+  /** Wikidata P569 at day precision. */
+  birth_date?: string | null;
+}
+
+const EU = new Set(["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE"]);
+const EP_GROUP = /\b(S&D|EPP|ECR|Renew( Europe)?|Greens\/EFA|GUE\/NGL|The Left|Patriots( for Europe)?|PfE|ESN|Europe of Sovereign Nations|Identity and Democracy|Socialists and Democrats|European People's Party|Progressive Alliance of Socialists and Democrats)\b/;
+
+/** Outside the EU a party has no European Parliament group: drop a trailing "– S&D"-style suffix. */
+export function withoutEpGroup(party: string): string {
+  const parts = party.split(/\s+[–—-]\s+/);
+  while (parts.length > 1 && EP_GROUP.test(parts[parts.length - 1])) parts.pop();
+  return parts.join(" – ");
+}
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+/** Is this YYYY-MM-DD date written out in the text (25 August 1960, August 25, 1960, 25.08.1960, 1960-08-25…)? */
+export function dateMentioned(iso: string, text: string): boolean {
+  const m = iso.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return false;
+  const [, y, mo, d] = m;
+  const day = String(Number(d));
+  const month = MONTHS[Number(mo) - 1];
+  if (!month) return false;
+  const forms = [
+    `${day} ${month} ${y}`, `${month} ${day}, ${y}`, `${month} ${day} ${y}`, iso,
+    `${d}.${mo}.${y}`, `${day}.${Number(mo)}.${y}`, `${d}/${mo}/${y}`,
+  ];
+  const flat = text.replace(/\s+/g, " ");
+  return forms.some((f) => flat.includes(f));
 }
 
 type Rec = Record<string, unknown> & { sources?: unknown };
@@ -89,10 +119,16 @@ export function assemble(c: Candidate, drafts: Drafts, verdicts: Verdicts, pack:
     role: String(b.role || c.position || "").trim(),
     content_lang: "en",
     party: String(b.party || "Independent").trim(),
-    birth_date: /^\d{4}-\d{2}-\d{2}$/.test(String(b.birth_date)) ? b.birth_date : undefined,
+    // Wikidata first; a drafted date only if a fetched source writes it out.
+    birth_date:
+      c.birth_date ??
+      (/^\d{4}-\d{2}-\d{2}$/.test(String(b.birth_date)) && pack.some((s) => dateMentioned(String(b.birth_date), s.text))
+        ? b.birth_date
+        : undefined),
     bio: String(b.bio || "").trim(),
   };
   if (bio.birth_date === undefined) delete bio.birth_date;
+  if (!EU.has(c.country_code)) bio.party = withoutEpGroup(String(bio.party));
   const files: Record<string, unknown> = { bio };
 
   for (const section of SECTIONS) {
@@ -121,6 +157,7 @@ export function assemble(c: Candidate, drafts: Drafts, verdicts: Verdicts, pack:
 function tidy(section: string, rec: Rec, pack: Source[]): Record<string, unknown> {
   const r: Record<string, unknown> = { ...rec };
   delete r.sources;
+  delete r.refs;
   if (section === "work_history") r.end_date = r.end_date ? r.end_date : null;
   if (section === "promises") {
     const feasibilitySources = urlsFor(r.feasibility_sources, pack);
@@ -156,7 +193,7 @@ export function recordsToCheck(drafts: Drafts, sections: readonly string[]) {
   for (const section of sections) {
     const raw = (drafts[SECTION_GROUP[section]] as Record<string, unknown>)[section];
     (Array.isArray(raw) ? (raw as Rec[]) : []).forEach((rec, i) => {
-      const { sources, ...record } = rec;
+      const { sources, refs: _refs, ...record } = rec;
       out.push({ key: `${section}#${i}`, record, sources: Array.isArray(sources) ? sources.map(String) : [] });
     });
   }

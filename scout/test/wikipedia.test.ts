@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { articleText, officialMatcher, rankSources, references, sections } from "../src/wikipedia.ts";
+import { articleText, careerText, inferRefs, officialMatcher, rankSources, references, refMarkers, sections } from "../src/wikipedia.ts";
 
 const md = [
   "Jump to content",
@@ -52,4 +52,23 @@ test("rankSources: cited by chosen sections, allowlisted, official and recent fi
   const ranked = rankSources(chosen, references(md), (h) => h !== "idnes.cz", official, 2026);
   assert.deepEqual(ranked.map((r) => r.url), ["https://www.vlada.cz/en/jana", "https://www.reuters.com/a", "https://www.reuters.com/b"]);
   assert.equal(ranked[0].official, true);
+});
+
+test("footnote markers are kept as [Rn] and parsed back", () => {
+  const { text } = articleText(sections(md), 10_000);
+  assert.ok(text.includes("She cut taxes. [R3]"));
+  assert.deepEqual(refMarkers(["R3", "[R12]", "r3", "x", 4]), [3, 12, 4]);
+});
+
+test("careerText keeps every non-private section, trimmed, in article order", () => {
+  const career = careerText(sections(md), 10_000, 12);
+  assert.ok(career.startsWith("# Jana Novák"));
+  assert.ok(career.includes("## Prime Minister (2025–present)") && career.includes("### Economy"));
+  assert.ok(!career.includes("Early life") && career.includes(" …"));
+});
+
+test("inferRefs takes the footnotes of the clearly matching paragraph only", () => {
+  const s1 = "She promised to cut income taxes for families. Parliament approved the income tax cut in March. [R3] [R5]\n\nShe visited Brussels for talks on farming subsidies. [R9]";
+  assert.deepEqual(inferRefs({ title: "Cut income taxes for families", description: "Income tax cut approved by parliament", sources: ["S1"] }, s1), ["R3", "R5"]);
+  assert.deepEqual(inferRefs({ title: "Build a new airport", description: "Airport construction in the north", sources: ["S1"] }, s1), []);
 });

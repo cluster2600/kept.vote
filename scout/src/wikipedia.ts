@@ -29,8 +29,9 @@ export function sections(source: string): Section[] {
     const level = m ? m[1].length : 1;
     const raw = m ? part.slice(m[0].length) : part;
     const cites = [...raw.matchAll(CITE)].map((c) => Number(c[1]));
+    // Footnote markers stay as [R12], so a claim can be traced to reference 12.
     const text = raw
-      .replace(CITE, "")
+      .replace(CITE, "[R$1]")
       .replace(/\\\[\[edit\]\([^)]*\)\]/g, "")
       .replace(/\[([^\]]+)\]\(https?:\/\/[a-z]+\.wikipedia\.org\/[^)]*\)/g, "$1") // wiki links -> text
       .replace(/\n{3,}/g, "\n\n")
@@ -76,6 +77,69 @@ export function articleText(all: Section[], limit: number): { text: string; chos
   const chosen = all.filter((_, i) => keep.has(i));
   const text = chosen.map((s) => (s.heading ? `${"#".repeat(s.level)} ${s.heading}\n${s.text}` : s.text)).join("\n\n");
   return { text, chosen };
+}
+
+/**
+ * The whole career in brief, for the identity sections: every kept section in
+ * article order, each cut to `perSection` characters, within `limit`.
+ */
+export function careerText(all: Section[], limit: number, perSection = 1_500): string {
+  const out: string[] = [];
+  let used = 0;
+  for (const s of all) {
+    if (s.score === 0) continue;
+    // The lead (under "# Title") carries birth, office and party: keep more of it.
+    const cap = s.level === 1 && s.heading ? perSection * 3 : perSection;
+    const body = s.text.length > cap ? `${s.text.slice(0, cap)} …` : s.text;
+    const block = s.heading ? `${"#".repeat(s.level)} ${s.heading}\n${body}` : body;
+    if (used + block.length > limit) break;
+    out.push(block);
+    used += block.length + 2;
+  }
+  return out.join("\n\n");
+}
+
+const STOP = new Set("about after also against been before being between both could from have into more most only other over said should since such than that their there these they this those through under until were what when where which while will with within would year years government minister prime".split(" "));
+
+function words(text: string): Set<string> {
+  return new Set(
+    text
+      .toLowerCase()
+      .normalize("NFKD")
+      .replace(/[̀-ͯ]/g, "")
+      .split(/[^a-z0-9]+/)
+      .filter((w) => (w.length >= 4 || /^\d{2,}$/.test(w)) && !STOP.has(w)),
+  );
+}
+
+/**
+ * Footnotes for a record that cites Wikipedia without giving markers: the
+ * markers of the paragraph that shares the most words with the record, if the
+ * match is clear. The footnoted pages are then checked like any source, so a
+ * poor match only means the record is dropped.
+ */
+export function inferRefs(record: Record<string, unknown>, wikipediaText: string, max = 4): string[] {
+  const own = words(Object.entries(record)
+    .filter(([k]) => !["sources", "refs", "status", "feasibility", "feasibility_basis", "category"].includes(k))
+    .map(([, v]) => (Array.isArray(v) ? v.join(" ") : String(v ?? "")))
+    .join(" "));
+  if (own.size < 3) return [];
+  let best = { score: 0, markers: [] as string[] };
+  for (const paragraph of wikipediaText.split(/\n{2,}/)) {
+    const markers = [...paragraph.matchAll(/\[R(\d+)\]/g)].map((m) => `R${m[1]}`);
+    if (!markers.length) continue;
+    const theirs = words(paragraph);
+    let score = 0;
+    for (const w of own) if (theirs.has(w)) score++;
+    if (score > best.score) best = { score, markers };
+  }
+  return best.score >= Math.max(3, Math.ceil(own.size * 0.25)) ? [...new Set(best.markers)].slice(0, max) : [];
+}
+
+/** [R12] markers -> reference numbers. */
+export function refMarkers(values: unknown): number[] {
+  const list = Array.isArray(values) ? values : [];
+  return [...new Set(list.map((v) => Number(String(v).replace(/[^\d]/g, ""))).filter((n) => Number.isInteger(n) && n > 0))];
 }
 
 const NOT_SOURCE = /(^|\.)(wikipedia|wikimedia|wikidata|wiktionary|mediawiki|worldcat|wikisource)\.org$|(^|\.)(doi\.org|books\.google\.[a-z.]+|jstor\.org|archive\.today|ghostarchive\.org)$/;
