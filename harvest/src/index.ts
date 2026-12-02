@@ -11,6 +11,8 @@
 // pages only, no cookies or sessions, Kitesurf only (no Chromium fallback),
 // excerpts rather than full pages stored, and every response marked untrusted.
 
+import { WorkerEntrypoint } from "cloudflare:workers";
+
 import { issueToken, sha256Hex, verifyToken } from "./auth.ts";
 import {
   classify,
@@ -398,6 +400,37 @@ async function openSession(request: Request, env: Env): Promise<Response> {
   return json({ token, expires_at: new Date(expiresAt * 1000).toISOString() });
 }
 
+/** A research read: harvest one page now and keep it as an unscheduled target. */
+async function researchFetch(env: Env, url: string) {
+  const { snapshot, markdown } = await harvest(env, url, new Map());
+  if (snapshot.status !== "not-allowed") {
+    const domain = new URL(url).hostname.toLowerCase().replace(/^www\./, "");
+    await env.DB.batch([
+      saveSnapshot(env, snapshot),
+      env.DB.prepare(
+        `INSERT INTO targets (url, domain, kind, profiles, every_days, added_at)
+         VALUES (?, ?, 'research', '[]', NULL, ?) ON CONFLICT(url) DO NOTHING`,
+      ).bind(url, domain, snapshot.checked_at),
+    ]);
+  }
+  return { trust: "untrusted" as const, ...snapshot, markdown };
+}
+
+// ---- Service binding (kept-vote-scout) ---------------------------------------
+// Workers in this account call these methods over a service binding instead of
+// the token-protected HTTP routes. The same allowlist, robots.txt and limits
+// apply: there is no way around them from here.
+export class Harvester extends WorkerEntrypoint<Env> {
+  async page(url: string) {
+    return researchFetch(this.env, url);
+  }
+  async image(url: string): Promise<{ status: number; type: string | null; bytes: ArrayBuffer | null; error?: string }> {
+    const res = await fetchImage(this.env, url);
+    if (!res.ok) return { status: res.status, type: null, bytes: null, error: await res.text() };
+    return { status: res.status, type: res.headers.get("content-type"), bytes: await res.arrayBuffer() };
+  }
+}
+
 // ---- Routes -----------------------------------------------------------------
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
@@ -428,18 +461,7 @@ export default {
       const body = (await request.json().catch(() => null)) as { url?: unknown } | null;
       const url = typeof body?.url === "string" ? body.url.trim() : "";
       if (!url) return json({ error: "url required" }, 400);
-      const { snapshot, markdown } = await harvest(env, url, new Map());
-      if (snapshot.status !== "not-allowed") {
-        const domain = new URL(url).hostname.toLowerCase().replace(/^www\./, "");
-        await env.DB.batch([
-          saveSnapshot(env, snapshot),
-          env.DB.prepare(
-            `INSERT INTO targets (url, domain, kind, profiles, every_days, added_at)
-             VALUES (?, ?, 'research', '[]', NULL, ?) ON CONFLICT(url) DO NOTHING`,
-          ).bind(url, domain, snapshot.checked_at),
-        ]);
-      }
-      return json({ trust: "untrusted", ...snapshot, markdown });
+      return json(await researchFetch(env, url));
     }
 
     if (request.method === "POST" && pathname === "/image") {

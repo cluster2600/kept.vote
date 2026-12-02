@@ -50,6 +50,16 @@ data version and switches the site to it in one statement, then deletes the old
 version, so the site never shows a half-loaded dataset. No Worker deploy is
 needed for data-only changes.
 
+## Automatic builds
+
+Every push to `main` (except changes limited to `research/`, `harvest/`,
+`scout/`, `docs/` or `tests/`) starts a **Workers Build** of `kept-vote`:
+[`scripts/ci_site_build.sh`](./scripts/ci_site_build.sh) runs `build_d1.py`
+and loads the seed into D1 (`npm run db:remote`), then `npm run deploy`
+uploads the Worker. That is how profiles committed by
+[kept-vote-scout](./docs/SCOUT.md) go live without anyone running a command.
+Build logs: `cf builds list --worker kept-vote`.
+
 ## Deploy a code change
 
 ```bash

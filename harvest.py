@@ -94,7 +94,9 @@ def is_official(host: str) -> bool:
 
 # ---- Cloudflare access ------------------------------------------------------
 def _cf() -> list[str]:
-    return ["cf"] if shutil.which("cf") else ["npx", "--yes", "cf"]
+    # The resolved path, so Windows runs cf.cmd rather than failing on "cf".
+    cf, npx = shutil.which("cf"), shutil.which("npx")
+    return [cf] if cf else [npx or "npx", "--yes", "cf"]
 
 
 def d1(sql: str, params: list[str] | None = None) -> list[dict]:

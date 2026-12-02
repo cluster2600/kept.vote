@@ -1,4 +1,4 @@
-import { bindings, defineConfig, defineWorker, triggers } from "cf/config";
+import { bindings, defineConfig, defineWorker, exports, triggers } from "cf/config";
 
 export default defineConfig({
   worker: defineWorker({
@@ -21,5 +21,7 @@ export default defineConfig({
       }),
       USER_AGENT: { type: "text", value: "kept-vote-kitesurf/1.0 (+https://kept.vote/en#methodology)" },
     },
+    // Called by kept-vote-scout over a service binding (src/index.ts, Harvester).
+    exports: { Harvester: exports.worker() },
   }),
 });
