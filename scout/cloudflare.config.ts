@@ -16,6 +16,13 @@ export default defineConfig({
         concurrency: { limit: 1 },
         defaultRetention: { successRetention: "30 days", errorRetention: "30 days" },
       }),
+      // Profile translation with the budget the scout leaves (src/translate.ts).
+      TranslateWorkflow: exports.workflow({
+        name: "kept-vote-translate",
+        schedules: "37 * * * *",
+        concurrency: { limit: 1 },
+        defaultRetention: { successRetention: "7 days", errorRetention: "30 days" },
+      }),
     },
     env: {
       AI: bindings.ai(),

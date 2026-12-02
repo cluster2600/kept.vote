@@ -236,6 +236,13 @@
     "machineNotice": "Maschinelle Übersetzung ({language})",
     "machineDetail": "Dieses Profil wurde in {language} verfasst und automatisch übersetzt. Zitate werden in der Originalsprache wiedergegeben. Die Übersetzungen sind ungeprüfte maschinelle Ausgaben — maßgeblich ist der Wortlaut der angegebenen Quellen.",
     "showOriginal": "Originaltext anzeigen ({language})",
+    "browserOffer": "Profil im Browser übersetzen",
+    "browserProgress": "Übersetzungsmodell wird heruntergeladen… {percent}",
+    "browserTranslating": "Wird in Ihrem Browser übersetzt…",
+    "browserNotice": "In Ihrem Browser übersetzt ({language}) — ungeprüfte maschinelle Übersetzung",
+    "browserDetail": "Auf Ihrem Gerät vom integrierten Übersetzer Ihres Browsers übersetzt: Der Text wird weder an kept.vote noch an Dritte gesendet. Zitate bleiben in der Originalsprache. Maßgeblich ist der Wortlaut der angegebenen Quellen.",
+    "browserFailed": "Ihr Browser konnte dieses Profil nicht übersetzen; der Originaltext wird angezeigt ({language}).",
+    "showTranslation": "Übersetzung anzeigen",
     "listNotice": "Die Profiltexte auf dieser Website sind maschinell übersetzt und ungeprüft. Öffnen Sie ein Profil, um Originalsprache und Quellen zu sehen."
   },
   "feasibility": {

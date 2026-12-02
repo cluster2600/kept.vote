@@ -236,6 +236,13 @@
     "machineNotice": "Masintõlge ({language})",
     "machineDetail": "See profiil on kirjutatud keeles {language} ja tõlgitud automaatselt. Tsitaadid on esitatud algkeeles. Tõlked on kontrollimata masinväljund — määrav on viidatud allikate sõnastus.",
     "showOriginal": "Näita algteksti ({language})",
+    "browserOffer": "Tõlgi see profiil oma brauseris",
+    "browserProgress": "Tõlkemudeli allalaadimine… {percent}",
+    "browserTranslating": "Tõlgitakse sinu brauseris…",
+    "browserNotice": "Tõlgitud sinu brauseris ({language}) — kontrollimata masintõlge",
+    "browserDetail": "Tõlgitud sinu seadmes brauseri sisseehitatud tõlkijaga: teksti ei saadeta kept.vote'ile ega kellelegi teisele. Tsitaadid jäävad originaalkeelde. Kehtiva sõnastuse leiad viidatud allikatest.",
+    "browserFailed": "Sinu brauser ei suutnud seda profiili tõlkida; kuvatakse algtekst ({language}).",
+    "showTranslation": "Näita tõlget",
     "listNotice": "Selle saidi profiilitekstid on masintõlgitud ja kontrollimata. Ava profiil, et näha selle algkeelt ja allikaid."
   },
   "feasibility": {

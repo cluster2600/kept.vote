@@ -16,6 +16,8 @@ import {
 import StatusBadge from "@/components/StatusBadge";
 import ConfidenceMeter from "@/components/ConfidenceMeter";
 import FeasibilityNote from "@/components/FeasibilityNote";
+import BrowserTranslation from "@/components/BrowserTranslation";
+import { browserTranslationStrings } from "@/lib/browser-translator";
 import { getDictionary } from "../../dictionaries";
 import { isLocale, localePath } from "@/lib/i18n/config";
 import {
@@ -112,7 +114,10 @@ export default async function PromisePage({ params }: Props) {
         <div className="border-b border-slate-100 p-6">
           <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
             {promise.category && (
-              <span className="rounded-sm bg-slate-100 px-2 py-0.5 font-medium text-slate-600">
+              <span
+                className="rounded-sm bg-slate-100 px-2 py-0.5 font-medium text-slate-600"
+                lang={textLang}
+              >
                 {promise.category}
               </span>
             )}
@@ -130,6 +135,16 @@ export default async function PromisePage({ params }: Props) {
                 language: translatedFrom,
               })}
             </p>
+          )}
+          {/* No server translation for this locale: offer the reader's own
+              browser (on-device, free) to translate the marked text. */}
+          {contentLang && contentLangName && !translatedFrom && (
+            <BrowserTranslation
+              key={promise.id}
+              from={contentLang}
+              to={lang}
+              strings={browserTranslationStrings(dict, contentLangName)}
+            />
           )}
           {promise.description && (
             <p
@@ -171,7 +186,10 @@ export default async function PromisePage({ params }: Props) {
                 <h2 className="text-sm font-semibold text-slate-900">
                   {t.assessment}
                 </h2>
-                <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
+                <p
+                  className="mt-2 text-[15px] leading-relaxed text-slate-700"
+                  lang={textLang}
+                >
                   {verification.reasoning}
                 </p>
               </div>
@@ -189,6 +207,7 @@ export default async function PromisePage({ params }: Props) {
                       <li
                         key={i}
                         className="flex gap-2.5 text-[15px] leading-relaxed text-slate-700"
+                        lang={textLang}
                       >
                         <span
                           className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500"

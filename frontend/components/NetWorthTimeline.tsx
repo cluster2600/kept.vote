@@ -1,6 +1,6 @@
 import { assetStatusMeta, type NetWorthPoint } from "@/lib/api";
 import SourceLinks from "@/components/SourceLinks";
-import { badgeLabel, type I18nProps } from "@/lib/i18n/props";
+import { badgeLabel, type I18nProps, type TextLangProps } from "@/lib/i18n/props";
 
 /** Declared-net-worth timeline (chronological). Overlaps the finance figures
  *  by design — presented here as a year-by-year trajectory with the
@@ -9,7 +9,8 @@ export default function NetWorthTimeline({
   items,
   dict,
   lang,
-}: { items: NetWorthPoint[] } & I18nProps) {
+  textLang,
+}: { items: NetWorthPoint[] } & I18nProps & TextLangProps) {
   if (items.length === 0) return null;
   return (
     <ol className="relative space-y-5 border-l border-slate-200 pl-6">
@@ -39,7 +40,7 @@ export default function NetWorthTimeline({
               </p>
             )}
             {item.note && (
-              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+              <p className="mt-1.5 text-sm leading-relaxed text-slate-600" lang={textLang}>
                 {item.note}
               </p>
             )}

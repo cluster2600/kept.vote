@@ -236,6 +236,13 @@
     "machineNotice": "Konekäännös ({language})",
     "machineDetail": "Tämä profiili on kirjoitettu kielellä {language} ja käännetty automaattisesti. Lainaukset näytetään alkuperäisellä kielellä. Käännökset ovat tarkistamatonta koneellista tulostetta — ratkaisevaa on mainittujen lähteiden sanamuoto.",
     "showOriginal": "Näytä alkuperäinen teksti ({language})",
+    "browserOffer": "Käännä tämä profiili selaimessasi",
+    "browserProgress": "Ladataan käännösmallia… {percent}",
+    "browserTranslating": "Käännetään selaimessasi…",
+    "browserNotice": "Käännetty selaimessasi ({language}) — tarkistamaton konekäännös",
+    "browserDetail": "Käännetty laitteellasi selaimen sisäänrakennetulla kääntäjällä: tekstiä ei lähetetä kept.votelle eikä kenellekään muulle. Lainaukset säilyvät alkuperäisellä kielellä. Tarkista ratkaiseva sanamuoto mainituista lähteistä.",
+    "browserFailed": "Selaimesi ei pystynyt kääntämään tätä profiilia; alkuperäinen teksti näytetään ({language}).",
+    "showTranslation": "Näytä käännös",
     "listNotice": "Tämän sivuston profiilitekstit on konekäännetty eikä niitä ole tarkistettu. Avaa profiili nähdäksesi sen alkuperäisen kielen ja lähteet."
   },
   "feasibility": {

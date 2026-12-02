@@ -248,6 +248,13 @@
     "machineNotice": "Mašininis vertimas ({language})",
     "machineDetail": "Šis profilis parašytas {language} kalba ir išverstas automatiškai. Citatos pateikiamos originalo kalba. Vertimai yra nepatikrinta mašininio vertimo išvestis — sprendžiamoji yra nurodytų šaltinių formuluotė.",
     "showOriginal": "Rodyti originalų tekstą ({language})",
+    "browserOffer": "Išversti šį profilį naršyklėje",
+    "browserProgress": "Atsisiunčiamas vertimo modelis… {percent}",
+    "browserTranslating": "Verčiama jūsų naršyklėje…",
+    "browserNotice": "Išversta jūsų naršyklėje ({language}) — nepatikrintas mašininis vertimas",
+    "browserDetail": "Išversta jūsų įrenginyje integruotu naršyklės vertėju: tekstas nesiunčiamas nei kept.vote, nei niekam kitam. Citatos paliekamos originalo kalba. Galiojančią formuluotę tikrinkite nurodytuose šaltiniuose.",
+    "browserFailed": "Jūsų naršyklei nepavyko išversti šio profilio; rodomas originalus tekstas ({language}).",
+    "showTranslation": "Rodyti vertimą",
     "listNotice": "Šios svetainės profilių tekstai išversti mašininiu būdu ir nepatikrinti. Atverkite profilį, kad pamatytumėte jo originalo kalbą ir šaltinius."
   },
   "feasibility": {

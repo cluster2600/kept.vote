@@ -8,6 +8,15 @@ export interface I18nProps {
   lang: Locale;
 }
 
+/** Language of the profile-data text a component renders: the profile's
+ *  source language when untranslated, the UI locale when server-translated.
+ *  Set as `lang` on every element holding profile text (never on names,
+ *  dates, amounts, links or UI strings), which is also what in-browser
+ *  translation (components/BrowserTranslation) uses to find that text. */
+export interface TextLangProps {
+  textLang?: string;
+}
+
 /** Label for a badge: the dictionary entry for its key, else the raw text. */
 export function badgeLabel<K extends string>(
   meta: BadgeMeta<K>,

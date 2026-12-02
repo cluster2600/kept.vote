@@ -242,6 +242,13 @@
     "machineNotice": "Mašīntulkojums ({language})",
     "machineDetail": "Šis profils ir sagatavots valodā {language} un tulkots automātiski. Citāti ir sniegti oriģinālvalodā. Tulkojumi ir nepārbaudīts mašīntulkojums — noteicošais ir norādīto avotu formulējums.",
     "showOriginal": "Rādīt oriģinālo tekstu ({language})",
+    "browserOffer": "Tulkot šo profilu pārlūkā",
+    "browserProgress": "Lejupielādē tulkošanas modeli… {percent}",
+    "browserTranslating": "Notiek tulkošana jūsu pārlūkā…",
+    "browserNotice": "Tulkots jūsu pārlūkā ({language}) — nepārbaudīts mašīntulkojums",
+    "browserDetail": "Tulkots jūsu ierīcē ar pārlūka iebūvēto tulkotāju: teksts netiek sūtīts ne kept.vote, ne kādam citam. Citāti paliek oriģinālvalodā. Noteicošo formulējumu pārbaudiet norādītajos avotos.",
+    "browserFailed": "Jūsu pārlūks nevarēja iztulkot šo profilu; tiek rādīts oriģinālais teksts ({language}).",
+    "showTranslation": "Rādīt tulkojumu",
     "listNotice": "Šīs vietnes profilu teksti ir mašīntulkoti un nav pārbaudīti. Atveriet profilu, lai redzētu tā oriģinālvalodu un avotus."
   },
   "feasibility": {

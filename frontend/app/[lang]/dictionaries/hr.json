@@ -242,6 +242,13 @@
     "machineNotice": "Strojni prijevod ({language})",
     "machineDetail": "Ovaj je profil napisan na jeziku {language} i automatski preveden. Citati se prikazuju na izvornom jeziku. Prijevodi su neprovjeren strojni ispis — mjerodavna je formulacija navedenih izvora.",
     "showOriginal": "Prikaži izvorni tekst ({language})",
+    "browserOffer": "Prevedite ovaj profil u pregledniku",
+    "browserProgress": "Preuzimanje modela za prevođenje… {percent}",
+    "browserTranslating": "Prevodi se u vašem pregledniku…",
+    "browserNotice": "Prevedeno u vašem pregledniku ({language}) — neprovjereni strojni prijevod",
+    "browserDetail": "Prevedeno na vašem uređaju ugrađenim prevoditeljem preglednika: tekst se ne šalje ni na kept.vote ni bilo kome drugome. Citati ostaju na izvornom jeziku. Mjerodavan tekst provjerite u navedenim izvorima.",
+    "browserFailed": "Vaš preglednik nije uspio prevesti ovaj profil; prikazan je izvorni tekst ({language}).",
+    "showTranslation": "Prikaži prijevod",
     "listNotice": "Tekstovi profila na ovoj stranici strojno su prevedeni i neprovjereni. Otvorite profil da vidite njegov izvorni jezik i izvore."
   },
   "feasibility": {

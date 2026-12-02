@@ -236,6 +236,13 @@
     "machineNotice": "Maskinöversättning ({language})",
     "machineDetail": "Den här profilen skrevs på {language} och har översatts automatiskt. Citat visas på originalspråket. Översättningarna är ogranskad maskinell utdata — det är ordalydelsen i de angivna källorna som gäller.",
     "showOriginal": "Visa originaltexten ({language})",
+    "browserOffer": "Översätt profilen i din webbläsare",
+    "browserProgress": "Laddar ned översättningsmodellen… {percent}",
+    "browserTranslating": "Översätter i din webbläsare…",
+    "browserNotice": "Översatt i din webbläsare ({language}) — ogranskad maskinöversättning",
+    "browserDetail": "Översatt på din enhet av webbläsarens inbyggda översättare: texten skickas varken till kept.vote eller någon annan. Citat behålls på originalspråket. Se de angivna källorna för den ordalydelse som gäller.",
+    "browserFailed": "Din webbläsare kunde inte översätta profilen; originaltexten visas ({language}).",
+    "showTranslation": "Visa översättningen",
     "listNotice": "Profiltexterna på den här webbplatsen är maskinöversatta och ogranskade. Öppna en profil för att se originalspråk och källor."
   },
   "feasibility": {

@@ -248,6 +248,13 @@
     "machineNotice": "Strojový preklad ({language})",
     "machineDetail": "Tento profil bol napísaný v jazyku {language} a preložený automaticky. Citácie sa uvádzajú v pôvodnom jazyku. Preklady sú neskontrolovaný strojový výstup — rozhodujúca je formulácia uvedených zdrojov.",
     "showOriginal": "Zobraziť pôvodný text ({language})",
+    "browserOffer": "Preložiť tento profil v prehliadači",
+    "browserProgress": "Sťahuje sa prekladový model… {percent}",
+    "browserTranslating": "Prekladá sa vo vašom prehliadači…",
+    "browserNotice": "Preložené vo vašom prehliadači ({language}) — neskontrolovaný strojový preklad",
+    "browserDetail": "Preložené vo vašom zariadení vstavaným prekladačom prehliadača: text sa neodosiela na kept.vote ani nikomu inému. Citáty zostávajú v pôvodnom jazyku. Rozhodujúce znenie si overte v uvedených zdrojoch.",
+    "browserFailed": "Váš prehliadač nedokázal preložiť tento profil; zobrazuje sa pôvodný text ({language}).",
+    "showTranslation": "Zobraziť preklad",
     "listNotice": "Texty profilov na tejto stránke sú strojovo preložené a neskontrolované. Otvorte profil, aby ste videli jeho pôvodný jazyk a zdroje."
   },
   "feasibility": {

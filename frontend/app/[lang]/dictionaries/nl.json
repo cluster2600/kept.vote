@@ -236,6 +236,13 @@
     "machineNotice": "Machinevertaling ({language})",
     "machineDetail": "Dit profiel is in het {language} geschreven en automatisch vertaald. Citaten worden in de oorspronkelijke taal weergegeven. De vertalingen zijn niet-gecontroleerde machineoutput — de geciteerde bronnen geven de tekst die telt.",
     "showOriginal": "Originele tekst weergeven ({language})",
+    "browserOffer": "Dit profiel vertalen in je browser",
+    "browserProgress": "Vertaalmodel wordt gedownload… {percent}",
+    "browserTranslating": "Wordt vertaald in je browser…",
+    "browserNotice": "Vertaald in je browser ({language}) — niet-gecontroleerde machinevertaling",
+    "browserDetail": "Vertaald op je apparaat door de ingebouwde vertaler van je browser: de tekst wordt niet naar kept.vote of iemand anders gestuurd. Citaten blijven in de oorspronkelijke taal. Raadpleeg de vermelde bronnen voor de geldende formulering.",
+    "browserFailed": "Je browser kon dit profiel niet vertalen; de originele tekst wordt weergegeven ({language}).",
+    "showTranslation": "Vertaling weergeven",
     "listNotice": "De profielteksten op deze site zijn machinaal vertaald en niet gecontroleerd. Open een profiel om de oorspronkelijke taal en de bronnen te zien."
   },
   "feasibility": {

@@ -6,10 +6,13 @@ import type { PromiseView } from "@/components/PromisesTab";
 export default function PromiseRow({
   promise,
   lang,
+  textLang,
   labels,
 }: {
   promise: PromiseView;
   lang: string;
+  /** Language of the promise text (see TextLangProps). */
+  textLang?: string;
   labels: StatusLabels;
 }) {
   const v = promise.verification;
@@ -20,17 +23,22 @@ export default function PromiseRow({
     >
       <div className="flex items-start justify-between gap-4">
         <div className="min-w-0">
-          <h3 className="font-semibold text-slate-900">{promise.title}</h3>
+          <h3 className="font-semibold text-slate-900" lang={textLang}>
+            {promise.title}
+          </h3>
           <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
             {promise.category && (
-              <span className="rounded-sm bg-slate-100 px-1.5 py-0.5 font-medium text-slate-600">
+              <span
+                className="rounded-sm bg-slate-100 px-1.5 py-0.5 font-medium text-slate-600"
+                lang={textLang}
+              >
                 {promise.category}
               </span>
             )}
             {promise.dateLabel && <span>{promise.dateLabel}</span>}
           </p>
           {promise.description && (
-            <p className="mt-2 line-clamp-2 text-sm text-slate-600">
+            <p className="mt-2 line-clamp-2 text-sm text-slate-600" lang={textLang}>
               {promise.description}
             </p>
           )}

@@ -236,6 +236,13 @@
     "machineNotice": "Machine-translated from {language}",
     "machineDetail": "This profile was written in {language} and translated automatically. Quoted material is shown in its original language. Translations are unreviewed machine output — check the cited sources for the wording that counts.",
     "showOriginal": "Show the original {language} text",
+    "browserOffer": "Translate this profile in your browser",
+    "browserProgress": "Downloading the translation model… {percent}",
+    "browserTranslating": "Translating in your browser…",
+    "browserNotice": "Translated in your browser from {language} — unreviewed machine translation",
+    "browserDetail": "Translated on your device by your browser's built-in translator: the text is not sent to kept.vote or anyone else. Quoted material stays in its original language. Check the cited sources for the wording that counts.",
+    "browserFailed": "Your browser could not translate this profile; the original {language} text is shown.",
+    "showTranslation": "Show the translation",
     "listNotice": "Profile text on this site is machine-translated and unreviewed. Open a profile to see its original language and sources."
   },
   "feasibility": {

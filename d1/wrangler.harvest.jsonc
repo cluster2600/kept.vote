@@ -1,0 +1,14 @@
+// Used only by scripts/ci_site_build.sh to load the current translatable
+// strings into the harvest database, where kept-vote-scout's translation
+// workflow reads them (docs/SCOUT.md). Deploy config lives in harvest/ and scout/.
+{
+  "name": "kept-vote-harvest",
+  "compatibility_date": "2026-10-21",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kept-vote-harvest",
+      "database_id": "e1281546-1dc0-4213-88b5-391c53e05972"
+    }
+  ]
+}

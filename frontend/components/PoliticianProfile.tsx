@@ -18,7 +18,7 @@ import type {
 } from "@/lib/api";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
 import { fmt, formatDate, formatPercent, rich } from "@/lib/i18n/format";
-import type { I18nProps } from "@/lib/i18n/props";
+import type { I18nProps, TextLangProps } from "@/lib/i18n/props";
 import { type AssetItem } from "@/components/FinanceSubSection";
 import FinanceSubSection from "@/components/FinanceSubSection";
 import FinanceDisclaimer from "@/components/FinanceDisclaimer";
@@ -35,7 +35,7 @@ import SourcesSection from "@/components/SourcesSection";
 import PromisesTab, { type PromiseView } from "@/components/PromisesTab";
 import PoliticianTabs, { type TabDef } from "@/components/PoliticianTabs";
 
-export interface PoliticianProfileProps extends I18nProps {
+export interface PoliticianProfileProps extends I18nProps, TextLangProps {
   politicianName: string;
   countryCode: string | null;
   promises: PromiseWithVerification[];
@@ -70,6 +70,7 @@ export default function PoliticianProfile(props: PoliticianProfileProps) {
   const {
     dict,
     lang,
+    textLang,
     politicianName,
     countryCode,
     promises,
@@ -88,7 +89,8 @@ export default function PoliticianProfile(props: PoliticianProfileProps) {
     justice,
     sources,
   } = props;
-  const i18n = { dict, lang };
+  // Locale + the language profile text is marked with (see TextLangProps).
+  const i18n = { dict, lang, textLang };
   const tabLabels = dict.politician.tabs;
 
   const backgroundCount =
@@ -134,6 +136,7 @@ export default function PoliticianProfile(props: PoliticianProfileProps) {
       <PromisesTab
         promises={promises.map((p) => toPromiseView(p, dict, lang))}
         lang={lang}
+        textLang={textLang}
         labels={{
           status: dict.status,
           all: dict.promises.all,
@@ -217,7 +220,7 @@ export default function PoliticianProfile(props: PoliticianProfileProps) {
   }
   if (shown.has("sources")) {
     panels.sources = (
-      <SourcesSection data={sources} countryCode={countryCode} {...i18n} />
+      <SourcesSection data={sources} countryCode={countryCode} dict={dict} lang={lang} />
     );
   }
 
