@@ -46,6 +46,14 @@ interface Env {
 }
 
 const BATCH_SIZE = 20;
+// Every batch checks at least this many pages: when fewer are due, it re-checks
+// the pages checked longest ago. Without it, pages first checked together all
+// fall due together, and the harvest runs empty for days between bursts.
+// 3 per 10 minutes is ~430 pages (~45 browser minutes) a day.
+const MIN_PER_BATCH = 3;
+// Temporary failures are retried after a day instead of a week or a month.
+const RETRY_STATUSES = ["unreachable", "error", "timeout"];
+const RETRY_AFTER_DAYS = 1;
 const PARALLEL = 4;
 const MAX_MARKDOWN = 300_000;
 // PDFs (declarations, gazettes) aren't rendered: they're fetched directly and
@@ -301,21 +309,40 @@ function saveSnapshot(env: Env, s: Snapshot): D1Statement {
 
 // ---- Scheduled batches ------------------------------------------------------
 async function dueTargets(env: Env, limit: number): Promise<string[]> {
+  const retry = RETRY_STATUSES.map(() => "?").join(", ");
   const { results } = await env.DB.prepare(
     `SELECT t.url FROM targets t LEFT JOIN snapshots s ON s.url = t.url
      WHERE t.every_days IS NOT NULL
-       AND (s.checked_at IS NULL OR s.checked_at < strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-' || t.every_days || ' days'))
+       AND (s.checked_at IS NULL
+         OR s.checked_at < strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-' || t.every_days || ' days')
+         OR (s.status IN (${retry}) AND s.checked_at < strftime('%Y-%m-%dT%H:%M:%fZ', 'now', ?)))
      ORDER BY s.checked_at IS NOT NULL, s.checked_at, t.kind = 'official' DESC
      LIMIT ?`,
   )
-    .bind(limit)
+    .bind(...RETRY_STATUSES, `-${RETRY_AFTER_DAYS} days`, limit)
+    .all<{ url: string }>();
+  return results.map((r) => r.url);
+}
+
+/** Scheduled pages checked longest ago, not yet due: keeps every batch busy. */
+async function oldestTargets(env: Env, limit: number, exclude: string[]): Promise<string[]> {
+  if (limit <= 0) return [];
+  const notIn = exclude.length ? `AND t.url NOT IN (${exclude.map(() => "?").join(", ")})` : "";
+  const { results } = await env.DB.prepare(
+    `SELECT t.url FROM targets t JOIN snapshots s ON s.url = t.url
+     WHERE t.every_days IS NOT NULL ${notIn}
+     ORDER BY s.checked_at
+     LIMIT ?`,
+  )
+    .bind(...exclude, limit)
     .all<{ url: string }>();
   return results.map((r) => r.url);
 }
 
 async function runBatch(env: Env, trigger: string) {
   const startedAt = new Date().toISOString();
-  const urls = await dueTargets(env, BATCH_SIZE);
+  const due = await dueTargets(env, BATCH_SIZE);
+  const urls = [...due, ...(await oldestTargets(env, MIN_PER_BATCH - due.length, due))];
   const previous = await previousSnapshots(env, urls);
   const robotsCache: RobotsCache = new Map();
   const snapshots: Snapshot[] = [];
