@@ -20,6 +20,8 @@ Workflow kept-vote-scout (hourly)
 | Tables `scout_candidates`, `scout_usage`, `scout_state` | D1 `kept-vote-harvest` | [`scout/schema.sql`](../scout/schema.sql) |
 | GitHub token `kept-vote-scout-github-token` | Secrets Store `786afc6b…` | fine-grained PAT: this repo, Contents read/write |
 | Site build after each commit | Workers Builds on `kept-vote`, started by deploy hook `kept-vote-site-deploy-hook` (Secrets Store) | [`scripts/ci_site_build.sh`](../scripts/ci_site_build.sh) |
+| Build token `kept.vote builds` | Workers Builds | own API token: Workers Scripts + D1 (account), Workers Routes + certificates (zone kept.vote only); not shared with other projects in the account |
+| Addresses | `scout.kept.vote`, `harvest.kept.vote` | custom domains; workers.dev is off (the account's workers.dev subdomain belongs to other projects) |
 | Which politicians exist | D1 `kept-vote` (the site), read only | `SITE_DB` binding |
 
 ## Safeguards
@@ -69,7 +71,7 @@ automation). Portraits are not added automatically: run
 
 ```bash
 # status: candidates by status, recent results, neurons per day
-curl https://kept-vote-scout.career-ops-kitesurf-worker.workers.dev/
+curl https://scout.kept.vote/
 
 # dry run (drafts and checks, commits nothing; result in scout_state "dry:<qid>")
 cf workflows instances create kept-vote-scout --body '{"params":{"dry":true,"qid":"Q123"}}'

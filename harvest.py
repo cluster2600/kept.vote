@@ -43,7 +43,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
-WORKER_URL = os.getenv("KITESURF_URL", "https://kept-vote-kitesurf.career-ops-kitesurf-worker.workers.dev")
+WORKER_URL = os.getenv("KITESURF_URL", "https://harvest.kept.vote")
 DATABASE_ID = "e1281546-1dc0-4213-88b5-391c53e05972"
 DATABASE_NAME = "kept-vote-harvest"
 
