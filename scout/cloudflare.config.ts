@@ -7,6 +7,9 @@ export default defineConfig({
     compatibilityDate: "2026-10-21",
     compatibilityFlags: ["nodejs_compat"],
     observability: { enabled: true },
+    // kept.vote's own address; the account's shared workers.dev subdomain is off.
+    domains: ["scout.kept.vote"],
+    workersDev: false,
     exports: {
       // One profile per run; a run starts every hour and exits at once when
       // another is still working or the day's AI budget is spent.

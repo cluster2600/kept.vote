@@ -7,6 +7,9 @@ export default defineConfig({
     compatibilityDate: "2026-10-21",
     compatibilityFlags: ["nodejs_compat"],
     observability: { enabled: true },
+    // kept.vote's own address; the account's shared workers.dev subdomain is off.
+    domains: ["harvest.kept.vote"],
+    workersDev: false,
     // 20 pages every 10 minutes: a first pass over ~2,700 sources takes about
     // a day; afterwards only due pages (weekly official, monthly others).
     triggers: [triggers.scheduled({ schedule: "*/10 * * * *" })],
