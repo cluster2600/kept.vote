@@ -254,6 +254,13 @@
     "machineNotice": "Traduzzjoni awtomatika ({language})",
     "machineDetail": "Dan il-profil inkiteb bil-{language} u ġie tradott awtomatikament. Il-kwotazzjonijiet jidhru fil-lingwa oriġinali tagħhom. It-traduzzjonijiet huma output tal-magna mhux ivverifikat — dak li jgħodd huwa l-kliem tas-sorsi ċċitati.",
     "showOriginal": "Uri t-test oriġinali ({language})",
+    "browserOffer": "Ittraduċi dan il-profil fil-browser tiegħek",
+    "browserProgress": "Qed jitniżżel il-mudell tat-traduzzjoni… {percent}",
+    "browserTranslating": "Qed jiġi tradott fil-browser tiegħek…",
+    "browserNotice": "Tradott fil-browser tiegħek ({language}) — traduzzjoni awtomatika mhux ivverifikata",
+    "browserDetail": "Tradott fuq it-tagħmir tiegħek mit-traduttur integrat tal-browser: it-test ma jintbagħatx lil kept.vote jew lil ħaddieħor. Il-kwotazzjonijiet jibqgħu fil-lingwa oriġinali tagħhom. Ara s-sorsi kkwotati għall-kliem li jgħodd.",
+    "browserFailed": "Il-browser tiegħek ma setax jittraduċi dan il-profil; qed jintwera t-test oriġinali ({language}).",
+    "showTranslation": "Uri t-traduzzjoni",
     "listNotice": "It-testi tal-profili fuq dan is-sit huma tradotti awtomatikament u mhux ivverifikati. Iftaħ profil biex tara l-lingwa oriġinali tiegħu u s-sorsi."
   },
   "feasibility": {

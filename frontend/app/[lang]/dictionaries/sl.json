@@ -248,6 +248,13 @@
     "machineNotice": "Strojni prevod ({language})",
     "machineDetail": "Ta profil je bil napisan v jeziku {language} in samodejno preveden. Citati so prikazani v izvirnem jeziku. Prevodi so nepregledan strojni izpis — odločilno je besedilo navedenih virov.",
     "showOriginal": "Prikaži izvirno besedilo ({language})",
+    "browserOffer": "Prevedite ta profil v brskalniku",
+    "browserProgress": "Prenašanje modela za prevajanje … {percent}",
+    "browserTranslating": "Prevajanje v vašem brskalniku …",
+    "browserNotice": "Prevedeno v vašem brskalniku ({language}) — nepregledan strojni prevod",
+    "browserDetail": "Prevedeno v vaši napravi z vgrajenim prevajalnikom brskalnika: besedilo se ne pošlje ne na kept.vote ne komur koli drugemu. Citati ostanejo v izvirnem jeziku. Veljavno besedilo preverite v navedenih virih.",
+    "browserFailed": "Vaš brskalnik tega profila ni mogel prevesti; prikazano je izvirno besedilo ({language}).",
+    "showTranslation": "Prikaži prevod",
     "listNotice": "Besedila profilov na tem spletišču so strojno prevedena in nepregledana. Odprite profil, da vidite njegov izvirni jezik in vire."
   },
   "feasibility": {

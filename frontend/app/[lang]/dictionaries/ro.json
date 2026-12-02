@@ -242,6 +242,13 @@
     "machineNotice": "Traducere automată ({language})",
     "machineDetail": "Acest profil a fost redactat în {language} și tradus automat. Citatele sunt redate în limba originală. Traducerile sunt rezultate automate neverificate — formularea care contează este cea a surselor citate.",
     "showOriginal": "Afișează textul original ({language})",
+    "browserOffer": "Traduceți acest profil în browser",
+    "browserProgress": "Se descarcă modelul de traducere… {percent}",
+    "browserTranslating": "Se traduce în browserul dumneavoastră…",
+    "browserNotice": "Tradus în browserul dumneavoastră ({language}) — traducere automată neverificată",
+    "browserDetail": "Tradus pe dispozitivul dumneavoastră de traducătorul integrat al browserului: textul nu este trimis nici către kept.vote, nici altcuiva. Citatele rămân în limba originală. Verificați sursele citate pentru formularea care face fe.",
+    "browserFailed": "Browserul dumneavoastră nu a putut traduce acest profil; este afișat textul original ({language}).",
+    "showTranslation": "Afișează traducerea",
     "listNotice": "Textele profilurilor de pe acest site sunt traduse automat și neverificate. Deschideți un profil pentru a vedea limba originală și sursele."
   },
   "feasibility": {

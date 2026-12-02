@@ -248,6 +248,13 @@
     "machineNotice": "Tłumaczenie maszynowe ({language})",
     "machineDetail": "Ten profil napisano w języku {language} i przetłumaczono automatycznie. Cytaty podano w języku oryginału. Tłumaczenia są niesprawdzonym wynikiem maszynowym — wiążące jest brzmienie przytoczonych źródeł.",
     "showOriginal": "Pokaż tekst oryginalny ({language})",
+    "browserOffer": "Przetłumacz ten profil w przeglądarce",
+    "browserProgress": "Pobieranie modelu tłumaczenia… {percent}",
+    "browserTranslating": "Tłumaczenie w przeglądarce…",
+    "browserNotice": "Przetłumaczono w przeglądarce ({language}) — niesprawdzone tłumaczenie maszynowe",
+    "browserDetail": "Przetłumaczono na tym urządzeniu wbudowanym tłumaczem przeglądarki: tekst nie jest wysyłany ani do kept.vote, ani nikomu innemu. Cytaty pozostają w języku oryginału. Wiążące brzmienie sprawdź w podanych źródłach.",
+    "browserFailed": "Przeglądarka nie mogła przetłumaczyć tego profilu; wyświetlany jest tekst oryginalny ({language}).",
+    "showTranslation": "Pokaż tłumaczenie",
     "listNotice": "Teksty profili w tym serwisie są tłumaczone maszynowo i niesprawdzone. Otwórz profil, aby zobaczyć język oryginału i źródła."
   },
   "feasibility": {

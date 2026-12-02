@@ -44,6 +44,8 @@ import {
 import PortraitImage from "@/components/PortraitImage";
 import TrackRecord from "@/components/TrackRecord";
 import PoliticianProfile from "@/components/PoliticianProfile";
+import BrowserTranslation from "@/components/BrowserTranslation";
+import { browserTranslationStrings } from "@/lib/browser-translator";
 import { getDictionary } from "../../dictionaries";
 import { isLocale, localePath } from "@/lib/i18n/config";
 import { countryName, fmt, languageName, plural, rich } from "@/lib/i18n/format";
@@ -232,6 +234,16 @@ export default async function PoliticianPage({ params }: Props) {
             {fmt(dict.translation.machineDetail, { language: translatedFrom })}
           </p>
         )}
+        {/* No server translation for this locale: offer the reader's own
+            browser (on-device, free) to translate the marked profile text. */}
+        {contentLang && contentLangName && !translatedFrom && (
+          <BrowserTranslation
+            key={politician.id}
+            from={contentLang}
+            to={lang}
+            strings={browserTranslationStrings(dict, contentLangName)}
+          />
+        )}
         {politician.bio && (
           <p
             className="mt-3 text-sm leading-relaxed text-slate-600"
@@ -266,6 +278,7 @@ export default async function PoliticianPage({ params }: Props) {
       <PoliticianProfile
         dict={dict}
         lang={lang}
+        textLang={textLang}
         politicianName={politician.name}
         countryCode={code}
         promises={promises}

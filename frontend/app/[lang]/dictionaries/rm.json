@@ -236,6 +236,13 @@
     "machineNotice": "Translaziun automatica ({language})",
     "machineDetail": "Quest profil è vegnì scrit en {language} e translatà automaticamain. Las citaziuns vegnan mussadas en la lingua originala. Las translaziuns èn in resultat automatic betg verifitgà — decisiva è la formulaziun da las funtaunas inditgadas.",
     "showOriginal": "Mussar il text original ({language})",
+    "browserOffer": "Translatar quest profil en tes navigatur",
+    "browserProgress": "Chargiar giu il model da translaziun… {percent}",
+    "browserTranslating": "Translaziun en tes navigatur…",
+    "browserNotice": "Translatà en tes navigatur ({language}) — translaziun automatica betg verifitgada",
+    "browserDetail": "Translatà sin tes apparat cun il translatader integrà da tes navigatur: il text na vegn tramess ni a kept.vote ni a qualchin auter. Las citaziuns restan en lur lingua originala. Consultescha las funtaunas citadas per la formulaziun decisiva.",
+    "browserFailed": "Tes navigatur n'ha betg pudì translatar quest profil; il text original vegn mussà ({language}).",
+    "showTranslation": "Mussar la translaziun",
     "listNotice": "Ils texts dals profils sin questa pagina èn translatads automaticamain e betg verifitgads. Avra in profil per vesair sia lingua originala e sias funtaunas."
   },
   "feasibility": {

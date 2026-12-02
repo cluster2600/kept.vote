@@ -19,6 +19,7 @@ import { COUNTRIES, leadersQuery, ministersQuery } from "./candidates.sparql.ts"
 import { commitFiles, type Repo } from "./github.ts";
 import { CHECK_SCHEMA, checkMessages, draftMessages, GROUPS, repairMessages, type GroupName, type Source } from "./prompts.ts";
 import { validateProfile } from "./validate.ts";
+import { acceptable, LANGUAGE_NAMES, memoryFile, ORDER, parseArray, systemPrompt, takeBatch } from "./translate.ts";
 import { articleText, careerText, inferRefs, officialMatcher, rankSources, references, refMarkers, sections } from "./wikipedia.ts";
 import officialSources from "../../harvest/official.json";
 
@@ -513,18 +514,177 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
   }
 }
 
+// ---- Translation workflow -------------------------------------------------------
+const TRANSLATE_MODEL = "@cf/google/gemma-4-26b-a4b-it";
+const BATCH_CHARS = 5_000;
+const BATCH_ESTIMATE_NEURONS = 120;
+const MAX_BATCHES_PER_RUN = 40;
+// Until 18:00 UTC, an active scout keeps this much of the day's budget.
+const SCOUT_RESERVE = 7_000;
+
+async function scoutActive(env: Env): Promise<boolean> {
+  if (!(await githubToken(env))) return false;
+  const q = await env.DB.prepare(`SELECT count(*) AS n FROM scout_candidates WHERE status = 'queued'`).first<{ n: number }>();
+  return (q?.n ?? 0) > 0;
+}
+
+/** Neurons translation may still use today. */
+async function translationAllowance(env: Env): Promise<number> {
+  const reserve = new Date().getUTCHours() < 18 && (await scoutActive(env)) ? SCOUT_RESERVE : 0;
+  return Number(env.DAILY_NEURONS) - (await neuronsUsed(env)) - reserve;
+}
+
+const PENDING = `FROM translation_source s
+  WHERE NOT EXISTS (SELECT 1 FROM translation_memory m WHERE m.lang = ?1 AND m.key = s.key)
+    AND NOT EXISTS (SELECT 1 FROM translation_failures f WHERE f.lang = ?1 AND f.key = s.key AND f.attempts >= 3)`;
+
+async function pendingCount(env: Env, lang: string): Promise<number> {
+  return (await env.DB.prepare(`SELECT count(*) AS n ${PENDING}`).bind(lang).first<{ n: number }>())?.n ?? 0;
+}
+
+/** The memory to commit for a locale: entries for current source strings. */
+async function memoryFor(env: Env, lang: string): Promise<Record<string, string>> {
+  const out: Record<string, string> = {};
+  for (let offset = 0; ; offset += 5_000) {
+    const { results } = await env.DB.prepare(
+      `SELECT m.key, m.text FROM translation_memory m JOIN translation_source s ON s.key = m.key
+       WHERE m.lang = ? ORDER BY m.key LIMIT 5000 OFFSET ?`,
+    ).bind(lang, offset).all<{ key: string; text: string }>();
+    for (const r of results) out[r.key] = r.text;
+    if (results.length < 5_000) return out;
+  }
+}
+
+// Payload for a manual run: `lang` picks the locale; `test` runs at most two
+// batches regardless of the daily budget (a fraction of a cent).
+export class TranslateWorkflow extends WorkflowEntrypoint<Env, { lang?: string; test?: boolean }> {
+  async run(event: WorkflowEvent<{ lang?: string; test?: boolean }>, step: WorkflowStep) {
+    const env = this.env;
+    const test = event.payload?.test === true;
+
+    const plan = await step.do("plan", async () => {
+      const states = (await env.DB.prepare(`SELECT lang, seeded_at, committed_at, committed_count FROM translation_state`).all<{
+        lang: string; seeded_at: string | null; committed_at: string | null; committed_count: number;
+      }>()).results;
+      const state = new Map(states.map((s) => [s.lang, s]));
+      const order = event.payload?.lang ? [event.payload.lang] : ORDER;
+      // Published locales stay complete first; then the next locale in order.
+      const published = order.filter((l) => state.get(l)?.committed_at);
+      for (const lang of [...published, ...order.filter((l) => !published.includes(l))]) {
+        const pending = await pendingCount(env, lang);
+        const s = state.get(lang);
+        if (pending > 0) return { lang, pending, seeded: !!s?.seeded_at };
+        // Complete but not (or not fully) committed yet.
+        const count = (await env.DB.prepare(`SELECT count(*) AS n FROM translation_memory WHERE lang = ?`).bind(lang).first<{ n: number }>())?.n ?? 0;
+        if (count > 0 && count !== (s?.committed_count ?? 0)) return { lang, pending: 0, seeded: true };
+      }
+      return null;
+    });
+    if (!plan) return { skipped: "every locale is translated and committed" };
+    const { lang } = plan;
+
+    if (!plan.seeded) {
+      // A memory already in the repository (e.g. from translate.py) is kept, not redone.
+      await step.do(`seed ${lang}`, STEP, async () => {
+        const res = await fetch(`https://raw.githubusercontent.com/${env.REPO}/main/translations/${lang}.json`, {
+          headers: { "user-agent": env.USER_AGENT },
+        });
+        let n = 0;
+        if (res.ok) {
+          const memory = (await res.json()) as Record<string, string>;
+          const rows = Object.entries(memory).filter(([, v]) => typeof v === "string" && v.trim());
+          for (let i = 0; i < rows.length; i += 100) {
+            await env.DB.batch(rows.slice(i, i + 100).map(([k, v]) =>
+              env.DB.prepare(`INSERT INTO translation_memory (lang, key, text, added_at) VALUES (?, ?, ?, ?)
+                ON CONFLICT(lang, key) DO UPDATE SET text = excluded.text`).bind(lang, k, v, now())));
+          }
+          n = rows.length;
+        } else await res.body?.cancel();
+        await env.DB.prepare(`INSERT INTO translation_state (lang, seeded_at) VALUES (?, ?)
+          ON CONFLICT(lang) DO UPDATE SET seeded_at = excluded.seeded_at`).bind(lang, now()).run();
+        return n;
+      });
+    }
+
+    let translated = 0;
+    for (let i = 0; i < (test ? 2 : MAX_BATCHES_PER_RUN); i++) {
+      const allowance = test ? Infinity : await step.do(`allowance ${i}`, () => translationAllowance(env));
+      if (allowance < BATCH_ESTIMATE_NEURONS) break;
+      const result = await step.do(`batch ${i}`, STEP, async () => {
+        const rows = (await env.DB.prepare(`SELECT s.key, s.text ${PENDING} ORDER BY s.key LIMIT 80`).bind(lang).all<{ key: string; text: string }>()).results;
+        const batch = takeBatch(rows, BATCH_CHARS);
+        if (!batch.length) return { done: 0, refused: 0, empty: true };
+        const res = await env.AI.run(TRANSLATE_MODEL, {
+          messages: [
+            { role: "system", content: systemPrompt(lang) },
+            { role: "user", content: JSON.stringify(batch.map((r) => r.text)) },
+          ],
+          max_tokens: 8_000,
+          chat_template_kwargs: { enable_thinking: false },
+        });
+        await recordUsage(env, Number(res?.usage?.neurons ?? 0));
+        const out = parseArray(String(res?.choices?.[0]?.message?.content ?? res?.response ?? ""));
+        const ok: D1Statement[] = [];
+        const bad: D1Statement[] = [];
+        batch.forEach((r, j) => {
+          const t = out && out.length === batch.length ? out[j] : undefined;
+          if (acceptable(r.text, t)) {
+            ok.push(env.DB.prepare(`INSERT INTO translation_memory (lang, key, text, added_at) VALUES (?, ?, ?, ?)
+              ON CONFLICT(lang, key) DO NOTHING`).bind(lang, r.key, t, now()));
+          } else {
+            bad.push(env.DB.prepare(`INSERT INTO translation_failures (lang, key, attempts) VALUES (?, ?, 1)
+              ON CONFLICT(lang, key) DO UPDATE SET attempts = attempts + 1`).bind(lang, r.key));
+          }
+        });
+        if (ok.length + bad.length) await env.DB.batch([...ok, ...bad]);
+        return { done: ok.length, refused: bad.length, empty: false };
+      });
+      translated += result.done;
+      if (result.empty) break;
+    }
+
+    const committed = await step.do(`commit ${lang}`, STEP, async () => {
+      if ((await pendingCount(env, lang)) > 0) return "incomplete";
+      const token = await githubToken(env);
+      if (!token) return "complete, waiting for the GitHub token";
+      const memory = await memoryFor(env, lang);
+      const count = Object.keys(memory).length;
+      const sha = await commitFiles(repoFor(env, token), { [`translations/${lang}.json`]: memoryFile(memory) },
+        `Translations: ${LANGUAGE_NAMES[lang]} (${count} strings)\n\nMachine translation by kept-vote-scout with ${TRANSLATE_MODEL} (Workers AI), ` +
+        `same rules and memory format as translate.py. Quotes kept verbatim; strings whose translation lost a quote were retried, then left in the original.`);
+      await env.DB.prepare(`UPDATE translation_state SET committed_at = ?, committed_count = ? WHERE lang = ?`).bind(now(), count, lang).run();
+      const hook = (await env.SITE_DEPLOY_HOOK.get()).trim();
+      await fetch(`https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/${hook}`, { method: "POST" });
+      return `committed ${sha}`;
+    });
+    return { lang, translated, committed };
+  }
+}
+
 // ---- Status page ------------------------------------------------------------------
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     if (new URL(request.url).pathname !== "/") return new Response("not found", { status: 404 });
-    const [byStatus, recent, usage] = await Promise.all([
+    const [byStatus, recent, usage, source, memory, published] = await Promise.all([
       env.DB.prepare(`SELECT status, count(*) AS n FROM scout_candidates GROUP BY status`).all<Record<string, unknown>>(),
       env.DB.prepare(
         `SELECT name, country_code, status, slug, substr(detail, 1, 300) AS detail, updated_at FROM scout_candidates
          WHERE status != 'queued' ORDER BY updated_at DESC LIMIT 15`,
       ).all<Record<string, unknown>>(),
       env.DB.prepare(`SELECT day, round(neurons) AS neurons, calls FROM scout_usage ORDER BY day DESC LIMIT 7`).all<Record<string, unknown>>(),
+      env.DB.prepare(`SELECT count(*) AS n FROM translation_source`).first<{ n: number }>(),
+      env.DB.prepare(`SELECT lang, count(*) AS n FROM translation_memory GROUP BY lang`).all<{ lang: string; n: number }>(),
+      env.DB.prepare(`SELECT lang, committed_at FROM translation_state WHERE committed_at IS NOT NULL`).all<{ lang: string; committed_at: string }>(),
     ]);
+    const total = source?.n ?? 0;
+    const done = new Map(memory.results.map((r) => [r.lang, r.n]));
+    const live = new Map(published.results.map((r) => [r.lang, r.committed_at]));
+    const translation = Object.fromEntries(
+      ORDER.filter((l) => done.has(l) || live.has(l)).map((l) => [
+        l,
+        { percent: total ? Math.round((1000 * (done.get(l) ?? 0)) / total) / 10 : 0, published: live.get(l) ?? null },
+      ]),
+    );
     return Response.json(
       {
         worker: "kept-vote-scout",
@@ -533,6 +693,7 @@ export default {
         candidates: Object.fromEntries(byStatus.results.map((r) => [r.status, r.n])),
         recent: recent.results,
         usage: usage.results,
+        translation: { model: TRANSLATE_MODEL, source_strings: total, order: ORDER, locales: translation },
       },
       { headers: { "cache-control": "no-store" } },
     );

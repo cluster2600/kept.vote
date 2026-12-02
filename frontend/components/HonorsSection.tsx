@@ -1,6 +1,6 @@
 import { type Honor } from "@/lib/api";
 import SourceLinks from "@/components/SourceLinks";
-import type { I18nProps } from "@/lib/i18n/props";
+import type { I18nProps, TextLangProps } from "@/lib/i18n/props";
 
 /** Drop "n/a" placeholders so a "none verified" entry doesn't show stray n/a. */
 function clean(v: string | null): string | null {
@@ -15,7 +15,8 @@ export default function HonorsSection({
   items,
   dict,
   lang,
-}: { items: Honor[] } & I18nProps) {
+  textLang,
+}: { items: Honor[] } & I18nProps & TextLangProps) {
   if (items.length === 0) return null;
   return (
     <ul className="space-y-3">
@@ -29,7 +30,9 @@ export default function HonorsSection({
             className="rounded-xl border border-slate-200 bg-white p-4 shadow-xs"
           >
             <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1">
-              <h3 className="font-semibold text-slate-900">{item.honor}</h3>
+              <h3 className="font-semibold text-slate-900" lang={textLang}>
+                {item.honor}
+              </h3>
               <div className="flex items-center gap-2">
                 {exOfficio && (
                   <span className="rounded-full bg-sky-50 px-2.5 py-0.5 text-xs font-medium text-sky-700 ring-1 ring-inset ring-sky-600/20">
@@ -44,10 +47,12 @@ export default function HonorsSection({
               </div>
             </div>
             {awardedBy && (
-              <p className="mt-0.5 text-sm text-slate-600">{awardedBy}</p>
+              <p className="mt-0.5 text-sm text-slate-600" lang={textLang}>
+                {awardedBy}
+              </p>
             )}
             {item.detail && (
-              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+              <p className="mt-1.5 text-sm leading-relaxed text-slate-600" lang={textLang}>
                 {item.detail}
               </p>
             )}

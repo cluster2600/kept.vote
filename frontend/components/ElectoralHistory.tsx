@@ -1,7 +1,7 @@
 import { type ElectoralHistoryItem } from "@/lib/api";
 import SourceLinks from "@/components/SourceLinks";
 import { fmt } from "@/lib/i18n/format";
-import type { I18nProps } from "@/lib/i18n/props";
+import type { I18nProps, TextLangProps } from "@/lib/i18n/props";
 
 /** Treat "n/a"-style placeholders as empty so context entries don't show "n/a". */
 function clean(v: string | null): string | null {
@@ -14,7 +14,8 @@ export default function ElectoralHistory({
   items,
   dict,
   lang,
-}: { items: ElectoralHistoryItem[] } & I18nProps) {
+  textLang,
+}: { items: ElectoralHistoryItem[] } & I18nProps & TextLangProps) {
   if (items.length === 0) return null;
   return (
     <ul className="space-y-3">
@@ -30,10 +31,15 @@ export default function ElectoralHistory({
           >
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div className="min-w-0">
-                <h3 className="font-semibold text-slate-900">{item.election}</h3>
+                <h3 className="font-semibold text-slate-900" lang={textLang}>
+                  {item.election}
+                </h3>
                 <p className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
                   {role && (
-                    <span className="rounded-sm bg-slate-100 px-1.5 py-0.5 font-medium text-slate-600">
+                    <span
+                      className="rounded-sm bg-slate-100 px-1.5 py-0.5 font-medium text-slate-600"
+                      lang={textLang}
+                    >
                       {role}
                     </span>
                   )}
@@ -42,7 +48,9 @@ export default function ElectoralHistory({
               </div>
               {result && (
                 <div className="text-right">
-                  <p className="font-semibold text-slate-900">{result}</p>
+                  <p className="font-semibold text-slate-900" lang={textLang}>
+                    {result}
+                  </p>
                   {share && (
                     <p className="text-xs tabular-nums text-slate-500">{share}</p>
                   )}
@@ -55,7 +63,7 @@ export default function ElectoralHistory({
               </p>
             )}
             {item.detail && (
-              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+              <p className="mt-2 text-sm leading-relaxed text-slate-600" lang={textLang}>
                 {item.detail}
               </p>
             )}

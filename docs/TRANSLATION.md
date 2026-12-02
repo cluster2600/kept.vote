@@ -103,3 +103,32 @@ Machine output is a starting point. For any locale you intend to promote:
 4. Check that hedging and attribution survived.
 5. Fix by editing `translations/X.json` directly — hand edits are preserved,
    because only missing keys are ever translated.
+
+## Automatic translation (free)
+
+Two layers fill the gap without an API key:
+
+1. **On the server, over time.** The `kept-vote-translate` Workflow in
+   [kept-vote-scout](SCOUT.md) translates the memory with Workers AI
+   (`@cf/google/gemma-4-26b-a4b-it`), using translate.py's exact prompt and
+   memory format, within the free daily Workers AI allocation the scout leaves
+   (before 18:00 UTC it keeps 7,000 neurons for an active scout). Locales go
+   in order — fr, de, it, es, pl, nl, pt, ro, cs, sv, el, hu, bg, da, fi, sk,
+   hr, lt, sl, lv, et, nb, ga, mt, rm — and a locale is committed to
+   `translations/<lang>.json` only once it covers every source string; the
+   site build (`build_d1.py --lang all`) then publishes it. Published locales
+   are kept complete first when profiles change. A translation that drops a
+   quote or looks implausible is refused; after three refusals the string
+   stays in its original language. Progress: the scout's status page,
+   `translation.locales`. At the free rate this is roughly one locale every
+   ten days; the whole backlog costs about $8 of Workers AI if the daily cap
+   is raised.
+2. **In the reader's browser, meanwhile.** For a locale the server hasn't
+   published yet, the profile and promise pages offer Chrome's on-device
+   Translator API (`frontend/components/BrowserTranslation.tsx`): only text
+   marked `lang="<content language>"` is translated, quotes stay verbatim, and
+   the page says it was translated in the browser, unreviewed, with "Show
+   original". Other browsers keep the original text and its language badge.
+
+The site build exports the current source strings for the Workflow
+(`translate.py --export-source`, loaded into `translation_source`).

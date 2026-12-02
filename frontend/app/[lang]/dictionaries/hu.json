@@ -236,6 +236,13 @@
     "machineNotice": "Gépi fordítás ({language})",
     "machineDetail": "Ez a profil {language} nyelven készült, és gépi fordítás útján jelenik meg. Az idézetek az eredeti nyelven szerepelnek. A fordítások ellenőrizetlen gépi kimenetek — a hivatkozott források szövege a meghatározó.",
     "showOriginal": "Eredeti szöveg megjelenítése ({language})",
+    "browserOffer": "Profil lefordítása a böngészőben",
+    "browserProgress": "A fordítási modell letöltése… {percent}",
+    "browserTranslating": "Fordítás folyamatban a böngészőjében…",
+    "browserNotice": "A böngészőjében fordítva ({language}) — ellenőrizetlen gépi fordítás",
+    "browserDetail": "Az eszközén, a böngésző beépített fordítójával fordítva: a szöveg nem kerül elküldésre sem a kept.vote, sem más számára. Az idézetek az eredeti nyelven maradnak. A mérvadó szövegezést a hivatkozott forrásokban ellenőrizze.",
+    "browserFailed": "A böngészője nem tudta lefordítani ezt a profilt; az eredeti szöveg látható ({language}).",
+    "showTranslation": "Fordítás megjelenítése",
     "listNotice": "Az oldalon szereplő profilszövegek gépi fordítások, és nincsenek ellenőrizve. Nyisson meg egy profilt az eredeti nyelv és a források megtekintéséhez."
   },
   "feasibility": {

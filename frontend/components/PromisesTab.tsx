@@ -50,12 +50,15 @@ const zero = (): Counts => ({
 export default function PromisesTab({
   promises,
   lang,
+  textLang,
   labels,
   emptyState,
   campaignNotice,
 }: {
   promises: PromiseView[];
   lang: string;
+  /** Language of the promise text (see TextLangProps). */
+  textLang?: string;
   labels: PromisesTabLabels;
   /** Rendered when there are no promises at all. */
   emptyState: ReactNode;
@@ -153,6 +156,9 @@ export default function PromisesTab({
           const visible = g.items.filter(matches);
           if (visible.length === 0) return null;
           const open = filter !== "all" || expanded.has(g.category);
+          // The fallback group name is a UI string, not profile text.
+          const categoryLang =
+            g.category === labels.otherCategory ? undefined : textLang;
           return (
             <div
               key={g.category}
@@ -166,7 +172,10 @@ export default function PromisesTab({
               >
                 <span className="flex min-w-0 items-center gap-2.5">
                   <Chevron open={open} />
-                  <span className="truncate font-semibold text-slate-900">
+                  <span
+                    className="truncate font-semibold text-slate-900"
+                    lang={categoryLang}
+                  >
                     {g.category}
                   </span>
                   <span className="shrink-0 rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
@@ -193,7 +202,12 @@ export default function PromisesTab({
                 <ul className="space-y-3 border-t border-slate-100 bg-slate-50/50 p-4">
                   {visible.map((p) => (
                     <li key={p.id}>
-                      <PromiseRow promise={p} lang={lang} labels={labels.status} />
+                      <PromiseRow
+                        promise={p}
+                        lang={lang}
+                        textLang={textLang}
+                        labels={labels.status}
+                      />
                     </li>
                   ))}
                 </ul>

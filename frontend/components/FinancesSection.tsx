@@ -1,7 +1,7 @@
 import { type FinanceEntry } from "@/lib/api";
 import SourceLinks from "@/components/SourceLinks";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
-import type { I18nProps } from "@/lib/i18n/props";
+import type { I18nProps, TextLangProps } from "@/lib/i18n/props";
 
 function typeLabel(type: string | null, dict: Dictionary): string | null {
   if (!type) return null;
@@ -15,7 +15,8 @@ export default function FinancesSection({
   items,
   dict,
   lang,
-}: { items: FinanceEntry[] } & I18nProps) {
+  textLang,
+}: { items: FinanceEntry[] } & I18nProps & TextLangProps) {
   if (items.length === 0) return null;
   return (
     <div>
@@ -38,7 +39,7 @@ export default function FinancesSection({
               )}
             </div>
             {item.label && (
-              <p className="mt-2 text-sm font-medium text-slate-700">
+              <p className="mt-2 text-sm font-medium text-slate-700" lang={textLang}>
                 {item.label}
               </p>
             )}
@@ -48,7 +49,7 @@ export default function FinancesSection({
               </p>
             )}
             {item.detail && (
-              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+              <p className="mt-2 text-sm leading-relaxed text-slate-600" lang={textLang}>
                 {item.detail}
               </p>
             )}

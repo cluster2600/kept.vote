@@ -254,6 +254,13 @@
     "machineNotice": "Aistriúchán uathoibríoch ({language})",
     "machineDetail": "Scríobhadh an phróifíl seo i {language} agus aistríodh go huathoibríoch í. Taispeántar sleachta sa bhunteanga. Is aschur meaisín neamhsheiceáilte na haistriúcháin — is é foclaíocht na bhfoinsí a luaitear atá cinntitheach.",
     "showOriginal": "Taispeáin an buntéacs ({language})",
+    "browserOffer": "Aistrigh an phróifíl seo i do bhrabhsálaí",
+    "browserProgress": "An tsamhail aistriúcháin á híoslódáil… {percent}",
+    "browserTranslating": "Á aistriú i do bhrabhsálaí…",
+    "browserNotice": "Aistrithe i do bhrabhsálaí ({language}) — aistriúchán uathoibríoch gan seiceáil",
+    "browserDetail": "Aistrithe ar do ghléas ag an aistritheoir atá ionsuite i do bhrabhsálaí: ní sheoltar an téacs chuig kept.vote ná chuig aon duine eile. Fanann ábhar athfhriotail ina bhunteanga. Féach na foinsí luaite don fhoclaíocht údarásach.",
+    "browserFailed": "Níorbh fhéidir le do bhrabhsálaí an phróifíl seo a aistriú; tá an buntéacs á thaispeáint ({language}).",
+    "showTranslation": "Taispeáin an t-aistriúchán",
     "listNotice": "Tá téacs na bpróifílí ar an suíomh seo aistrithe go huathoibríoch agus gan seiceáil. Oscail próifíl chun a bunteanga agus a foinsí a fheiceáil."
   },
   "feasibility": {

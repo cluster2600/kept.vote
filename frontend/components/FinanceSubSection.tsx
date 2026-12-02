@@ -1,6 +1,6 @@
 import { assetStatusMeta } from "@/lib/api";
 import SourceLinks from "@/components/SourceLinks";
-import { badgeLabel, type I18nProps } from "@/lib/i18n/props";
+import { badgeLabel, type I18nProps, type TextLangProps } from "@/lib/i18n/props";
 
 export interface AssetItem {
   id: string;
@@ -21,10 +21,11 @@ export default function FinanceSubSection({
   items,
   dict,
   lang,
+  textLang,
 }: {
   title?: string;
   items: AssetItem[];
-} & I18nProps) {
+} & I18nProps & TextLangProps) {
   if (items.length === 0) return null;
   return (
     <div className={title ? "mt-6" : ""}>
@@ -43,10 +44,15 @@ export default function FinanceSubSection({
             >
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <div className="min-w-0">
-                  <p className="font-semibold text-slate-900">{item.heading}</p>
+                  <p className="font-semibold text-slate-900" lang={textLang}>
+                    {item.heading}
+                  </p>
                   <p className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
                     {item.subtitle && (
-                      <span className="rounded-sm bg-slate-100 px-1.5 py-0.5 font-medium text-slate-600">
+                      <span
+                        className="rounded-sm bg-slate-100 px-1.5 py-0.5 font-medium text-slate-600"
+                        lang={textLang}
+                      >
                         {item.subtitle}
                       </span>
                     )}
@@ -68,7 +74,7 @@ export default function FinanceSubSection({
                 </p>
               )}
               {item.detail && (
-                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+                <p className="mt-1.5 text-sm leading-relaxed text-slate-600" lang={textLang}>
                   {item.detail}
                 </p>
               )}

@@ -40,3 +40,38 @@ CREATE TABLE IF NOT EXISTS scout_state (
   key TEXT PRIMARY KEY,
   value TEXT NOT NULL
 );
+
+-- ---- Translation (scout/src/translate.ts) ---------------------------------
+-- The strings translate.py would translate, keyed by its fingerprint
+-- (sha256[:16]); replaced by every site build (translate.py --export-source).
+CREATE TABLE IF NOT EXISTS translation_source (
+  key TEXT PRIMARY KEY,
+  text TEXT NOT NULL,
+  seen_at TEXT NOT NULL
+);
+
+-- Translations made so far, per locale. A locale's memory is committed to
+-- translations/<lang>.json once it covers every source string.
+CREATE TABLE IF NOT EXISTS translation_memory (
+  lang TEXT NOT NULL,
+  key TEXT NOT NULL,
+  text TEXT NOT NULL,
+  added_at TEXT NOT NULL,
+  PRIMARY KEY (lang, key)
+);
+
+-- Strings a translation kept failing for (lost quotes, wrong length).
+CREATE TABLE IF NOT EXISTS translation_failures (
+  lang TEXT NOT NULL,
+  key TEXT NOT NULL,
+  attempts INTEGER NOT NULL,
+  PRIMARY KEY (lang, key)
+);
+
+-- Per locale: when its memory was last committed, and how many entries.
+CREATE TABLE IF NOT EXISTS translation_state (
+  lang TEXT PRIMARY KEY,
+  seeded_at TEXT,
+  committed_at TEXT,
+  committed_count INTEGER NOT NULL DEFAULT 0
+);

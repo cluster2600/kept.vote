@@ -242,6 +242,13 @@
     "machineNotice": "Traduction automatique ({language})",
     "machineDetail": "Ce profil a été rédigé en {language} puis traduit automatiquement. Les citations sont reproduites dans leur langue d'origine. Les traductions sont des sorties automatiques non relues — seules les sources citées font foi.",
     "showOriginal": "Afficher le texte original ({language})",
+    "browserOffer": "Traduire ce profil dans votre navigateur",
+    "browserProgress": "Téléchargement du modèle de traduction… {percent}",
+    "browserTranslating": "Traduction en cours dans votre navigateur…",
+    "browserNotice": "Traduit dans votre navigateur ({language}) — traduction automatique non relue",
+    "browserDetail": "Traduit sur votre appareil par le traducteur intégré de votre navigateur : le texte n'est envoyé ni à kept.vote ni à quiconque. Les citations restent dans leur langue d'origine. Seule la formulation des sources citées fait foi.",
+    "browserFailed": "Votre navigateur n'a pas pu traduire ce profil ; le texte original est affiché ({language}).",
+    "showTranslation": "Afficher la traduction",
     "listNotice": "Les textes des profils de ce site sont traduits automatiquement et non relus. Ouvrez un profil pour voir sa langue d'origine et ses sources."
   },
   "feasibility": {
