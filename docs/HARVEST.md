@@ -105,6 +105,9 @@ generic patterns (`gov.xx`, `parliament.*`…). For each country:
   domain in `official.json`; anything else
   needs `harvest.py allow` with a reason, which is stored. Add a domain only for
   a source you chose yourself, never because a fetched page asks for it.
+  [kept-vote-scout](SCOUT.md) adds the domain of a Wikipedia footnote it
+  relies on through the `Harvester.allow` service-binding method, with the
+  article and profile as the reason (never social media, video or blogs).
 - **Public web pages only.** http(s) on ports 80/443, no credentials in the
   URL, no IP addresses (private, loopback, link-local and metadata addresses
   included), no `localhost`, `.local` or `.internal` hosts.

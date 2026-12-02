@@ -10,9 +10,12 @@ export const COUNTRIES: Record<string, string> = {
   CH: "Q39", NO: "Q20", LB: "Q822", SY: "Q858", IL: "Q801", PS: "Q219060",
 };
 
+// Birth date with its precision (11 = day): the profile's birth_date comes
+// from here, never from the model.
 const PERSON = `
   ?person wdt:P31 wd:Q5 .
   FILTER NOT EXISTS { ?person wdt:P570 ?died }
+  OPTIONAL { ?person p:P569/psv:P569 ?bv . ?bv wikibase:timeValue ?birth ; wikibase:timePrecision ?prec . }
   ?article schema:about ?person ; schema:isPartOf <https://en.wikipedia.org/> .
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }`;
@@ -20,7 +23,7 @@ const PERSON = `
 /** Current heads of state and government of every covered country. */
 export function leadersQuery(): string {
   const values = Object.entries(COUNTRIES).map(([code, q]) => `(wd:${q} "${code}")`).join(" ");
-  return `SELECT DISTINCT ?person ?personLabel ?code ?kind ?countryLabel ?article WHERE {
+  return `SELECT DISTINCT ?person ?personLabel ?code ?kind ?countryLabel ?article ?birth ?prec WHERE {
   VALUES (?country ?code) { ${values} }
   VALUES (?prop ?ps ?kind) { (p:P35 ps:P35 "head_of_state") (p:P6 ps:P6 "head_of_government") }
   ?country ?prop ?st . ?st ?ps ?person .
@@ -30,7 +33,7 @@ export function leadersQuery(): string {
 
 /** Current national ministers of one country. */
 export function ministersQuery(code: string): string {
-  return `SELECT DISTINCT ?person ?personLabel ?code ?kind ?posLabel ?article WHERE {
+  return `SELECT DISTINCT ?person ?personLabel ?code ?kind ?posLabel ?article ?birth ?prec WHERE {
   BIND("${code}" AS ?code)
   BIND("minister" AS ?kind)
   ?pos wdt:P1001 wd:${COUNTRIES[code]} ; wdt:P279 wd:Q83307 .

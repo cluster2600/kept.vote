@@ -424,6 +424,17 @@ export class Harvester extends WorkerEntrypoint<Env> {
   async page(url: string) {
     return researchFetch(this.env, url);
   }
+  /** Allowlist a domain with the reason it is needed (same table as `harvest.py allow`). */
+  async allow(domain: string, reason: string): Promise<boolean> {
+    const d = domain.toLowerCase().replace(/^www\./, "");
+    if (urlProblem(`https://${d}/`) || !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(d) || !reason.trim()) return false;
+    await this.env.DB.prepare(
+      `INSERT INTO allowed_domains (domain, reason, added_at) VALUES (?, ?, ?) ON CONFLICT(domain) DO NOTHING`,
+    )
+      .bind(d, reason.slice(0, 500), new Date().toISOString())
+      .run();
+    return true;
+  }
   async image(url: string): Promise<{ status: number; type: string | null; bytes: ArrayBuffer | null; error?: string }> {
     const res = await fetchImage(this.env, url);
     if (!res.ok) return { status: res.status, type: null, bytes: null, error: await res.text() };
