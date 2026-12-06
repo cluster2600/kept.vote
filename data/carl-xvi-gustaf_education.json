@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "institution": "Royal Palace (private tutoring)",
+    "qualification": "Early education",
+    "detail": "Privately educated at the Royal Palace before attending school.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Broms school",
+    "detail": "Attended Broms school after early education.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "Sigtuna boarding school",
+    "detail": "Completed secondary education.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+    ]
+  },
+  {
+    "id": 4,
+    "institution": "Uppsala University",
+    "field": "History, sociology, political science, tax law, economics",
+    "detail": "Studied a range of subjects at university level.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+    ]
+  },
+  {
+    "id": 5,
+    "institution": "Stockholm University",
+    "field": "Economics",
+    "detail": "Further studies in economics.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+    ]
+  }
+]

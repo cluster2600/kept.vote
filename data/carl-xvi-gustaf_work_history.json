@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "role": "King of Sweden",
+    "organization": "Swedish Crown",
+    "start_date": "1973-09-15",
+    "end_date": null,
+    "description": "Constitutional head of state of Sweden, performing ceremonial and representative duties.",
+    "category": "Monarchy",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Crown Prince of Sweden",
+    "organization": "Swedish Crown",
+    "start_date": "1946-04-30",
+    "end_date": "1973-09-15",
+    "description": "Heir apparent, undertaking military training and representing the royal family.",
+    "category": "Monarchy",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+    ]
+  }
+]
