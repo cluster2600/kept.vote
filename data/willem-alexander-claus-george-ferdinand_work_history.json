@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "role": "King",
+    "organization": "Netherlands",
+    "start_date": "2013-04-30",
+    "end_date": null,
+    "description": "Head of state of the Netherlands, performing constitutional duties such as appointing ministers, signing Acts of Parliament, and representing the country internationally.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands",
+      "https://www.koninklijkhuis.nl/onderwerpen/titels-en-aanspreektitels"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prince of Orange",
+    "organization": "Netherlands",
+    "start_date": "2002-04-30",
+    "end_date": "2013-04-30",
+    "description": "Heir apparent to the Dutch throne, performing representative duties and preparing for future reign.",
+    "category": "Royal title",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands",
+      "https://www.koninklijkhuis.nl/onderwerpen/titels-en-aanspreektitels"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Lieutenant commander (reserve)",
+    "organization": "Royal Netherlands Navy",
+    "start_date": "1995",
+    "end_date": "1997",
+    "description": "Promoted to lieutenant commander in the naval reserve.",
+    "category": "Military",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Commander (reserve)",
+    "organization": "Royal Netherlands Navy",
+    "start_date": "1997",
+    "end_date": "2001",
+    "description": "Promoted to commander in the naval reserve.",
+    "category": "Military",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Captain at Sea (reserve)",
+    "organization": "Royal Netherlands Navy",
+    "start_date": "2001",
+    "end_date": "2005",
+    "description": "Promoted to Captain at Sea in the naval reserve.",
+    "category": "Military",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Commodore (reserve)",
+    "organization": "Royal Netherlands Navy",
+    "start_date": "2005",
+    "end_date": "2013",
+    "description": "Promoted to commodore in the naval reserve.",
+    "category": "Military",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Squadron Leader (reserve)",
+    "organization": "Royal Netherlands Air Force",
+    "start_date": "1995",
+    "end_date": "2005",
+    "description": "Served as a reserve squadron leader in the air force.",
+    "category": "Military",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands",
+      "https://www.royal-house.nl/topics/media-information/privacy-protection/media-code"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Air Commodore (reserve)",
+    "organization": "Royal Netherlands Air Force",
+    "start_date": "2005",
+    "end_date": "2013",
+    "description": "Served as a reserve air commodore in the air force.",
+    "category": "Military",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands"
+    ]
+  }
+]
