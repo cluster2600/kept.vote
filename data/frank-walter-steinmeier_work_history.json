@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Federal Republic of Germany",
+    "start_date": "2017-03-19",
+    "end_date": null,
+    "description": "Head of state of Germany, elected by the Federal Convention.",
+    "category": "Head of State",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frank-Walter_Steinmeier",
+      "https://www.ft.com/intl/cms/s/0/5314cbee-7e08-11dd-bdbd-000077b07658.html"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Vice Chancellor of Germany",
+    "organization": "Federal Government of Germany",
+    "start_date": "2007-11-21",
+    "end_date": "2009-10-27",
+    "description": "Deputy head of government under Chancellor Angela Merkel.",
+    "category": "Executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frank-Walter_Steinmeier"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister for Foreign Affairs",
+    "organization": "Federal Government of Germany",
+    "start_date": "2013-12-17",
+    "end_date": "2017-01-27",
+    "description": "Head of the German Foreign Office in the grand‑coalition cabinet.",
+    "category": "Executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frank-Walter_Steinmeier",
+      "https://www.ft.com/intl/cms/s/0/5314cbee-7e08-11dd-bdbd-000077b07658.html"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister for Foreign Affairs",
+    "organization": "Federal Government of Germany",
+    "start_date": "2005-11-22",
+    "end_date": "2009-10-27",
+    "description": "First SPD foreign minister since Willy Brandt, serving in Angela Merkel's first grand‑coalition cabinet.",
+    "category": "Executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frank-Walter_Steinmeier"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Leader of the Opposition",
+    "organization": "Bundestag",
+    "start_date": "2009-10-28",
+    "end_date": "2013-12-16",
+    "description": "Head of the SPD parliamentary group opposing the governing coalition.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frank-Walter_Steinmeier"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Leader of the SPD parliamentary group",
+    "organization": "Bundestag",
+    "start_date": "2009-09-29",
+    "end_date": "2013-12-16",
+    "description": "Chair of the Social Democratic Party faction in the German parliament.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frank-Walter_Steinmeier"
+    ]
+  }
+]
