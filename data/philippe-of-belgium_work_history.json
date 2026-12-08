@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "role": "King of the Belgians",
+    "organization": "Belgian Monarchy",
+    "start_date": "2013-07-21",
+    "end_date": null,
+    "description": "Succeeded his father Albert II following the latter's abdication and was sworn in as monarch.",
+    "category": "Head of State",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+      "http://www.cnn.com/2013/07/21/world/europe/belgium-new-king/index.html?hpt=hp_t2"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Crown Prince of Belgium",
+    "organization": "Belgian Monarchy",
+    "start_date": "1993",
+    "end_date": "2013",
+    "description": "Heir apparent after his father became king in 1993.",
+    "category": "Royal Position",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+      "http://www.cnn.com/2013/07/21/world/europe/belgium-new-king/index.html?hpt=hp_t2"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Honorary Chairman",
+    "organization": "Belgian Foreign Trade Board (BFTB)",
+    "start_date": "1993-08-06",
+    "end_date": "2003-05-03",
+    "description": "Appointed honorary chairman of the BFTB, succeeding his father.",
+    "category": "Honorary Position",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Philippe_of_Belgium"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Honorary Chairman",
+    "organization": "Foreign Trade Agency",
+    "start_date": "2003-05-03",
+    "end_date": null,
+    "description": "Appointed honorary chairman of the board of the Foreign Trade Agency.",
+    "category": "Honorary Position",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Philippe_of_Belgium"
+    ]
+  }
+]

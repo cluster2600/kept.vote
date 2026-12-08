@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "title": "Speech on Gaza conflict",
+    "period": "21 July 2025",
+    "category": "political",
+    "description": "In a speech on the eve of the national day, King Philippe described the war in Gaza as a disgrace to humanity and called for an immediate end to the crisis.",
+    "status": "political",
+    "confidence_score": 0.95,
+    "key_facts": [
+      "He called the situation in Gaza a \"disgrace for all humanity\".",
+      "He expressed support for the UN Secretary General's call for an immediate end to the crisis."
+    ],
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+      "https://www.rtbf.be/article/la-situation-a-gaza-est-une-honte-pour-l-humanite-tout-entiere-le-roi-philippe-prononce-un-discours-de-paix-a-la-veille-du-21-juillet-11578419",
+      "https://www.telegraph.co.uk/world-news/2025/07/21/israelis-questioned-war-crimes-idf-flags-belgium-festival/",
+      "https://www.middleeasteye.net/news/two-israeli-soldiers-arrested-belgium-after-war-crimes-complaint-rights-groups"
+    ]
+  }
+]
