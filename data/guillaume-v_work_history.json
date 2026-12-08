@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "role": "Grand Duke",
+    "organization": "Grand Duchy of Luxembourg",
+    "start_date": "2025-10-03",
+    "end_date": null,
+    "description": "Head of state of Luxembourg; acceded after abdication of Grand Duke Henri.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Guillaume_V_of_Luxembourg",
+      "https://www.royal-news.org/features/a-tradition-of-abdication-luxembourg-the-netherlands/"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Lieutenant‑representative (Regent)",
+    "organization": "Grand Duchy of Luxembourg",
+    "start_date": "2024-10-08",
+    "end_date": "2025-10-03",
+    "description": "Assumed constitutional powers of the Grand Duke during the abdication process.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Guillaume_V_of_Luxembourg",
+      "https://www.royal-news.org/features/a-tradition-of-abdication-luxembourg-the-netherlands/"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member",
+    "organization": "Council of State of Luxembourg",
+    "start_date": "2005-06-24",
+    "end_date": null,
+    "description": "Member of the advisory body to the Grand Duke.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Guillaume_V_of_Luxembourg",
+      "http://www.monarchie.lu/fr/famille/grand-duc-heritier/index.html"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Honorary Chairman",
+    "organization": "Board of Economic Development of the Grand Duchy of Luxembourg",
+    "start_date": "2001-03",
+    "end_date": null,
+    "description": "Leads the agency for economic promotion and development.",
+    "category": "Public service",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Guillaume_V_of_Luxembourg",
+      "http://www.monarchie.lu/fr/famille/grand-duc-heritier/index.html",
+      "https://monarchie.lu/en/grand-ducal-family/hrh-grand-duke-0"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Employee",
+    "organization": "European Commission / Permanent Representation of Luxembourg to the EU",
+    "start_date": "2012",
+    "end_date": null,
+    "description": "Worked at the European Commission and Luxembourg's representation to the EU in Brussels.",
+    "category": "International civil service",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Guillaume_V_of_Luxembourg",
+      "https://monarchie.lu/en/grand-ducal-family/hrh-grand-duke-0"
+    ]
+  }
+]
