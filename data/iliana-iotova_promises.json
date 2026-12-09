@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Appoint acting prime minister and caretaker government",
+    "description": "Iotova said she would meet Andrey Gurov and formally task him with forming a caretaker government, then nominated him as acting prime minister.",
+    "date_made": "2026-02-11",
+    "category": "government",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The plan to meet and task Gurov was stated on 11 February 2026, and the same day she nominated him as acting prime minister, fulfilling the commitment.",
+    "key_evidence": [
+      "Iotova plans to meet Gurov tomorrow and formally task him with putting together a caretaker government.",
+      "President Iliana Iotova nominated Andrey Gurov to act as PM."
+    ],
+    "feasibility": "unassessed",
+    "source_url": [
+      "https://www.aljazeera.com/news/2026/2/11/bulgarias-president-picks-senior-central-bank-official-as-acting-pm"
+    ]
+  }
+]

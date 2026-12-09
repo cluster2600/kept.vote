@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "institution": "Lycée Français de Sofia",
+    "detail": "Secondary education",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Iliana_Iotova",
+      "https://clubz.bg/177576"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Sofia University St. Kliment Ohridski",
+    "field": "Bulgarian Philology",
+    "detail": "Undergraduate degree",
+    "source_url": [
+      "https://sofiaglobe.com/2026/01/23/sendoff-for-radev-as-yotova-becomes-bulgarias-first-woman-president/"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "École nationale d'administration",
+    "detail": "Post‑graduate studies",
+    "source_url": [
+      "https://sofiaglobe.com/2026/01/23/sendoff-for-radev-as-yotova-becomes-bulgarias-first-woman-president/"
+    ]
+  },
+  {
+    "id": 4,
+    "institution": "University of Strasbourg",
+    "detail": "Post‑graduate studies at the Centre des Etudes Européennes",
+    "source_url": [
+      "https://sofiaglobe.com/2026/01/23/sendoff-for-radev-as-yotova-becomes-bulgarias-first-woman-president/"
+    ]
+  }
+]

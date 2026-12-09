@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "election": "2016 Bulgarian presidential election",
+    "date": "2016",
+    "role_sought": "Vice President (running mate of Rumen Radev)",
+    "result": "Elected",
+    "vote_share": "59.37%",
+    "detail": "BSP ticket of Radev–Iotova won the second round.",
+    "source_url": [
+      "https://sofiaglobe.com/2026/01/23/sendoff-for-radev-as-yotova-becomes-bulgarias-first-woman-president/"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "2021 Bulgarian presidential election",
+    "date": "2021",
+    "role_sought": "Vice President (running mate of Rumen Radev)",
+    "result": "Elected",
+    "vote_share": "66.72%",
+    "detail": "Radev–Iotova ticket won the second round.",
+    "source_url": [
+      "https://sofiaglobe.com/2026/01/23/sendoff-for-radev-as-yotova-becomes-bulgarias-first-woman-president/"
+    ]
+  }
+]
