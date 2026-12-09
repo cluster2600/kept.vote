@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Republic of Finland",
+    "start_date": "2024-03-01",
+    "end_date": null,
+    "description": "Head of state of Finland, succeeding Sauli Niinistö.",
+    "category": "Executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Stubb",
+      "https://tulospalvelu.vaalit.fi/TPV-2024_1/en/ehdtulos_kokomaa.html"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prime Minister",
+    "organization": "Government of Finland",
+    "start_date": "2014-06-24",
+    "end_date": "2015-05-29",
+    "description": "Led a five‑party coalition government.",
+    "category": "Executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Stubb",
+      "https://www.faz.net/1.3180783"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Finance",
+    "organization": "Government of Finland",
+    "start_date": "2015-05-29",
+    "end_date": "2016-06-22",
+    "description": "Oversaw Finland's fiscal policy under Prime Minister Juha Sipilä.",
+    "category": "Ministerial",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Stubb"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister for European Affairs and Trade",
+    "organization": "Government of Finland",
+    "start_date": "2011-06-22",
+    "end_date": "2014-06-24",
+    "description": "Responsible for EU affairs and foreign trade.",
+    "category": "Ministerial",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Stubb",
+      "https://www.faz.net/1.3180783"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Minister for Foreign Affairs",
+    "organization": "Government of Finland",
+    "start_date": "2008-04-04",
+    "end_date": "2011-06-22",
+    "description": "Handled Finland's foreign policy, including NATO accession support.",
+    "category": "Ministerial",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Stubb"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Member of the European Parliament",
+    "organization": "European Parliament",
+    "start_date": "2004",
+    "end_date": "2008",
+    "description": "Elected with 115,225 votes; sat with the European People's Party group.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Stubb",
+      "http://www.europarl.europa.eu/members/public/geoSearch/view.do?language=EN&id=28261"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Vice‑President, European Investment Bank",
+    "organization": "European Investment Bank",
+    "start_date": "2017-06-15",
+    "end_date": "2020-04-30",
+    "description": "Represented Finland at the EIB.",
+    "category": "International",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Stubb"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Professor of Transnational Governance",
+    "organization": "European University Institute",
+    "start_date": "2020-05-01",
+    "end_date": "2024-02-28",
+    "description": "Directed the School of Transnational Governance.",
+    "category": "Academic",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Stubb"
+    ]
+  }
+]

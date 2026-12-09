@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "election": "Finnish Presidential Election 2024",
+    "date": "2024-01",
+    "role_sought": "President of Finland",
+    "result": "Won",
+    "vote_share": "27.2%",
+    "opponent": "Pekka Haavisto",
+    "detail": "Stubb received the most votes in the first round and won the runoff with 51.4% of the vote.",
+    "source_url": [
+      "https://tulospalvelu.vaalit.fi/TPV-2024_1/en/ehdtulos_kokomaa.html",
+      "https://www.cnn.com/2024/02/12/europe/finland-election-alexander-stubb-intl/index.html"
+    ]
+  }
+]
