@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Hungary",
+    "start_date": "2026-08-19",
+    "end_date": null,
+    "description": "Head of state of Hungary, elected by the National Assembly in a secret ballot.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A1s_Baka",
+      "https://hu.euronews.com/my-europe/2026/08/11/a-magyar-koztarsasag-9-elnoke-egyhangu-szavazassal-baka-andras-volt-biro",
+      "https://24.hu/belfold/2026/08/19/matol-baka-andras-a-koztarsasagi-elnok/",
+      "https://1news.az/en/news/20260808155513338-Hungary-s-ruling-party-proposes-appointing-former-Supreme-Court-head-as-president"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "President",
+    "organization": "Supreme Court of Hungary",
+    "start_date": "2009-06-25",
+    "end_date": "2011-12-31",
+    "description": "Chief justice of the Supreme Court before its renaming to the Curia.",
+    "category": "Judicial",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A1s_Baka"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Judge",
+    "organization": "European Court of Human Rights (Hungary)",
+    "start_date": "1991-04-23",
+    "end_date": "2008-01-31",
+    "description": "Hungarian judge at the European Court of Human Rights.",
+    "category": "Judicial",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A1s_Baka",
+      "https://hirado.hu/2014/12/16/a-nagykamara-elott-folytatodik-baka-andras-ugyenek-targyalasa-strasbourgban/"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member",
+    "organization": "National Assembly (Hungary)",
+    "start_date": "1990-05-02",
+    "end_date": "1991-05-31",
+    "description": "Independent MP elected from the Hungarian Democratic Forum list.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A1s_Baka"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "President",
+    "organization": "Confederation of Unions of Professionals",
+    "start_date": "1989-09-20",
+    "end_date": "1990-05",
+    "description": "Head of the newly established union confederation.",
+    "category": "Union leadership",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A1s_Baka"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "President",
+    "organization": "Trade Union of Scientific and Innovation Workers",
+    "start_date": "1988-06-25",
+    "end_date": "1990-05",
+    "description": "Leader of the professional trade union.",
+    "category": "Union leadership",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A1s_Baka"
+    ]
+  }
+]
