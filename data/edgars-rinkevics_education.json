@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "institution": "University of Latvia",
+    "qualification": "BA",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "National Defense University",
+    "qualification": "MA",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds"
+    ]
+  }
+]

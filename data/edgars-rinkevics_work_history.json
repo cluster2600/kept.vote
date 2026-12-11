@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Republic of Latvia",
+    "start_date": "2023-07-08",
+    "end_date": null,
+    "description": "11th President of Latvia, elected by the Saeima on 31 May 2023.",
+    "category": "Head of State",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Foreign Affairs",
+    "organization": "Ministry of Foreign Affairs of Latvia",
+    "start_date": "2011-10-25",
+    "end_date": "2023-07-08",
+    "description": "Led Latvia's foreign policy, serving under several prime ministers.",
+    "category": "Ministerial",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Secretary of State for Defence",
+    "organization": "Ministry of Defence of Latvia",
+    "start_date": "1997-08",
+    "end_date": "2008-10",
+    "description": "Senior civil servant responsible for defence administration.",
+    "category": "Civil Service",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds",
+      "https://www.tvnet.lv/5085648/arlietu-ministra-amata-kandidata-edgara-rinkevica-biografija"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Senior Referent, Policy Department",
+    "organization": "Ministry of Defence of Latvia",
+    "start_date": "1995",
+    "end_date": "1996-03",
+    "description": "Early career role in defence policy.",
+    "category": "Civil Service",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds",
+      "https://www.tvnet.lv/5085648/arlietu-ministra-amata-kandidata-edgara-rinkevica-biografija"
+    ]
+  }
+]
