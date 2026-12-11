@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Portugal",
+    "start_date": "2026-03-09",
+    "end_date": null,
+    "description": "Head of state of Portugal, assumed office on 9 March 2026.",
+    "category": "Executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_Seguro",
+      "https://www.forbespt.com/tomada-de-posse-de-antonio-jose-seguro-reune-lideres-lusofonos-em-lisboa-com-excecoes-de-peso/"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Secretary-General",
+    "organization": "Socialist Party (Portugal)",
+    "start_date": "2011-07-23",
+    "end_date": "2014-09-28",
+    "description": "Leader of the PS, succeeding José Sócrates and preceding António Costa.",
+    "category": "Party leadership",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_Seguro",
+      "https://www.psparlamento.pt/sobre-nos/lideres-e-legislaturas/"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister without portfolio",
+    "organization": "Government of Portugal",
+    "start_date": "2001-07-03",
+    "end_date": "2002-04-08",
+    "description": "Member of the cabinet under Prime Minister António Guterres.",
+    "category": "Ministerial",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_Seguro",
+      "https://www.psparlamento.pt/sobre-nos/lideres-e-legislaturas/"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Secretary of State Assistant to the Prime Minister",
+    "organization": "Government of Portugal",
+    "start_date": "1997-11-25",
+    "end_date": "1999-07-20",
+    "description": "Served in the cabinet of Prime Minister António Guterres.",
+    "category": "Secretary of State",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_Seguro",
+      "https://www.psparlamento.pt/sobre-nos/lideres-e-legislaturas/"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Secretary of State for Youth Affairs",
+    "organization": "Government of Portugal",
+    "start_date": "1995-10-28",
+    "end_date": "1997-11-25",
+    "description": "Responsible for youth policy under Prime Minister António Guterres.",
+    "category": "Secretary of State",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_Seguro",
+      "https://www.psparlamento.pt/sobre-nos/lideres-e-legislaturas/"
+    ]
+  }
+]

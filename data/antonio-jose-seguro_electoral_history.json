@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "election": "2026 Portuguese presidential election",
+    "date": "2026-02-08",
+    "role_sought": "President of Portugal",
+    "result": "Elected",
+    "vote_share": "66.8%",
+    "opponent": "André Ventura (second round)",
+    "detail": "Won the second‑round runoff with 3,502,613 votes (66.8%).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_Seguro"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "1999 European Parliament election",
+    "date": "1999",
+    "role_sought": "Member of the European Parliament",
+    "result": "Elected",
+    "vote_share": "43.07%",
+    "detail": "Placed first on the Socialist Party list and was elected.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_Seguro",
+      "https://www.psparlamento.pt/sobre-nos/lideres-e-legislaturas/"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "1991 Legislative election in Porto",
+    "date": "1991",
+    "role_sought": "Member of the Assembly of the Republic",
+    "result": "Elected",
+    "vote_share": "32.92%",
+    "detail": "Elected as MP for Porto constituency.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_Seguro",
+      "https://www.psparlamento.pt/sobre-nos/lideres-e-legislaturas/"
+    ]
+  }
+]
