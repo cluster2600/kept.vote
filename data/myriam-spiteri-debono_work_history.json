@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "role": "President of Malta",
+    "organization": "Office of the President of Malta",
+    "start_date": "2024-04-04",
+    "end_date": null,
+    "description": "Head of state of Malta, elected by the House of Representatives on 27 March 2024 and inaugurated on 4 April 2024.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Myriam_Spiteri_Debono",
+      "https://www.maltatoday.com.mt/news/national/128225/myriam_spiteri_debono_could_be_the_next_president"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Speaker of the House of Representatives",
+    "organization": "House of Representatives of Malta",
+    "start_date": "1996-12-05",
+    "end_date": "1998-10-24",
+    "description": "Presided over the Maltese parliament, the first woman to hold the position.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Myriam_Spiteri_Debono",
+      "http://www.parlament.mt/settegiugno-commemoration",
+      "https://www.independent.com.mt/articles/2013-02-24/news/parliaments-standing-orders-only-stencilled-papers-955809793/",
+      "https://www.maltatoday.com.mt/news/national/32025/kristy-debono-to-chair-this-evening-s-plenary-session-20131203#.VGWK4snEiW8"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Chairperson",
+    "organization": "Press Ethics Commission",
+    "start_date": "1999",
+    "end_date": "2002",
+    "description": "Led Malta's Press Ethics Commission.",
+    "category": "Public service",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Myriam_Spiteri_Debono"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "General Secretary",
+    "organization": "Labour Party Women Group",
+    "start_date": "1983",
+    "end_date": "1984",
+    "description": "Managed the women's wing of the Labour Party.",
+    "category": "Party position",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Myriam_Spiteri_Debono"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Executive Member",
+    "organization": "Partit Laburista (Labour Party)",
+    "start_date": "1981",
+    "end_date": "2003",
+    "description": "Member of the executive committee of Malta's Labour Party.",
+    "category": "Party position",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Myriam_Spiteri_Debono"
+    ]
+  }
+]
