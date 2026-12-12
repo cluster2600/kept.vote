@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Signing of the bill barring Russian nationals from Czech citizenship",
+    "description": "Pavel announced he would sign a bill preventing Russian nationals from obtaining Czech citizenship and signed it on 6 February 2025.",
+    "date_made": "2025-02-06",
+    "category": "citizenship",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The source confirms the bill was signed on the stated date, matching the commitment.",
+    "key_evidence": [
+      "S1"
+    ],
+    "feasibility": "unassessed",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Petr_Pavel",
+      "https://united24media.com/latest-news/czech-president-signs-law-limiting-russian-nationals-from-gaining-citizenship-5678"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Leading the Czech delegation to the NATO summit in Ankara",
+    "description": "After a dispute over his participation, Pavel announced he would lead the Czech delegation and decide which summit events to attend.",
+    "date_made": "2026-06",
+    "category": "foreign policy",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The source records Pavel’s announcement and his subsequent leadership of the delegation.",
+    "key_evidence": [
+      "S1"
+    ],
+    "feasibility": "unassessed",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Petr_Pavel",
+      "https://www.aa.com.tr/en/europe/czech-president-defies-govt-says-he-will-lead-delegation-to-nato-summit-in-ankara/3978038"
+    ]
+  }
+]

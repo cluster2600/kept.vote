@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Czech Republic",
+    "start_date": "2023-03-09",
+    "end_date": null,
+    "description": "Head of state of the Czech Republic; inaugurated on 9 March 2023; oversees government formation and foreign policy.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Petr_Pavel",
+      "https://ct24.ceskatelevize.cz/domaci/3570623-vratim-dustojnost-respekt-slusnost-a-dalsi-hodnoty-na-ktere-se-rezignovalo-rekl-pavel",
+      "https://www.novinky.cz/clanek/zahranicni-evropa-pavel-zahajil-navstevu-slovenska-v-bratislave-ho-privitala-caputova-40425628"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Chair of the NATO Military Committee",
+    "organization": "NATO",
+    "start_date": "2015-06-26",
+    "end_date": "2018-06-29",
+    "description": "First chair from a former Warsaw Pact country; elected in September 2014 and served a three‑year term.",
+    "category": "Military leadership",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Petr_Pavel"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Chief of the General Staff",
+    "organization": "Czech Armed Forces",
+    "start_date": "2012-07-01",
+    "end_date": "2015-05-01",
+    "description": "Highest-ranking officer of the Czech military; succeeded Vlastimil Picek and was succeeded by Josef Bečvář.",
+    "category": "Military leadership",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Petr_Pavel"
+    ]
+  }
+]

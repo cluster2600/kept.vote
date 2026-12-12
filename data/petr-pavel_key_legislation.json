@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "law_name": "Bill prohibiting Russian nationals from obtaining Czech citizenship",
+    "year": "2025",
+    "area": "Citizenship",
+    "description": "The law bars Russian nationals, even long‑term residents, from acquiring Czech citizenship.",
+    "significance": "It restricts a path to citizenship for a specific foreign group and was criticised as discriminatory.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Petr_Pavel",
+      "https://united24media.com/latest-news/czech-president-signs-law-limiting-russian-nationals-from-gaining-citizenship-5678"
+    ]
+  },
+  {
+    "id": 2,
+    "law_name": "Amendment to the Criminal Code criminalising public support for Communism",
+    "year": "2025",
+    "area": "Criminal law",
+    "description": "The amendment adds a provision that treats public support for Communism as equivalent to Nazi propaganda.",
+    "significance": "Widely supported in parliament but criticised by the Communist Party as a tool to silence opposition.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Petr_Pavel"
+    ]
+  }
+]
