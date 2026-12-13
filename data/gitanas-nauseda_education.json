@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "institution": "Vilnius University",
+    "qualification": "B.Sc",
+    "field": "Economics",
+    "years": "1987",
+    "detail": "Graduated with an economics degree.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gitanas_Naus%C4%97da"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of Mannheim",
+    "qualification": "PhD",
+    "detail": "Earned a doctorate; year not specified in sources.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gitanas_Naus%C4%97da"
+    ]
+  }
+]

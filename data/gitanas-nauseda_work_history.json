@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Republic of Lithuania",
+    "start_date": "2019-07-12",
+    "end_date": null,
+    "description": "Incumbent head of state, overseeing executive functions and representing Lithuania internationally.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gitanas_Naus%C4%97da"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Chief Economist and Adviser to the Chairman",
+    "organization": "SEB Bankas",
+    "start_date": "2008",
+    "end_date": "2018",
+    "description": "Led economic analysis and advised the bank's chairman on financial matters.",
+    "category": "Banking",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gitanas_Naus%C4%97da"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Chief Economist and Adviser to the Chairman",
+    "organization": "AB Vilniaus Bankas",
+    "start_date": "2000",
+    "end_date": "2008",
+    "description": "Provided economic strategy and advisory services to the bank's leadership.",
+    "category": "Banking",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gitanas_Naus%C4%97da"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Director of Monetary Policy Department",
+    "organization": "Bank of Lithuania",
+    "start_date": "1996",
+    "end_date": "2000",
+    "description": "Managed monetary policy formulation and implementation for Lithuania.",
+    "category": "Central banking",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gitanas_Naus%C4%97da"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Researcher",
+    "organization": "Research Institute for Economics and Privatization",
+    "start_date": "1992",
+    "end_date": "1993",
+    "description": "Conducted economic research on privatization processes.",
+    "category": "Research",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gitanas_Naus%C4%97da"
+    ]
+  }
+]
