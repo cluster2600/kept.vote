@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "institution": "University of Tartu",
+    "qualification": "LL.B.",
+    "field": "Law",
+    "years": "1998",
+    "detail": "Undergraduate law degree, cum laude.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of Tartu",
+    "qualification": "LL.M.",
+    "field": "Law",
+    "years": "2001",
+    "detail": "Master's thesis on local municipal governments in the 1992 Constitution.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "Tallinn University of Technology",
+    "qualification": "Ph.D.",
+    "field": "Public administration",
+    "years": "2007",
+    "detail": "Doctoral dissertation on elections, political parties and legislative performance in Estonia.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  }
+]

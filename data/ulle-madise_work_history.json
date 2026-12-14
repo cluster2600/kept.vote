@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "role": "President of Estonia",
+    "organization": "Republic of Estonia",
+    "start_date": "2026-10-12",
+    "end_date": null,
+    "description": "Head of state of Estonia.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Chancellor of Justice",
+    "organization": "Estonia",
+    "start_date": "2015-03-31",
+    "end_date": "2026-10-12",
+    "description": "Independent supervisor of the Constitution and protector of human rights.",
+    "category": "Legal office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Legal adviser to the President of Estonia",
+    "organization": "President of Estonia",
+    "start_date": "2009",
+    "end_date": "2015",
+    "description": "Provided legal counsel to the President.",
+    "category": "Advisory",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Professor of constitutional law",
+    "organization": "University of Tartu, Department of Public Law",
+    "start_date": "2011",
+    "end_date": "2015",
+    "description": "Taught constitutional law.",
+    "category": "Academic",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise",
+      "https://aastakonverents.humanrightsestonia.ee/en/person/ulle-madise/"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Professor of Public Law",
+    "organization": "Tallinn University of Technology",
+    "start_date": "2009",
+    "end_date": "2011",
+    "description": "Lectured on public law.",
+    "category": "Academic",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Teacher",
+    "organization": "Ragnar Nurkse Department of Innovation and Governance, Tallinn University of Technology",
+    "start_date": "2005",
+    "end_date": "2009",
+    "description": "Academic teaching position.",
+    "category": "Academic",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Member",
+    "organization": "Estonian National Electoral Committee",
+    "start_date": "2006",
+    "end_date": "2010",
+    "description": "Member of the electoral oversight body.",
+    "category": "Public service",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Adviser to the Constitutional Committee of the Riigikogu",
+    "organization": "Riigikogu",
+    "start_date": "2002",
+    "end_date": "2005",
+    "description": "Advised on constitutional matters.",
+    "category": "Advisory",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 9,
+    "role": "Parliamentary Adviser to the Minister for Justice",
+    "organization": "Ministry of Justice",
+    "start_date": "2002",
+    "end_date": "2002",
+    "description": "Advisory role within the ministry.",
+    "category": "Advisory",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 10,
+    "role": "Head of the Department of Public Law",
+    "organization": "Ministry of Justice",
+    "start_date": "1998",
+    "end_date": "2002",
+    "description": "Managed the department of public law.",
+    "category": "Civil service",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  },
+  {
+    "id": 11,
+    "role": "Specialist, Department of Public Law",
+    "organization": "Ministry of Justice",
+    "start_date": "1997",
+    "end_date": "1998",
+    "description": "Early career specialist position.",
+    "category": "Civil service",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+    ]
+  }
+]
