@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Slovakia",
+    "start_date": "2024-06-15",
+    "end_date": null,
+    "description": "Head of state of Slovakia.",
+    "category": "executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Peter_Pellegrini",
+      "https://ct24.ceskatelevize.cz/clanek/svet/verim-ze-duveru-obcanu-nezklamu-rekl-pellegrini-pred-inauguraci-350279"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prime Minister",
+    "organization": "Slovakia",
+    "start_date": "2018-03-22",
+    "end_date": "2020-03-21",
+    "description": "Head of government.",
+    "category": "executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Peter_Pellegrini"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Deputy Prime Minister for Investments and Information",
+    "organization": "Slovakia",
+    "start_date": "2016-03-23",
+    "end_date": "2018-03-22",
+    "description": "Deputy prime minister responsible for investments and information.",
+    "category": "executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Peter_Pellegrini"
+    ]
+  }
+]
