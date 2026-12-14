@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Republic of Slovenia",
+    "start_date": "2022-12-23",
+    "end_date": null,
+    "description": "Head of state of Slovenia.",
+    "category": "political",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Nata%C5%A1a_Pirc_Musar",
+      "https://www.rtvslo.si/radio-si/news/pirc-musar-the-first-candidate-to-formally-announce-her-presidential-bid/631965"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Information Commissioner",
+    "organization": "Republic of Slovenia",
+    "start_date": "2004-07-17",
+    "end_date": "2014-07-16",
+    "description": "First holder of the office, overseeing access to public information and privacy law.",
+    "category": "government",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Nata%C5%A1a_Pirc_Musar",
+      "https://www.ip-rs.si/o-poobla%C5%A1%C4%8Dencu/zgodovina-informacijskega-poobla%C5%A1%C4%8Denca",
+      "https://www.telegraf.rs/english/2899588-exclusive-natasa-pirc-musar-how-i-became-melania-trumps-attorney-and-we-never-met",
+      "https://www.advisoryexcellence.com/experts/natasa-pirc-musar/"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President",
+    "organization": "Slovenian Red Cross",
+    "start_date": "2015",
+    "end_date": "2016",
+    "description": "Led the national humanitarian organization.",
+    "category": "non‑profit",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Nata%C5%A1a_Pirc_Musar"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Founder / Partner",
+    "organization": "Pirc Musar & Lemut Strle law firm",
+    "start_date": "2014",
+    "end_date": null,
+    "description": "Established a private law practice after leaving the Information Commissioner role.",
+    "category": "legal",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Nata%C5%A1a_Pirc_Musar",
+      "https://pirc-musar.si/en/law-firm-in-slovenia/"
+    ]
+  }
+]
