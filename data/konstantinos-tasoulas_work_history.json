@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Greece",
+    "start_date": "2025-03-13",
+    "end_date": null,
+    "description": "Head of state of Greece.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Konstantinos_Tasoulas"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Speaker",
+    "organization": "Hellenic Parliament",
+    "start_date": "2019-07-18",
+    "end_date": "2025-01-16",
+    "description": "Presided over the Greek parliament.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Konstantinos_Tasoulas"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Culture and Sports",
+    "organization": "Government of Greece",
+    "start_date": "2014-06-10",
+    "end_date": "2015-01-27",
+    "description": "Oversaw cultural and sports policy.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Konstantinos_Tasoulas"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Mayor",
+    "organization": "Kifissia",
+    "start_date": "1995-01-01",
+    "end_date": "1998-12-31",
+    "description": "Head of the municipal government of Kifissia.",
+    "category": "Political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Konstantinos_Tasoulas"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Member of Parliament",
+    "organization": "Hellenic Parliament",
+    "start_date": "2000-04-09",
+    "end_date": "2025-01-16",
+    "description": "Elected representative for the Ioannina constituency.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Konstantinos_Tasoulas"
+    ]
+  }
+]
