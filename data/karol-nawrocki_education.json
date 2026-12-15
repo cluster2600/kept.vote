@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "institution": "University of Gdańsk",
+    "qualification": "Mgr, PhD",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Gdańsk University of Technology",
+    "qualification": "MBA",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki"
+    ]
+  }
+]

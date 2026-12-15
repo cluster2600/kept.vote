@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "law_name": "Restoration of the Central Communication Port project",
+    "year": "2025",
+    "area": "Infrastructure",
+    "description": "Legislation introduced by President Nawrocki to reinstate the previously planned Central Communication Port airport project.",
+    "significance": "Aims to develop major transport infrastructure and stimulate economic growth.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://dorzeczy.pl/kraj/763560/nawrocki-podpisal-projekt-ws-cpk-matysiak-obecna-w-kaliszu.html"
+    ]
+  },
+  {
+    "id": 2,
+    "law_name": "0% Personal Income Tax for families with more than one child",
+    "year": "2025",
+    "area": "Taxation",
+    "description": "Legislative proposal to abolish personal income tax for families having more than one child.",
+    "significance": "Intended to increase disposable income for larger families and promote demographic growth.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://dorzeczy.pl/kraj/763560/nawrocki-podpisal-projekt-ws-cpk-matysiak-obecna-w-kaliszu.html"
+    ]
+  },
+  {
+    "id": 3,
+    "law_name": "Increase of the income‑tax threshold to 140,000 PLN",
+    "year": "2025",
+    "area": "Taxation",
+    "description": "Amendment raising the annual income threshold at which personal income tax applies to 140,000 PLN.",
+    "significance": "Reduces tax burden for middle‑income earners.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://www.rp.pl/gospodarka/art42830351-zerowy-pit-dla-rodzin-prezydent-karol-nawrocki-podpisal-projekt-ustawy"
+    ]
+  },
+  {
+    "id": 4,
+    "law_name": "Extension of the prohibition on sale of Polish land to foreigners",
+    "year": "2025",
+    "area": "Property law",
+    "description": "Legislative measure extending existing restrictions on foreign ownership of Polish land.",
+    "significance": "Protects national land assets and addresses concerns over foreign investment in real estate.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://www.rp.pl/polityka/art42832841-zakaz-sprzedazy-polskiej-ziemi-karol-nawrocki-podpisal-projekt-ustawy"
+    ]
+  },
+  {
+    "id": 5,
+    "law_name": "Presidential veto of the wind‑turbine deregulation bill",
+    "year": "2025",
+    "area": "Energy / Legislative procedure",
+    "description": "President Nawrocki exercised his veto power to block an omnibus bill that deregulated wind turbines and extended the energy price‑freeze period.",
+    "significance": "Demonstrates the use of presidential veto to influence energy policy and protect perceived public interests.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki"
+    ]
+  },
+  {
+    "id": 6,
+    "law_name": "\"Retiring with Dignity\" bill (minimum wage increase to 2,000 PLN)",
+    "year": "2025",
+    "area": "Labor / Social policy",
+    "description": "Proposed legislation to raise the minimum wage to 2,000 PLN and introduce indexed social pensions.",
+    "significance": "Targets higher living standards for low‑income workers and pensioners.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://www.polskieradio.pl/395/7784/Artykul/3602586,president-nawrocki-proposes-pension-bill-to-raise-minimum-benefits"
+    ]
+  }
+]

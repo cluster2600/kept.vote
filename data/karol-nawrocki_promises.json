@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "title": "Draft a new Constitution by 2030",
+    "description": "President Nawrocki announced the intention to create a new Constitution by 2030 and established a Council for the Reform of the System of the State, later renamed the Council for a New Constitution.",
+    "date_made": "2025",
+    "category": "Constitutional reform",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "The president has created a council to work on a new constitution, but the constitution itself has not been adopted by the 2030 deadline, so the commitment remains unfinished.",
+    "key_evidence": [
+      "Council for the Reform of the System of the State was created (R78).",
+      "Council for a New Constitution was established on 3 May 2026 (R81).",
+      "Initial pledge to finish a new constitution by 2030 (R76)."
+    ],
+    "feasibility": "unassessed",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://www.rp.pl/sady-i-trybunaly/art42815611-karol-nawrocki-chce-nowej-konstytucji-sedziowie-nie-sa-bogami",
+      "https://www.polskieradio.pl/395/7784/artykul/3682230,polish-pm-rejects-presidents-constitutional-council"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Raise the minimum wage to 2,000 PLN",
+    "description": "President Nawrocki introduced the \"Retiring with Dignity\" bill proposing a minimum wage increase to 2,000 PLN.",
+    "date_made": "2025-11-03",
+    "category": "Labor policy",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "The bill has been introduced but has not yet been passed into law, so the promise remains pending.",
+    "key_evidence": [
+      "Introduction of the \"Retiring with Dignity\" bill raising minimum wage to 2,000 PLN (R88)."
+    ],
+    "feasibility": "unassessed",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://www.polskieradio.pl/395/7784/Artykul/3602586,president-nawrocki-proposes-pension-bill-to-raise-minimum-benefits"
+    ]
+  }
+]

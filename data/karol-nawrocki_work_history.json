@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "role": "President of Poland",
+    "organization": "Poland",
+    "start_date": "2025-08-06",
+    "end_date": null,
+    "description": "Head of state of Poland, succeeding Andrzej Duda.",
+    "category": "political",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://www.polityka.pl/tygodnikpolityka/kraj/2310323,1,karol-nawrocki-zaprzysiezony-przejal-zwierzchnictwo-nad-armia-tusk-kaczynski-sie-nie-cieszyl.read"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Head of the Institute of National Remembrance",
+    "organization": "Institute of National Remembrance",
+    "start_date": "2021-07-23",
+    "end_date": "2025-08-06",
+    "description": "Led the institute after being elected by the Sejm and approved by the Senate.",
+    "category": "political",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Director",
+    "organization": "Museum of the Second World War",
+    "start_date": "2017-10-19",
+    "end_date": "2021-07-23",
+    "description": "Managed the museum in Gdańsk.",
+    "category": "cultural",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki"
+    ]
+  }
+]

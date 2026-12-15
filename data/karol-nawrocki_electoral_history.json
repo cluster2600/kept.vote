@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "election": "2025 Polish presidential election – first round",
+    "date": "2025-05-18",
+    "role_sought": "President of Poland",
+    "result": "Second place",
+    "vote_share": "29.54%",
+    "detail": "Finished second in the first round, proceeding to a runoff.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://www.polsatnews.pl/wiadomosc/2024-11-24/niespodziewana-zapowiedz-ze-sceny-chwile-pozniej-przemowil-nawrocki/",
+      "https://businessinsider.com.pl/wiadomosci/niespodzianka-na-kongresie-pis-znamy-kandydata-na-prezydenta/y4wz1fw",
+      "https://www.euronews.com/my-europe/2024/11/24/polish-opposition-party-chooses-historian-karol-nawrocki-as-presidential-candidate"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "2025 Polish presidential election – runoff",
+    "date": "2025-06-01",
+    "role_sought": "President of Poland",
+    "result": "Elected",
+    "vote_share": "50.9%",
+    "opponent": "Rafał Trzaskowski (49.1%)",
+    "detail": "Won the runoff with 50.9% of the vote, becoming president.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+      "https://www.polsatnews.pl/wiadomosc/2024-11-24/niespodziewana-zapowiedz-ze-sceny-chwile-pozniej-przemowil-nawrocki/",
+      "https://businessinsider.com.pl/wiadomosci/niespodzianka-na-kongresie-pis-znamy-kandydata-na-prezydenta/y4wz1fw",
+      "https://www.euronews.com/my-europe/2024/11/24/polish-opposition-party-chooses-historian-karol-nawrocki-as-presidential-candidate"
+    ]
+  }
+]
