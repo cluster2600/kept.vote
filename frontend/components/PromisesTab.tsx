@@ -15,6 +15,7 @@ import type { StatusLabels } from "@/components/StatusBadge";
  *  in the active locale (so no Intl formatting happens in the browser). */
 export interface PromiseView extends PromiseWithVerification {
   dateLabel: string | null;
+  reviewLabel: string;
   confidenceLabel: string | null;
 }
 

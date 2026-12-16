@@ -37,6 +37,7 @@ export default function PromiseRow({
             )}
             {promise.dateLabel && <span>{promise.dateLabel}</span>}
           </p>
+          {v && <p className="mt-1 text-xs text-slate-500">{promise.reviewLabel}</p>}
           {promise.description && (
             <p className="mt-2 line-clamp-2 text-sm text-slate-600" lang={textLang}>
               {promise.description}

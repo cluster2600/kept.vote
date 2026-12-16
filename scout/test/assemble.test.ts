@@ -16,7 +16,7 @@ const candidate: Candidate = {
 };
 const promise = (title: string, sources: string[]) => ({
   title, description: "d", date_made: "2025-10", category: "economy", status: "in_progress", confidence_score: 0.8,
-  reasoning: "r", key_evidence: ["e"], feasibility: "unassessed", feasibility_basis: "", feasibility_note: "",
+  reasoning: "r", commitment_source: "S2", outcome_source: "S3", key_evidence: ["A bill was tabled."], feasibility: "unassessed", feasibility_basis: "", feasibility_note: "",
   feasibility_sources: [], sources,
 });
 const drafts: Drafts = {
@@ -32,7 +32,7 @@ const drafts: Drafts = {
   },
   record: {
     key_legislation: [],
-    promises: [promise("A", ["S1", "S3"]), promise("B", ["S1"]), promise("C", ["S9"]), promise("D", ["S2"]), promise("E", ["S3"])],
+    promises: [promise("A", ["S2", "S3"]), promise("B", ["S1"]), promise("C", ["S9"]), promise("D", ["S2"]), promise("E", ["S2", "S3"])],
   },
   conduct: { polemics: [], justice: [] },
 };
@@ -51,7 +51,7 @@ test("urlsFor keeps only fetched sources", () => {
 test("assemble drops unsupported, unsourced and Wikipedia-only sensitive records, and validates", () => {
   const keys = recordsToCheck(drafts, ["work_history", "promises"]).map((r) => r.key);
   const verdicts = Object.fromEntries(keys.map((k) => [k, { supported: k !== "promises#3", problem: k === "promises#3" ? "no" : "" }]));
-  const a = assemble({ ...candidate, birth_date: "1970-01-31" }, drafts, verdicts, pack);
+  const a = assemble({ ...candidate, birth_date: "1970-01-31" }, drafts, verdicts, pack, "2026-12-01");
   assert.equal(a.slug, "jana-novakova");
   const titles = (a.files.promises as { title: string; id: number }[]).map((p) => p.title);
   // B: Wikipedia only; C: cites nothing fetched; D: failed the check.
@@ -65,7 +65,7 @@ test("assemble drops unsupported, unsourced and Wikipedia-only sensitive records
 });
 
 test("records missing from the check are dropped", () => {
-  const a = assemble(candidate, drafts, {}, pack);
+  const a = assemble(candidate, drafts, {}, pack, "2026-12-01");
   assert.equal((a.files.work_history as unknown[]).length, 0);
 });
 
@@ -74,17 +74,35 @@ test("birth date: Wikidata first, else only a date a source writes out", () => {
   assert.ok(dateMentioned("1960-08-25", "born August 25, 1960 in Oslo"));
   assert.ok(!dateMentioned("1960-08-01", "born 25 August 1960"));
   const verdicts = { "work_history#0": { supported: true, problem: "" }, "work_history#1": { supported: true, problem: "" } };
-  const wikidata = assemble({ ...candidate, birth_date: "1970-01-30" }, drafts, verdicts, pack);
+  const wikidata = assemble({ ...candidate, birth_date: "1970-01-30" }, drafts, verdicts, pack, "2026-12-01");
   assert.equal((wikidata.files.bio as { birth_date: string }).birth_date, "1970-01-30");
-  const unsupported = assemble(candidate, drafts, verdicts, pack); // drafted 1970-01-31, no source text
+  const unsupported = assemble(candidate, drafts, verdicts, pack, "2026-12-01"); // drafted 1970-01-31, no source text
   assert.equal("birth_date" in (unsupported.files.bio as object), false);
-  const written = assemble(candidate, drafts, verdicts, [{ ...pack[0], text: "born 31 January 1970" }, ...pack.slice(1)]);
+  const written = assemble(candidate, drafts, verdicts, [{ ...pack[0], text: "born 31 January 1970" }, ...pack.slice(1)], "2026-12-01");
   assert.equal((written.files.bio as { birth_date: string }).birth_date, "1970-01-31");
 });
 
 test("no European Parliament group outside the EU", () => {
   assert.equal(withoutEpGroup("Arbeiderpartiet (AP) – Progressive Alliance of Socialists and Democrats (S&D)"), "Arbeiderpartiet (AP)");
   assert.equal(withoutEpGroup("Sozialdemokratische Partei (SP)"), "Sozialdemokratische Partei (SP)");
-  const no = assemble({ ...candidate, country_code: "NO", birth_date: "1960-08-25" }, { ...drafts, identity: { ...drafts.identity, bio: { ...drafts.identity.bio, party: "Ap – S&D" } } }, {}, pack);
+  const no = assemble({ ...candidate, country_code: "NO", birth_date: "1960-08-25" }, { ...drafts, identity: { ...drafts.identity, bio: { ...drafts.identity.bio, party: "Ap – S&D" } } }, {}, pack, "2026-12-01");
   assert.equal((no.files.bio as { party: string }).party, "Ap");
+});
+
+test("promise needs separate cited sources, real facts and workflow provenance", () => {
+  const rec = promise("Test", ["S1", "S2", "S3"]);
+  const run = (overrides: Record<string, unknown>) => assemble(
+    candidate, { ...drafts, record: { promises: [{ ...rec, ...overrides }] } },
+    { "promises#0": { supported: true, problem: "" } }, pack, "2026-12-16",
+  );
+  for (const bad of [
+    { outcome_source: "S2" }, { outcome_source: "S1" }, { commitment_source: "S9" },
+    { sources: ["S2"] }, { key_evidence: ["S1"] }, { key_evidence: [] },
+  ]) {
+    assert.ok(run(bad).dropped.some(d => d.key === "promises#0"));
+  }
+  const [row] = run({ review: { kind: "human" } }).files.promises as Record<string, unknown>[];
+  assert.deepEqual(row.review, {
+    kind: "automated", date: "2026-12-16", commitment: pack[1].url, outcome: pack[2].url,
+  });
 });

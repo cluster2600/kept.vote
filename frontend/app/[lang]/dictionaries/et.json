@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metoodika",
-    "methodologyBody": "Iga lubadust hinnatakse esmaste allikate – seaduste, ametlike dokumentide ja valitsusasutuste andmete – põhjal ning sellele määratakse staatus: {kept}, {broken}, {inProgress} või {noAction}. Kindlusaste näitab olemasolevate tõendite tugevust. Iga hinnang viitab oma allikatele, nii et saate andmeid ise kontrollida.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – erapooletu lubaduste jälgija. Prototüüp."
   },
   "home": {
     "eyebrow": "Lubaduste jälgija",
     "title": "Kas nad pidasid sõna?",
-    "intro": "kept.vote võrdleb poliitikute lubadusi sellega, mida nad tegelikult tegid – täidetud, murtud või alles täitmisel – ning iga hinnang tugineb esmastele allikatele.",
+    "intro": "Erapooletu poliitiliste lubaduste jälgija: millised lubadused on täidetud, millised murtud ja millised alles täitmisel – koos allikatega.",
     "stats": {
       "politicians": "Poliitikud",
       "promises": "Jälgitavad lubadused",
-      "verified": "Kontrollitud"
+      "countries": "Riigid"
     },
     "politiciansHeading": "Poliitikud",
     "countryFilterLabel": "Filtreeri riigi järgi",
@@ -226,6 +226,14 @@
     "primarySource": "Esmane allikas",
     "additionalSource": "Täiendav allikas",
     "lastReviewed": "Viimati kontrollitud: {date}",
+    "automated": "Tehisaru hinnang · ootab inimese kontrolli",
+    "unknownReview": "Kontrolli ajalugu puudub",
+    "corrections": "Parandused",
+    "commitment": "Lubadus",
+    "outcome": "Tulemus",
+    "deadline": "Tähtaeg",
+    "institution": "Vastutav asutus",
+    "measure": "Edukriteerium",
     "editoriallyReviewed": "Toimetus on üle vaadanud",
     "notVerified": "Seda lubadust pole veel kontrollitud."
   },

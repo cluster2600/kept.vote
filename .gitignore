@@ -25,3 +25,6 @@ harvest/build/
 # Cloudflare CLI caches
 .cloudflare/
 .wrangler/
+
+# Recovered source documents and local research views
+.research-local/

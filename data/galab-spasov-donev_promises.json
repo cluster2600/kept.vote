@@ -1,56 +1,81 @@
 [
   {
     "id": 1,
-    "title": "Create Crisis‑Management Team for energy supply",
-    "description": "Donev announced the formation of a Crisis‑Management Team, headed by Vice‑Minister for the Economy Hristo Aleksiev, to tackle issues with the supply of energy to the country.",
+    "title": "Formation of an energy crisis team",
+    "description": "The cited report concerns the formation of a team to address energy supply.",
     "date_made": "2022-08-03",
     "category": "Energy",
-    "status": "kept",
-    "confidence_score": 0.94,
-    "reasoning": "The team was announced and the source records its establishment, indicating the promise was carried out.",
-    "key_evidence": [
-      "S1"
-    ],
+    "reasoning": "A report of the team’s formation does not by itself establish a prior commitment.",
     "feasibility": "unassessed",
     "source_url": [
-      "https://en.wikipedia.org/wiki/Galab_Donev",
       "https://btvnovinite.bg/bulgaria/galab-donev-sazdade-krizisen-shtab-za-energetikata.html"
-    ]
+    ],
+    "review": {
+      "kind": "hold",
+      "date": "2026-12-16",
+      "corrections": [
+        {
+          "date": "2026-12-16",
+          "note": "Withdrew the Kept verdict pending a separately documented commitment."
+        }
+      ]
+    }
   },
   {
     "id": 2,
-    "title": "Return schools to physical in‑classroom education",
-    "description": "Donev confirmed that schools would return to physical in‑classroom education, citing the need for at‑risk youths to be retained within the school system.",
+    "title": "Start Bulgaria’s 2021–22 school year in person",
+    "description": "Donev reiterated the caretaker government’s commitment to open the school year in person.",
     "date_made": "2021-09-02",
     "category": "Education",
     "status": "kept",
-    "confidence_score": 0.93,
-    "reasoning": "The statement confirming the return to classroom teaching is recorded in the source, showing the promise was implemented.",
+    "confidence_score": 0.78,
+    "reasoning": "BTA reported the nationwide return to classrooms on 15 September. Bulgarian National Radio documented pupils entering classrooms that day. This finding covers opening day only. It does not establish uninterrupted attendance or improved retention.",
     "key_evidence": [
-      "S1"
+      "2 September — Donev reiterated the government’s plan.",
+      "15 September — BTA reported the national opening and BNR documented classroom attendance in Mezdra."
     ],
     "feasibility": "unassessed",
     "source_url": [
-      "https://en.wikipedia.org/wiki/Galab_Donev",
-      "https://btvnovinite.bg/bulgaria/galab-donev-v-uslovija-na-pandemija-trjabva-da-zadarzhim-v-klas-decata-v-risk.html"
-    ]
+      "https://btvnovinite.bg/bulgaria/galab-donev-v-uslovija-na-pandemija-trjabva-da-zadarzhim-v-klas-decata-v-risk.html",
+      "https://www.bta.bg/bg/news/bulgaria/regional-news/29284-Obshto-706-857-uchenitsi-vlizat-v-klas-v-2357-uchilishta-v-tsyalata-strana-ocha",
+      "https://old-news.bnr.bg/vidin/post/101527200/snimkata-na-15-septemvri-2021-godina"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "corrections": [
+        {
+          "date": "2026-12-16",
+          "note": "Narrowed the assessment to opening day and added separate implementation evidence."
+        }
+      ],
+      "commitment": "https://btvnovinite.bg/bulgaria/galab-donev-v-uslovija-na-pandemija-trjabva-da-zadarzhim-v-klas-decata-v-risk.html",
+      "outcome": "https://www.bta.bg/bg/news/bulgaria/regional-news/29284-Obshto-706-857-uchenitsi-vlizat-v-klas-v-2357-uchilishta-v-tsyalata-strana-ocha",
+      "institution": "Bulgarian caretaker government and schools",
+      "deadline": "2021-09-15",
+      "measure": "School year opens with in-person classes"
+    }
   },
   {
     "id": 3,
-    "title": "Protect employees who refuse COVID‑19 vaccination from termination",
-    "description": "Donev confirmed that employees could not be terminated if they refused to be vaccinated, although employers could implement special measures to reduce virus spread.",
+    "title": "Statement on vaccination and employment",
+    "description": "Donev described limits on employers requiring vaccination or removing unvaccinated workers from work.",
     "date_made": "2021-10-28",
     "category": "Health",
-    "status": "kept",
-    "confidence_score": 0.92,
-    "reasoning": "The source records the confirmation of the protective measure, indicating the promise was enacted.",
-    "key_evidence": [
-      "S1"
-    ],
+    "reasoning": "The statement describes existing protections. It does not establish a new commitment or a subsequent change in the law.",
     "feasibility": "unassessed",
     "source_url": [
-      "https://en.wikipedia.org/wiki/Galab_Donev",
       "https://btvnovinite.bg/bulgaria/galab-donev-ne-mogat-da-se-otstranjavat-ot-rabota-hora-koito-ne-sa-vaksinirani.html"
-    ]
+    ],
+    "review": {
+      "kind": "hold",
+      "date": "2026-12-16",
+      "corrections": [
+        {
+          "date": "2026-12-16",
+          "note": "Withdrew the Kept verdict and removed the unsupported claim about enactment."
+        }
+      ]
+    }
   }
 ]

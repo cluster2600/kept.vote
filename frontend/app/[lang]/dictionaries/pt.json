@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodologia",
-    "methodologyBody": "Cada promessa é avaliada com base em fontes primárias — leis, registos oficiais e dados governamentais — e é-lhe atribuído um estado: {kept}, {broken}, {inProgress} ou {noAction}. Um índice de confiança reflete a solidez das provas disponíveis. Cada veredicto inclui ligações para as respetivas fontes, para que qualquer pessoa possa confirmar os factos.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote — um acompanhamento apartidário de promessas políticas. Protótipo."
   },
   "home": {
     "eyebrow": "Acompanhamento de promessas",
     "title": "Cumpriram a sua palavra?",
-    "intro": "O kept.vote compara o que os políticos prometeram com o que efetivamente fizeram — promessas cumpridas, não cumpridas ou ainda em curso —, e cada veredicto assenta em fontes primárias.",
+    "intro": "Um acompanhamento apartidário das promessas políticas: quais foram cumpridas, quais não foram e quais estão ainda em curso — com fontes.",
     "stats": {
       "politicians": "Políticos",
       "promises": "Promessas acompanhadas",
-      "verified": "Verificadas"
+      "countries": "Países"
     },
     "politiciansHeading": "Políticos",
     "countryFilterLabel": "Filtrar por país",
@@ -232,6 +232,14 @@
     "primarySource": "Fonte primária",
     "additionalSource": "Fonte adicional",
     "lastReviewed": "Última revisão a {date}",
+    "automated": "Avaliação por IA · aguarda revisão humana",
+    "unknownReview": "Histórico de revisão indisponível",
+    "corrections": "Correções",
+    "commitment": "Compromisso",
+    "outcome": "Resultado",
+    "deadline": "Prazo",
+    "institution": "Instituição responsável",
+    "measure": "Critério de sucesso",
     "editoriallyReviewed": "Revisto pela redação",
     "notVerified": "Esta promessa ainda não foi verificada."
   },

@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Méthodologie",
-    "methodologyBody": "Chaque promesse est évaluée au regard de sources primaires — lois, documents officiels et données publiques — et se voit attribuer un statut : {kept}, {broken}, {inProgress} ou {noAction}. Un indice de confiance reflète la solidité des éléments disponibles. Chaque verdict renvoie à ses sources afin que vous puissiez vérifier les faits par vous-même.",
+    "methodologyBody": "Nous comparons les engagements publics aux actes et aux résultats documentés. L’évaluation peut être automatisée. Consultez les sources et les corrections sur chaque fiche. {kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote — un outil non partisan de suivi des promesses. Prototype."
   },
   "home": {
     "eyebrow": "Suivi des promesses",
     "title": "Ont-ils tenu parole ?",
-    "intro": "kept.vote confronte les promesses des responsables politiques à leurs actes — tenues, non tenues ou encore en cours —, chaque verdict s’appuyant sur des sources primaires.",
+    "intro": "Un outil non partisan de suivi des promesses politiques : lesquelles ont été tenues, lesquelles ne l’ont pas été et lesquelles sont encore en cours — sources à l’appui.",
     "stats": {
       "politicians": "Responsables politiques",
       "promises": "Promesses suivies",
-      "verified": "Vérifiées"
+      "countries": "Pays"
     },
     "politiciansHeading": "Responsables politiques",
     "countryFilterLabel": "Filtrer par pays",
@@ -232,6 +232,14 @@
     "primarySource": "Source primaire",
     "additionalSource": "Source complémentaire",
     "lastReviewed": "Dernière vérification le {date}",
+    "automated": "Évaluation par IA · en attente de relecture humaine",
+    "unknownReview": "Historique de vérification indisponible",
+    "corrections": "Corrections",
+    "commitment": "Engagement",
+    "outcome": "Résultat",
+    "deadline": "Échéance",
+    "institution": "Institution responsable",
+    "measure": "Critère de réussite",
     "editoriallyReviewed": "Validé par la rédaction",
     "notVerified": "Cette promesse n’a pas encore été vérifiée."
   },

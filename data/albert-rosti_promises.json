@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "nuclear-energy-act-draft-2024",
+    "title": "Present a draft amendment to the Nuclear Energy Act by the end of 2024",
+    "description": "When Albert Rösti presented the Federal Council’s position in August, his department was tasked with preparing a proposal to remove the ban on authorising new nuclear plants.",
+    "date_made": "2024-08-28",
+    "category": "Energy",
+    "status": "kept",
+    "confidence_score": 0.88,
+    "reasoning": "The Federal Office of Energy reports that the draft went to consultation in December 2024, within the announced timeframe. This finding concerns the department’s draft. Parliamentary adoption and construction of a plant are separate matters.",
+    "key_evidence": [
+      "28 August 2024 — SRF reported the department’s year-end deadline.",
+      "December 2024 — Consultation opened on the draft amendment.",
+      "13 August 2025 — The Federal Council adopted its message to Parliament."
+    ],
+    "feasibility": "feasible",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "The department could prepare a draft under the Federal Council’s mandate. The commitment stopped at presenting a proposal.",
+    "feasibility_source_url": [
+      "https://www.newsd.admin.ch/newsd/message/attachments/91232.pdf"
+    ],
+    "source_url": [
+      "https://www.srf.ch/news/schweiz/atom-kehrtwende-bundesrat-will-bau-neuer-atomkraftwerke-wieder-ermoeglichen",
+      "https://www.bfe.admin.ch/de/newnsb/GIECKzWVs6ZX6W1ba4i6X",
+      "https://www.newsd.admin.ch/newsd/message/attachments/91232.pdf"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "commitment": "https://www.srf.ch/news/schweiz/atom-kehrtwende-bundesrat-will-bau-neuer-atomkraftwerke-wieder-ermoeglichen",
+      "outcome": "https://www.bfe.admin.ch/de/newnsb/GIECKzWVs6ZX6W1ba4i6X",
+      "institution": "Federal Department of the Environment, Transport, Energy and Communications",
+      "deadline": "2024-12-31",
+      "measure": "Draft amendment presented for consultation by year-end."
+    }
+  }
+]

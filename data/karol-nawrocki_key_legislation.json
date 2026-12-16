@@ -60,14 +60,15 @@
   },
   {
     "id": 6,
-    "law_name": "\"Retiring with Dignity\" bill (minimum wage increase to 2,000 PLN)",
+    "law_name": "Godna emerytura (minimum pension proposal)",
     "year": "2025",
-    "area": "Labor / Social policy",
-    "description": "Proposed legislation to raise the minimum wage to 2,000 PLN and introduce indexed social pensions.",
-    "significance": "Targets higher living standards for low‑income workers and pensioners.",
+    "area": "Pensions",
+    "description": "Nawrocki proposed raising the minimum pension by PLN 150 in 2026.",
+    "significance": "The proposal would have brought the monthly minimum above PLN 2,000. The rate published by ZUS for March 2026 was PLN 1,978.49.",
     "source_url": [
-      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
-      "https://www.polskieradio.pl/395/7784/Artykul/3602586,president-nawrocki-proposes-pension-bill-to-raise-minimum-benefits"
+      "https://www.prezydent.pl/prawo/inicjatywy-ustawodawcze/sochaczew-podpisanie-przez-prezydenta-rp-projektu-inicjatywy-ustawodawczej-godna-emerytura%2C109546",
+      "https://www.prezydent.pl/aktualnosci/wydarzenia/prezydent-karol-nawrocki-spotkal-sie-z-nszz-solidarnosc%2C114921",
+      "https://www.zus.pl/swiadczenia/emerytury/kwoty-najnizszych-swiadczen-emerytalno-rentowych"
     ]
   }
 ]

@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Werkwijze",
-    "methodologyBody": "Elke belofte wordt getoetst aan primaire bronnen – wetten, officiële stukken en overheidsgegevens – en krijgt een status: {kept}, {broken}, {inProgress} of {noAction}. Een betrouwbaarheidsscore geeft aan hoe sterk het beschikbare bewijs is. Elk oordeel verwijst naar de bronnen, zodat u het zelf kunt controleren.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – een onpartijdige beloftemonitor. Prototype."
   },
   "home": {
     "eyebrow": "Beloftemonitor",
     "title": "Hebben ze woord gehouden?",
-    "intro": "kept.vote zet wat politici hebben beloofd af tegen wat ze werkelijk hebben gedaan – nagekomen, gebroken of nog in uitvoering – en onderbouwt elk oordeel met primaire bronnen.",
+    "intro": "Een onpartijdige monitor van politieke beloften: welke zijn nagekomen of gebroken, en welke nog in uitvoering zijn – met bronnen.",
     "stats": {
       "politicians": "Politici",
       "promises": "Gevolgde beloften",
-      "verified": "Geverifieerd"
+      "countries": "Landen"
     },
     "politiciansHeading": "Politici",
     "countryFilterLabel": "Filteren op land",
@@ -226,6 +226,14 @@
     "primarySource": "Hoofdbron",
     "additionalSource": "Aanvullende bron",
     "lastReviewed": "Laatst gecontroleerd op {date}",
+    "automated": "AI-beoordeling · wacht op menselijke controle",
+    "unknownReview": "Controlegeschiedenis onbekend",
+    "corrections": "Correcties",
+    "commitment": "Toezegging",
+    "outcome": "Resultaat",
+    "deadline": "Termijn",
+    "institution": "Verantwoordelijke instantie",
+    "measure": "Succescriterium",
     "editoriallyReviewed": "Redactioneel gecontroleerd",
     "notVerified": "Deze belofte is nog niet geverifieerd."
   },

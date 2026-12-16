@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Modheolaíocht",
-    "methodologyBody": "Déantar gach gealltanas a mheas i gcomparáid le príomhfhoinsí — dlíthe, taifid oifigiúla agus sonraí rialtais — agus sanntar ceann de na stádais seo a leanas dó: {kept}, {broken}, {inProgress} nó {noAction}. Léiríonn scór muiníne cé chomh láidir is atá an fhianaise atá ar fáil. Tá naisc ó gach breithiúnas chuig a fhoinsí, ionas gur féidir leat féin an taifead a sheiceáil.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote — rianaire neamhpháirtíneach gealltanas. Fréamhshamhail."
   },
   "home": {
     "eyebrow": "Rianaire gealltanas",
     "title": "Ar choinnigh siad a bhfocal?",
-    "intro": "Déanann kept.vote comparáid idir an méid a gheall polaiteoirí agus an méid a rinne siad i ndáiríre — comhlíonta, briste nó fós idir lámha — agus tá gach breithiúnas bunaithe ar phríomhfhoinsí.",
+    "intro": "Rianaire neamhpháirtíneach gealltanas polaitiúil: na gealltanais a comhlíonadh, na cinn a briseadh agus na cinn atá fós idir lámha — mar aon le foinsí.",
     "stats": {
       "politicians": "Polaiteoirí",
       "promises": "Gealltanais á rianú",
-      "verified": "Fíoraithe"
+      "countries": "Tíortha"
     },
     "politiciansHeading": "Polaiteoirí",
     "countryFilterLabel": "Scag de réir tíre",
@@ -244,6 +244,14 @@
     "primarySource": "Príomhfhoinse",
     "additionalSource": "Foinse bhreise",
     "lastReviewed": "Athbhreithniú deireanach: {date}",
+    "automated": "Measúnú IS · ag fanacht le hathbhreithniú daonna",
+    "unknownReview": "Níl stair an athbhreithnithe ar fáil",
+    "corrections": "Ceartúcháin",
+    "commitment": "Gealltanas",
+    "outcome": "Toradh",
+    "deadline": "Spriocdháta",
+    "institution": "Institiúid fhreagrach",
+    "measure": "Critéar ratha",
     "editoriallyReviewed": "Athbhreithnithe ag eagarthóirí",
     "notVerified": "Níor fíoraíodh an gealltanas seo fós."
   },

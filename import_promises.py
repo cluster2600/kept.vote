@@ -27,9 +27,11 @@ import asyncio
 import datetime
 import json
 import os
+import re
 
 from sqlalchemy import delete, select
 
+from editorial import check_review
 from database import (
     HumanReviewStatus,
     Promise,
@@ -69,10 +71,10 @@ def _clamp_confidence(value: object) -> float:
 
 
 def _map_status(raw: object) -> VerificationStatus:
-    """Map a dataset status string onto the enum (default NO_ACTION)."""
-    if isinstance(raw, str):
-        return STATUS_MAP.get(raw.strip().lower(), VerificationStatus.NO_ACTION)
-    return VerificationStatus.NO_ACTION
+    """An unknown result is never evidence of inaction."""
+    if isinstance(raw, str) and raw.strip().lower() in STATUS_MAP:
+        return STATUS_MAP[raw.strip().lower()]
+    raise ValueError(f"Unknown promise status: {raw!r}")
 
 
 async def main() -> None:
@@ -94,7 +96,10 @@ async def main() -> None:
     await init_db()
 
     incoming_slugs = {slug_of(e) for e in entries if slug_of(e)}
-    now = datetime.datetime.now(datetime.timezone.utc)
+    if len(incoming_slugs) != len(entries):
+        raise ValueError("Missing or duplicate promise id")
+    for entry in entries:
+        check_review(entry)
 
     async with SessionLocal() as session:
         # 1. Resolve the target politician by slug (get-or-create, idempotent).
@@ -137,9 +142,16 @@ async def main() -> None:
                 updated += 1
 
             sources = _as_list(entry.get("source_url"))
+            review = entry.get("review")
+            promise.review = review
             promise.title = entry["title"]
             promise.description = entry.get("description")
-            promise.date_made = _parse_date(entry.get("date_made"))
+            raw_date = entry.get("date_made")
+            promise.date_made = _parse_date(raw_date)
+            promise.date_made_partial = (
+                raw_date if isinstance(raw_date, str) and re.fullmatch(r"\d{4}(-(0[1-9]|1[0-2]))?", raw_date)
+                else None
+            )
             promise.category = entry.get("category")
             # Keep the single source_url populated with the primary source.
             promise.source_url = sources[0] if sources else None
@@ -158,6 +170,9 @@ async def main() -> None:
             await session.execute(
                 delete(Verification).where(Verification.promise_id == promise.id)
             )
+            kind = review["kind"] if review else None
+            if kind == "hold":
+                continue
             status = _map_status(entry.get("status"))
             status_counts[status] += 1
             session.add(
@@ -168,8 +183,15 @@ async def main() -> None:
                     reasoning=entry.get("reasoning"),
                     key_evidence=_as_list(entry.get("key_evidence")),
                     source_urls=sources,
-                    human_review_status=HumanReviewStatus.APPROVED,
-                    verified_date=now,
+                    human_review_status=(
+                        HumanReviewStatus.APPROVED if kind == "human"
+                        else HumanReviewStatus.PENDING if kind == "automated"
+                        else HumanReviewStatus.NOT_REVIEWED
+                    ),
+                    verified_date=(
+                        datetime.datetime.fromisoformat(review["date"]).replace(tzinfo=datetime.timezone.utc)
+                        if review else None
+                    ),
                 )
             )
 

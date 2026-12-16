@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodologia",
-    "methodologyBody": "Ogni promessa viene valutata sulla base di fonti primarie — leggi, atti ufficiali e dati governativi — e le viene attribuito uno stato: {kept}, {broken}, {inProgress} o {noAction}. Un indice di affidabilità riflette la solidità delle prove disponibili. Ogni verdetto rimanda alle proprie fonti, così che chiunque possa verificare di persona.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote — un osservatorio apartitico sulle promesse politiche. Prototipo."
   },
   "home": {
     "eyebrow": "Monitoraggio delle promesse",
     "title": "Hanno mantenuto la parola?",
-    "intro": "kept.vote confronta ciò che i politici hanno promesso con ciò che hanno effettivamente fatto — promesse mantenute, non mantenute o ancora in corso — e ogni verdetto si basa su fonti primarie.",
+    "intro": "Un osservatorio apartitico sulle promesse politiche: quali sono state mantenute, quali no e quali sono ancora in corso — con le relative fonti.",
     "stats": {
       "politicians": "Politici",
       "promises": "Promesse monitorate",
-      "verified": "Verificate"
+      "countries": "Paesi"
     },
     "politiciansHeading": "Politici",
     "countryFilterLabel": "Filtra per paese",
@@ -232,6 +232,14 @@
     "primarySource": "Fonte primaria",
     "additionalSource": "Fonte aggiuntiva",
     "lastReviewed": "Ultima verifica: {date}",
+    "automated": "Valutazione IA · in attesa di verifica umana",
+    "unknownReview": "Cronologia delle verifiche non disponibile",
+    "corrections": "Correzioni",
+    "commitment": "Impegno",
+    "outcome": "Risultato",
+    "deadline": "Scadenza",
+    "institution": "Istituzione responsabile",
+    "measure": "Criterio di successo",
     "editoriallyReviewed": "Verificato dalla redazione",
     "notVerified": "Questa promessa non è ancora stata verificata."
   },

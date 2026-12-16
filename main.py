@@ -221,6 +221,7 @@ async def list_politicians(
     promise_rows = (
         await session.execute(
             select(Promise.id, Promise.politician_id).where(
+                func.coalesce(Promise.review["kind"].as_string(), "") != "hold",
                 Promise.politician_id.in_([p.id for p in politicians])
             )
         )
@@ -947,7 +948,9 @@ async def get_status(session: DBSession) -> StatusResponse:
 
     return StatusResponse(
         politicians=await _count(Politician),
-        promises=await _count(Promise),
+        promises=int(await session.scalar(select(func.count()).select_from(Promise).where(
+            func.coalesce(Promise.review["kind"].as_string(), "") != "hold"
+        )) or 0),
         documents=await _count(Document),
         policies=await _count(Policy),
         verifications=await _count(Verification),

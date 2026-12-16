@@ -1,4 +1,4 @@
-// kept-vote-scout: adds politicians to kept.vote around the clock.
+// kept-vote-scout: prepares politician profiles for editorial review.
 //
 // A Workflow runs every hour. Each run takes the next politician who has no
 // profile yet (current heads of state and government and national ministers
@@ -6,8 +6,7 @@
 // harvest Worker (Kitesurf, allowlisted domains only), drafts the profile with
 // Workers AI from those sources only, has every record checked against the
 // sources it cites, drops what isn't supported, validates the result with the
-// same rules as validate_profile.py --strict, and commits it to main. The push
-// starts a Workers Build that rebuilds the site's data and deploys it.
+// same rules as validate_profile.py --strict, and queues it privately in D1.
 //
 // Spending: Workers AI use is capped per day (DAILY_NEURONS, default within
 // the free allocation); a run that would exceed it waits for the next day.
@@ -56,7 +55,6 @@ const RUN_ESTIMATE_NEURONS = 4_000;
 const WIKIPEDIA_CHARS = 24_000;
 const SOURCE_CHARS = 6_000;
 const MAX_SOURCES = 9;
-const MIN_PROMISES: Record<Candidate["kind"], number> = { head_of_government: 3, minister: 2, head_of_state: 0 };
 
 const today = () => new Date().toISOString().slice(0, 10);
 const now = () => new Date().toISOString();
@@ -310,8 +308,7 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
         // A run waiting for tomorrow's AI budget still holds its candidate.
         .bind(new Date(Date.now() - 26 * 3600_000).toISOString())
         .first<{ qid: string }>();
-      if (busy && !dry) return "another run is drafting";
-      if (!dry && !(await githubToken(env))) return "no GitHub token in Secrets Store (kept-vote-scout-github-token)";
+      if (busy) return "another run is drafting";
       const left = Number(env.DAILY_NEURONS) - (await neuronsUsed(env));
       if (left < RUN_ESTIMATE_NEURONS) return `daily AI budget reached (${Math.round(left)} neurons left)`;
       return "";
@@ -326,32 +323,33 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
     });
 
     const candidate = await step.do("pick", STEP, async () => {
-      // Published on the site, plus what the scout committed since the last build.
+      // Skip existing profiles and duplicate slugs already waiting for review.
       const site = await env.SITE_DB.prepare(
         `SELECT DISTINCT politician AS slug FROM docs
          WHERE version = (SELECT value FROM meta WHERE key = 'version') AND politician IS NOT NULL`,
       ).all<{ slug: string }>();
-      const mine = await env.DB.prepare(`SELECT slug FROM scout_candidates WHERE status = 'published'`).all<{ slug: string }>();
+      const mine = await env.DB.prepare(`SELECT slug FROM scout_candidates WHERE status IN ('published', 'review')`).all<{ slug: string }>();
       const have = new Set([...site.results, ...mine.results].map((r) => r.slug));
       if (site.results.length < 50) throw new Error(`site database lists only ${site.results.length} politicians`);
       for (;;) {
         const c = only
           ? await env.DB.prepare(
-              `SELECT qid, name, country_code, kind, position, article, birth_date FROM scout_candidates WHERE qid = ?`,
+              `SELECT qid, name, country_code, kind, position, article, birth_date FROM scout_candidates WHERE qid = ? AND status = 'queued'`,
             ).bind(only).first<Candidate>()
           : await env.DB.prepare(
               `SELECT qid, name, country_code, kind, position, article, birth_date FROM scout_candidates
                WHERE status = 'queued' ORDER BY priority, added_at LIMIT 1`,
             ).first<Candidate>();
         if (!c) return null;
-        if (have.has(slugify(c.name)) && !only) {
+        if (have.has(slugify(c.name))) {
           await setStatus(env, c.qid, "exists", "a profile with this slug is already in data/", slugify(c.name));
           continue;
         }
-        await env.DB.prepare(`UPDATE scout_candidates SET status = 'drafting', attempts = attempts + 1, updated_at = ? WHERE qid = ?`)
-          .bind(now(), c.qid)
-          .run();
-        return c;
+        const claimed = await env.DB.prepare(
+          `UPDATE scout_candidates SET status = 'drafting', attempts = attempts + 1, updated_at = ?
+            WHERE qid = ? AND status = 'queued' RETURNING qid`,
+        ).bind(now(), c.qid).first<{ qid: string }>();
+        if (claimed) return c;
       }
     });
     if (!candidate) return { skipped: "no candidates left" };
@@ -439,13 +437,9 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
 
       const outcome = await step.do("assemble", async () => {
         if (!verdicts["bio#0"]?.supported) return { ok: false as const, reason: `bio not supported: ${verdicts["bio#0"]?.problem ?? "unchecked"}` };
-        const a = assemble(c, drafts, verdicts, pack);
-        const promises = (a.files.promises as unknown[]).length;
+        const a = assemble(c, drafts, verdicts, pack, date);
         const work = (a.files.work_history as unknown[]).length;
         if (work < 2) return { ok: false as const, reason: `too thin: ${work} verified work_history records`, dropped: a.dropped };
-        if (promises < MIN_PROMISES[c.kind]) {
-          return { ok: false as const, reason: `${promises} verified promises (need ${MIN_PROMISES[c.kind]})`, dropped: a.dropped };
-        }
         const report = validateProfile(a.slug, a.files, { strict: true });
         if (report.errors.length) return { ok: false as const, reason: `validation: ${report.errors.join("; ")}`, dropped: a.dropped };
         return { ok: true as const, ...a };
@@ -456,7 +450,7 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
           await env.DB.prepare(`INSERT INTO scout_state (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value`)
             .bind(`dry:${c.qid}`, JSON.stringify({ date, outcome, drafts, verdicts, sources: pack.map(({ text, ...s }) => ({ ...s, chars: text.length })) }))
             .run();
-          await setStatus(env, c.qid, "queued", `dry run ${date}: ${outcome.ok ? "would publish" : outcome.reason}`);
+          await setStatus(env, c.qid, "queued", `dry run ${date}: ${outcome.ok ? "would queue for review" : outcome.reason}`);
         });
         return { candidate: c.name, dry: true, ok: outcome.ok, reason: outcome.ok ? null : outcome.reason };
       }
@@ -466,47 +460,21 @@ export class ScoutWorkflow extends WorkflowEntrypoint<Env, RunParams> {
         return { candidate: c.name, rejected: outcome.reason };
       }
 
-      const sha = await step.do("publish", STEP, async () => {
-        const token = await env.GITHUB_TOKEN.get();
-        const files: Record<string, string> = {};
-        for (const [section, content] of Object.entries(outcome.files)) {
-          files[`data/${outcome.slug}_${section}.json`] = JSON.stringify(content, null, 2) + "\n";
-        }
-        const counts = Object.entries(outcome.files)
-          .filter(([s]) => s !== "bio")
-          .map(([s, v]) => `${s} ${(v as unknown[]).length}`)
-          .join(", ");
-        const message =
-          `Add ${outcome.files.bio && (outcome.files.bio as { name: string }).name} (${c.country_code}, ${(outcome.files.bio as { role: string }).role})\n\n` +
-          `Automated profile by kept-vote-scout, research date ${date}. Drafted with ${env.MODEL} from ` +
-          `${pack.length} sources read through kept-vote-kitesurf; every record was checked against the sources it cites ` +
-          `and ${outcome.dropped.length} unsupported records were dropped. Validated with the validate_profile.py --strict rules.\n\n` +
-          `Records: ${counts}.\nWikidata: https://www.wikidata.org/wiki/${c.qid}`;
-        return commitFiles(repoFor(env, token), files, message);
+      // The public status page exposes detail. Keep evidence and drafts in scout_state only.
+      await step.do("queue for editorial review", async () => {
+        const payload = JSON.stringify({
+          date, candidate: c, model: env.MODEL, outcome, verdicts,
+          proposedPromises: drafts.record.promises,
+          sources: pack.map(({ id, url, title, official }) => ({ id, url, title, official })),
+        });
+        await env.DB.batch([
+          env.DB.prepare(`INSERT INTO scout_state (key, value) VALUES (?, ?)
+            ON CONFLICT(key) DO UPDATE SET value = excluded.value`).bind(`review:${c.qid}`, payload),
+          env.DB.prepare(`UPDATE scout_candidates SET status = 'review', slug = ?, detail = ?, updated_at = ?
+            WHERE qid = ?`).bind(outcome.slug, "Awaiting editorial review", now(), c.qid),
+        ]);
       });
-
-      await step.do("record", async () => {
-        const statements = outcome.urls.map((url) =>
-          env.DB.prepare(
-            `INSERT INTO targets (url, domain, kind, profiles, every_days, added_at) VALUES (?, ?, ?, ?, ?, ?)
-             ON CONFLICT(url) DO UPDATE SET kind = CASE WHEN targets.kind = 'research' THEN excluded.kind ELSE targets.kind END,
-               every_days = COALESCE(targets.every_days, excluded.every_days), profiles = excluded.profiles`,
-          ).bind(url, hostOf(url), "source", JSON.stringify([outcome.slug]), 30, now()),
-        );
-        statements.push(
-          env.DB.prepare(
-            `UPDATE scout_candidates SET status = 'published', slug = ?, detail = ?, updated_at = ? WHERE qid = ?`,
-          ).bind(outcome.slug, JSON.stringify({ commit: sha, dropped: outcome.dropped }), now(), c.qid),
-        );
-        await env.DB.batch(statements);
-      });
-      const build = await step.do("build site", STEP, async () => {
-        const hook = (await env.SITE_DEPLOY_HOOK.get()).trim();
-        const res = await fetch(`https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/${hook}`, { method: "POST" });
-        if (!res.ok) throw new Error(`deploy hook ${res.status}`);
-        return res.status;
-      });
-      return { candidate: c.name, published: outcome.slug, commit: sha, build };
+      return { candidate: c.name, review: outcome.slug };
     } catch (error) {
       await step.do("fail", async () => setStatus(env, c.qid, "failed", String((error as Error)?.message ?? error)));
       throw error;
@@ -668,7 +636,7 @@ export default {
     const [byStatus, recent, usage, source, memory, published] = await Promise.all([
       env.DB.prepare(`SELECT status, count(*) AS n FROM scout_candidates GROUP BY status`).all<Record<string, unknown>>(),
       env.DB.prepare(
-        `SELECT name, country_code, status, slug, substr(detail, 1, 300) AS detail, updated_at FROM scout_candidates
+        `SELECT name, country_code, status, slug, CASE WHEN status = 'published' THEN 'Published' END AS detail, updated_at FROM scout_candidates
          WHERE status != 'queued' ORDER BY updated_at DESC LIMIT 15`,
       ).all<Record<string, unknown>>(),
       env.DB.prepare(`SELECT day, round(neurons) AS neurons, calls FROM scout_usage ORDER BY day DESC LIMIT 7`).all<Record<string, unknown>>(),

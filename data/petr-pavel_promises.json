@@ -1,38 +1,59 @@
 [
   {
     "id": 1,
-    "title": "Signing of the bill barring Russian nationals from Czech citizenship",
-    "description": "Pavel announced he would sign a bill preventing Russian nationals from obtaining Czech citizenship and signed it on 6 February 2025.",
+    "title": "Signature of the Czech citizenship bill",
+    "description": "The cited reporting describes Pavel signing legislation affecting citizenship applications.",
     "date_made": "2025-02-06",
     "category": "citizenship",
-    "status": "kept",
-    "confidence_score": 0.9,
-    "reasoning": "The source confirms the bill was signed on the stated date, matching the commitment.",
-    "key_evidence": [
-      "S1"
-    ],
+    "reasoning": "The available source reports a signature. A prior public commitment to sign has yet to be established.",
     "feasibility": "unassessed",
     "source_url": [
-      "https://en.wikipedia.org/wiki/Petr_Pavel",
       "https://united24media.com/latest-news/czech-president-signs-law-limiting-russian-nationals-from-gaining-citizenship-5678"
-    ]
+    ],
+    "review": {
+      "kind": "hold",
+      "date": "2026-12-16",
+      "corrections": [
+        {
+          "date": "2026-12-16",
+          "note": "Withdrew the Kept verdict pending evidence of a prior commitment."
+        }
+      ]
+    }
   },
   {
     "id": 2,
-    "title": "Leading the Czech delegation to the NATO summit in Ankara",
-    "description": "After a dispute over his participation, Pavel announced he would lead the Czech delegation and decide which summit events to attend.",
-    "date_made": "2026-06",
+    "title": "Lead the Czech delegation at the Ankara NATO summit",
+    "description": "On 25 June 2026, Pavel said he would lead the Czech delegation at the July summit.",
+    "date_made": "2026-06-25",
     "category": "foreign policy",
-    "status": "kept",
-    "confidence_score": 0.9,
-    "reasoning": "The source records Pavel’s announcement and his subsequent leadership of the delegation.",
+    "status": "broken",
+    "confidence_score": 0.8,
+    "reasoning": "Post-summit reporting identifies Prime Minister Andrej Babiš as delegation leader. Pavel attended, but attendance alone did not fulfil this specific commitment.",
     "key_evidence": [
-      "S1"
+      "25 June — Pavel announced his intention to lead.",
+      "14 July — Deník N identified Babiš as the delegation leader."
     ],
     "feasibility": "unassessed",
     "source_url": [
-      "https://en.wikipedia.org/wiki/Petr_Pavel",
-      "https://www.aa.com.tr/en/europe/czech-president-defies-govt-says-he-will-lead-delegation-to-nato-summit-in-ankara/3978038"
-    ]
+      "https://www.aa.com.tr/en/europe/czech-president-defies-govt-says-he-will-lead-delegation-to-nato-summit-in-ankara/3978038",
+      "https://denikn.cz/2125441/pellegrini-babise-nepodrzel-pavel-v-ankare-budil-rozruch-tim-ze-nevedl-delegaci-lidri-to-nechapali/",
+      "https://www.aa.com.tr/en/world/czech-government-approves-presidents-participation-in-nato-summit-in-ankara-after-court-ruling/3981639"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "corrections": [
+        {
+          "date": "2026-12-16",
+          "note": "Changed Kept to Broken after checking who led the delegation at the summit."
+        }
+      ],
+      "commitment": "https://www.aa.com.tr/en/europe/czech-president-defies-govt-says-he-will-lead-delegation-to-nato-summit-in-ankara/3978038",
+      "outcome": "https://denikn.cz/2125441/pellegrini-babise-nepodrzel-pavel-v-ankare-budil-rozruch-tim-ze-nevedl-delegaci-lidri-to-nechapali/",
+      "institution": "Czech government and presidency",
+      "deadline": "2026-07-08",
+      "measure": "Named head of the Czech delegation"
+    }
   }
 ]

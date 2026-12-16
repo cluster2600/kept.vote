@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Workers Builds: rebuild the site data from data/*.json and load it into D1.
-# Started after each scout commit (deploy hook) or by hand (see DEPLOY.md,
+# Started after a main-branch change or by hand (see DEPLOY.md,
 # "Automatic builds"). The deploy command then uploads the Worker.
 set -euo pipefail
 
@@ -8,6 +8,8 @@ python -m pip install --quiet --disable-pip-version-check -r requirements.txt
 # --lang all: every locale with a committed translation memory
 # (translations/<lang>.json) is published; the others fall back to the source.
 PYTHONUTF8=1 python build_d1.py --lang all
+# Reconcile profile totals, review metadata and withdrawals before any D1 write.
+PYTHONUTF8=1 python scripts/review_queue.py
 # The strings the translation workflow should translate (docs/SCOUT.md).
 PYTHONUTF8=1 python translate.py --export-source d1/build/translation_source.sql
 

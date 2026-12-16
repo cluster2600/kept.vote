@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodologia",
-    "methodologyBody": "Każdą obietnicę oceniamy na podstawie źródeł pierwotnych – ustaw, dokumentów urzędowych i danych rządowych – i przypisujemy jej jeden ze statusów: {kept}, {broken}, {inProgress} lub {noAction}. Poziom pewności odzwierciedla siłę dostępnych dowodów. Każda ocena zawiera odnośniki do źródeł, dzięki czemu można ją samodzielnie zweryfikować.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – bezstronny projekt monitorujący obietnice polityczne. Prototyp."
   },
   "home": {
     "eyebrow": "Monitoring obietnic",
     "title": "Czy dotrzymali słowa?",
-    "intro": "kept.vote zestawia obietnice polityków z ich faktycznymi działaniami – czy zostały dotrzymane, złamane, czy są wciąż w realizacji. Każda ocena opiera się na źródłach pierwotnych.",
+    "intro": "Bezstronny serwis monitorujący obietnice polityczne: które zostały dotrzymane, które złamane, a które są wciąż w realizacji – wraz ze źródłami.",
     "stats": {
       "politicians": "Politycy",
       "promises": "Śledzone obietnice",
-      "verified": "Zweryfikowane"
+      "countries": "Kraje"
     },
     "politiciansHeading": "Politycy",
     "countryFilterLabel": "Filtrowanie według kraju",
@@ -238,6 +238,14 @@
     "primarySource": "Główne źródło",
     "additionalSource": "Dodatkowe źródło",
     "lastReviewed": "Ostatnia weryfikacja: {date}",
+    "automated": "Ocena AI · oczekuje na weryfikację przez człowieka",
+    "unknownReview": "Brak historii weryfikacji",
+    "corrections": "Korekty",
+    "commitment": "Zobowiązanie",
+    "outcome": "Wynik",
+    "deadline": "Termin",
+    "institution": "Odpowiedzialna instytucja",
+    "measure": "Kryterium sukcesu",
     "editoriallyReviewed": "Zweryfikowane przez redakcję",
     "notVerified": "Ta obietnica nie została jeszcze zweryfikowana."
   },

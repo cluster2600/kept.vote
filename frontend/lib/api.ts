@@ -86,6 +86,17 @@ export interface Verification {
 
 // Named `PromiseRecord` (not `Promise`) to avoid shadowing the global Promise.
 export interface PromiseRecord {
+  date_made_partial?: string | null;
+  review?: {
+    kind: "human" | "automated" | "hold";
+    date: string;
+    commitment?: string;
+    outcome?: string;
+    institution?: string;
+    deadline?: string;
+    measure?: string;
+    corrections?: { date: string; note: string }[];
+  } | null;
   id: string;
   politician_id: string;
   title: string;

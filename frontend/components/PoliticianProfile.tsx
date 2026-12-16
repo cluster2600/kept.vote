@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { type ReactNode } from "react";
 import type {
   Company,
@@ -17,7 +18,7 @@ import type {
   WorkHistoryItem,
 } from "@/lib/api";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
-import { fmt, formatDate, formatPercent, rich } from "@/lib/i18n/format";
+import { fmt, formatDate, prettyDate, formatPercent, rich } from "@/lib/i18n/format";
 import type { I18nProps, TextLangProps } from "@/lib/i18n/props";
 import { type AssetItem } from "@/components/FinanceSubSection";
 import FinanceSubSection from "@/components/FinanceSubSection";
@@ -107,10 +108,12 @@ export default function PoliticianProfile(props: PoliticianProfileProps) {
     companies.length +
     interests.length;
 
+  const activePromises = promises.filter(p => p.review?.kind !== "hold");
+  const held = promises.filter(p => p.review?.kind === "hold");
   const hasPromises = promises.length > 0;
 
   const allTabs: (TabDef & { key: TabKey })[] = [
-    { key: "promises", label: tabLabels.promises, count: promises.length },
+    { key: "promises", label: tabLabels.promises, count: activePromises.length },
     { key: "background", label: tabLabels.background, count: backgroundCount },
     { key: "finances", label: tabLabels.finances, count: financesCount },
     { key: "justice", label: tabLabels.justice, count: justice.length },
@@ -133,20 +136,34 @@ export default function PoliticianProfile(props: PoliticianProfileProps) {
 
   if (shown.has("promises")) {
     panels.promises = (
-      <PromisesTab
-        promises={promises.map((p) => toPromiseView(p, dict, lang))}
-        lang={lang}
-        textLang={textLang}
-        labels={{
-          status: dict.status,
-          all: dict.promises.all,
-          otherCategory: dict.promises.otherCategory,
-          filteredCount: dict.promises.filteredCount,
-          filterLabel: dict.promises.filterLabel,
-        }}
-        emptyState={<NoPromises name={politicianName} dict={dict} />}
-        campaignNotice={<CampaignNotice name={politicianName} dict={dict} />}
-      />
+      <>
+        <PromisesTab
+          promises={activePromises.map((p) => toPromiseView(p, dict, lang))}
+          lang={lang}
+          textLang={textLang}
+          labels={{
+            status: dict.status,
+            all: dict.promises.all,
+            otherCategory: dict.promises.otherCategory,
+            filteredCount: dict.promises.filteredCount,
+            filterLabel: dict.promises.filterLabel,
+          }}
+          emptyState={<NoPromises name={politicianName} dict={dict} />}
+          campaignNotice={<CampaignNotice name={politicianName} dict={dict} />}
+        />
+        {held.length > 0 && (
+          <section className="mt-6 rounded-xl border border-amber-200 bg-amber-50 p-5">
+            <h2 className="text-sm font-semibold">{dict.promise.corrections} · {dict.status.unverified}</h2>
+            <ul className="mt-2 space-y-2 text-sm">
+              {held.map(p => (
+                <li key={p.id}>
+                  <Link className="text-blue-700 underline" href={`/${lang}/promises/${p.id}`} lang={textLang}>{p.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </>
     );
   }
 
@@ -239,10 +256,13 @@ function toPromiseView(
   dict: Dictionary,
   lang: string,
 ): PromiseView {
-  const date = formatDate(p.date_made, lang);
+  const date = formatDate(p.date_made, lang) ?? prettyDate(p.date_made_partial ?? null, lang, dict.dates.present);
   return {
     ...p,
-    dateLabel: date ? fmt(dict.promises.promised, { date }) : null,
+    reviewLabel: p.review?.kind === "human" && p.verification?.human_review_status === "approved"
+      ? dict.promise.editoriallyReviewed : p.review?.kind === "automated"
+        ? dict.promise.automated : p.review?.kind === "hold" ? dict.status.unverified : dict.promise.unknownReview,
+    dateLabel: date && p.review?.kind !== "hold" ? fmt(dict.promises.promised, { date }) : null,
     confidenceLabel: p.verification
       ? fmt(dict.promises.confidenceValue, {
           value: formatPercent(p.verification.confidence_score, lang),

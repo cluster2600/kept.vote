@@ -16,6 +16,7 @@ export default function SiteFooter({ dict }: { dict: Dictionary }) {
         <p className="mt-2 max-w-2xl leading-relaxed">
           {rich(dict.footer.methodologyBody, {
             kept: <em>{s.fulfilled}</em>,
+            compromise: <em>{s.compromise}</em>,
             broken: <em>{s.broken}</em>,
             inProgress: <em>{s.in_progress}</em>,
             noAction: <em>{s.no_action}</em>,

@@ -118,7 +118,7 @@ export default async function HomePage({ params, searchParams }: Props) {
           <dl className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
             <Stat label={t.stats.politicians} value={stats.politicians} lang={lang} />
             <Stat label={t.stats.promises} value={stats.promises} lang={lang} />
-            <Stat label={t.stats.verified} value={stats.verifications} lang={lang} />
+            <Stat label={t.stats.countries} value={groups.filter(g => g.code).length} lang={lang} />
           </dl>
         )}
       </section>

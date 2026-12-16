@@ -83,7 +83,7 @@ const BIO_FIELDS = new Set([
 export const SECTIONS: ReadonlyArray<[string, Set<string>, Set<string>]> = [
   ["promises",
     new Set(["title", "description", "date_made", "category", "status",
-      "confidence_score", "reasoning", "key_evidence", "feasibility",
+      "confidence_score", "reasoning", "key_evidence", "feasibility", "review",
       "feasibility_basis", "feasibility_note", "feasibility_source_url"]),
     new Set(["title", "date_made", "status", "confidence_score", "reasoning"])],
   ["polemics",
@@ -464,7 +464,12 @@ function checkSection(
     for (const field of pySorted(keys.filter((k) => !canonical.has(k) && k !== "id" && k !== "source_url"))) {
       report.legacy(`${where}: non-canonical field '${field}'`);
     }
+    if (section === "promises") {
+      const issue = reviewError(record);
+      if (issue) report.error(`${where}: ${issue}`);
+    }
     for (const field of pySorted(required)) {
+      if (section === "promises" && (record.review as Dict)?.kind === "hold" && ["status", "confidence_score"].includes(field)) continue;
       if (isBlank(record[field])) report.legacy(`${where}: missing '${field}'`);
     }
     const srcs = sources(record.source_url);
@@ -501,6 +506,60 @@ function checkSection(
       checkFeasibility(record, where, report);
     }
   });
+}
+
+/** Same review checks as editorial.py. Historical entries remain readable. */
+function reviewError(record: Dict): string | undefined {
+  if (!("review" in record)) return;
+  const r = record.review;
+  if (!isDict(r) || !["human", "automated", "hold"].includes(String(r.kind))) return "unknown review kind";
+  const today = new Date().toISOString().slice(0, 10);
+  const dayError = (d: unknown) => typeof d !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(d) || !isIsoDate(d)
+    ? "expected a YYYY-MM-DD review date" : d > today ? "future review date" : undefined;
+  const badDate = dayError(r.date);
+  if (badDate) return badDate;
+  for (const key of ["title", "date_made", "reasoning"]) {
+    if (typeof record[key] !== "string" || !record[key].trim()) return `missing ${key}`;
+  }
+  for (const key of ["institution", "deadline", "measure"]) {
+    if (key in r && typeof r[key] !== "string") return `invalid ${key}`;
+  }
+  const validPartial = (s: string) => /^\d{4}(-\d{2}(-\d{2})?)?$/.test(s)
+    && isIsoDate(s + "-01".repeat(3 - s.split("-").length));
+  if (!validPartial(String(record.date_made))) return "invalid date_made";
+  if ("deadline" in r && !validPartial(String(r.deadline))) return "invalid deadline";
+  if (String(record.date_made) > String(r.date)) return "review predates commitment";
+  const changes = "corrections" in r ? r.corrections : [];
+  if (!Array.isArray(changes)) return "invalid correction history";
+  let last = "";
+  for (const change of changes) {
+    if (!isDict(change) || typeof change.note !== "string" || !change.note.trim()) return "empty correction";
+    const badDay = dayError(change.date);
+    if (badDay) return badDay;
+    if (String(change.date) < last || String(change.date) > String(r.date)) return "corrections must be chronological and no later than review";
+    last = String(change.date);
+  }
+  if (r.kind === "hold") {
+    if (record.status != null || record.confidence_score != null) return "held claims must have no status or confidence";
+    return changes.length ? undefined : "held claims require a withdrawal note";
+  }
+  if (!PROMISE_STATUSES.has(String(record.status))) return "missing or invalid verdict";
+  const score = record.confidence_score;
+  if (typeof score !== "number" || !(score >= 0 && score <= 1)) return "confidence must be a number from 0 to 1";
+  const facts = record.key_evidence;
+  if (!Array.isArray(facts) || !facts.length || facts.some(f =>
+    typeof f !== "string" || !f.trim() || /^\[?[SR]\d+\]?$/.test(f.trim()))) return "provide concrete evidence instead of source IDs";
+  const distinct = new Set<string>();
+  for (const role of ["commitment", "outcome"]) {
+    const url = r[role];
+    if (typeof url !== "string" || !Array.isArray(record.source_url) || !record.source_url.includes(url)) return `missing ${role} citation`;
+    let parsed: URL;
+    try { parsed = new URL(url); } catch { return `invalid ${role} citation`; }
+    const hostname = parsed.hostname.replace(/\.$/, "");
+    if (parsed.protocol !== "https:" || !hostname || /(^|\.)wikipedia\.org$/.test(hostname)) return `invalid ${role} citation`;
+    distinct.add(hostname + parsed.pathname.replace(/\/+$/, "") + parsed.search);
+  }
+  if (distinct.size < 2) return "separate commitment and outcome sources required";
 }
 
 /**

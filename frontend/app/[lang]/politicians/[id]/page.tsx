@@ -259,7 +259,7 @@ export default async function PoliticianPage({ params }: Props) {
               {dict.politician.trackRecord}
             </span>
             <span className="text-xs text-slate-500">
-              {plural(dict.home.promiseCount, promises.length, lang)}
+              {plural(dict.home.promiseCount, promises.filter(p => p.review?.kind !== "hold").length, lang)}
             </span>
           </div>
           <TrackRecord

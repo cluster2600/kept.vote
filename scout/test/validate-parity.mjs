@@ -135,6 +135,29 @@ const clone = () => structuredClone(base);
 const promise = (f) => f.promises.find((r) => r.id === "synthetic-promise");
 
 const cases = [
+  ["impossible pledge date", null, (f) => {
+    promise(f).date_made = "2025-02-29";
+    promise(f).review = { kind: "automated", date: "2026-01-22" };
+    return f;
+  }, "invalid date_made"],
+  ["impossible deadline", null, (f) => {
+    promise(f).review = { kind: "automated", date: "2026-01-22", deadline: "2026-13" };
+    return f;
+  }, "invalid deadline"],
+  ["same outcome and pledge", null, (f) => {
+    const p = promise(f);
+    p.key_evidence = ["A bill was introduced."];
+    p.review = { kind: "automated", date: "2026-01-22", commitment: p.source_url[0], outcome: p.source_url[0] };
+    return f;
+  }, "separate commitment and outcome"],
+  ["score on hold", null, (f) => {
+    promise(f).review = { kind: "hold", date: "2026-01-22" };
+    return f;
+  }, "held claims must have no status"],
+  ["future review", null, (f) => {
+    promise(f).review = { kind: "human", date: "2099-01-01" };
+    return f;
+  }, "future review date"],
   ["valid reference profile", null, () => clone(), null],
   ["missing required field (promise title)", null, (f) => { delete promise(f).title; return f; }, "missing 'title'"],
   ["bad promise status", null, (f) => { promise(f).status = "done"; return f; }, "status 'done' not in"],

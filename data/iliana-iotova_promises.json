@@ -1,20 +1,36 @@
 [
   {
     "id": 1,
-    "title": "Appoint acting prime minister and caretaker government",
-    "description": "Iotova said she would meet Andrey Gurov and formally task him with forming a caretaker government, then nominated him as acting prime minister.",
+    "title": "Task Andrey Gurov with proposing a caretaker cabinet",
+    "description": "Iotova announced she would give Gurov the mandate the following day.",
     "date_made": "2026-02-11",
     "category": "government",
     "status": "kept",
-    "confidence_score": 0.9,
-    "reasoning": "The plan to meet and task Gurov was stated on 11 February 2026, and the same day she nominated him as acting prime minister, fulfilling the commitment.",
+    "confidence_score": 0.8,
+    "reasoning": "The Bulgarian News Agency reported that Iotova formally tasked Gurov on 12 February. This assessment covers the mandate alone. Appointment of the cabinet was a separate step.",
     "key_evidence": [
-      "Iotova plans to meet Gurov tomorrow and formally task him with putting together a caretaker government.",
-      "President Iliana Iotova nominated Andrey Gurov to act as PM."
+      "11 February — The presidency announced the next day’s meeting.",
+      "12 February — Iotova tasked Gurov with proposing the cabinet lineup."
     ],
     "feasibility": "unassessed",
     "source_url": [
-      "https://www.aljazeera.com/news/2026/2/11/bulgarias-president-picks-senior-central-bank-official-as-acting-pm"
-    ]
+      "https://www.bta.bg/en/news/bulgaria/1062122-president-iotova-nominates-bnb-deputy-governor-andrey-gurov-as-caretaker-prime-m",
+      "https://www.bta.bg/en/news/bulgaria/1062515-president-iotova-does-not-expect-to-refuse-caretaker-cabinet-appointment"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "corrections": [
+        {
+          "date": "2026-12-16",
+          "note": "Corrected the date of the formal mandate and separated it from nomination and cabinet appointment."
+        }
+      ],
+      "commitment": "https://www.bta.bg/en/news/bulgaria/1062122-president-iotova-nominates-bnb-deputy-governor-andrey-gurov-as-caretaker-prime-m",
+      "outcome": "https://www.bta.bg/en/news/bulgaria/1062515-president-iotova-does-not-expect-to-refuse-caretaker-cabinet-appointment",
+      "institution": "Bulgarian presidency",
+      "deadline": "2026-02-12",
+      "measure": "Formal assignment to propose a cabinet"
+    }
   }
 ]

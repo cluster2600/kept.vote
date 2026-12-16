@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Methodik",
-    "methodologyBody": "Jedes Versprechen wird anhand von Primärquellen – Gesetzen, amtlichen Dokumenten und Regierungsdaten – bewertet und erhält einen Status: {kept}, {broken}, {inProgress} oder {noAction}. Ein Konfidenzwert gibt an, wie belastbar die verfügbaren Belege sind. Jede Bewertung verweist auf ihre Quellen, sodass sich die Angaben selbst überprüfen lassen.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – eine überparteiliche Übersicht politischer Versprechen. Prototyp."
   },
   "home": {
     "eyebrow": "Versprechen im Faktencheck",
     "title": "Haben sie ihr Wort gehalten?",
-    "intro": "kept.vote vergleicht, was Politiker versprochen haben, mit dem, was sie tatsächlich getan haben: gehalten, gebrochen oder noch in Arbeit. Jede Bewertung stützt sich auf Primärquellen.",
+    "intro": "Eine überparteiliche Übersicht politischer Versprechen: welche gehalten oder gebrochen wurden und welche noch in Arbeit sind – mit Quellen.",
     "stats": {
       "politicians": "Politiker",
       "promises": "Erfasste Versprechen",
-      "verified": "Geprüft"
+      "countries": "Länder"
     },
     "politiciansHeading": "Politiker",
     "countryFilterLabel": "Nach Land filtern",
@@ -226,6 +226,14 @@
     "primarySource": "Hauptquelle",
     "additionalSource": "Weitere Quelle",
     "lastReviewed": "Zuletzt geprüft am {date}",
+    "automated": "KI-Bewertung · menschliche Prüfung ausstehend",
+    "unknownReview": "Prüfverlauf unbekannt",
+    "corrections": "Korrekturen",
+    "commitment": "Zusage",
+    "outcome": "Ergebnis",
+    "deadline": "Frist",
+    "institution": "Zuständige Institution",
+    "measure": "Erfolgskriterium",
     "editoriallyReviewed": "Redaktionell geprüft",
     "notVerified": "Dieses Versprechen wurde noch nicht geprüft."
   },

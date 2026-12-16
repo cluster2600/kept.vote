@@ -277,6 +277,8 @@ class Promise(Base):
     title: Mapped[str] = mapped_column(String(512), nullable=False)
     description: Mapped[str | None] = mapped_column(Text)
     date_made: Mapped[datetime.date | None] = mapped_column(index=True)
+    # Preserve year and month precision without inventing a day.
+    date_made_partial: Mapped[str | None] = mapped_column(String(7))
     category: Mapped[str | None] = mapped_column(String(120), index=True)
     source_url: Mapped[str | None] = mapped_column(String(1024))
     original_text: Mapped[str | None] = mapped_column(Text)
@@ -291,6 +293,8 @@ class Promise(Base):
     feasibility_basis: Mapped[str | None] = mapped_column(String(16))
     feasibility_note: Mapped[str | None] = mapped_column(Text)
     feasibility_source_urls: Mapped[list[str] | None] = mapped_column(JSONType)
+    # Keep the public audit trail even when a verdict is withdrawn.
+    review: Mapped[dict | None] = mapped_column(JSONType)
     created_at: Mapped[datetime.datetime] = _created_at()
     updated_at: Mapped[datetime.datetime] = _updated_at()
 
@@ -796,6 +800,8 @@ async def init_db() -> None:
         await conn.run_sync(Base.metadata.create_all)
         if conn.dialect.name != "postgresql":
             return  # fresh SQLite build database: nothing to migrate
+        await conn.execute(text("ALTER TABLE promises ADD COLUMN IF NOT EXISTS review JSONB"))
+        await conn.execute(text("ALTER TABLE promises ADD COLUMN IF NOT EXISTS date_made_partial VARCHAR(7)"))
         # `create_all` does not ALTER existing tables. The politicians table
         # predates these columns, so add them (and their indexes) idempotently.
         for column in (

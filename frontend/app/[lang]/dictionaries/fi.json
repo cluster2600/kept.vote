@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Menetelmät",
-    "methodologyBody": "Jokainen lupaus arvioidaan ensisijaisten lähteiden – lakien, virallisten asiakirjojen ja viranomaisten tietojen – perusteella, ja sille annetaan tila: {kept}, {broken}, {inProgress} tai {noAction}. Varmuusaste kuvastaa saatavilla olevan näytön vahvuutta. Jokaisesta arviosta on linkit sen lähteisiin, joten tiedot voi tarkistaa itse.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – puolueeton lupausten seuranta. Prototyyppi."
   },
   "home": {
     "eyebrow": "Lupausten seuranta",
     "title": "Pitivätkö he sanansa?",
-    "intro": "kept.vote vertaa poliitikkojen lupauksia siihen, mitä he todella tekivät – pidetty, rikottu vai yhä kesken – ja jokainen arvio perustuu ensisijaisiin lähteisiin.",
+    "intro": "Puolueeton poliittisten lupausten seuranta: mitkä lupaukset on pidetty, mitkä rikottu ja mitkä ovat yhä kesken – lähteineen.",
     "stats": {
       "politicians": "Poliitikot",
       "promises": "Seurattavat lupaukset",
-      "verified": "Tarkistetut"
+      "countries": "Maat"
     },
     "politiciansHeading": "Poliitikot",
     "countryFilterLabel": "Suodata maan mukaan",
@@ -226,6 +226,14 @@
     "primarySource": "Ensisijainen lähde",
     "additionalSource": "Lisälähde",
     "lastReviewed": "Viimeksi tarkistettu {date}",
+    "automated": "Tekoälyn arvio · odottaa ihmisen tarkistusta",
+    "unknownReview": "Tarkistushistoria ei ole saatavilla",
+    "corrections": "Korjaukset",
+    "commitment": "Sitoumus",
+    "outcome": "Tulos",
+    "deadline": "Määräaika",
+    "institution": "Vastuutaho",
+    "measure": "Onnistumisen kriteeri",
     "editoriallyReviewed": "Toimituksellisesti tarkistettu",
     "notVerified": "Tätä lupausta ei ole vielä tarkistettu."
   },

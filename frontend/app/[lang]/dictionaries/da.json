@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metode",
-    "methodologyBody": "Hvert løfte vurderes ud fra primære kilder – love, officielle dokumenter og offentlige data – og får en status: {kept}, {broken}, {inProgress} eller {noAction}. En sikkerhedsgrad angiver, hvor stærk den tilgængelige dokumentation er. Hver vurdering henviser til sine kilder, så du selv kan efterprøve grundlaget.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – en partipolitisk uafhængig oversigt over politiske løfter. Prototype."
   },
   "home": {
     "eyebrow": "Løftetjek",
     "title": "Har de holdt ord?",
-    "intro": "kept.vote sammenholder, hvad politikere har lovet, med hvad de faktisk har gjort – holdt, brudt eller stadig i gang – og hver vurdering bygger på primære kilder.",
+    "intro": "En partipolitisk uafhængig oversigt over politiske løfter: hvilke der er holdt, brudt eller stadig i gang – med kilder.",
     "stats": {
       "politicians": "Politikere",
       "promises": "Registrerede løfter",
-      "verified": "Verificeret"
+      "countries": "Lande"
     },
     "politiciansHeading": "Politikere",
     "countryFilterLabel": "Filtrér efter land",
@@ -226,6 +226,14 @@
     "primarySource": "Hovedkilde",
     "additionalSource": "Supplerende kilde",
     "lastReviewed": "Senest gennemgået den {date}",
+    "automated": "AI-vurdering · afventer menneskelig kontrol",
+    "unknownReview": "Kontrolhistorik ukendt",
+    "corrections": "Rettelser",
+    "commitment": "Løfte",
+    "outcome": "Resultat",
+    "deadline": "Frist",
+    "institution": "Ansvarlig institution",
+    "measure": "Succeskriterium",
     "editoriallyReviewed": "Redaktionelt gennemgået",
     "notVerified": "Dette løfte er endnu ikke verificeret."
   },

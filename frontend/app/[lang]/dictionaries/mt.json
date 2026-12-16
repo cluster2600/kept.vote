@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodoloġija",
-    "methodologyBody": "Kull wegħda tiġi evalwata abbażi ta’ sorsi primarji — liġijiet, rekords uffiċjali u data tal-gvern — u tingħata wieħed minn dawn l-istatus: {kept}, {broken}, {inProgress} jew {noAction}. Punteġġ ta’ kunfidenza juri kemm hija b’saħħitha l-evidenza disponibbli. Kull verdett għandu links għas-sorsi tiegħu, sabiex kulħadd ikun jista’ jivverifika r-rekord.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote — sistema imparzjali ta’ monitoraġġ tal-wegħdiet. Prototip."
   },
   "home": {
     "eyebrow": "Monitoraġġ tal-wegħdiet",
     "title": "Żammew kelmthom?",
-    "intro": "kept.vote iqabbel dak li wiegħdu l-politiċi ma’ dak li fil-fatt għamlu — miżmuma, miksura jew għadha għaddejja — u kull verdett huwa msejjes fuq sorsi primarji.",
+    "intro": "Monitoraġġ imparzjali tal-wegħdiet politiċi: liema nżammu, liema nkisru u liema għadhom għaddejjin — bis-sorsi.",
     "stats": {
       "politicians": "Politiċi",
       "promises": "Wegħdiet immonitorjati",
-      "verified": "Ivverifikati"
+      "countries": "Pajjiżi"
     },
     "politiciansHeading": "Politiċi",
     "countryFilterLabel": "Iffiltra skont il-pajjiż",
@@ -244,6 +244,14 @@
     "primarySource": "Sors primarju",
     "additionalSource": "Sors addizzjonali",
     "lastReviewed": "L-aħħar reviżjoni: {date}",
+    "automated": "Valutazzjoni bl-IA · qed tistenna reviżjoni umana",
+    "unknownReview": "Storja tar-reviżjoni mhux disponibbli",
+    "corrections": "Korrezzjonijiet",
+    "commitment": "Impenn",
+    "outcome": "Riżultat",
+    "deadline": "Skadenza",
+    "institution": "Istituzzjoni responsabbli",
+    "measure": "Kriterju ta’ suċċess",
     "editoriallyReviewed": "Riveduta editorjalment",
     "notVerified": "Din il-wegħda għadha ma ġietx ivverifikata."
   },

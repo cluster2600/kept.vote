@@ -1,41 +1,78 @@
 [
   {
     "id": 1,
-    "title": "Draft a new Constitution by 2030",
-    "description": "President Nawrocki announced the intention to create a new Constitution by 2030 and established a Council for the Reform of the System of the State, later renamed the Council for a New Constitution.",
-    "date_made": "2025",
+    "title": "Prepare a draft constitution by 2030",
+    "description": "Nawrocki proposed a national debate and a draft constitution ready by 2030.",
+    "date_made": "2025-08-06",
     "category": "Constitutional reform",
     "status": "in_progress",
-    "confidence_score": 0.7,
-    "reasoning": "The president has created a council to work on a new constitution, but the constitution itself has not been adopted by the 2030 deadline, so the commitment remains unfinished.",
+    "confidence_score": 0.85,
+    "reasoning": "Nawrocki appointed the Council for a New Constitution on 3 May 2026. That establishes work on a draft. The cited records do not establish a completed draft, and the deadline is still ahead.",
     "key_evidence": [
-      "Council for the Reform of the System of the State was created (R78).",
-      "Council for a New Constitution was established on 3 May 2026 (R81).",
-      "Initial pledge to finish a new constitution by 2030 (R76)."
+      "6 August 2025 — Nawrocki set a 2030 target in his inaugural address.",
+      "3 May 2026 — He appointed members of the drafting council."
     ],
     "feasibility": "unassessed",
     "source_url": [
-      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
-      "https://www.rp.pl/sady-i-trybunaly/art42815611-karol-nawrocki-chce-nowej-konstytucji-sedziowie-nie-sa-bogami",
-      "https://www.polskieradio.pl/395/7784/artykul/3682230,polish-pm-rejects-presidents-constitutional-council"
-    ]
+      "https://www.prezydent.pl/aktualnosci/wydarzenia/zaprzysiezenie-prezydenta-rp-karola-nawrockiego-%2C104583",
+      "https://www.prezydent.pl/aktualnosci/wydarzenia/powolania-do-rady-nowej-konstytucji%2C119670"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "corrections": [
+        {
+          "date": "2026-12-16",
+          "note": "The earlier assessment treated 2030 as past and conflated preparing a draft with securing adoption."
+        }
+      ],
+      "commitment": "https://www.prezydent.pl/aktualnosci/wydarzenia/zaprzysiezenie-prezydenta-rp-karola-nawrockiego-%2C104583",
+      "outcome": "https://www.prezydent.pl/aktualnosci/wydarzenia/powolania-do-rady-nowej-konstytucji%2C119670",
+      "institution": "Presidency of Poland",
+      "deadline": "2030",
+      "measure": "A completed draft constitution"
+    }
   },
   {
     "id": 2,
-    "title": "Raise the minimum wage to 2,000 PLN",
-    "description": "President Nawrocki introduced the \"Retiring with Dignity\" bill proposing a minimum wage increase to 2,000 PLN.",
+    "title": "Raise the minimum monthly pension above PLN 2,000 in the 2026 adjustment",
+    "description": "Nawrocki proposed a PLN 150 increase in the minimum pension for the 2026 adjustment.",
     "date_made": "2025-11-03",
-    "category": "Labor policy",
-    "status": "in_progress",
-    "confidence_score": 0.7,
-    "reasoning": "The bill has been introduced but has not yet been passed into law, so the promise remains pending.",
+    "category": "Pensions",
+    "status": "broken",
+    "confidence_score": 0.92,
+    "reasoning": "The Polish social insurance institution (ZUS) published a minimum of PLN 1,978.49 from 1 March 2026. The proposed increase missed that adjustment. Nawrocki said he would continue pursuing the bill. This assessment covers the 2026 adjustment only.",
     "key_evidence": [
-      "Introduction of the \"Retiring with Dignity\" bill raising minimum wage to 2,000 PLN (R88)."
+      "3 November 2025 — The presidential proposal projected a pension above PLN 2,000.",
+      "12 February 2026 — Nawrocki acknowledged the bill had not passed the Sejm in time.",
+      "1 March 2026 — The published minimum was PLN 1,978.49."
     ],
-    "feasibility": "unassessed",
+    "feasibility": "demanding",
     "source_url": [
-      "https://en.wikipedia.org/wiki/Karol_Nawrocki",
-      "https://www.polskieradio.pl/395/7784/Artykul/3602586,president-nawrocki-proposes-pension-bill-to-raise-minimum-benefits"
+      "https://www.prezydent.pl/prawo/inicjatywy-ustawodawcze/sochaczew-podpisanie-przez-prezydenta-rp-projektu-inicjatywy-ustawodawczej-godna-emerytura%2C109546",
+      "https://www.zus.pl/swiadczenia/emerytury/kwoty-najnizszych-swiadczen-emerytalno-rentowych",
+      "https://www.prezydent.pl/aktualnosci/wydarzenia/prezydent-karol-nawrocki-spotkal-sie-z-nszz-solidarnosc%2C114921"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "corrections": [
+        {
+          "date": "2026-12-16",
+          "note": "The earlier entry described a wage proposal. The bill concerns pensions. The verdict changed from In Progress to Broken for the missed 2026 adjustment."
+        }
+      ],
+      "commitment": "https://www.prezydent.pl/prawo/inicjatywy-ustawodawcze/sochaczew-podpisanie-przez-prezydenta-rp-projektu-inicjatywy-ustawodawczej-godna-emerytura%2C109546",
+      "outcome": "https://www.zus.pl/swiadczenia/emerytury/kwoty-najnizszych-swiadczen-emerytalno-rentowych",
+      "institution": "Polish presidency and parliament",
+      "deadline": "2026-03-01",
+      "measure": "Minimum monthly pension above PLN 2,000"
+    },
+    "feasibility_basis": "analysis",
+    "feasibility_note": "The president could propose the increase, but legislative approval was required before the annual adjustment.",
+    "feasibility_source_url": [
+      "https://www.prezydent.pl/prawo/inicjatywy-ustawodawcze/sochaczew-podpisanie-przez-prezydenta-rp-projektu-inicjatywy-ustawodawczej-godna-emerytura%2C109546",
+      "https://www.prezydent.pl/aktualnosci/wydarzenia/prezydent-karol-nawrocki-spotkal-sie-z-nszz-solidarnosc%2C114921"
     ]
   }
 ]

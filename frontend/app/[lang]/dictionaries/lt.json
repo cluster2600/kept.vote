@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodika",
-    "methodologyBody": "Kiekvienas pažadas vertinamas remiantis pirminiais šaltiniais – įstatymais, oficialiais dokumentais ir valdžios institucijų duomenimis – ir jam suteikiamas vienas iš statusų: {kept}, {broken}, {inProgress} arba {noAction}. Patikimumo įvertis parodo turimų įrodymų svarumą. Prie kiekvieno verdikto pateikiamos nuorodos į šaltinius, kad galėtumėte patys patikrinti faktus.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – nešališka pažadų stebėsenos priemonė. Prototipas."
   },
   "home": {
     "eyebrow": "Pažadų stebėsena",
     "title": "Ar jie laikėsi duoto žodžio?",
-    "intro": "kept.vote lygina, ką politikai žadėjo, su tuo, ką jie iš tikrųjų padarė: ar pažadas ištesėtas, sulaužytas, ar dar vykdomas. Kiekvienas verdiktas pagrįstas pirminiais šaltiniais.",
+    "intro": "Nešališka politinių pažadų stebėsenos priemonė: kurie pažadai ištesėti, kurie sulaužyti, o kurie dar vykdomi – su šaltiniais.",
     "stats": {
       "politicians": "Politikai",
       "promises": "Stebimi pažadai",
-      "verified": "Patikrinti"
+      "countries": "Šalys"
     },
     "politiciansHeading": "Politikai",
     "countryFilterLabel": "Filtruoti pagal šalį",
@@ -238,6 +238,14 @@
     "primarySource": "Pirminis šaltinis",
     "additionalSource": "Papildomas šaltinis",
     "lastReviewed": "Paskutinį kartą peržiūrėta {date}",
+    "automated": "DI vertinimas · laukiama žmogaus patikros",
+    "unknownReview": "Patikros istorija neprieinama",
+    "corrections": "Pataisymai",
+    "commitment": "Įsipareigojimas",
+    "outcome": "Rezultatas",
+    "deadline": "Terminas",
+    "institution": "Atsakinga institucija",
+    "measure": "Sėkmės kriterijus",
     "editoriallyReviewed": "Peržiūrėjo redakcija",
     "notVerified": "Šis pažadas dar nepatikrintas."
   },

@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Módszertan",
-    "methodologyBody": "Minden ígéretet elsődleges források – jogszabályok, hivatalos dokumentumok és kormányzati adatok – alapján értékelünk, és a következő besorolások egyikét kapja: {kept}, {broken}, {inProgress} vagy {noAction}. A megbízhatósági mutató a rendelkezésre álló bizonyítékok erősségét tükrözi. Minden értékelés hivatkozik a forrásaira, így Ön is ellenőrizheti az adatokat.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – pártsemleges ígéretkövető. Prototípus."
   },
   "home": {
     "eyebrow": "Ígéretkövető",
     "title": "Betartották a szavukat?",
-    "intro": "A kept.vote összeveti, mit ígértek a politikusok, és mit tettek valójában – betartották, megszegték, vagy még folyamatban van –, és minden értékelést elsődleges források támasztanak alá.",
+    "intro": "Pártsemleges ígéretkövető: mely politikai ígéreteket tartották be, melyeket szegték meg, és melyek megvalósítása van még folyamatban – forrásokkal.",
     "stats": {
       "politicians": "Politikusok",
       "promises": "Követett ígéretek",
-      "verified": "Ellenőrizve"
+      "countries": "Országok"
     },
     "politiciansHeading": "Politikusok",
     "countryFilterLabel": "Szűrés ország szerint",
@@ -226,6 +226,14 @@
     "primarySource": "Elsődleges forrás",
     "additionalSource": "További forrás",
     "lastReviewed": "Utoljára ellenőrizve: {date}",
+    "automated": "MI-értékelés · emberi ellenőrzésre vár",
+    "unknownReview": "Az ellenőrzési előzmények nem érhetők el",
+    "corrections": "Javítások",
+    "commitment": "Vállalás",
+    "outcome": "Eredmény",
+    "deadline": "Határidő",
+    "institution": "Felelős intézmény",
+    "measure": "Sikerkritérium",
     "editoriallyReviewed": "Szerkesztőségileg ellenőrizve",
     "notVerified": "Ezt az ígéretet még nem ellenőriztük."
   },

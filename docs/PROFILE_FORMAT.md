@@ -246,3 +246,38 @@ These apply to every section, and strictly to polemics and justice:
   public figures, health information, addresses or other personal data.
 - **Date-stamped.** State things as of the research date ("as of October
   2026"), so stale facts are visibly stale.
+
+### Review provenance
+
+New and changed verdicts need a dated `review` object. See
+[the Swiss example](../data/albert-rosti_promises.json). Use `automated`
+for machine assessments. Only a completed human check warrants `human`.
+The UTC calendar date records the evidence review. Build time is unrelated.
+Both `commitment` and `outcome` must be distinct HTTPS URLs in `source_url`.
+Use concrete facts in `key_evidence`. A proposal, vote or announcement alone
+cannot substantiate implementation. Include the responsible `institution`,
+`deadline` and observable `measure` when supported. Preserve past changes in
+the chronological `corrections` array with a date and note for each change.
+
+To withdraw a verdict, keep the stable ID and set `review.kind` to `hold`.
+Retain sources and an explanation, remove status and confidence, and document
+the withdrawal in the correction history. Holds retain their URLs and are
+excluded from promise counts and verdicts.
+
+The D1 build compares unmarked historical entries with the frozen SHA-256
+fingerprints in `data/legacy-verdicts.json`. Do not regenerate the baseline
+to clear a failed check. A changed claim needs new evidence or withdrawal.
+These checks establish record structure, not the truth of a source.
+
+Run `python build_d1.py` and then `python scripts/review_queue.py` to reconcile
+the site totals and generate `d1/build/review-queue.json` and a searchable
+offline view at `d1/build/review-queue.html`. Filter by reason to isolate
+open verdicts with fewer than two distinct URLs. The queue prioritises
+withdrawals, open outcomes and pending assessments, then coverage gaps and
+historical verdicts. It never assigns a new score.
+
+The separate French Assembly snapshot stays outside the site data. With
+the recovered `.research-local/` files and their two SHA-256 manifests present,
+run `python scripts/france_review.py` to check the snapshot and regenerate
+`.research-local/france.html` and `.research-local/france-audit.json`.
+Individual votes and disclosures are research material and carry no verdict.

@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS scout_candidates (
   article TEXT NOT NULL,
   -- 1 head of government, 2 head of state, 3 minister
   priority INTEGER NOT NULL,
-  -- queued | drafting | published | exists | skipped | rejected | failed
+  -- queued | drafting | review | published | exists | skipped | rejected | failed
   status TEXT NOT NULL,
   slug TEXT,
   -- Why it was skipped/rejected/failed, or the commit and dropped records.

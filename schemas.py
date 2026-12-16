@@ -132,6 +132,8 @@ class PromiseRead(PromiseBase):
 
     id: uuid.UUID
     politician_id: uuid.UUID
+    review: dict | None = None
+    date_made_partial: str | None = None
     external_id: str | None = None
     created_at: datetime.datetime
     updated_at: datetime.datetime
@@ -208,8 +210,7 @@ class VerificationCreate(BaseModel):
     reasoning: str | None = None
     key_evidence: list[str] | None = None
     source_urls: list[str] | None = None
-    # Manually entered verifications are vetted by definition.
-    human_review_status: HumanReviewStatus = HumanReviewStatus.APPROVED
+    human_review_status: HumanReviewStatus = HumanReviewStatus.PENDING
 
 
 class VerificationRead(BaseModel):

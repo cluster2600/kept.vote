@@ -1,6 +1,6 @@
 # Automated profiles (kept-vote-scout)
 
-kept.vote adds politicians on its own, around the clock, with Cloudflare only:
+Scout prepares profiles for editorial review. The research workflow cannot publish drafts.
 
 ```
 Workflow kept-vote-scout (hourly)
@@ -10,8 +10,7 @@ Workflow kept-vote-scout (hourly)
   ├─ draft ─────── Workers AI (@cf/openai/gpt-oss-120b), from those sources only
   ├─ check ─────── Workers AI: every record against the sources it cites; unsupported records dropped
   ├─ validate ──── scout/src/validate.ts = validate_profile.py --strict (parity-tested)
-  └─ publish ───── one commit per politician to main (data/<slug>_*.json)
-                     └─ deploy hook → Workers Builds: build_d1.py → D1 "kept-vote" → deploy kept.vote
+  └─ review ────── private D1 scout_state record keyed by review:<qid>
 ```
 
 | Piece | Where | Config |
@@ -48,10 +47,12 @@ Workflow kept-vote-scout (hourly)
   is checked again. Unsupported, exaggerated or non-neutral records are dropped, as are
   records citing nothing fetched. Promises, polemics and justice need at least
   one source other than Wikipedia.
-- **Gates.** A profile is published only if the bio is supported, at least two
-  work-history records and enough promises survive (3 for a head of
-  government, 2 for a minister), and it passes strict validation. Otherwise
-  the candidate is marked `rejected` with the reason.
+- **Review queue.** The bio and two work-history entries must be supported.
+  Valid drafts enter review even if no pledge survives. This avoids pressure to
+  manufacture promises. For each proposed verdict, the draft must cite a distinct
+  non-Wikipedia commitment and outcome URL from the fetched sources. Source IDs
+  alone are insufficient evidence. The queue retains failed promise drafts for
+  diagnosis. No candidate draft is committed or deployed by this workflow.
 - **Not in office / not a politician** (stale Wikidata, hereditary monarchs):
   `skipped`.
 - **Budget.** Workers AI use is capped at `DAILY_NEURONS` (9,500, inside the
@@ -59,13 +60,26 @@ Workflow kept-vote-scout (hourly)
   UTC day. One profile uses roughly 3,500–6,500 neurons, so about two a day
   for free. Beyond the free allocation Workers AI costs $0.011 per 1,000
   neurons (about $0.05 a profile): raise `DAILY_NEURONS` to go faster.
-- **Commits** say they are automated, with the model, research date, number of
-  sources and dropped records, and the Wikidata item.
 
-Automated profiles are written in English; other locales fall back to it until
-`translate.py` runs (it needs an Anthropic key and is not part of the
-automation). Portraits are not added automatically: run
-`python harvest.py portrait <slug>`.
+## Editorial workflow
+
+Read the private queue from the harvest database with authorised access.
+
+```sql
+SELECT c.qid, c.slug, c.updated_at, s.value
+FROM scout_candidates c JOIN scout_state s ON s.key = 'review:' || c.qid
+WHERE c.status = 'review' ORDER BY c.updated_at;
+```
+
+Review the original evidence for each record, including attribution, scope,
+deadlines and procedural stage. Only `outcome.files` contains the candidate
+profile. Exclude unverified material in `proposedPromises`. Check for aliases
+and existing profiles before preparing files in a working branch. Apply the
+[review rules](PROFILE_FORMAT.md#review-provenance), then validate the profile,
+build the local seed and review the changes. Refresh source monitoring via
+the normal harvest sync after an authorised release. Once the profile appears
+on the site, record its publication in the candidate table. The separate
+translation workflow still uses its existing commit and deploy process.
 
 ## Operating it
 
@@ -82,5 +96,4 @@ cd scout && npm test && npx cf deploy
 
 To retry a rejected or failed person, set their `status` back to `queued` in
 `scout_candidates`. To stop the automation, remove the schedule from
-`scout/cloudflare.config.ts` and deploy, or replace the GitHub token with
-`unset` (runs then exit at once).
+`scout/cloudflare.config.ts` and deploy the updated schedule.

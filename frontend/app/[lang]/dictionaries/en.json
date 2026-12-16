@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Methodology",
-    "methodologyBody": "Each promise is assessed against primary sources — laws, official records, and government data — and assigned a status: {kept}, {broken}, {inProgress}, or {noAction}. A confidence score reflects the strength of the available evidence. Every verdict links to its sources so you can check the record yourself.",
+    "methodologyBody": "We compare public commitments with documented actions and outcomes. Assessments may be automated. Open a record to check its sources and review history. {kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote — a non-partisan promise tracker. Prototype."
   },
   "home": {
     "eyebrow": "Promise tracker",
     "title": "Did they keep their word?",
-    "intro": "kept.vote checks what politicians promised against what they actually did — kept, broken, or still in progress — each verdict backed by primary sources.",
+    "intro": "A non-partisan tracker of political promises: which were kept, broken, or still in progress — with sources.",
     "stats": {
       "politicians": "Politicians",
       "promises": "Promises tracked",
-      "verified": "Verified"
+      "countries": "Countries"
     },
     "politiciansHeading": "Politicians",
     "countryFilterLabel": "Filter by country",
@@ -226,6 +226,14 @@
     "primarySource": "Primary source",
     "additionalSource": "Additional source",
     "lastReviewed": "Last reviewed {date}",
+    "automated": "AI assessment · awaiting human review",
+    "unknownReview": "Review history unavailable",
+    "corrections": "Corrections",
+    "commitment": "Commitment",
+    "outcome": "Outcome",
+    "deadline": "Deadline",
+    "institution": "Responsible institution",
+    "measure": "Success criterion",
     "editoriallyReviewed": "Editorially reviewed",
     "notVerified": "This promise has not been verified yet."
   },

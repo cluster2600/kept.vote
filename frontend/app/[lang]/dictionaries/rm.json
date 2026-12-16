@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodologia",
-    "methodologyBody": "Mintga empermischun vegn valitada sin basa da funtaunas primaras – leschas, documents uffizials e datas statalas – ed obtegna in dals status suandants: {kept}, {broken}, {inProgress} u {noAction}. In grad da fidanza reflectescha la forza da las cumprovas disponiblas. Mintga verdict è collià cun sias funtaunas, uschia ch’ins po verifitgar sez las indicaziuns.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – in instrument nunpartischan per survegliar empermischuns. Prototip."
   },
   "home": {
     "eyebrow": "Survegliaziun dad empermischuns",
     "title": "Han els tegnì pled?",
-    "intro": "kept.vote cumpareglia quai che politicras e politichers han empermess cun quai ch’els han propi fatg: mantegnì, rut u anc en curs. Mintga verdict sa basa sin funtaunas primaras.",
+    "intro": "In instrument nunpartischan per survegliar empermischuns politicas: tgeninas èn vegnidas mantegnidas, tgeninas rutas e tgeninas èn anc en curs – cun funtaunas.",
     "stats": {
       "politicians": "Politichers",
       "promises": "Empermischuns survegliadas",
-      "verified": "Verifitgadas"
+      "countries": "Pajais"
     },
     "politiciansHeading": "Politichers",
     "countryFilterLabel": "Filtrar tenor pajais",
@@ -226,6 +226,14 @@
     "primarySource": "Funtauna primara",
     "additionalSource": "Funtauna supplementara",
     "lastReviewed": "Ultima revisiun: {date}",
+    "automated": "Valitaziun da l’IA · spetga sin controlla umana",
+    "unknownReview": "Istorgia da la controlla betg disponibla",
+    "corrections": "Correcturas",
+    "commitment": "Empermischun",
+    "outcome": "Resultat",
+    "deadline": "Termin",
+    "institution": "Instituziun responsabla",
+    "measure": "Criteri da success",
     "editoriallyReviewed": "Controllà da la redacziun",
     "notVerified": "Questa empermischun n’è anc betg vegnida verifitgada."
   },

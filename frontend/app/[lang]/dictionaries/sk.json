@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodika",
-    "methodologyBody": "Každý sľub posudzujeme na základe primárnych zdrojov – zákonov, úradných záznamov a vládnych údajov – a priraďujeme mu jeden zo stavov: {kept}, {broken}, {inProgress} alebo {noAction}. Miera istoty vyjadruje silu dostupných dôkazov. Každé hodnotenie odkazuje na svoje zdroje, takže si ho môžete sami overiť.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – nestranícky projekt sledujúci plnenie politických sľubov. Prototyp."
   },
   "home": {
     "eyebrow": "Sledovanie sľubov",
     "title": "Dodržali slovo?",
-    "intro": "kept.vote porovnáva, čo politici sľúbili, s tým, čo skutočne urobili – či sľub splnili, porušili, alebo jeho plnenie stále prebieha. Každé hodnotenie sa opiera o primárne zdroje.",
+    "intro": "Nestranícke sledovanie politických sľubov: ktoré boli splnené, ktoré porušené a ktoré sa stále plnia – vždy s uvedením zdrojov.",
     "stats": {
       "politicians": "Politici",
       "promises": "Sledované sľuby",
-      "verified": "Overené"
+      "countries": "Krajiny"
     },
     "politiciansHeading": "Politici",
     "countryFilterLabel": "Filtrovanie podľa krajiny",
@@ -238,6 +238,14 @@
     "primarySource": "Hlavný zdroj",
     "additionalSource": "Ďalší zdroj",
     "lastReviewed": "Naposledy overené {date}",
+    "automated": "Hodnotenie AI · čaká na ľudskú kontrolu",
+    "unknownReview": "História kontroly nie je dostupná",
+    "corrections": "Opravy",
+    "commitment": "Záväzok",
+    "outcome": "Výsledok",
+    "deadline": "Termín",
+    "institution": "Zodpovedná inštitúcia",
+    "measure": "Kritérium úspechu",
     "editoriallyReviewed": "Redakčne overené",
     "notVerified": "Tento sľub zatiaľ nebol overený."
   },

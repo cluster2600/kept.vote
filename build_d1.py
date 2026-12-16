@@ -52,6 +52,7 @@ import import_common  # noqa: E402
 import import_profile  # noqa: E402
 import import_promises  # noqa: E402
 from database import Politician, Promise, SessionLocal, engine, init_db  # noqa: E402
+from editorial import check_publication  # noqa: E402
 from main import app  # noqa: E402
 from validate_profile import SECTIONS, all_slugs  # noqa: E402
 
@@ -163,6 +164,9 @@ async def import_profile_group(slug: str, prefixes: list[str]) -> None:
 
 
 async def import_all() -> None:
+    legacy = json.loads((ROOT / "data/legacy-verdicts.json").read_text(encoding="utf-8"))
+    for path in sorted((ROOT / "data").glob("*_promises.json")):
+        check_publication(path, legacy)
     await init_db()
     groups = profile_groups()
     log = io.StringIO()

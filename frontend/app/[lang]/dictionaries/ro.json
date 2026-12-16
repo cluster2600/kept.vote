@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodologie",
-    "methodologyBody": "Fiecare promisiune este evaluată pe baza surselor primare – legi, documente oficiale și date guvernamentale – și primește un statut: {kept}, {broken}, {inProgress} sau {noAction}. Un scor de încredere reflectă soliditatea dovezilor disponibile. Fiecare verdict trimite la sursele sale, astfel încât oricine să poată verifica faptele.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – un instrument nepartizan de monitorizare a promisiunilor. Prototip."
   },
   "home": {
     "eyebrow": "Monitorizarea promisiunilor",
     "title": "Și-au ținut cuvântul?",
-    "intro": "kept.vote compară ceea ce au promis politicienii cu ceea ce au făcut în realitate – promisiuni respectate, încălcate sau încă în curs –, iar fiecare verdict se bazează pe surse primare.",
+    "intro": "Un instrument nepartizan de monitorizare a promisiunilor politice: care au fost respectate, care au fost încălcate și care sunt încă în curs – cu surse.",
     "stats": {
       "politicians": "Politicieni",
       "promises": "Promisiuni monitorizate",
-      "verified": "Verificate"
+      "countries": "Țări"
     },
     "politiciansHeading": "Politicieni",
     "countryFilterLabel": "Filtrare după țară",
@@ -232,6 +232,14 @@
     "primarySource": "Sursă primară",
     "additionalSource": "Sursă suplimentară",
     "lastReviewed": "Ultima verificare: {date}",
+    "automated": "Evaluare IA · așteaptă verificare umană",
+    "unknownReview": "Istoricul verificării nu este disponibil",
+    "corrections": "Corecții",
+    "commitment": "Angajament",
+    "outcome": "Rezultat",
+    "deadline": "Termen",
+    "institution": "Instituție responsabilă",
+    "measure": "Criteriu de succes",
     "editoriallyReviewed": "Validat de redacție",
     "notVerified": "Această promisiune nu a fost încă verificată."
   },

@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodologija",
-    "methodologyBody": "Vsako obljubo ocenimo na podlagi primarnih virov – zakonov, uradnih evidenc in vladnih podatkov – in ji dodelimo enega od statusov: {kept}, {broken}, {inProgress} ali {noAction}. Stopnja zanesljivosti odraža moč razpoložljivih dokazov. Vsaka ocena vsebuje povezave do virov, tako da jo lahko sami preverite.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – nestrankarski projekt za spremljanje političnih obljub. Prototip."
   },
   "home": {
     "eyebrow": "Spremljanje obljub",
     "title": "Ali so držali besedo?",
-    "intro": "kept.vote primerja, kaj so politiki obljubili, s tem, kar so dejansko storili – ali so obljubo izpolnili, prelomili ali je njeno uresničevanje še v teku. Vsaka ocena temelji na primarnih virih.",
+    "intro": "Nestrankarsko spremljanje političnih obljub: katere so bile izpolnjene, katere prelomljene in katere so še v teku – z navedbo virov.",
     "stats": {
       "politicians": "Politiki",
       "promises": "Spremljane obljube",
-      "verified": "Preverjeno"
+      "countries": "Države"
     },
     "politiciansHeading": "Politiki",
     "countryFilterLabel": "Filtriranje po državi",
@@ -238,6 +238,14 @@
     "primarySource": "Glavni vir",
     "additionalSource": "Dodatni vir",
     "lastReviewed": "Zadnji pregled: {date}",
+    "automated": "Ocena UI · čaka na človeški pregled",
+    "unknownReview": "Zgodovina preverjanja ni na voljo",
+    "corrections": "Popravki",
+    "commitment": "Zaveza",
+    "outcome": "Rezultat",
+    "deadline": "Rok",
+    "institution": "Odgovorna ustanova",
+    "measure": "Merilo uspeha",
     "editoriallyReviewed": "Uredniško preverjeno",
     "notVerified": "Ta obljuba še ni bila preverjena."
   },

@@ -24,6 +24,7 @@ import {
   fmt,
   formatDate,
   formatPercent,
+  prettyDate,
   languageName,
   plural,
 } from "@/lib/i18n/format";
@@ -63,11 +64,14 @@ export default async function PromisePage({ params }: Props) {
     politician = null;
   }
 
-  const dateMade = formatDate(promise.date_made, lang);
-  const verifiedDate = formatDate(verification?.verified_date ?? null, lang);
+  const dateMade = formatDate(promise.date_made, lang)
+    ?? prettyDate(promise.date_made_partial ?? null, lang, dict.dates.present);
+  const review = promise.review;
+  const verifiedDate = formatDate(review?.date ?? null, lang);
+  const approved = review?.kind === "human" && verification?.human_review_status === "approved";
 
   // Prefer the verification's full source list; fall back to the promise's
-  // single source_url. First entry is treated as the primary source.
+  // single source_url. The order alone says nothing about evidence quality.
   const sources =
     verification?.source_urls && verification.source_urls.length > 0
       ? verification.source_urls
@@ -121,7 +125,7 @@ export default async function PromisePage({ params }: Props) {
                 {promise.category}
               </span>
             )}
-            {dateMade && <span>{fmt(dict.promises.promised, { date: dateMade })}</span>}
+            {dateMade && review?.kind !== "hold" && <span>{fmt(dict.promises.promised, { date: dateMade })}</span>}
           </div>
           <h1
             className="mt-3 text-2xl font-bold tracking-tight text-slate-900"
@@ -156,6 +160,22 @@ export default async function PromisePage({ params }: Props) {
           )}
         </div>
 
+        <section className="border-b border-slate-100 bg-slate-50 px-6 py-4 text-sm text-slate-700">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <strong className={approved ? "text-emerald-800" : "text-slate-700"}>
+              {approved ? t.editoriallyReviewed : review?.kind === "automated" ? t.automated
+                : review?.kind === "hold" ? dict.status.unverified : t.unknownReview}
+            </strong>
+            {verifiedDate && <span className="text-xs">{fmt(t.lastReviewed, { date: verifiedDate })}</span>}
+          </div>
+          {review?.measure && (
+            <dl className="mt-3 grid gap-2 sm:grid-cols-2">
+              <div className="sm:col-span-2"><dt className="font-medium">{t.measure}</dt><dd lang={textLang}>{review.measure}</dd></div>
+              {review.institution && <div><dt className="font-medium">{t.institution}</dt><dd lang={textLang}>{review.institution}</dd></div>}
+              {review.deadline && <div><dt className="font-medium">{t.deadline}</dt><dd>{prettyDate(review.deadline, lang, dict.dates.present)}</dd></div>}
+            </dl>
+          )}
+        </section>
         {verification ? (
           <div className="p-6">
             {/* Verdict header */}
@@ -236,7 +256,8 @@ export default async function PromisePage({ params }: Props) {
                         className="inline-flex items-baseline gap-1.5 text-blue-600 hover:text-blue-700"
                       >
                         <span className="font-medium">
-                          {i === 0 ? t.primarySource : t.additionalSource}
+                          {url === review?.commitment ? t.commitment : url === review?.outcome
+                            ? t.outcome : plural(t.sourcesHeading, 1, lang)}
                         </span>
                         <span className="text-slate-400">·</span>
                         <span className="break-all text-slate-500">
@@ -250,24 +271,25 @@ export default async function PromisePage({ params }: Props) {
               </div>
             )}
 
-            {/* Provenance */}
-            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-slate-100 pt-4 text-xs text-slate-500">
-              {verifiedDate && (
-                <span>{fmt(t.lastReviewed, { date: verifiedDate })}</span>
-              )}
-              {verification.human_review_status === "approved" && (
-                <span className="inline-flex items-center gap-1">
-                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-                  {t.editoriallyReviewed}
-                </span>
-              )}
-            </div>
           </div>
         ) : (
           <div className="p-6">
-            <StatusBadge status={null} labels={dict.status} size="lg" />
+            {promise.source_url && <a href={promise.source_url} className="text-sm text-blue-700 underline">{hostOf(promise.source_url)}</a>}
             <p className="mt-3 text-sm text-slate-500">{t.notVerified}</p>
           </div>
+        )}
+        {review?.corrections && review.corrections.length > 0 && (
+          <section className="border-t border-slate-200 p-6">
+            <h2 className="text-sm font-semibold text-slate-900">{t.corrections}</h2>
+            <ol className="mt-3 space-y-4 border-l-2 border-amber-300 pl-4 text-sm">
+              {review.corrections.map((item, i) => (
+                <li key={i}>
+                  <time dateTime={item.date} className="text-xs font-medium text-slate-500">{formatDate(item.date, lang)}</time>
+                  <p className="mt-1 leading-relaxed text-slate-700" lang={textLang}>{item.note}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
         )}
       </article>
 

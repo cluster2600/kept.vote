@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodika",
-    "methodologyBody": "Každý slib posuzujeme podle primárních zdrojů – zákonů, úředních záznamů a vládních dat – a přiřazujeme mu jeden ze stavů: {kept}, {broken}, {inProgress} nebo {noAction}. Míra jistoty vyjadřuje sílu dostupných důkazů. Každé hodnocení odkazuje na své zdroje, takže si je můžete sami ověřit.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – nestranický projekt sledující plnění politických slibů. Prototyp."
   },
   "home": {
     "eyebrow": "Sledování slibů",
     "title": "Dodrželi slovo?",
-    "intro": "kept.vote porovnává, co politici slíbili, s tím, co skutečně udělali – zda slib splnili, porušili, nebo jeho plnění stále probíhá. Každé hodnocení se opírá o primární zdroje.",
+    "intro": "Nestranické sledování politických slibů: které byly splněny, které porušeny a které se stále plní – vždy s uvedením zdrojů.",
     "stats": {
       "politicians": "Politici",
       "promises": "Sledované sliby",
-      "verified": "Ověřeno"
+      "countries": "Země"
     },
     "politiciansHeading": "Politici",
     "countryFilterLabel": "Filtrování podle země",
@@ -238,6 +238,14 @@
     "primarySource": "Hlavní zdroj",
     "additionalSource": "Další zdroj",
     "lastReviewed": "Naposledy ověřeno {date}",
+    "automated": "Hodnocení AI · čeká na lidskou kontrolu",
+    "unknownReview": "Historie kontroly není k dispozici",
+    "corrections": "Opravy",
+    "commitment": "Závazek",
+    "outcome": "Výsledek",
+    "deadline": "Termín",
+    "institution": "Odpovědná instituce",
+    "measure": "Kritérium úspěchu",
     "editoriallyReviewed": "Redakčně ověřeno",
     "notVerified": "Tento slib zatím nebyl ověřen."
   },

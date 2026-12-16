@@ -56,8 +56,8 @@ Every push to `main` (except changes limited to `research/`, `harvest/`,
 `scout/`, `docs/` or `tests/`) starts a **Workers Build** of `kept-vote`:
 [`scripts/ci_site_build.sh`](./scripts/ci_site_build.sh) runs `build_d1.py`
 and loads the seed into D1 (`npm run db:remote`), then `npm run deploy`
-uploads the Worker. That is how profiles committed by
-[kept-vote-scout](./docs/SCOUT.md) go live without anyone running a command.
+uploads the Worker. The [Scout research workflow](./docs/SCOUT.md) now queues profiles for review.
+Deploy its updated Worker separately before enabling the new data checks on main.
 Build logs: `cf builds list --worker kept-vote`.
 
 ## Deploy a code change

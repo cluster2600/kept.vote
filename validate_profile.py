@@ -26,6 +26,7 @@ import os
 import re
 import sys
 
+from editorial import check_review
 from profile_format import CORE_SECTIONS, OFFICES, parse_confidence
 
 DATA_DIR = os.getenv("DATA_DIR", "data")
@@ -54,7 +55,7 @@ BIO_FIELDS = {
 # required everywhere and checked separately.
 SECTIONS: dict[str, tuple[set[str], set[str]]] = {
     "promises": (
-        {"title", "description", "date_made", "category", "status",
+        {"title", "description", "date_made", "category", "status", "review",
          "confidence_score", "reasoning", "key_evidence",
          "feasibility", "feasibility_basis", "feasibility_note",
          "feasibility_source_url"},
@@ -266,7 +267,13 @@ def check_section(slug: str, section: str, report: Report) -> None:
             where = f"{section}[{rid}]"
         for field in sorted(record.keys() - canonical - {"id", "source_url"}):
             report.legacy(f"{where}: non-canonical field '{field}'")
-        for field in sorted(required):
+        if section == "promises":
+            try:
+                check_review(record)
+            except ValueError as exc:
+                report.error(f"{where}: {exc}")
+        held = section == "promises" and isinstance(record.get("review"), dict) and record["review"].get("kind") == "hold"
+        for field in sorted(required - ({"status", "confidence_score"} if held else set())):
             if record.get(field) in (None, "", []):
                 report.legacy(f"{where}: missing '{field}'")
         sources = _sources(record.get("source_url"))

@@ -11,17 +11,17 @@
   },
   "footer": {
     "methodologyTitle": "Metodoloģija",
-    "methodologyBody": "Katrs solījums tiek vērtēts pēc primārajiem avotiem – likumiem, oficiāliem dokumentiem un valdības datiem – un saņem vienu no statusiem: {kept}, {broken}, {inProgress} vai {noAction}. Ticamības rādītājs atspoguļo pieejamo pierādījumu spēku. Katram verdiktam ir pievienotas saites uz avotiem, lai jūs paši varētu pārbaudīt faktus.",
+    "methodologyBody": "{kept} · {compromise} · {inProgress} · {broken} · {noAction}",
     "tagline": "kept.vote – nepartejisks solījumu uzraudzības rīks. Prototips."
   },
   "home": {
     "eyebrow": "Solījumu uzraudzība",
     "title": "Vai viņi turēja doto vārdu?",
-    "intro": "kept.vote salīdzina politiķu solīto ar viņu faktisko rīcību: vai solījums ir izpildīts, lauzts vai vēl tiek pildīts. Katrs verdikts ir pamatots ar primārajiem avotiem.",
+    "intro": "Nepartejisks politisko solījumu uzraudzības rīks: kuri solījumi ir izpildīti, kuri lauzti un kuri vēl tiek pildīti – ar atsaucēm uz avotiem.",
     "stats": {
       "politicians": "Politiķi",
       "promises": "Uzraudzītie solījumi",
-      "verified": "Pārbaudītie"
+      "countries": "Valstis"
     },
     "politiciansHeading": "Politiķi",
     "countryFilterLabel": "Filtrēt pēc valsts",
@@ -232,6 +232,14 @@
     "primarySource": "Primārais avots",
     "additionalSource": "Papildu avots",
     "lastReviewed": "Pēdējā pārskatīšana: {date}",
+    "automated": "MI vērtējums · gaida cilvēka pārbaudi",
+    "unknownReview": "Pārbaudes vēsture nav pieejama",
+    "corrections": "Labojumi",
+    "commitment": "Apņemšanās",
+    "outcome": "Rezultāts",
+    "deadline": "Termiņš",
+    "institution": "Atbildīgā iestāde",
+    "measure": "Panākumu kritērijs",
     "editoriallyReviewed": "Pārbaudījusi redakcija",
     "notVerified": "Šis solījums vēl nav pārbaudīts."
   },

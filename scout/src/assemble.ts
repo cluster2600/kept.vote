@@ -102,7 +102,7 @@ export interface Assembled {
   urls: string[];
 }
 
-export function assemble(c: Candidate, drafts: Drafts, verdicts: Verdicts, pack: Source[]): Assembled {
+export function assemble(c: Candidate, drafts: Drafts, verdicts: Verdicts, pack: Source[], date: string): Assembled {
   const dropped: { key: string; reason: string }[] = [];
   const urls = new Set<string>();
   const b = drafts.identity.bio as Rec;
@@ -144,7 +144,24 @@ export function assemble(c: Candidate, drafts: Drafts, verdicts: Verdicts, pack:
         return void dropped.push({ key, reason: "only Wikipedia" });
       }
       const clean = tidy(section, rec, pack);
-      out.push({ id: out.length + 1, ...clean, source_url });
+      if (section === "promises") {
+        const [commitment] = urlsFor([rec.commitment_source], pack);
+        const [outcome] = urlsFor([rec.outcome_source], pack);
+        delete clean.commitment_source;
+        delete clean.outcome_source;
+        const cited = (url: string) => source_url.includes(url) && url.startsWith("https://") &&
+          !!host(url) && !WIKIPEDIA.test(host(url).replace(/\.$/, ""));
+        if (!cited(commitment) || !cited(outcome) ||
+            commitment.split("#")[0].replace(/\/$/, "") === outcome.split("#")[0].replace(/\/$/, "")) {
+          return void dropped.push({ key, reason: "needs distinct pledge and outcome sources" });
+        }
+        if (!Array.isArray(rec.key_evidence) || !rec.key_evidence.length ||
+            rec.key_evidence.some(f => typeof f !== "string" || !f.trim() || /^\[?[SR]\d+\]?$/.test(f.trim()))) {
+          return void dropped.push({ key, reason: "needs concrete evidence" });
+        }
+        clean.review = { kind: "automated", date, commitment, outcome };
+      }
+      out.push({ ...clean, id: out.length + 1, source_url });
       source_url.forEach((u) => urls.add(u));
       for (const u of (clean.feasibility_source_url as string[] | undefined) ?? []) urls.add(u);
     });
