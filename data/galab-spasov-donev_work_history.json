@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Prime Minister",
+    "organization": "Government of Bulgaria",
+    "start_date": "2026-05-08",
+    "end_date": null,
+    "description": "Serves as Deputy Prime Minister alongside other deputies in the cabinet of Prime Minister Rumen Radev.",
+    "category": "Government",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Finance",
+    "organization": "Ministry of Finance (Bulgaria)",
+    "start_date": "2026-05-08",
+    "end_date": null,
+    "description": "Heads the Ministry of Finance in the caretaker government formed in May 2026.",
+    "category": "Government",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Prime Minister",
+    "organization": "Government of Bulgaria",
+    "start_date": "2022-08-02",
+    "end_date": "2023-06-06",
+    "description": "Led a caretaker government appointed by President Rumen Radev.",
+    "category": "Government",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/galab-donev-ne-gubja-ravnovesie-ot-visokoto.html"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Deputy Prime Minister",
+    "organization": "Government of Bulgaria",
+    "start_date": "2021-05-12",
+    "end_date": "2021-12-13",
+    "description": "Served as Deputy Prime Minister in the caretaker government of Stefan Yanev.",
+    "category": "Government",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/sacheva-nadjavam-se-galab-donev-da-ne-se-poddade-na-revanshistki-nastroenija-i-na-natiska-na-ulicata.html"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Minister of Labor and Social Policy",
+    "organization": "Government of Bulgaria",
+    "start_date": "2021-05-12",
+    "end_date": "2021-12-13",
+    "description": "Caretaker minister responsible for labor and social policy.",
+    "category": "Government",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/sacheva-nadjavam-se-galab-donev-da-ne-se-poddade-na-revanshistki-nastroenija-i-na-natiska-na-ulicata.html"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Minister of Labor and Social Policy",
+    "organization": "Government of Bulgaria",
+    "start_date": "2017-01-27",
+    "end_date": "2017-05-04",
+    "description": "Served in the caretaker government of Ognyan Gerdzhikov.",
+    "category": "Government",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev"
+    ]
+  }
+]

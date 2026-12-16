@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Create Crisis‑Management Team for energy supply",
+    "description": "Donev announced the formation of a Crisis‑Management Team, headed by Vice‑Minister for the Economy Hristo Aleksiev, to tackle issues with the supply of energy to the country.",
+    "date_made": "2022-08-03",
+    "category": "Energy",
+    "status": "kept",
+    "confidence_score": 0.94,
+    "reasoning": "The team was announced and the source records its establishment, indicating the promise was carried out.",
+    "key_evidence": [
+      "S1"
+    ],
+    "feasibility": "unassessed",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/galab-donev-sazdade-krizisen-shtab-za-energetikata.html"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Return schools to physical in‑classroom education",
+    "description": "Donev confirmed that schools would return to physical in‑classroom education, citing the need for at‑risk youths to be retained within the school system.",
+    "date_made": "2021-09-02",
+    "category": "Education",
+    "status": "kept",
+    "confidence_score": 0.93,
+    "reasoning": "The statement confirming the return to classroom teaching is recorded in the source, showing the promise was implemented.",
+    "key_evidence": [
+      "S1"
+    ],
+    "feasibility": "unassessed",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/galab-donev-v-uslovija-na-pandemija-trjabva-da-zadarzhim-v-klas-decata-v-risk.html"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Protect employees who refuse COVID‑19 vaccination from termination",
+    "description": "Donev confirmed that employees could not be terminated if they refused to be vaccinated, although employers could implement special measures to reduce virus spread.",
+    "date_made": "2021-10-28",
+    "category": "Health",
+    "status": "kept",
+    "confidence_score": 0.92,
+    "reasoning": "The source records the confirmation of the protective measure, indicating the promise was enacted.",
+    "key_evidence": [
+      "S1"
+    ],
+    "feasibility": "unassessed",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/galab-donev-ne-mogat-da-se-otstranjavat-ot-rabota-hora-koito-ne-sa-vaksinirani.html"
+    ]
+  }
+]

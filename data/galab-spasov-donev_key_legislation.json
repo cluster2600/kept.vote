@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "law_name": "State pension increase of 50 Leva per month",
+    "year": "2021",
+    "area": "Social policy",
+    "description": "During his tenure as caretaker Minister of Labour and Social Policy, Donev oversaw a monthly increase of 50 Leva to state‑issued pensions.",
+    "significance": "Raised the income of pensioners across Bulgaria during the caretaker government.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/pensionerite-shte-poluchat-dobavka-ot-50-lv-i-prez-juni.html"
+    ]
+  },
+  {
+    "id": 2,
+    "law_name": "Proposal to raise work‑experience coefficient for pension calculation",
+    "year": "2021",
+    "area": "Social policy",
+    "description": "Donev submitted a proposal to increase the work‑experience coefficient used in pension recalculation from 1.2 to 3.5.",
+    "significance": "Aimed to improve pension amounts by adjusting the calculation methodology.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/sluzhebnoto-pravitelstvo-predlaga-dva-varianta-za-preizchisljavane-na-pensiite.html"
+    ]
+  },
+  {
+    "id": 3,
+    "law_name": "Formation of Crisis‑Management Team for energy supply",
+    "year": "2022",
+    "area": "Energy policy",
+    "description": "Donev announced the creation of a Crisis‑Management Team, headed by Vice‑Minister for the Economy Hristo Aleksiev, to address issues with the supply of energy to the country.",
+    "significance": "Provided a coordinated governmental structure to manage energy‑related crises.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/galab-donev-sazdade-krizisen-shtab-za-energetikata.html"
+    ]
+  },
+  {
+    "id": 4,
+    "law_name": "800 million Leva loan to Bulgargaz",
+    "year": "2022",
+    "area": "Finance / Energy",
+    "description": "The caretaker government under Donev approved an 800 million Leva loan to the primary gas supplier Bulgargaz to ensure gas deliveries throughout the winter months.",
+    "significance": "Secured gas supply for the winter and supported the financial stability of the national energy company.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Galab_Donev",
+      "https://btvnovinite.bg/bulgaria/otpuskat-800-mln-leva-zaem-za-bulgargaz.html"
+    ]
+  }
+]
