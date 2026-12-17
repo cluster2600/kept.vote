@@ -22,7 +22,7 @@ export default function SiteFooter({ dict }: { dict: Dictionary }) {
             noAction: <em>{s.no_action}</em>,
           })}
         </p>
-        <p className="mt-4 text-xs text-slate-400">{dict.footer.tagline}</p>
+        <p className="mt-4 text-xs text-slate-600">{dict.footer.tagline}</p>
       </div>
     </footer>
   );

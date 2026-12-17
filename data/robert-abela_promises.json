@@ -1,0 +1,32 @@
+[
+  {
+    "id": "free-bus-travel",
+    "title": "Extend free public bus travel to all age groups from October 2022",
+    "date_made": "2021-10-11",
+    "category": "Transport",
+    "description": "The 2022 budget of Abela’s government promised to extend fare-free public transport to citizens and residents of Malta and Gozo. This was a government budget commitment.",
+    "status": "kept",
+    "confidence_score": 0.91,
+    "reasoning": "The transport ministry confirms that eligibility extended to the remaining groups on 1 October 2022. Passengers must hold and use a personalised Tallinja card. The finding covers eligible bus services and does not imply that every transport service is free.",
+    "key_evidence": [
+      "The October 2021 budget speech set 1 October 2022 as the start date.",
+      "The responsible ministry confirms the date, eligibility and card requirement."
+    ],
+    "source_url": [
+      "https://finanzi.gov.mt/wp-content/uploads/2023/04/Budget_Speech_2022.pdf",
+      "https://infrastructure.gov.mt/free-public-transport/",
+      "https://primeminister.gov.mt/about/",
+      "https://timesofmalta.com/article/budget-2022-free-bus-service-for-all-by-next-year.907165",
+      "https://www.publictransport.com.mt/terms-and-conditions/?l=2"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "commitment": "https://finanzi.gov.mt/wp-content/uploads/2023/04/Budget_Speech_2022.pdf",
+      "outcome": "https://infrastructure.gov.mt/free-public-transport/",
+      "institution": "Government of Malta and transport ministry",
+      "deadline": "2022-10-01",
+      "measure": "Residents and citizens of all ages can access eligible buses free of fares with a personalised card."
+    }
+  }
+]

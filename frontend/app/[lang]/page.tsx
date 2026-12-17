@@ -158,7 +158,7 @@ export default async function HomePage({ params, searchParams }: Props) {
                       className="mb-3 flex items-baseline gap-2 text-base font-semibold text-slate-900"
                     >
                       {g.name}
-                      <span className="text-sm font-normal text-slate-400">
+                      <span className="text-sm font-normal text-slate-600">
                         {plural(t.politicianCount, g.politicians.length, lang)}
                       </span>
                     </h3>
@@ -250,7 +250,7 @@ function CountryFilter({
         : "border-slate-200 bg-white text-slate-600 hover:border-slate-300"
     }`;
   const count = (active: boolean) =>
-    `tabular-nums ${active ? "text-white/70" : "text-slate-400"}`;
+    `tabular-nums ${active ? "text-white/70" : "text-slate-600"}`;
   return (
     <nav aria-label={dict.home.countryFilterLabel} className="mb-6">
       <ul className="flex flex-wrap gap-2">
@@ -367,7 +367,7 @@ function PoliticianCard({
             showLegend
           />
           {verified === 0 && (
-            <p className="mt-2 text-xs text-slate-400">{t.noVerifiedYet}</p>
+            <p className="mt-2 text-xs text-slate-600">{t.noVerifiedYet}</p>
           )}
         </div>
       ) : (

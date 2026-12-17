@@ -1,0 +1,29 @@
+[
+  {
+    "id": 3,
+    "election": "Maltese general election",
+    "date": "2026-05",
+    "result": "Elected to the fifteenth legislature",
+    "source_url": [
+      "https://www.parlament.mt/en/15th-leg/political-groups/labour-party/abela-robert/"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Maltese general election",
+    "date": "2022-03-26",
+    "result": "Re-elected to the House of Representatives",
+    "source_url": [
+      "https://www.parlament.mt/en/15th-leg/political-groups/labour-party/abela-robert/"
+    ]
+  },
+  {
+    "id": 1,
+    "election": "Maltese general election",
+    "date": "2017-06-03",
+    "result": "Elected to the House of Representatives",
+    "source_url": [
+      "https://www.parlament.mt/en/15th-leg/political-groups/labour-party/abela-robert/"
+    ]
+  }
+]

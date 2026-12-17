@@ -1,0 +1,30 @@
+[
+  {
+    "id": "vat-rate",
+    "title": "Keep VAT from rising during the presidential term",
+    "date_made": "2025-05-13",
+    "category": "Taxation",
+    "description": "During the presidential campaign Dan signed a written assurance that VAT would not rise during his term.",
+    "status": "broken",
+    "confidence_score": 0.97,
+    "reasoning": "The standard rate rose from 19% to 21% on 1 August 2025. Dan signed the promulgation decree after the government took responsibility for the fiscal package before Parliament. The rate breached the promised outcome. The president did not set it alone.",
+    "key_evidence": [
+      "Digi24 reported the signed assurance on 13 May 2025.",
+      "The promulgation decree was published on 25 July.",
+      "The tax authority confirms the new standard rate under Law 141/2025."
+    ],
+    "source_url": [
+      "https://www.digi24.ro/alegeri-prezidentiale-2025/nicusor-dan-a-dat-in-scris-ca-tva-ul-nu-va-fi-majorat-daca-el-devine-presedinte-mesajul-scris-pe-hartie-3238837",
+      "https://static.anaf.ro/static/10/Galati/Vrancea/Modif-TVA-Legea-141-25.pdf",
+      "https://agerpres.ro/politic/2025/07/25/decretul-pentru-promulgarea-legii-privind-unele-masuri-fiscal-bugetare---publicat-in-monitorul-ofici--1471340"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "commitment": "https://www.digi24.ro/alegeri-prezidentiale-2025/nicusor-dan-a-dat-in-scris-ca-tva-ul-nu-va-fi-majorat-daca-el-devine-presedinte-mesajul-scris-pe-hartie-3238837",
+      "outcome": "https://static.anaf.ro/static/10/Galati/Vrancea/Modif-TVA-Legea-141-25.pdf",
+      "institution": "Romanian government and Parliament, with promulgation by the president",
+      "measure": "The standard VAT rate does not increase during the mandate."
+    }
+  }
+]

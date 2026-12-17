@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "role": "President",
+    "organization": "Romania",
+    "start_date": "2025-05-26",
+    "end_date": null,
+    "source_url": [
+      "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984",
+      "https://agerpres.ro/comunicate/2026/12/09/comunicat-de-presa---administratia-prezidentiala--1620876"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Mayor",
+    "organization": "Municipality of Bucharest",
+    "start_date": "2020",
+    "end_date": "2025",
+    "source_url": [
+      "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Deputy for Bucharest",
+    "organization": "Chamber of Deputies",
+    "start_date": "2016",
+    "end_date": "2020-10",
+    "source_url": [
+      "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Researcher",
+    "organization": "Institute of Mathematics of the Romanian Academy",
+    "start_date": "1998",
+    "end_date": "2016",
+    "source_url": [
+      "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984"
+    ]
+  }
+]

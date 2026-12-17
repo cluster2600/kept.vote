@@ -1,0 +1,21 @@
+[
+  {
+    "id": 2,
+    "election": "Norwegian parliamentary election, Oslo",
+    "date": "2025",
+    "result": "Elected for Oslo for the 2025–2029 term",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?aid=810&perid=JGS"
+    ]
+  },
+  {
+    "id": 1,
+    "election": "Norwegian parliamentary election, Oslo",
+    "date": "2009",
+    "result": "Elected to the Storting",
+    "source_url": [
+      "https://www.regjeringen.no/en/the-government/previous-governments/historiske-artikler/offices/prime-minister-since-1814/jonas-gahr-store/id2878145/",
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?aid=810&perid=JGS"
+    ]
+  }
+]

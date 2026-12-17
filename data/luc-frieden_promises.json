@@ -1,0 +1,30 @@
+[
+  {
+    "id": "bellegen-akt-2024",
+    "title": "Raise the main residence purchase tax credit to €40,000 per buyer for 2024",
+    "date_made": "2024-01-31",
+    "category": "Housing",
+    "description": "Frieden and the housing and finance ministers presented a package raising the individual Bëllegen Akt ceiling from €30,000 to €40,000.",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "The public service portal confirms the increased ceiling for qualifying deeds signed from 1 January 2024 through 30 June 2025. This covers the promised 2024 period. The amount is a ceiling on tax relief for an eligible acquisition.",
+    "key_evidence": [
+      "The January package specified a €10,000 increase per person.",
+      "The official guidance confirms coverage of principal residences and a later extension."
+    ],
+    "source_url": [
+      "https://gouvernement.lu/dam-assets/documents/actualites/2024/01/31-mesures-logement-fiscalite/mesures-adoptes-logement-et-fiscalit-31012024.pdf",
+      "https://guichet.public.lu/fr/entreprises/actualites/2025/avril/24-prolongation-hausse-credit-impot.html",
+      "https://gouvernement.lu/fr/gouvernement/luc-frieden/actualites.gouvernement2024%2Bfr%2Bactualites%2Btoutes_actualites%2Bcommuniques%2B2024%2B01-janvier%2B31-mesures-adoptees.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "commitment": "https://gouvernement.lu/dam-assets/documents/actualites/2024/01/31-mesures-logement-fiscalite/mesures-adoptes-logement-et-fiscalit-31012024.pdf",
+      "outcome": "https://guichet.public.lu/fr/entreprises/actualites/2025/avril/24-prolongation-hausse-credit-impot.html",
+      "institution": "Luxembourg government and registration duties administration",
+      "deadline": "2024-12-31",
+      "measure": "Eligible main residence purchases in 2024 qualify for a ceiling of €40,000 per person."
+    }
+  }
+]

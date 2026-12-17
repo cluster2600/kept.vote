@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "election": "Presidential election, second round",
+    "date": "2025-05-18",
+    "result": "Elected with 6,168,642 votes (53.6%)",
+    "source_url": [
+      "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Bucharest mayoral election",
+    "date": "2024-06-09",
+    "result": "Re-elected",
+    "source_url": [
+      "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Bucharest mayoral election",
+    "date": "2020",
+    "result": "Elected",
+    "source_url": [
+      "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Romanian parliamentary election",
+    "date": "2016",
+    "result": "Elected deputy for Bucharest",
+    "source_url": [
+      "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984"
+    ]
+  }
+]

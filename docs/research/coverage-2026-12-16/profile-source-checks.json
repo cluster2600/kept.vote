@@ -1,0 +1,373 @@
+{
+  "method": "HTTPS GET, redirects allowed within HTTPS. SHA-256 covers returned bytes at check time. No body saved. HTTP status alone does not verify evidence. A blocked request has no hash.",
+  "checks": [
+    {
+      "profile": "jonas-gahr-store",
+      "url": "https://www.regjeringen.no/en/dep/smk/organization-map/prime-minister-jonas-gahr-store/id2877186/",
+      "http": "200",
+      "bytes": 59967,
+      "sha256": "173299b56820742dfc2de665896d99b908e485282d225f41ba69cf087a7e4021",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "jonas-gahr-store",
+      "url": "https://www.regjeringen.no/en/the-government/previous-governments/historiske-artikler/offices/prime-minister-since-1814/jonas-gahr-store/id2878145/",
+      "http": "200",
+      "bytes": 55396,
+      "sha256": "61089cba43cb01f253faa20088253bc9c9d03f8dd25f89a6fba3d9a0182dd299",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "jens-stoltenberg",
+      "url": "https://www.regjeringen.no/en/dep/fin/about-the-ministry/minister-of-finance-jens-stoltenberg/id3086196/",
+      "http": "200",
+      "bytes": 59834,
+      "sha256": "7bdbd68ca5b378e4456984beb183ba0e35a4e7514237e2f578a9e7dccb183b14",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "nicusor-dan",
+      "url": "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984",
+      "http": "200",
+      "bytes": 83212,
+      "sha256": "9b0220f47485ace51643533df82174c2955b600583fbaaf3936762cc1db42882",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "nicusor-dan",
+      "url": "https://agerpres.ro/comunicate/2026/12/09/comunicat-de-presa---administratia-prezidentiala--1620876",
+      "http": "200",
+      "bytes": 50127,
+      "sha256": "a00b9c1721c933663c5d86b59b3adadcbb57476826691a94ce4a044ca3df9ef0",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "luc-frieden",
+      "url": "https://gouvernement.lu/en/gouvernement/luc-frieden/biographie.html",
+      "http": "200",
+      "bytes": 73659,
+      "sha256": "dbdb75ddf7ba1c74eb5e6cb2a1fde13d46badabc21f883a9ea0dc8be89f6467b",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "robert-abela",
+      "url": "https://primeminister.gov.mt/about/",
+      "http": "403",
+      "bytes": 0,
+      "sha256": null,
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "ulf-kristersson",
+      "url": "https://www.government.se/press-releases/2026/12/261204-swedens-new-government/",
+      "http": "403",
+      "bytes": 0,
+      "sha256": null,
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "jens-stoltenberg",
+      "url": "https://www.regjeringen.no/en/the-government/previous-governments/historiske-artikler/offices/prime-minister-since-1814/jens-stoltenberg/id549862/",
+      "http": "200",
+      "bytes": 60383,
+      "sha256": "64c5d6c0cc5d2294ceb5c23d456b90bcc290927a5f23955b006af261b41e3a29",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "jonas-gahr-store",
+      "url": "https://www.regjeringen.no/no/aktuelt/statsministerens-innledning-pa-pressekonferanse-om-strom/id3085970/",
+      "http": "200",
+      "bytes": 67678,
+      "sha256": "8718226beb04ce5c911fd0eafb927c76c3fda9301a65a39c05e00b4156bbd9ea",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "robert-abela",
+      "url": "https://departmentofinformation.gov.mt/gov-notice/GovNotices260601",
+      "http": "403",
+      "bytes": 0,
+      "sha256": null,
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "luca-niculescu",
+      "url": "https://agerpres.ro/documentare/2026/10/20/luca-niculescu-investit-prim-ministru-fisa-biografica--1605005",
+      "http": "200",
+      "bytes": 82615,
+      "sha256": "72ad86e548f064c873f70110c5e54c103a83b368a9f3df3c0ef7c657709909dd",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "luca-niculescu",
+      "url": "https://agerpres.ro/comunicate/2026/12/09/comunicat-de-presa---administratia-prezidentiala--1620603",
+      "http": "200",
+      "bytes": 48200,
+      "sha256": "cb1100b79cffe6f5f7e2996e230710d6f48e2a7a3e15cbc2dec5183d9e8932c5",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "ulf-kristersson",
+      "url": "https://www.regeringen.se/sveriges-regering/statsradsberedningen/ulf-kristersson/cv-ulf-kristersson/",
+      "http": "200",
+      "bytes": 200309,
+      "sha256": "ee6d0182fa56b8f54ff3e6bb0688c4f98c92df7f3f8b6955e1737f9268b6379f",
+      "checked_at": "2026-12-16T16:06:59+00:00"
+    },
+    {
+      "profile": "jonas-gahr-store",
+      "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/",
+      "http": "200",
+      "bytes": 193850,
+      "sha256": "08922b09bc4052ee8e0ac7ef21a8debba4fa2e512f508b5aa8647420c32e6ff6",
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "nicusor-dan",
+      "url": "https://www.digi24.ro/alegeri-prezidentiale-2025/nicusor-dan-a-dat-in-scris-ca-tva-ul-nu-va-fi-majorat-daca-el-devine-presedinte-mesajul-scris-pe-hartie-3238837",
+      "http": "200",
+      "bytes": 97757,
+      "sha256": "87ee8e1297d07c135b60873bf86628aac30e22c0fd8b8cc60a71716c5958a15d",
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "ulf-kristersson",
+      "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
+      "http": "200",
+      "bytes": 192134,
+      "sha256": "91168e1c5b80f0c0812ff0d4d833f147706a3b2891fd6a0471d0cdd1d7244627",
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "luca-niculescu",
+      "url": "https://agerpres.ro/documentare/2026/10/20/x--1605048",
+      "http": "200",
+      "bytes": 87918,
+      "sha256": "9e5a3c3932b28e5a31ffd76e1307d775570646915c371808fc7f6cfb5e99224f",
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "jonas-gahr-store",
+      "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/boer-jeg-velge-norgespris/",
+      "http": "200",
+      "bytes": 188952,
+      "sha256": "d9caafa54c3d671faba97e5f09da41a56394220e398649f379cb97f118126aec",
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "nicusor-dan",
+      "url": "https://agerpres.ro/politic/2025/07/25/decretul-pentru-promulgarea-legii-privind-unele-masuri-fiscal-bugetare---publicat-in-monitorul-ofici--1471340",
+      "http": "200",
+      "bytes": 86193,
+      "sha256": "c64ed723ec8122e1df3eff0dc639bf3b520143668ab70ca2d390219a0ea3d014",
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "luc-frieden",
+      "url": "https://gouvernement.lu/dam-assets/documents/actualites/2024/01/31-mesures-logement-fiscalite/mesures-adoptes-logement-et-fiscalit-31012024.pdf",
+      "http": "200",
+      "bytes": 242292,
+      "sha256": "9319a9d7d9d2616a2df483d8ee3dbafc2481547d8d11704c96219b4753b65088",
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "luc-frieden",
+      "url": "https://guichet.public.lu/fr/entreprises/actualites/2025/avril/24-prolongation-hausse-credit-impot.html",
+      "http": "200",
+      "bytes": 175490,
+      "sha256": "7c49bd56c33f61f0263ba21fbd1bd9293343ca2c6f52f0f6d2b91e312ee2d17d",
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "robert-abela",
+      "url": "https://finanzi.gov.mt/wp-content/uploads/2023/04/Budget_Speech_2022.pdf",
+      "http": "403",
+      "bytes": 0,
+      "sha256": null,
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "robert-abela",
+      "url": "https://infrastructure.gov.mt/free-public-transport/",
+      "http": "403",
+      "bytes": 0,
+      "sha256": null,
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "jens-stoltenberg",
+      "url": "https://www.regjeringen.no/no/aktuelt/foreslar-nedtrapping-av-elbilsubsidier/id3124394/",
+      "http": "200",
+      "bytes": 62925,
+      "sha256": "b2d69c962fbc563ff82e8cfbb08a17584b0c9f9c5e26f9e65f1c6261fcea2c9b",
+      "checked_at": "2026-12-16T16:07:00+00:00"
+    },
+    {
+      "profile": "ulf-kristersson",
+      "url": "https://snl.no/Ulf_Kristersson",
+      "http": "200",
+      "bytes": 44017,
+      "sha256": "bce34dc7f781cce9912cc85f119d5825972f34a5f3ce4733a3bf2f0811ed55e2",
+      "checked_at": "2026-12-16T16:07:01+00:00"
+    },
+    {
+      "profile": "nicusor-dan",
+      "url": "https://static.anaf.ro/static/10/Galati/Vrancea/Modif-TVA-Legea-141-25.pdf",
+      "http": "200",
+      "bytes": 195087,
+      "sha256": "38aa44108893e80726428bc9cab9d799e62a51d68207c897d44c2c3ab2101310",
+      "checked_at": "2026-12-16T16:07:01+00:00"
+    },
+    {
+      "profile": "luca-niculescu",
+      "url": "https://www.digifm.ro/stiri/intern/cine-este-luca-niculescu-noul-premier-desemnat-al-romaniei-diplomat-fara-carnet-de-partid-fost-jurnalist-si-ambasador-la-paris-369951",
+      "http": "200",
+      "bytes": 100181,
+      "sha256": "ec083b6f8c60cc66cc760ea28f9aca1d15381b022e0dbc475bcbf14b32190c25",
+      "checked_at": "2026-12-16T16:07:01+00:00"
+    },
+    {
+      "profile": "jens-stoltenberg",
+      "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-forskrifter-fra-1.-januar-2026-fra-finansdepartementet/id3144251/",
+      "http": "200",
+      "bytes": 80828,
+      "sha256": "d02bf0e3b93507b6794e75892426cb10fd10586d53bf0bdc2abcd8d334ba67d2",
+      "checked_at": "2026-12-16T16:07:01+00:00"
+    },
+    {
+      "profile": "luc-frieden",
+      "url": "https://gouvernement.lu/fr/gouvernement/luc-frieden/actualites.gouvernement2024%2Bfr%2Bactualites%2Btoutes_actualites%2Bcommuniques%2B2024%2B01-janvier%2B31-mesures-adoptees.html",
+      "http": "200",
+      "bytes": 79097,
+      "sha256": "52caa78b3d13fd7747e51b1fba2f7477c81ed785efe710b72f31422ee7a459c3",
+      "checked_at": "2026-12-16T16:07:01+00:00"
+    },
+    {
+      "profile": "luc-frieden",
+      "url": "https://gouvernement.lu/fr/actualites/agenda/2026/12-decembre/04-frieden-jordanie-bahrein.html",
+      "http": "200",
+      "bytes": 92110,
+      "sha256": "73149b6c81f579d9b09811663dd97acf31254c4afd4c608ae7fe0af7c55bda26",
+      "checked_at": "2026-12-16T16:07:01+00:00"
+    },
+    {
+      "profile": "ulf-kristersson",
+      "url": "https://www.government.se/speeches/2022/10/statement-of-government-policy/",
+      "http": "403",
+      "bytes": 0,
+      "sha256": null,
+      "checked_at": "2026-12-16T16:07:01+00:00"
+    },
+    {
+      "profile": "ulf-kristersson",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/ny-karnkraft-i-sverige_hb01nu5/",
+      "http": "200",
+      "bytes": 1193499,
+      "sha256": "a95039814571662103dd259fabb19a0827981354f5f28aed34bbba17cc0c31df",
+      "checked_at": "2026-12-16T16:07:02+00:00"
+    },
+    {
+      "profile": "luca-niculescu",
+      "url": "https://agerpres.ro/politic/2026/10/21/luca-niculescu-a-avut-o-convorbire-telefonica-cu-omologul-moldovean-prima-mea-vizita-va-fi-la-chisin--1605293",
+      "http": "200",
+      "bytes": 85885,
+      "sha256": "ee1b1e2553d3c4c4cb39dfbe2eb02f9aa8ba78010fbfef4d01ebdaf53b86a7be",
+      "checked_at": "2026-12-16T16:07:47+00:00"
+    },
+    {
+      "profile": "luca-niculescu",
+      "url": "https://www.gov.md/ro/comunicate-de-presa/premierul-vasile-tofan-dupa-intrevederea-cu-omologul-sau-roman-luca-niculescu",
+      "http": "403",
+      "bytes": 0,
+      "sha256": null,
+      "checked_at": "2026-12-16T16:07:47+00:00"
+    },
+    {
+      "profile": "robert-abela",
+      "url": "https://www.parlament.mt/en/15th-leg/political-groups/labour-party/abela-robert/",
+      "http": "403",
+      "bytes": 0,
+      "sha256": null,
+      "checked_at": "2026-12-16T16:10:47+00:00"
+    },
+    {
+      "profile": "ulf-kristersson",
+      "url": "https://www.riksdagen.se/sv/ledamoter-och-partier/ledamot/ulf-kristersson_e7e4132a-b4df-11d5-8079-0040ca16072a/",
+      "http": "200",
+      "bytes": 482036,
+      "sha256": "126363eebc22d38b8c9a5a26fb6165abcec7a928bb26c2a71cd3188c062687a3",
+      "checked_at": "2026-12-16T16:10:48+00:00"
+    },
+    {
+      "profile": "luc-frieden",
+      "url": "https://www.chd.lu/sites/default/files/2023-12/CRO_01_2023-2028_Internet.pdf",
+      "http": "200",
+      "bytes": 3003427,
+      "sha256": "1bb5d21d44311a7d46fda0a02117cc6e6d8897bc1f4cf44db2d2e4aa98f68216",
+      "checked_at": "2026-12-16T16:10:48+00:00"
+    },
+    {
+      "profile": "jonas-gahr-store",
+      "url": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?aid=810&perid=JGS",
+      "http": "200",
+      "bytes": 95725,
+      "sha256": "61dfb484476b94d57dbd6f436e39f2581276ba8ecce6d370ddb3700bc94857b2",
+      "checked_at": "2026-12-16T16:10:47+00:00"
+    },
+    {
+      "profile": "luca-niculescu",
+      "url": "https://agerpres.ro/x/2026/10/29/x--1607410",
+      "http": "200",
+      "bytes": 85739,
+      "sha256": "f46572c7e798af2fdd70a300081b7ab1e6c67170e9fde137dec89acda9cfc840",
+      "checked_at": "2026-12-16T16:14:15+00:00"
+    },
+    {
+      "profile": "jens-stoltenberg",
+      "url": "https://www.stortinget.no/en/in-english/members-of-the-storting/members/s/stoltenberg-jens/",
+      "http": "200",
+      "bytes": 63199,
+      "sha256": "3f1f7bce851f2a75c7f5df822d150cc35f9cb10de60aabc47c606063faac5651",
+      "checked_at": "2026-12-16T16:14:15+00:00"
+    },
+    {
+      "profile": "ulf-kristersson",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/protokoll/protokoll-20222310-tisdagen-den-18-oktober_ha0910/html/",
+      "http": "200",
+      "bytes": 355509,
+      "sha256": "9c842b1185307c4326542507adf64584245777a861f9cc65431e38223c1c22cd",
+      "checked_at": "2026-12-16T16:15:12+00:00"
+    },
+    {
+      "profile": "ulf-kristersson",
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/sveriges-nya-regering/",
+      "http": "200",
+      "bytes": 206080,
+      "sha256": "ddd3cf7ede6dd935946eda5dbf3f591bd0682ede2c648ec21e1a175fe9fd3734",
+      "checked_at": "2026-12-16T16:15:12+00:00"
+    },
+    {
+      "profile": "robert-abela",
+      "url": "https://timesofmalta.com/article/budget-2022-free-bus-service-for-all-by-next-year.907165",
+      "http": "200",
+      "bytes": 46484,
+      "sha256": "3eab7b31fd0932421668c630c42f4e089c5adc202210a2fe9809fb1717f4f5b8",
+      "checked_at": "2026-12-16T16:15:12+00:00"
+    },
+    {
+      "profile": "robert-abela",
+      "url": "https://www.publictransport.com.mt/terms-and-conditions/?l=2",
+      "http": "200",
+      "bytes": 1540188,
+      "sha256": "68b9446360e48a1b9a4eb6b5f148e62bf172ea3391b7fe2a83db7a26c694c6de",
+      "checked_at": "2026-12-16T16:15:12+00:00"
+    },
+    {
+      "profile": "robert-abela",
+      "url": "https://timesofmalta.com/article/crowds-gather-valletta-robert-abela-sworn-third-time.1129333",
+      "http": "200",
+      "bytes": 64713,
+      "sha256": "0bd54dbd9a5c536fee7182a10c23e33ecbb898261c7ed8e658fa3a68ed20376f",
+      "checked_at": "2026-12-16T16:15:12+00:00"
+    }
+  ]
+}

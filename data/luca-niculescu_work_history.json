@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister",
+    "organization": "Government of Romania",
+    "start_date": "2026-10-20",
+    "end_date": null,
+    "source_url": [
+      "https://agerpres.ro/documentare/2026/10/20/luca-niculescu-investit-prim-ministru-fisa-biografica--1605005",
+      "https://agerpres.ro/documentare/2026/10/20/x--1605048",
+      "https://agerpres.ro/comunicate/2026/12/09/comunicat-de-presa---administratia-prezidentiala--1620603",
+      "https://www.digifm.ro/stiri/intern/cine-este-luca-niculescu-noul-premier-desemnat-al-romaniei-diplomat-fara-carnet-de-partid-fost-jurnalist-si-ambasador-la-paris-369951"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Ambassador to France, Monaco and Andorra",
+    "organization": "Romanian Ministry of Foreign Affairs",
+    "start_date": "2016",
+    "end_date": "2022",
+    "source_url": [
+      "https://agerpres.ro/documentare/2026/10/20/luca-niculescu-investit-prim-ministru-fisa-biografica--1605005"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Journalist",
+    "organization": "Romanian and French media",
+    "start_date": "1992",
+    "end_date": "2016",
+    "source_url": [
+      "https://agerpres.ro/documentare/2026/10/20/luca-niculescu-investit-prim-ministru-fisa-biografica--1605005"
+    ]
+  }
+]

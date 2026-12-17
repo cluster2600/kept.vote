@@ -1,0 +1,29 @@
+[
+  {
+    "id": "first-foreign-visit",
+    "title": "Make Chișinău the first foreign visit as prime minister",
+    "date_made": "2026-10-21",
+    "category": "Diplomacy",
+    "description": "After a call with Moldovan Prime Minister Vasile Tofan, Niculescu announced that his first foreign visit would be to Chișinău.",
+    "status": "kept",
+    "confidence_score": 0.96,
+    "reasoning": "The Moldovan government records the meeting in Chișinău on 27 October and explicitly identifies it as his first trip abroad in office. The visit alone cannot establish delivery of the infrastructure projects discussed.",
+    "key_evidence": [
+      "21 October 2026 — Niculescu announced the agreed destination.",
+      "27 October 2026 — The host government confirmed the meeting and sequence of visits."
+    ],
+    "source_url": [
+      "https://agerpres.ro/politic/2026/10/21/luca-niculescu-a-avut-o-convorbire-telefonica-cu-omologul-moldovean-prima-mea-vizita-va-fi-la-chisin--1605293",
+      "https://www.gov.md/ro/comunicate-de-presa/premierul-vasile-tofan-dupa-intrevederea-cu-omologul-sau-roman-luca-niculescu",
+      "https://agerpres.ro/x/2026/10/29/x--1607410"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "commitment": "https://agerpres.ro/politic/2026/10/21/luca-niculescu-a-avut-o-convorbire-telefonica-cu-omologul-moldovean-prima-mea-vizita-va-fi-la-chisin--1605293",
+      "outcome": "https://www.gov.md/ro/comunicate-de-presa/premierul-vasile-tofan-dupa-intrevederea-cu-omologul-sau-roman-luca-niculescu",
+      "institution": "Office of the Prime Minister of Romania",
+      "measure": "The host confirms that the first foreign trip in office was to Chișinău."
+    }
+  }
+]

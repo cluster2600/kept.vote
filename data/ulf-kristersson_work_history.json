@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister",
+    "organization": "Government of Sweden",
+    "start_date": "2022",
+    "end_date": null,
+    "source_url": [
+      "https://www.regeringen.se/sveriges-regering/statsradsberedningen/ulf-kristersson/cv-ulf-kristersson/",
+      "https://www.government.se/press-releases/2026/12/261204-swedens-new-government/",
+      "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
+      "https://snl.no/Ulf_Kristersson",
+      "https://www.regeringen.se/pressmeddelanden/2026/12/sveriges-nya-regering/"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Party leader",
+    "organization": "Moderaterna",
+    "start_date": "2017",
+    "end_date": null,
+    "source_url": [
+      "https://www.regeringen.se/sveriges-regering/statsradsberedningen/ulf-kristersson/cv-ulf-kristersson/"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member",
+    "organization": "Riksdag",
+    "start_date": "2014",
+    "end_date": "2022",
+    "source_url": [
+      "https://www.regeringen.se/sveriges-regering/statsradsberedningen/ulf-kristersson/cv-ulf-kristersson/"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister for Social Security",
+    "organization": "Government of Sweden",
+    "start_date": "2010",
+    "end_date": "2014",
+    "source_url": [
+      "https://www.regeringen.se/sveriges-regering/statsradsberedningen/ulf-kristersson/cv-ulf-kristersson/"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ev-vat-2026",
+    "title": "Lower the electric car VAT exemption ceiling to NOK 300,000 in 2026",
+    "date_made": "2025-10-15",
+    "category": "Taxation",
+    "description": "Stoltenberg presented the government’s plan to scale back electric car tax relief. The 2026 budget proposal specified a reduction from NOK 500,000 to NOK 300,000.",
+    "status": "kept",
+    "confidence_score": 0.94,
+    "reasoning": "The Finance Ministry lists the reduced ceiling among the changes taking effect in January 2026. This assessment covers the first reduction only. The separate proposal for 2027 requires its own review.",
+    "key_evidence": [
+      "The budget proposed a NOK 200,000 reduction in the exempt portion of the purchase price.",
+      "The ministry’s implementation notice records the new NOK 300,000 limit."
+    ],
+    "source_url": [
+      "https://www.regjeringen.no/no/aktuelt/foreslar-nedtrapping-av-elbilsubsidier/id3124394/",
+      "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-forskrifter-fra-1.-januar-2026-fra-finansdepartementet/id3144251/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "commitment": "https://www.regjeringen.no/no/aktuelt/foreslar-nedtrapping-av-elbilsubsidier/id3124394/",
+      "outcome": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-forskrifter-fra-1.-januar-2026-fra-finansdepartementet/id3144251/",
+      "institution": "Norwegian Ministry of Finance and Storting",
+      "deadline": "2026-01-01",
+      "measure": "The exempt portion of an eligible electric car purchase falls to NOK 300,000."
+    }
+  }
+]

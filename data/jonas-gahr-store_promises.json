@@ -1,0 +1,29 @@
+[
+  {
+    "id": "norgespris",
+    "title": "Offer households a fixed electricity price of 40 øre per kWh before VAT",
+    "date_made": "2025-01-31",
+    "category": "Energy",
+    "description": "Støre presented Norgespris as an optional nationwide alternative to the ordinary support scheme for homes and holiday properties.",
+    "status": "kept",
+    "confidence_score": 0.96,
+    "reasoning": "The regulator confirms that households could choose the tariff from 1 October 2025. The rate applies to eligible consumption. Grid charges, taxes and usage above the monthly limits can still change the total bill.",
+    "key_evidence": [
+      "The rate is 40 øre per kWh before VAT, or 50 øre where full VAT applies.",
+      "Monthly limits are 5,000 kWh for homes and 1,000 kWh for holiday properties."
+    ],
+    "source_url": [
+      "https://www.regjeringen.no/no/aktuelt/statsministerens-innledning-pa-pressekonferanse-om-strom/id3085970/",
+      "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/boer-jeg-velge-norgespris/",
+      "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "commitment": "https://www.regjeringen.no/no/aktuelt/statsministerens-innledning-pa-pressekonferanse-om-strom/id3085970/",
+      "outcome": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/boer-jeg-velge-norgespris/",
+      "institution": "Norwegian government and electricity regulator (RME)",
+      "measure": "An optional tariff at the announced base rate is available to households."
+    }
+  }
+]

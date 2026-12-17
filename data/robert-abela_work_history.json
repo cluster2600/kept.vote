@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister, latest appointment",
+    "organization": "Government of Malta",
+    "start_date": "2026-06-01",
+    "end_date": null,
+    "source_url": [
+      "https://departmentofinformation.gov.mt/gov-notice/GovNotices260601",
+      "https://primeminister.gov.mt/about/",
+      "https://timesofmalta.com/article/crowds-gather-valletta-robert-abela-sworn-third-time.1129333"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prime Minister, previous administration",
+    "organization": "Government of Malta",
+    "start_date": "2022-03-28",
+    "end_date": "2026-06-01",
+    "source_url": [
+      "https://primeminister.gov.mt/about/",
+      "https://departmentofinformation.gov.mt/gov-notice/GovNotices260601"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Prime Minister, first administration",
+    "organization": "Government of Malta",
+    "start_date": "2020-01-13",
+    "end_date": "2022-03-28",
+    "source_url": [
+      "https://primeminister.gov.mt/about/"
+    ]
+  }
+]

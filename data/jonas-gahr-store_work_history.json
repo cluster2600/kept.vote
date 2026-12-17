@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister",
+    "organization": "Government of Norway",
+    "start_date": "2021-10-14",
+    "end_date": null,
+    "source_url": [
+      "https://www.regjeringen.no/en/dep/smk/organization-map/prime-minister-jonas-gahr-store/id2877186/",
+      "https://www.regjeringen.no/en/the-government/previous-governments/historiske-artikler/offices/prime-minister-since-1814/jonas-gahr-store/id2878145/"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Health and Care Services",
+    "organization": "Government of Norway",
+    "start_date": "2012",
+    "end_date": "2013",
+    "source_url": [
+      "https://www.regjeringen.no/en/the-government/previous-governments/historiske-artikler/offices/prime-minister-since-1814/jonas-gahr-store/id2878145/"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Foreign Affairs",
+    "organization": "Government of Norway",
+    "start_date": "2005",
+    "end_date": "2012",
+    "source_url": [
+      "https://www.regjeringen.no/en/dep/smk/organization-map/prime-minister-jonas-gahr-store/id2877186/"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Chief of Staff",
+    "organization": "World Health Organization",
+    "start_date": "1998",
+    "end_date": "2000",
+    "source_url": [
+      "https://www.regjeringen.no/en/dep/smk/organization-map/prime-minister-jonas-gahr-store/id2877186/"
+    ]
+  }
+]

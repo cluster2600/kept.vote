@@ -62,7 +62,7 @@ export default function LanguageSwitcher({
     <details ref={ref} className="relative">
       <summary
         className="flex cursor-pointer list-none items-center gap-1.5 rounded-md px-2 py-1 text-sm font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900 [&::-webkit-details-marker]:hidden"
-        aria-label={`${label}: ${AUTONYMS[lang]}`}
+        aria-label={`${lang.toUpperCase()} – ${label}: ${AUTONYMS[lang]}`}
       >
         <svg viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4" aria-hidden>
           <path
@@ -92,7 +92,7 @@ export default function LanguageSwitcher({
               }`}
             >
               {AUTONYMS[l]}
-              <span className="text-xs uppercase text-slate-400">{l}</span>
+              <span className="text-xs uppercase text-slate-600">{l}</span>
             </Link>
           </li>
         ))}

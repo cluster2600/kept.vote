@@ -1,0 +1,29 @@
+[
+  {
+    "id": "reactor-restrictions",
+    "title": "Remove the ten-reactor limit and the restriction to existing nuclear sites",
+    "date_made": "2022-10-18",
+    "category": "Energy",
+    "description": "Kristersson’s statement of government policy committed to removing two statutory limits on nuclear power development.",
+    "status": "kept",
+    "confidence_score": 0.96,
+    "reasoning": "The Riksdag approved amendments allowing new locations and more than ten reactors in simultaneous operation. They took effect on 1 January 2024. This records a legal change and makes no finding about construction or electricity output.",
+    "key_evidence": [
+      "The policy statement identified both restrictions in the Environmental Code.",
+      "The Riksdag’s decision on report 2023/24:NU5 confirms both changes."
+    ],
+    "source_url": [
+      "https://www.government.se/speeches/2022/10/statement-of-government-policy/",
+      "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/ny-karnkraft-i-sverige_hb01nu5/",
+      "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/protokoll/protokoll-20222310-tisdagen-den-18-oktober_ha0910/html/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-16",
+      "commitment": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/protokoll/protokoll-20222310-tisdagen-den-18-oktober_ha0910/html/",
+      "outcome": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/ny-karnkraft-i-sverige_hb01nu5/",
+      "institution": "Government of Sweden and Riksdag",
+      "measure": "Both statutory restrictions are removed and the amendments take effect."
+    }
+  }
+]

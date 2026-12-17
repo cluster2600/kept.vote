@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister",
+    "organization": "Government of Luxembourg",
+    "start_date": "2023-11-17",
+    "end_date": null,
+    "source_url": [
+      "https://gouvernement.lu/en/gouvernement/luc-frieden/biographie.html",
+      "https://gouvernement.lu/fr/actualites/agenda/2026/12-decembre/04-frieden-jordanie-bahrein.html"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Cabinet minister in several portfolios",
+    "organization": "Government of Luxembourg",
+    "start_date": "1998",
+    "end_date": "2013",
+    "source_url": [
+      "https://gouvernement.lu/en/gouvernement/luc-frieden/biographie.html"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member",
+    "organization": "Chamber of Deputies",
+    "start_date": "1994",
+    "end_date": "1998",
+    "source_url": [
+      "https://gouvernement.lu/en/gouvernement/luc-frieden/biographie.html"
+    ]
+  }
+]

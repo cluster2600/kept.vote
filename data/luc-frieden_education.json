@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "institution": "Harvard Law School",
+    "field": "Master of Laws",
+    "years": "1988",
+    "source_url": [
+      "https://gouvernement.lu/en/gouvernement/luc-frieden/biographie.html"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of Cambridge",
+    "field": "Comparative law",
+    "years": "1987",
+    "source_url": [
+      "https://gouvernement.lu/en/gouvernement/luc-frieden/biographie.html"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "field": "Business law",
+    "years": "1986",
+    "source_url": [
+      "https://gouvernement.lu/en/gouvernement/luc-frieden/biographie.html"
+    ]
+  }
+]

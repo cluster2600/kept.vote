@@ -32,7 +32,7 @@ export default function PortraitImage({
     return (
       <span
         aria-hidden
-        className={`${box} flex items-center justify-center font-semibold text-slate-400 ${initialsClassName}`}
+        className={`${box} flex items-center justify-center font-semibold text-slate-600 ${initialsClassName}`}
       >
         {initials}
       </span>
