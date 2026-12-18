@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Luxembourg Socialist Workers' Party (LSAP); formerly Pirate Party",
   "birth_date": "1989-11-13",
-  "bio": "Ben Polidori is a Luxembourgish politician born in Esch-sur-Alzette who has served as a Chamber deputy for North since 24 October 2023. Originally a Pirate Party member, he left in 2024, sat briefly as an independent, and joined the LSAP."
+  "bio": "Ben Polidori is a Luxembourgish politician born in Esch-sur-Alzette who has served as a Chamber deputy for North since 24 October 2023. Originally a Pirate Party member, he left in 2024, sat briefly as an independent, and joined the LSAP.",
+  "portrait": {
+    "file": "ben-polidori.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Echternach_09-2024%2C_Ben_Polidori_%28101%29.jpg",
+    "author": "GilPe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }
