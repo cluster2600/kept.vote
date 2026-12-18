@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Independent",
   "birth_date": "1973-11-02",
-  "bio": "Dimitris Papastergiou is a Greek politician and engineer who has served as Minister for Digital Governance since 27 June 2023, having previously served as mayor of Trikala from 2014 to 2023. He studied at the National Technical University of Athens."
+  "bio": "Dimitris Papastergiou is a Greek politician and engineer who has served as Minister for Digital Governance since 27 June 2023, having previously served as mayor of Trikala from 2014 to 2023. He studied at the National Technical University of Athens.",
+  "portrait": {
+    "file": "dimitris-papastergiou.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dimitrios_PAPASTERGIOU.jpg",
+    "author": "European Union",
+    "license": "Attribution",
+    "license_url": null,
+    "retrieved": "2026-12-18"
+  }
 }
