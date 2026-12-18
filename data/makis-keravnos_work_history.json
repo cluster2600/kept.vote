@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Finance",
+    "organization": "Ministry of Finance (Christodoulides Government)",
+    "start_date": "2023-03-01",
+    "end_date": null,
+    "description": "Serving as finance minister since March 2023; between 18 November and 11 December 2025 he acted as Eurogroup president after Paschal Donohoe quit, until Kyriakos Pierrakakis was elected.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Makis_Keravnos"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "CEO, Hellenic Bank",
+    "organization": "Hellenic Bank",
+    "start_date": "2005-09",
+    "end_date": "2014-09",
+    "description": "Chief executive of Hellenic Bank, then Cyprus's third-largest bank, from September 2005 to September 2014; chairman of the Cyprus Broadcasting Corporation board 2006-2009.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Makis_Keravnos"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Finance (first tenure)",
+    "organization": "Ministry of Finance (Papadopoulos Government)",
+    "start_date": "2004-05",
+    "end_date": "2005-08",
+    "description": "First held the finance portfolio from May 2004, representing Cyprus in EU Council of Ministers meetings and playing a key role in ushering Cyprus into the ERM in May 2004 on the path to eurozone entry in January 2008.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Makis_Keravnos"
+    ]
+  }
+]
