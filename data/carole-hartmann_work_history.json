@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for East",
+    "organization": "Chamber of Deputies (DP)",
+    "start_date": "2018-12-06",
+    "end_date": null,
+    "description": "First took office on 6 December 2018 succeeding Lex Delles; re-elected in the 2023 general election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carole_Hartmann"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "President of the Democratic Party (DP)",
+    "organization": "DP",
+    "start_date": "2025-04-27",
+    "end_date": null,
+    "description": "Assumed the DP presidency on 27 April 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carole_Hartmann"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Mayor of Echternach",
+    "organization": "City of Echternach",
+    "start_date": "2023",
+    "end_date": null,
+    "description": "Serving as mayor of Echternach since 2023 alongside her parliamentary mandate.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carole_Hartmann"
+    ]
+  }
+]
