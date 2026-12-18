@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "institution": "University College Galway (University of Galway)",
+    "qualification": "Bachelor's degree",
+    "field": "Psychology",
+    "detail": "Bachelor's degree in psychology, earned in the late 1970s; later returned for a law degree in 1989.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of Leeds",
+    "qualification": "Master's degree",
+    "field": "Clinical psychology",
+    "years": "1981",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "University College Galway (University of Galway)",
+    "qualification": "Law degree",
+    "field": "Law",
+    "years": "1989",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 4,
+    "institution": "King's Inns",
+    "qualification": "Barrister (degree of barrister-at-law)",
+    "years": "1991",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "election": "Galway City Council election, No. 2 LEA",
+    "date": "1999",
+    "role_sought": "City councillor (Labour)",
+    "result": "Elected with 457 first-preference votes (11.1%)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Galway City Council election, No. 3 LEA",
+    "date": "2004",
+    "role_sought": "City councillor (Labour)",
+    "result": "Elected with 1,265 first-preference votes (15.7%); became Mayor of Galway",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Irish general election, Galway West",
+    "date": "2007",
+    "role_sought": "Teachta Dála (Independent)",
+    "result": "Not elected; 2,006 first-preference votes (3.7%)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Galway City Council election, City West LEA",
+    "date": "2009",
+    "role_sought": "City councillor (Independent)",
+    "result": "Elected with 1,180 first-preference votes (13.4%)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 5,
+    "election": "Irish general election, Galway West",
+    "date": "2011",
+    "role_sought": "Teachta Dála (Independent)",
+    "result": "Not elected; 4,766 first-preference votes (7.9%), losing the last seat to Fine Gael's Seán Kyne by 17 votes after a recount",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 6,
+    "election": "Galway City Council election, City West LEA",
+    "date": "2014",
+    "role_sought": "City councillor (Independent)",
+    "result": "Elected with 1,513 first-preference votes (17.6%)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 7,
+    "election": "Irish general election, Galway West",
+    "date": "2016",
+    "role_sought": "Teachta Dála (Independent)",
+    "result": "Elected with 4,877 first-preference votes (7.6%)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 8,
+    "election": "Irish general election, Galway West",
+    "date": "2020",
+    "role_sought": "Teachta Dála (Independent)",
+    "result": "Re-elected with 5,439 first-preference votes (9.0%) on the 12th count",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 9,
+    "election": "Irish general election, Galway West",
+    "date": "2024",
+    "role_sought": "Teachta Dála (Independent)",
+    "result": "Re-elected with 6,747 first-preference votes (11.2%)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  },
+  {
+    "id": 10,
+    "election": "Irish presidential election",
+    "date": "2025-10-24",
+    "role_sought": "President of Ireland (Independent)",
+    "result": "Elected with 914,143 first-preference votes (63.4%), the largest personal first-preference mandate in the Republic's history",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Catherine_Connolly"
+    ]
+  }
+]
