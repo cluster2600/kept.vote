@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Education, Religious Affairs and Sports",
+    "organization": "Ministry of Education (Mitsotakis II Cabinet)",
+    "start_date": "2025-03-15",
+    "end_date": null,
+    "description": "Assumed office on 15 March 2025, succeeding Kyriakos Pierrakakis.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sofia_Zacharaki"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Social Cohesion and Family",
+    "organization": "Ministry of Social Cohesion and the Family (Mitsotakis II Cabinet)",
+    "start_date": "2023-06-27",
+    "end_date": "2025-03-15",
+    "description": "Served from 27 June 2023; succeeded by Domna Michailidou on moving to education.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sofia_Zacharaki"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Deputy Minister of Tourism",
+    "organization": "Ministry of Tourism (Mitsotakis I Cabinet)",
+    "start_date": "2021-01-04",
+    "end_date": "2023-05-26",
+    "description": "Deputy tourism minister from 4 January 2021, succeeding Manos Konsolas, until May 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sofia_Zacharaki"
+    ]
+  }
+]
