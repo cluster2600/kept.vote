@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Finance",
+    "organization": "Government of Latvia (Kariņš/Siliņa Cabinets)",
+    "start_date": "2022-12-14",
+    "end_date": "2026-05-28",
+    "description": "Served from 14 December 2022 until May 2026; ex-officio Nordic Investment Bank governor.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Arvils_A%C5%A1eradens"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Economics; Deputy Prime Minister",
+    "organization": "Government of Latvia (Kučinskis Cabinet)",
+    "start_date": "2016-02-11",
+    "end_date": "2019-01-23",
+    "description": "Economics minister and deputy prime minister under Māris Kučinskis.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Arvils_A%C5%A1eradens"
+    ]
+  }
+]
