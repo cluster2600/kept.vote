@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "Jerusalem municipal election",
+    "date": "2003",
+    "role_sought": "Jerusalem City Councillor",
+    "result": "Elected to the Jerusalem City Council",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Yitzhak_Goldknopf"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Israeli legislative election (United Torah Judaism list)",
+    "date": "2022",
+    "role_sought": "Member of the Knesset (first on UTJ list)",
+    "result": "Elected to the 25th Knesset; resigned his seat on 6 January 2023 under the Norwegian Law after becoming housing minister",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Yitzhak_Goldknopf"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Israeli legislative election",
+    "date": "2026",
+    "role_sought": "Member of the Knesset (United Torah Judaism)",
+    "result": "Re-elected to the Knesset; appointed housing minister again in December 2026 and resigned his seat under the Norwegian Law",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Yitzhak_Goldknopf"
+    ]
+  }
+]
