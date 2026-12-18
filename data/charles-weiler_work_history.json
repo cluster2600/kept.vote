@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for North",
+    "organization": "Chamber of Deputies (CSV)",
+    "start_date": "2023-10-24",
+    "end_date": null,
+    "description": "Serving as a North deputy since 24 October 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Charles_Weiler"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Mayor of Diekirch",
+    "organization": "City of Diekirch",
+    "start_date": "2023-07-11",
+    "end_date": null,
+    "description": "Assumed office on 11 July 2023 and focuses parliamentary work on northern Luxembourg.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Charles_Weiler"
+    ]
+  }
+]
