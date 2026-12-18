@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Minister for Justice",
+    "organization": "Ministry of Justice (Mitsotakis II Cabinet)",
+    "start_date": "2023-06-27",
+    "end_date": null,
+    "description": "Serving as deputy justice minister from 27 June 2023.",
+    "source_url": [
+      "https://el.wikipedia.org/wiki/%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7%CF%82_%CE%9C%CF%80%CE%BF%CF%8D%CE%B3%CE%B1%CF%82",
+      "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Hellenic Parliament",
+    "organization": "Hellenic Parliament (New Democracy)",
+    "start_date": "2019-07-07",
+    "end_date": null,
+    "description": "MP since 7 July 2019; before deputy ministership he served as secretary general of the Ministry of Justice (to 2021).",
+    "source_url": [
+      "https://el.wikipedia.org/wiki/%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7%CF%82_%CE%9C%CF%80%CE%BF%CF%8D%CE%B3%CE%B1%CF%82",
+      "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis"
+    ]
+  }
+]
