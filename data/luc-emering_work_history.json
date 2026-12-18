@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for South",
+    "organization": "Chamber of Deputies (DP)",
+    "start_date": "2023-10-24",
+    "end_date": null,
+    "description": "Elected in the 2023 general election for the South constituency.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Luc_Emering"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "First Deputy Mayor of Dippach",
+    "organization": "Commune of Dippach",
+    "start_date": "2023-07-03",
+    "end_date": null,
+    "description": "Became first deputy mayor on 3 July 2023 after election as a Dippach councillor in the 2017 communal elections.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Luc_Emering"
+    ]
+  }
+]
