@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "election": "Danish general election",
+    "date": "2015",
+    "role_sought": "Member of the Folketing (Liberal Alliance)",
+    "result": "Elected with 3,076 personal votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Christina_Egelund",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Danish general election",
+    "date": "2019",
+    "role_sought": "Member of the Folketing (Liberal Alliance)",
+    "result": "Received 2,026 votes and was not re-elected",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Christina_Egelund",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Danish general election",
+    "date": "2022",
+    "role_sought": "Member of the Folketing (Moderates)",
+    "result": "Elected to the Folketing for the Moderates",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Christina_Egelund",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  }
+]
