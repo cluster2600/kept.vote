@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies",
+    "organization": "Chamber of Deputies (LSAP)",
+    "start_date": "1988",
+    "end_date": null,
+    "description": "First elected in 1989 (infobox record from 1988) and a member of the national legislature until her appointment as health minister in 2013 (Chamber biography), returning to parliament thereafter.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lydia_Mutsch"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Health and Minister for Equal Opportunities",
+    "organization": "Government of Luxembourg (Bettel I Government)",
+    "start_date": "2013-12",
+    "end_date": "2018-12",
+    "description": "Served from December 2013 to December 2018 under Xavier Bettel.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lydia_Mutsch"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Mayor of Esch-sur-Alzette",
+    "organization": "City of Esch-sur-Alzette",
+    "start_date": "2000",
+    "end_date": "2013",
+    "description": "Mayor of Esch-sur-Alzette from 2000 to 2013, having entered local politics after her parliamentary election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lydia_Mutsch"
+    ]
+  }
+]
