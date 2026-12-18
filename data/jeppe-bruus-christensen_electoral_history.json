@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "election": "Danish general election",
+    "date": "2011",
+    "role_sought": "Member of the Folketing (Social Democrats)",
+    "result": "Received 2,706 votes — not enough for a seat, but became the Social Democrats' primary substitute in the Greater Copenhagen constituency; temporary member during the 2011-2015 term",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jeppe_Bruus_Christensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Danish general election",
+    "date": "2015",
+    "role_sought": "Member of the Folketing (Social Democrats)",
+    "result": "Received 2,806 votes and again became primary substitute; substitute for Mogens Lykketoft from 4 July 2015 to 30 September 2016",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jeppe_Bruus_Christensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Danish general election",
+    "date": "2019",
+    "role_sought": "Member of the Folketing (Social Democrats)",
+    "result": "Elected to the Folketing with 4,397 votes, and a member continuously since",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jeppe_Bruus_Christensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  }
+]

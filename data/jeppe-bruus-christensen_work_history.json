@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Defence",
+    "organization": "Ministry of Defence (Frederiksen III Cabinet)",
+    "start_date": "2026-06-03",
+    "end_date": null,
+    "description": "Appointed defence minister in Mette Frederiksen's third cabinet on 3 June 2026, succeeding Troels Lund Poulsen.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jeppe_Bruus_Christensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for the Green Transition (Three-Partite Agreement)",
+    "organization": "Ministry of Green Transition (Frederiksen II Cabinet)",
+    "start_date": "2024-08-29",
+    "end_date": "2026-06-03",
+    "description": "Appointed in the 29 August 2024 cabinet reshuffle to implement the Green Three-Partite Agreement.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jeppe_Bruus_Christensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Folketing (Social Democrats)",
+    "organization": "Folketing",
+    "start_date": "2019-06-05",
+    "end_date": null,
+    "description": "Elected at the 2019 general election with 4,397 votes; previously a temporary member during the 2011-2015 term and primary substitute for the Greater Copenhagen constituency.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jeppe_Bruus_Christensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister for Taxation",
+    "organization": "Ministry of Taxation (Frederiksen I/II Cabinets)",
+    "start_date": "2022-02-04",
+    "end_date": "2024-08-29",
+    "description": "Appointed 4 February 2022 in a minor reshuffle, succeeding Morten Bodskov; succeeded by Rasmus Stoklund. Under his leadership Denmark introduced a tax on air passengers to help finance the airline industry's transition to greener practices from 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jeppe_Bruus_Christensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  }
+]
