@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "election": "European Parliament election (Malta)",
+    "date": "2004",
+    "role_sought": "Member of the European Parliament (Labour Party candidate)",
+    "result": "Contested the 2004 European Parliament elections as a Labour Party candidate",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Owen_Bonnici"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Maltese general election",
+    "date": "2013",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Elected; reflected as the strongest candidate in the district",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Owen_Bonnici"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Maltese general election",
+    "date": "2017",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Re-elected to Parliament",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Owen_Bonnici"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Maltese general election",
+    "date": "2022",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Re-elected to Parliament",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Owen_Bonnici"
+    ]
+  }
+]
