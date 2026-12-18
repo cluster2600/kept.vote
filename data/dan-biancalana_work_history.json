@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for South",
+    "organization": "Chamber of Deputies (LSAP)",
+    "start_date": "2018-10-30",
+    "end_date": null,
+    "description": "Serving as a South deputy since 30 October 2018.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_Biancalana"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Co-President of the Luxembourg Socialist Workers' Party (LSAP)",
+    "organization": "LSAP",
+    "start_date": "2023",
+    "end_date": null,
+    "description": "Serving as LSAP co-president since 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_Biancalana"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Mayor of Dudelange",
+    "organization": "City of Dudelange",
+    "start_date": "2014",
+    "end_date": null,
+    "description": "Mayor of Dudelange since 2014 alongside his parliamentary mandate.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_Biancalana"
+    ]
+  }
+]
