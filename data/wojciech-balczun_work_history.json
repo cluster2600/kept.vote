@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of State Assets",
+    "organization": "Ministry of State Assets (Government of Poland, Tusk Cabinet)",
+    "start_date": "2025-07-23",
+    "end_date": null,
+    "description": "Assumed office on 23 July 2025, succeeding Jakub Jaworowski.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Wojciech_Balczun"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Chairman of Ukrainian Railways (Ukrzaliznytsia)",
+    "organization": "Ukrainian Railways",
+    "start_date": "2016",
+    "end_date": "2017",
+    "description": "Served as chairman of Ukrainian Railways from 2016 to 2017.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Wojciech_Balczun"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President of PKP Cargo",
+    "organization": "PKP Cargo",
+    "start_date": "2008",
+    "end_date": "2013",
+    "description": "Served as president of Poland's PKP Cargo from 2008 to 2013.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Wojciech_Balczun"
+    ]
+  }
+]
