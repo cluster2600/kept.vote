@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "Romanian parliamentary election, Bucharest",
+    "date": "2016",
+    "role_sought": "Member of the Chamber of Deputies (PSD)",
+    "result": "Elected to parliament aged 33; served 2016–2020",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Florin_Manole"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Romanian parliamentary election",
+    "date": "2020",
+    "role_sought": "Member of the Chamber of Deputies",
+    "result": "Left parliament after the 2020 election (not an MP again until December 2023)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Florin_Manole"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Romanian by-election, Bucharest constituency",
+    "date": "2023-12-04",
+    "role_sought": "Member of the Chamber of Deputies (PSD)",
+    "result": "Elected in a by-election, succeeding Carmen Mihălcescu; still an MP",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Florin_Manole"
+    ]
+  }
+]

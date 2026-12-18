@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Labour, Family, Youth and Social Solidarity",
+    "organization": "Ministry of Labour and Social Protection (Government of Romania, Niculescu Cabinet)",
+    "start_date": "2026-10-20",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Florin_Manole"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Labour, Family, Youth and Social Solidarity",
+    "organization": "Ministry of Labour and Social Protection (Government of Romania, Bolojan Cabinet)",
+    "start_date": "2025-06-23",
+    "end_date": "2026-04-25",
+    "description": "First appointed labour minister in June 2025 — the first Roma minister in Romania's history — succeeding Simona Bucura-Oprescu; succeeded by Dragoș Pîslaru (acting) in April 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Florin_Manole"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Chamber of Deputies for Bucharest",
+    "organization": "Chamber of Deputies of Romania (PSD)",
+    "start_date": "2023-12-04",
+    "end_date": null,
+    "description": "Returned to parliament by a December 2023 by-election, succeeding Carmen Mihălcescu.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Florin_Manole"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the Chamber of Deputies",
+    "organization": "Chamber of Deputies of Romania (PSD)",
+    "start_date": "2016",
+    "end_date": "2020",
+    "description": "First elected to parliament in 2016 aged 33, after Roma-rights activism, service as a secretary of state and brief consultancy at the World Bank.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Florin_Manole"
+    ]
+  }
+]
