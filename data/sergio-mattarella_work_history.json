@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "role": "President of the Italian Republic",
+    "organization": "Presidency of the Italian Republic",
+    "start_date": "2015-02-03",
+    "end_date": null,
+    "description": "Elected by parliament on 31 January 2015 (665 votes, fourth ballot) and re-elected on 29 January 2022 (759 votes, eighth ballot), becoming the second Italian president to be re-elected.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergio_Mattarella",
+      "https://presidenti.quirinale.it/12/risorse/SergioMattarella_en.pdf"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Judge of the Constitutional Court",
+    "organization": "Constitutional Court of Italy",
+    "start_date": "2011-10-11",
+    "end_date": "2015-02-03",
+    "description": "Elected by parliament on 5 October 2011 with 572 votes; rapporteur of thirty-nine Court sentences, including the December 2014 ruling declaring parts of the 2005 electoral law unconstitutional.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergio_Mattarella"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Defence",
+    "organization": "Government of Italy",
+    "start_date": "1999-12-22",
+    "end_date": "2001-06-11",
+    "description": "Supported the NATO bombing of Yugoslavia in 1999 and approved the reform of the armed forces abolishing conscription; retained under the Amato government after D'Alema resigned in 2000.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergio_Mattarella"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Deputy Prime Minister",
+    "organization": "Government of Italy",
+    "start_date": "1998-10-21",
+    "end_date": "1999-12-22",
+    "description": "Deputy prime minister with responsibility for the secret services in the D'Alema government; his intelligence-service reform proposal formed the basis for the 2007 reform.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergio_Mattarella"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Minister of Education",
+    "organization": "Government of Italy",
+    "start_date": "1989-07-23",
+    "end_date": "1990-07-27",
+    "description": "Resigned with other ministers over the Mammì media law in July 1990; his tenure implemented the primary-school three-teacher module reform.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergio_Mattarella",
+      "https://presidenti.quirinale.it/12/risorse/SergioMattarella_en.pdf"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Minister for Parliamentary Relations",
+    "organization": "Government of Italy",
+    "start_date": "1987-07-29",
+    "end_date": "1989-07-23",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergio_Mattarella"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Member of the Chamber of Deputies",
+    "organization": "Chamber of Deputies of Italy (DC, then PPI, DL and PD)",
+    "start_date": "1983-07-12",
+    "end_date": "2008-04-28",
+    "description": "Elected in Palermo–Trapani–Agrigento–Caltanissetta in 1983; later Sicily 1 and Trentino-Alto Adige/Südtirol constituencies. PPI parliamentary group leader after the 1996 Olive Tree victory.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergio_Mattarella"
+    ]
+  }
+]
