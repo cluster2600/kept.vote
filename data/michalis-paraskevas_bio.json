@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Independent",
   "birth_date": "1976-11-17",
-  "bio": "Michalis Paraskevas is a Cypriot politician who has served as an MP for Limassol since 25 May 2026. Born and raised in Nicosia, he describes his upbringing as Greek-heritage proud but explicitly not nationalist or right-wing."
+  "bio": "Michalis Paraskevas is a Cypriot politician who has served as an MP for Limassol since 25 May 2026. Born and raised in Nicosia, he describes his upbringing as Greek-heritage proud but explicitly not nationalist or right-wing.",
+  "portrait": {
+    "file": "michalis-paraskevas.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MichalisParaskevas2026.png",
+    "author": "Michalis2504",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrieved": "2026-12-18"
+  }
 }
