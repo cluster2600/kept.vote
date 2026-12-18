@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "role": "Minister without Portfolio",
+    "organization": "Government of Ireland (Martin II Government)",
+    "start_date": "2026-11-02",
+    "end_date": null,
+    "description": "Assumed office on 2 November 2026 following a temporary reassignment from the culture portfolio.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Patrick_O%27Donovan"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Culture, Communications and Sport",
+    "organization": "Department of Culture, Communications and Sport (Government of Ireland, Martin II Government)",
+    "start_date": "2025-01-23",
+    "end_date": "2026-11-02",
+    "description": "Appointed on 23 January 2025 following the 2024 general election, succeeding Catherine Martin; succeeded by Peter Burke on reassignment in November 2026. In December 2025 he proposed requiring social-media users to verify age with a government smartphone app before accessing platforms such as Facebook and Instagram.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Patrick_O%27Donovan"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister for Further and Higher Education, Research, Innovation and Science",
+    "organization": "Department of Further and Higher Education, Research, Innovation and Science (Government of Ireland)",
+    "start_date": "2024-04-09",
+    "end_date": "2025-01-23",
+    "description": "Appointed on 9 April 2024 following Simon Harris's appointment as Taoiseach, succeeding Harris; succeeded by James Lawless.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Patrick_O%27Donovan"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister of State (Transport/Tourism and Sport; Public Expenditure and Finance; Tourism, Culture, Arts, Gaeltacht, Sport and Media)",
+    "organization": "Government of Ireland (various departments)",
+    "start_date": "2016-05-19",
+    "end_date": "2024-04-09",
+    "description": "Minister of State for tourism and sport (2016); for public procurement, open government and eGovernment in Public Expenditure and Finance (from June 2017); for the Office of Public Works (from July 2020, re-appointed December 2022 with additional special responsibility for the Gaeltacht in Tourism, Culture, Arts, Gaeltacht, Sport and Media).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Patrick_O%27Donovan"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Teachta Dála (TD) for Limerick County",
+    "organization": "Dáil Éireann (Fine Gael)",
+    "start_date": "2016-02",
+    "end_date": null,
+    "description": "TD since the 2016 general election for the Limerick County constituency.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Patrick_O%27Donovan"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Limerick County Councillor (Newcastle West)",
+    "organization": "Limerick County Council",
+    "start_date": "2003",
+    "end_date": "2011",
+    "description": "Member of Limerick County Council for the Newcastle West local electoral area from 2003 to 2011.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Patrick_O%27Donovan"
+    ]
+  }
+]
