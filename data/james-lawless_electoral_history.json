@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "election": "Kildare local elections",
+    "date": "2009",
+    "role_sought": "Kildare County Councillor (Fianna Fáil)",
+    "result": "Contested unsuccessfully",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/James_Lawless"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Kildare local elections",
+    "date": "2014",
+    "role_sought": "Kildare County Councillor (Fianna Fáil)",
+    "result": "Topped the poll with 2,123 votes; served 2014-2016 including as Mayor of Naas",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/James_Lawless"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Irish general election, Kildare North constituency",
+    "date": "2016",
+    "role_sought": "Teachta Dála (Fianna Fáil)",
+    "result": "Elected to the Dáil for Kildare North, taking office in February 2016",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/James_Lawless"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Irish general election, Kildare North constituency",
+    "date": "2020",
+    "role_sought": "Teachta Dála (Fianna Fáil)",
+    "result": "Re-elected to the Dáil in 2020",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/James_Lawless"
+    ]
+  }
+]
