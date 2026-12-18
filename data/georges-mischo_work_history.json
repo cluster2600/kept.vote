@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Labour and Sport",
+    "organization": "Government of Luxembourg (Frieden-Bettel Government)",
+    "start_date": "2023-11-17",
+    "end_date": "2025-12-11",
+    "description": "Served from 17 November 2023; Prime Minister Luc Frieden announced his resignation on 8 December 2025 amid criticism over union relations and an abandoned Esch sports-museum project.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Georges_Mischo"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Chamber of Deputies for South",
+    "organization": "Chamber of Deputies (CSV)",
+    "start_date": "2026-01-20",
+    "end_date": null,
+    "description": "Returned to the Chamber on 20 January 2026 for South; previously a deputy from 2018 to 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Georges_Mischo"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Mayor of Esch-sur-Alzette",
+    "organization": "City of Esch-sur-Alzette",
+    "start_date": "2017-11-14",
+    "end_date": "2023-11-17",
+    "description": "Mayor from 14 November 2017 until joining the government in November 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Georges_Mischo"
+    ]
+  }
+]
