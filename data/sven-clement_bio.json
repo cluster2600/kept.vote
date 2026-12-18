@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Pirate Party Luxembourg",
   "birth_date": "1989-01-19",
-  "bio": "Sven Clement is a Luxembourgish Pirate Party politician who has served as a Chamber deputy for Centre since October 2018. A founding member and first president of the Pirate Party of Luxembourg in 2009, he studied business informatics at Saarbrücken University and was elected as one of the party's two MPs in 2018."
+  "bio": "Sven Clement is a Luxembourgish Pirate Party politician who has served as a Chamber deputy for Centre since October 2018. A founding member and first president of the Pirate Party of Luxembourg in 2009, he studied business informatics at Saarbrücken University and was elected as one of the party's two MPs in 2018.",
+  "portrait": {
+    "file": "sven-clement.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sven_Clement_%28Piraten%29_09-2023_%283x4_crop%29.jpg",
+    "author": "GilPe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }

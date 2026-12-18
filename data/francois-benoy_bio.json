@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Déi Gréng (The Greens)",
   "birth_date": "1985-02-07",
-  "bio": "François Benoy is a Luxembourgish Green politician who was a member of the Chamber of Deputies for Centre from 2018 to 2023. He has served as co-president of Déi Gréng since 2024."
+  "bio": "François Benoy is a Luxembourgish Green politician who was a member of the Chamber of Deputies for Centre from 2018 to 2023. He has served as co-president of Déi Gréng since 2024.",
+  "portrait": {
+    "file": "francois-benoy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Benoy_%28d%C3%A9i_gr%C3%A9ng%29_09-2023.jpg",
+    "author": "GilPe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }
