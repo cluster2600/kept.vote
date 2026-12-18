@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "President of the Movement for Social Democracy (EDEK)",
+    "organization": "EDEK",
+    "start_date": "2015-03-01",
+    "end_date": "2025-06-01",
+    "description": "Led EDEK from 1 March 2015 to 1 June 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marinos_Sizopoulos"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the House of Representatives for Limassol",
+    "organization": "House of Representatives (EDEK)",
+    "start_date": "2003",
+    "end_date": "2026-06-01",
+    "description": "Served as Limassol MP from 2003 to 2011 and again from 2016 to 1 June 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marinos_Sizopoulos"
+    ]
+  }
+]
