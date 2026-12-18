@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Finance",
+    "organization": "Government of Luxembourg (Frieden-Bettel Government)",
+    "start_date": "2023-11-17",
+    "end_date": null,
+    "description": "Assumed office on 17 November 2023; Eurogroup member for Luxembourg.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gilles_Roth"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Chamber of Deputies for South",
+    "organization": "Chamber of Deputies (CSV)",
+    "start_date": "2007-04-24",
+    "end_date": "2023-11-17",
+    "description": "MP for the South constituency from 24 April 2007 until joining the government in November 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gilles_Roth"
+    ]
+  }
+]
