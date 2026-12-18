@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Transport",
+    "organization": "Ministry of Transport of Latvia (Kulbergs Cabinet)",
+    "start_date": "2026-05-28",
+    "end_date": "2026-11-17",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Rihards_Kozlovskis"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of the Interior",
+    "organization": "Ministry of the Interior of Latvia (Siliņa Cabinet)",
+    "start_date": "2023-09-15",
+    "end_date": "2026-05-28",
+    "description": "Returned as interior minister in Evika Siliņa's cabinet, focusing on preparing underground shelters for defence after Russia's invasion of Ukraine and on closing borders, which he described as a 'hybrid border war'.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Rihards_Kozlovskis"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of the Republic of Latvia (Unity)",
+    "start_date": "2019-02-07",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Rihards_Kozlovskis"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister of the Interior",
+    "organization": "Ministry of the Interior of Latvia",
+    "start_date": "2011-10-25",
+    "end_date": "2019-01-23",
+    "description": "Appointed interior minister under Valdis Dombrovskis and retained under Laimdota Straujuma and Māris Kučinskis; when Straujuma resigned in December 2015 she recommended Kozlovskis as her successor.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Rihards_Kozlovskis"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Deputy Chief, Security Police",
+    "organization": "Security Police of Latvia",
+    "start_date": "1996",
+    "end_date": "2005",
+    "description": "Worked at the Security Police until 2005, eventually becoming deputy chief of the police department, after earlier interior-ministry inspector roles.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Rihards_Kozlovskis"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Senior Inspector, State Department of Economic Sovereignty Protection",
+    "organization": "State Department of Economic Sovereignty Protection (Latvia)",
+    "start_date": "1994",
+    "end_date": "1996",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Rihards_Kozlovskis"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Inspector, Government Security Service / Ministry of the Interior",
+    "organization": "Government Security Service of Latvia",
+    "start_date": "1991",
+    "end_date": "1993",
+    "description": "Began as an inspector for the Ministry of the Interior in 1991, becoming an inspector in the Government Security Service later that year until 1993.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Rihards_Kozlovskis"
+    ]
+  }
+]
