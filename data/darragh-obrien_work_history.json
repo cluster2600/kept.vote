@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Transport",
+    "organization": "Department of Transport (Government of Ireland, Martin II Government)",
+    "start_date": "2025-01-23",
+    "end_date": null,
+    "description": "Appointed on 23 January 2025, succeeding Eamon Ryan.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Climate, Energy and the Environment",
+    "organization": "Department of Climate, Energy and the Environment (Government of Ireland, Martin II Government)",
+    "start_date": "2025-01-23",
+    "end_date": null,
+    "description": "Appointed alongside the transport portfolio on 23 January 2025, succeeding Eamon Ryan.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister for Housing, Local Government and Heritage",
+    "organization": "Department of Housing, Local Government and Heritage (Government of Ireland)",
+    "start_date": "2020-06-27",
+    "end_date": "2025-01-23",
+    "description": "Appointed in June 2020, succeeding Eoghan Murphy; survived a motion of no confidence on 13 December 2022 by 86 votes to 63 (one abstention) and was re-appointed on 17 December 2022 in Leo Varadkar's reshuffle; succeeded by James Browne.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Teachta Dála (TD) for Dublin Fingal East",
+    "organization": "Dáil Éireann (Fianna Fáil)",
+    "start_date": "2024",
+    "end_date": null,
+    "description": "Re-elected at the 2024 general election for the new Dublin Fingal East constituency, having represented Dublin Fingal since 2016 and Dublin North from 2007 to 2011.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Senator (Fianna Fáil Seanad leader and finance spokesperson)",
+    "organization": "Seanad Éireann",
+    "start_date": "2011-03-04",
+    "end_date": "2016-02-26",
+    "description": "Nominated by Taoiseach Brian Cowen to the 23rd Seanad on 4 March 2011 to fill a vacancy after losing his Dáil seat, then elected to the 24th Seanad on the Labour Panel; Fianna Fáil Seanad leader and spokesperson on finance.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Fingal County Councillor",
+    "organization": "Fingal County Council",
+    "start_date": "2004-03",
+    "end_date": "2007",
+    "description": "Co-opted to a seat on Fingal County Council in March 2004 and elected for Malahide at the 2004 county council election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  }
+]

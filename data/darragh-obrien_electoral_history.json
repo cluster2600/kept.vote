@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "election": "Irish general election, Dublin North constituency",
+    "date": "2007",
+    "role_sought": "Teachta Dála (Fianna Fáil)",
+    "result": "First elected to Dáil Éireann at the 2007 general election",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Irish general election, Dublin North constituency",
+    "date": "2011",
+    "role_sought": "Teachta Dála (Fianna Fáil)",
+    "result": "Lost his seat at the 2011 general election; entered the Seanad the same year",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Irish general election, Dublin Fingal constituency",
+    "date": "2016",
+    "role_sought": "Teachta Dála (Fianna Fáil)",
+    "result": "Returned to the Dáil, winning a seat in the new Dublin Fingal constituency",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Irish general election, Dublin Fingal East constituency",
+    "date": "2024",
+    "role_sought": "Teachta Dála (Fianna Fáil)",
+    "result": "Re-elected to the Dáil for Dublin Fingal East",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
+    ]
+  }
+]
