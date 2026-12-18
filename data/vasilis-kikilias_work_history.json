@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Maritime Affairs and Insular Policy",
+    "organization": "Ministry of Maritime Affairs and Insular Policy (Mitsotakis II Cabinet)",
+    "start_date": "2025-03-15",
+    "end_date": null,
+    "description": "Assumed office on 15 March 2025, succeeding Christos Stylianides.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Vasilis_Kikilias"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Tourism",
+    "organization": "Ministry of Tourism (Mitsotakis I Cabinet)",
+    "start_date": "2021-08-31",
+    "end_date": "2023-05-26",
+    "description": "Served from 31 August 2021, succeeding Harry Theoharis, until May 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Vasilis_Kikilias"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister for Health",
+    "organization": "Ministry of Health (Mitsotakis I Cabinet)",
+    "start_date": "2019-07-09",
+    "end_date": "2021-08-31",
+    "description": "Health minister from 9 July 2019, succeeding Andreas Xanthos, until August 2021.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Vasilis_Kikilias"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the Hellenic Parliament for Athens A",
+    "organization": "Hellenic Parliament (New Democracy)",
+    "start_date": "2012",
+    "end_date": null,
+    "description": "MP for Athens A constituency with New Democracy since 2012; retired professional basketball player (Panionios, Ionikos Nikaias, AEK, Apollon Patras, Greek national team).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Vasilis_Kikilias"
+    ]
+  }
+]
