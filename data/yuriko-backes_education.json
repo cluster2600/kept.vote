@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "institution": "London School of Economics",
+    "field": "International relations",
+    "detail": "Bachelor's degree in international relations in 1992, after graduating from the Canadian Academy International School in Kobe with an IB diploma in 1989.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Yuriko_Backes"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "SOAS University of London",
+    "field": "Japanese studies",
+    "detail": "Master's degree in Japanese studies in 1993.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Yuriko_Backes"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "College of Europe (Bruges)",
+    "field": "European political and administrative studies",
+    "detail": "Master's degree in European political and administrative studies in 1994.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Yuriko_Backes"
+    ]
+  }
+]
