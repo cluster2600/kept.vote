@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "Israeli legislative election (New Right list)",
+    "date": "2019-04",
+    "role_sought": "Member of the Knesset (New Right, ninth on list)",
+    "result": "Not elected; the party failed to win a seat",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Amichai_Chikli"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Israeli legislative election (Yamina list)",
+    "date": "2021",
+    "role_sought": "Member of the Knesset (Yamina, fifth on list)",
+    "result": "Elected to the 24th Knesset as Yamina won seven seats",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Amichai_Chikli"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Israeli legislative election (Likud list)",
+    "date": "2022",
+    "role_sought": "Member of the Knesset (Likud, 14th on list)",
+    "result": "Elected after the Supreme Court overturned the Central Election Committee's disqualification on 9 October 2022; sworn in on 29 December 2022",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Amichai_Chikli"
+    ]
+  }
+]
