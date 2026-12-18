@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of the Living Environment",
+    "organization": "Government of Hungary (Magyar Government)",
+    "start_date": "2026-05-13",
+    "end_date": null,
+    "description": "Assumed office on 13 May 2026, succeeding Imre Szabó (who held the environment and water portfolio in 2010).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Gajdos",
+      "https://www.wikidata.org/wiki/Q138773478"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the National Assembly of Hungary",
+    "organization": "National Assembly (Tisza Party)",
+    "start_date": "2026-05-09",
+    "end_date": null,
+    "description": "Elected to the National Assembly in the 2026 parliamentary election, taking office on 9 May 2026, succeeding Tünde Szabó.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Gajdos",
+      "https://www.wikidata.org/wiki/Q138773478"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Director of the Nyíregyháza Zoo",
+    "organization": "Nyíregyháza Zoo",
+    "start_date": "1996",
+    "end_date": "2026",
+    "description": "Served as director of the Nyíregyháza Zoo from 1996 until his election to the National Assembly in spring 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Gajdos",
+      "https://www.wikidata.org/wiki/Q138773478"
+    ]
+  }
+]
