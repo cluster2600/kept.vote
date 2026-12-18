@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Interior",
+    "organization": "Ministry of Interior (Christodoulides Government)",
+    "start_date": "2023-03-01",
+    "end_date": null,
+    "description": "Assumed office on 1 March 2023, succeeding Nicos Nouris.",
+    "source_url": [
+      "https://fr.wikipedia.org/wiki/Konstant%C3%ADnos_Io%C3%A1nnou",
+      "https://www.gov.cy/en/resumes/constantinos-ioannou-2/",
+      "https://en.wikipedia.org/wiki/Christodoulides_government"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Health",
+    "organization": "Ministry of Health (Anastasiades II Government)",
+    "start_date": "2018-03-01",
+    "end_date": "2021-07-01",
+    "description": "Served from 1 March 2018 to 1 July 2021, succeeding Giorgos Pamporidis and succeeded by Michalis Hatzipantelas; the University of Nicosia awarded him an honorary medical-school doctorate in 2022 for his GeSY implementation vision.",
+    "source_url": [
+      "https://fr.wikipedia.org/wiki/Konstant%C3%ADnos_Io%C3%A1nnou",
+      "https://www.gov.cy/en/resumes/constantinos-ioannou-2/",
+      "https://en.wikipedia.org/wiki/Christodoulides_government"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Founder/CEO, IMH and Real Time Hospitality Intelligence",
+    "organization": "IMH; Real Time Hospitality Intelligence (USA)",
+    "start_date": "1996",
+    "end_date": null,
+    "description": "Founded IMH in 1997 (consultant and board member) and was CEO/board member of Real Time Hospitality Intelligence, USA (1996-2001); founded C.C. Coffee Company Ltd in 2006 (Gloria Jean's Coffees Cyprus rights) and advised Australia's Retail Food Group for Europe.",
+    "source_url": [
+      "https://fr.wikipedia.org/wiki/Konstant%C3%ADnos_Io%C3%A1nnou",
+      "https://www.gov.cy/en/resumes/constantinos-ioannou-2/",
+      "https://en.wikipedia.org/wiki/Christodoulides_government"
+    ]
+  }
+]
