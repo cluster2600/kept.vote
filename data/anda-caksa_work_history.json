@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of Latvia (Unity/New Unity)",
+    "start_date": "2018-11-06",
+    "end_date": null,
+    "description": "Serving in the Saeima since 6 November 2018.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anda_%C4%8Cak%C5%A1a"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Health",
+    "organization": "Government of Latvia",
+    "start_date": "2016-07-11",
+    "end_date": "2019-01-23",
+    "description": "Served as health minister from July 2016 to January 2019.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anda_%C4%8Cak%C5%A1a"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Education and Science",
+    "organization": "Government of Latvia (Kariņš/Siliņa Cabinets)",
+    "start_date": "2022-12-14",
+    "end_date": "2025-02-26",
+    "description": "Served from 14 December 2022 to February 2025 under Krišjānis Kariņš and Evika Siliņa.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anda_%C4%8Cak%C5%A1a"
+    ]
+  }
+]
