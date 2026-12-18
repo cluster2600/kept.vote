@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "Maltese general election, 6th district",
+    "date": "2013",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Elected with 2,823 first-count votes from the sixth district",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Silvio_Schembri"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Maltese general election, 6th and 7th districts",
+    "date": "2017",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Re-elected from both the 6th (3,950 first-count votes) and 7th (1,184) districts",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Silvio_Schembri"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Maltese general election, 6th and 7th districts",
+    "date": "2022",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Re-elected with 6,776 first-count votes combined from the 6th and 7th districts, among the candidates who garnered the most votes (election held 26 March 2022)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Silvio_Schembri"
+    ]
+  }
+]
