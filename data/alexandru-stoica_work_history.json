@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Development, Public Works and Administration",
+    "organization": "Ministry of Development, Public Works and Administration (Niculescu Government)",
+    "start_date": "2026-10-20",
+    "end_date": null,
+    "description": "Assumed office on 20 October 2026, succeeding Attila Cseke.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexandru_Stoica_(politician)"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Secretary of State, Ministry of Development, Public Works and Administration",
+    "organization": "Ministry of Development, Public Works and Administration",
+    "start_date": "2021",
+    "end_date": "2026-10-20",
+    "description": "Served as secretary of state at the development ministry from 2021 to 2026 before becoming minister.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexandru_Stoica_(politician)"
+    ]
+  }
+]
