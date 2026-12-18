@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "President of the Chamber of Deputies of Luxembourg",
+    "organization": "Chamber of Deputies",
+    "start_date": "2018-12-06",
+    "end_date": "2023-10-24",
+    "description": "Presided over the Chamber from 6 December 2018, succeeding Mars Di Bartolomeo; succeeded by Claude Wiseler on 24 October 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Fernand_Etgen"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Agriculture, Viticulture and Consumer Protection; Minister for Parliament Relations",
+    "organization": "Government of Luxembourg (Bettel I Government)",
+    "start_date": "2013-12-04",
+    "end_date": "2018-12-05",
+    "description": "Served from 4 December 2013 to 5 December 2018.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Fernand_Etgen"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Chamber of Deputies for North",
+    "organization": "Chamber of Deputies (DP)",
+    "start_date": "2007-12-20",
+    "end_date": null,
+    "description": "MP for the North constituency from 20 December 2007 to 6 October 2013, then again from 30 October 2018 to 18 December 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Fernand_Etgen"
+    ]
+  }
+]
