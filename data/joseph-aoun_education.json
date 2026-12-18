@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "institution": "Lebanese American University",
+    "qualification": "Bachelor's degree",
+    "field": "Political science and international affairs",
+    "years": "2007",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Joseph_Aoun"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Lebanese Army Military Academy",
+    "qualification": "Bachelor's degree",
+    "field": "Military science",
+    "detail": "Also trained abroad, including counter-terrorism courses in the United States (2008) and Lebanon (2013).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Joseph_Aoun"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "role": "President of Lebanon",
+    "organization": "Presidency of the Lebanese Republic",
+    "start_date": "2025-01-09",
+    "end_date": null,
+    "description": "Elected by parliament in the second round with 99 of 128 votes, ending a two-year vacancy. His inaugural address vowed to fight mafias, drug trafficking, interference in the justice system, corruption, poverty and sectarianism, promote economic, political and judicial reform, and affirm the state's exclusive right to bear arms. He nominated Nawaf Salam as prime minister, formally appointed on 8 February 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Joseph_Aoun"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Commander-in-Chief of the Lebanese Armed Forces",
+    "organization": "Lebanese Armed Forces",
+    "start_date": "2017-03-08",
+    "end_date": "2025-01-09",
+    "description": "Led the LAF in the August 2017 Fajr al-Joroud operation against Islamic State and Jabhat al-Nusra on the eastern border (over 150 jihadists killed, seven soldiers died, eight kidnapped soldiers' remains recovered), which he called a decisive victory against terrorism. Parliament extended his term in December 2023 and again on 28 November 2024; he led the army through the 2024 Israeli invasion of Lebanon.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Joseph_Aoun"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Commander, 9th Infantry Brigade",
+    "organization": "Lebanese Armed Forces (border deployment with Israel)",
+    "start_date": "2015",
+    "end_date": "2017",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Joseph_Aoun"
+    ]
+  }
+]
