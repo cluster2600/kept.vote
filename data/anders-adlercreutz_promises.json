@@ -1,0 +1,38 @@
+[
+  {
+    "id": "school-phone-restrictions",
+    "title": "Restrict pupils' mobile phone use during lessons in schools",
+    "description": "As Minister of Education, Adlercreutz advocated banning smartphones in Finnish schools and presented legislative amendments prohibiting pupils' use of phones and other mobile devices during lessons as a rule, allowing use only in certain circumstances.",
+    "date_made": "2024",
+    "category": "Education",
+    "status": "kept",
+    "confidence_score": 0.88,
+    "reasoning": "The Finnish Government's amendments, presented by Adlercreutz, prohibit mobile device use during lessons as a rule to improve concentration and promote a peaceful learning environment. Parliament approved the restrictions in spring 2025 and they entered into force on 1 August 2025 (Yle; Government of Finland).",
+    "key_evidence": [
+      "Government amendments presented by Minister Adlercreutz: device use during lessons prohibited as a rule, allowed only in certain circumstances (valtioneuvosto.fi).",
+      "Parliament approves law restricting mobile devices in primary and secondary schools (Yle).",
+      "Restrictions enter into force on 1 August 2025 (valtioneuvosto.fi)."
+    ],
+    "feasibility": "feasible",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "School rules are set by national education legislation; the amendments clarify teacher and principal authority, including confiscation, within the Basic Education Act framework.",
+    "feasibility_source_url": [
+      "https://valtioneuvosto.fi/en/-/1410845/restrictions-to-be-placed-on-the-use-of-phones-and-mobile-devices-in-schools",
+      "https://yle.fi/a/74-20158886"
+    ],
+    "source_url": [
+      "https://valtioneuvosto.fi/en/-/1410845/restrictions-to-be-placed-on-the-use-of-phones-and-mobile-devices-in-schools",
+      "https://yle.fi/a/74-20158886",
+      "https://en.wikipedia.org/wiki/Anders_Adlercreutz"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://valtioneuvosto.fi/en/-/1410845/restrictions-to-be-placed-on-the-use-of-phones-and-mobile-devices-in-schools",
+      "outcome": "https://yle.fi/a/74-20158886",
+      "institution": "Ministry of Education and Culture (Government of Finland); Parliament of Finland",
+      "deadline": "2025-08-01",
+      "measure": "School mobile-device restrictions entered into force on 1 August 2025."
+    }
+  }
+]

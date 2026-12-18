@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "Finnish parliamentary election, Uusimaa constituency",
+    "date": "2015",
+    "role_sought": "Member of Parliament",
+    "result": "Elected with 3,337 votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anders_Adlercreutz"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Finnish parliamentary election, Uusimaa constituency",
+    "date": "2019",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected with 9,425 votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anders_Adlercreutz"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Finnish parliamentary election, Uusimaa constituency",
+    "date": "2023",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected with 9,442 votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anders_Adlercreutz"
+    ]
+  }
+]

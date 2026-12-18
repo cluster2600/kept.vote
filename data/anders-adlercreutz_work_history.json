@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Education",
+    "organization": "Ministry of Education and Culture (Government of Finland)",
+    "start_date": "2024-07-05",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anders_Adlercreutz",
+      "https://valtioneuvosto.fi/en/-/1410845/restrictions-to-be-placed-on-the-use-of-phones-and-mobile-devices-in-schools"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of European Affairs and Ownership Steering",
+    "organization": "Government of Finland (Orpo Cabinet)",
+    "start_date": "2023-06-20",
+    "end_date": "2024-07-05",
+    "description": "Stated that cultivating closer ties with Sweden would be a priority of his tenure.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anders_Adlercreutz"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Chair",
+    "organization": "Swedish People's Party of Finland (RKP)",
+    "start_date": "2024-06-16",
+    "end_date": null,
+    "description": "Elected party chair on 16 June 2024, defeating Otto Andersson by 183 votes to 84.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anders_Adlercreutz"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Vice-Chair",
+    "organization": "Swedish People's Party of Finland (RKP)",
+    "start_date": "2016-06",
+    "end_date": "2024-06",
+    "description": "Elected vice-chairman in June 2016 after finishing second in the party chairmanship election; re-elected in May 2018.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anders_Adlercreutz"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Member of Parliament for Uusimaa",
+    "organization": "Parliament of Finland",
+    "start_date": "2015-04-22",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Anders_Adlercreutz",
+      "https://www.eduskunta.fi/FI/kansanedustajat/Sivut/1306.aspx"
+    ]
+  }
+]
