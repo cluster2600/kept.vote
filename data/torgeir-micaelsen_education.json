@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "institution": "University of Oslo",
+    "detail": "Education at the University of Oslo and BI Norwegian Business School.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Torgeir_Micaelsen"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "BI Norwegian Business School",
+    "detail": "Education at BI Norwegian Business School alongside the University of Oslo.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Torgeir_Micaelsen"
+    ]
+  }
+]
