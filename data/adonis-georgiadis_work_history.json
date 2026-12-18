@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Health",
+    "organization": "Ministry of Health (Mitsotakis II Cabinet)",
+    "start_date": "2024-01-04",
+    "end_date": null,
+    "description": "Assumed office on 4 January 2024, succeeding Michalis Chrisochoidis; previously health minister from 25 June 2013 to 10 June 2014 under Antonis Samaras, succeeding Andreas Lykourentzos and succeeded by Makis Voridis.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Adonis_Georgiadis"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Labour and Social Security",
+    "organization": "Ministry of Labour and Social Security (Mitsotakis II Cabinet)",
+    "start_date": "2023-06-27",
+    "end_date": "2024-01-04",
+    "description": "Served from 27 June 2023 until moving to health in January 2024.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Adonis_Georgiadis"
+    ]
+  }
+]
