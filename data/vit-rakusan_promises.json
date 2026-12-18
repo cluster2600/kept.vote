@@ -1,0 +1,36 @@
+[
+  {
+    "id": "edoklady-mobile-id",
+    "title": "Introduce electronic citizen identity on mobile phones (eDoklady)",
+    "description": "As Minister of the Interior overseeing the digital identity agenda, Rakušan's ministry launched the eDoklady app in January 2024 so citizens could hold an electronic citizen ID card on their phones, accepted by state administration bodies from 20 January 2024.",
+    "date_made": "2024-01",
+    "category": "Digital government",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "Radio Prague reported heavy demand at launch, with the electronic ID to be accepted by all state administration bodies from 20 January 2024 and over 70,000 downloads on the first day. By January 2025, acceptance had extended beyond ministries and field police to post offices, banks and health insurance companies (PragueDaily).",
+    "key_evidence": [
+      "January 2024 — eDoklady launches; electronic ID accepted by state administration bodies from 20 January 2024 (Radio Prague International).",
+      "First day — over 70,000 people download the app despite load problems (Radio Prague International).",
+      "January 2025 — eDoklady accepted at post offices, banks and health insurance companies in addition to state bodies and police (PragueDaily)."
+    ],
+    "feasibility": "feasible",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "Digital identity documents fall within the Interior Ministry's competence; the Digital and Information Agency built the app on the existing eGovernment infrastructure (Citizen's Identity), with staged acceptance by institution type.",
+    "feasibility_source_url": [
+      "https://english.radio.cz/new-app-electronic-id-card-overloaded-due-huge-interest-8806273",
+      "https://praguedaily.news/2025/01/04/edoklady-digital-id-card-now-accepted-in-post-offices-banks-and-health-insurance-companies/"
+    ],
+    "source_url": [
+      "https://english.radio.cz/new-app-electronic-id-card-overloaded-due-huge-interest-8806273",
+      "https://praguedaily.news/2025/01/04/edoklady-digital-id-card-now-accepted-in-post-offices-banks-and-health-insurance-companies/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://english.radio.cz/new-app-electronic-id-card-overloaded-due-huge-interest-8806273",
+      "outcome": "https://praguedaily.news/2025/01/04/edoklady-digital-id-card-now-accepted-in-post-offices-banks-and-health-insurance-companies/",
+      "institution": "Ministry of the Interior of the Czech Republic; Digital and Information Agency (DIA)",
+      "measure": "eDoklady in use from 20 January 2024; acceptance extended to post offices, banks and health insurers by January 2025."
+    }
+  }
+]
