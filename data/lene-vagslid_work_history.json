@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Children and Families",
+    "organization": "Ministry of Children and Families (Government of Norway, Støre Cabinet)",
+    "start_date": "2025-02-04",
+    "end_date": null,
+    "description": "Assumed office on 4 February 2025, succeeding Kjersti Toppe.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lene_V%C3%A5gslid"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Deputy Parliamentary Leader of the Labour Party",
+    "organization": "Labour Party parliamentary group (Storting)",
+    "start_date": "2022-03-23",
+    "end_date": "2025-02-04",
+    "description": "Served as deputy parliamentary leader from 23 March 2022, alongside Åsmund Grøver Aukrust, succeeding Terje Aasland; succeeded by Ingvild Kjerkol and Tuva Moflag.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lene_V%C3%A5gslid"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Storting for Telemark",
+    "organization": "Storting (Labour Party)",
+    "start_date": "2013-10-01",
+    "end_date": null,
+    "description": "Serving member for Telemark since 1 October 2013, after serving as a deputy representative for Telemark from 2009 to 2013.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lene_V%C3%A5gslid"
+    ]
+  }
+]
