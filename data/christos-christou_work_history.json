@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "President of the National Popular Front (ELAM)",
+    "organization": "National Popular Front (ELAM)",
+    "start_date": "2008",
+    "end_date": null,
+    "description": "Leader of ELAM since 2008.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Christos_Christou_(politician)"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the House of Representatives for Nicosia",
+    "organization": "House of Representatives (ELAM)",
+    "start_date": "2016-06-02",
+    "end_date": null,
+    "description": "MP for Nicosia since 2 June 2016.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Christos_Christou_(politician)"
+    ]
+  }
+]
