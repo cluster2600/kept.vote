@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Agriculture",
+    "organization": "Ministry of Agriculture of Lithuania (Sinkevičius Cabinet)",
+    "start_date": "2026-07-14",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/K%C4%99stutis_Ma%C5%BEeika"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Environment",
+    "organization": "Ministry of Environment of Lithuania (Skvernelis Cabinet)",
+    "start_date": "2019-04-04",
+    "end_date": "2020-12-11",
+    "description": "Appointed by President Dalia Grybauskaitė in April 2019 succeeding Kęstutis Navickas; succeeded by Simonas Gentvilas.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/K%C4%99stutis_Ma%C5%BEeika"
+    ]
+  }
+]
