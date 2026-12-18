@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies",
+    "organization": "Chamber of Deputies (CSV)",
+    "start_date": "1984",
+    "end_date": null,
+    "description": "Elected in the 1984 general election aged 21, the youngest person elected to the Chamber; remains a parliamentarian in the current Chamber discovered via Wikidata.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Michel_Wolter"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of the Interior; Minister for the Civil Service and Administrative Reform",
+    "organization": "Government of Luxembourg (Juncker-Poos / Juncker-Polfer)",
+    "start_date": "1995-01-26",
+    "end_date": "2004",
+    "description": "Nominated on 26 January 1995 as interior minister and civil-service/administrative-reform minister; reappointed after the 1999 election with enlarged police and water-administration competences; resigned after the 2004 election to lead the CSV group in parliament.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Michel_Wolter"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President of the CSV Parliamentary Group",
+    "organization": "Chamber of Deputies (CSV)",
+    "start_date": "2004",
+    "end_date": "2009",
+    "description": "Led the CSV group in parliament after the 2004 election, terminating the mandate after the 2009 election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Michel_Wolter"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Leader of the Christian Social People's Party (CSV)",
+    "organization": "CSV",
+    "start_date": "2009-11",
+    "end_date": null,
+    "description": "Became leader of the CSV in November 2009, receiving about 90% of the vote.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Michel_Wolter"
+    ]
+  }
+]
