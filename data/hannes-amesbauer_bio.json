@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Freedom Party of Austria (FPÖ)",
   "birth_date": "1981-04-18",
-  "bio": "Hannes Amesbauer is an Austrian FPÖ politician who has been a member of the National Council since November 2017, previously serving in the Landtag of Styria from 2010 to 2017. He is a controversial figure who has been accused of ties to the far right and neo-Nazis and clashed with the Documentation Centre of Austrian Resistance."
+  "bio": "Hannes Amesbauer is an Austrian FPÖ politician who has been a member of the National Council since November 2017, previously serving in the Landtag of Styria from 2010 to 2017. He is a controversial figure who has been accused of ties to the far right and neo-Nazis and clashed with the Documentation Centre of Austrian Resistance.",
+  "portrait": {
+    "file": "hannes-amesbauer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hannes_Amesbauer.jpg",
+    "author": "Waglbacher",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }
