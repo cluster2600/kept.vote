@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister of Palestine",
+    "organization": "Government of Palestine",
+    "start_date": "2019-04-13",
+    "end_date": "2024-03-31",
+    "description": "Served from 13 April 2019, succeeding Rami Hamdallah; announced his government's resignation on 26 February 2024 and remained in demissionary capacity until 31 March 2024, when Mohammad Mustafa succeeded him.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Mohammad_Shtayyeh"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Interior (concurrently)",
+    "organization": "Government of Palestine",
+    "start_date": "2019-04-13",
+    "end_date": "2022-01-01",
+    "description": "Held the interior portfolio concurrently as prime minister until 1 January 2022, succeeded by Ziad Hab al-Rih.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Mohammad_Shtayyeh"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Professor/Dean, Birzeit University",
+    "organization": "Birzeit University",
+    "start_date": "1989",
+    "end_date": "1993",
+    "description": "Professor of economic development at Birzeit (1989-1991) and dean of student affairs until 1993; later president of the Board of Trustees of the Arab American University in Jenin.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Mohammad_Shtayyeh"
+    ]
+  }
+]
