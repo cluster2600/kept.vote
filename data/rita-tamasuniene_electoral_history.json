@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "election": "Lithuanian parliamentary election",
+    "date": "2012",
+    "role_sought": "Member of the Seimas (Electoral Action of Poles in Lithuania)",
+    "result": "Elected to the Seimas, taking office on 28 October 2012",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Rita_Tama%C5%A1unien%C4%97"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Lithuanian parliamentary election",
+    "date": "2016",
+    "role_sought": "Member of the Seimas",
+    "result": "Re-elected to the Seimas",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Rita_Tama%C5%A1unien%C4%97"
+    ]
+  }
+]
