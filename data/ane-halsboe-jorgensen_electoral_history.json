@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "election": "Danish general election",
+    "date": "2011",
+    "role_sought": "Member of the Folketing (Social Democrats)",
+    "result": "Elected with 5,171 personal votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ane_Halsboe-J%C3%B8rgensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Danish general election",
+    "date": "2015",
+    "role_sought": "Member of the Folketing (Social Democrats)",
+    "result": "Re-elected with 8,285 personal votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ane_Halsboe-J%C3%B8rgensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Danish general election",
+    "date": "2019",
+    "role_sought": "Member of the Folketing (Social Democrats)",
+    "result": "Re-elected with 4,977 personal votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ane_Halsboe-J%C3%B8rgensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  }
+]

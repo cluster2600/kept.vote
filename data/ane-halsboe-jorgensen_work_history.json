@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Employment and Gender Equality",
+    "organization": "Government of Denmark (Frederiksen III Cabinet)",
+    "start_date": "2026-06-03",
+    "end_date": null,
+    "description": "Appointed in Mette Frederiksen's third cabinet on 3 June 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ane_Halsboe-J%C3%B8rgensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Taxation",
+    "organization": "Ministry of Taxation (Frederiksen II Cabinet)",
+    "start_date": "2025-09-23",
+    "end_date": "2026-06-03",
+    "description": "Appointed in the September 2025 reshuffle, becoming Denmark's first female Minister of Taxation.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ane_Halsboe-J%C3%B8rgensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister for Employment",
+    "organization": "Ministry of Employment (Frederiksen II Cabinet)",
+    "start_date": "2022-12-15",
+    "end_date": "2025-09-23",
+    "description": "Succeeded Peter Hummelgaard Thomsen in December 2022; succeeded by Kaare Dybvad Bek in September 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ane_Halsboe-J%C3%B8rgensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister for Culture and Ecclesiastical Affairs",
+    "organization": "Ministry of Culture (Frederiksen I Cabinet)",
+    "start_date": "2021-08-16",
+    "end_date": "2022-12-15",
+    "description": "Appointed 16 August 2021, succeeding Joy Mogensen; succeeded by Jakob Engel-Schmidt (Culture) and Louise Schack Elholm (Ecclesiastical Affairs).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ane_Halsboe-J%C3%B8rgensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Minister of Higher Education and Science",
+    "organization": "Ministry of Higher Education and Science (Frederiksen I Cabinet)",
+    "start_date": "2019-06-27",
+    "end_date": "2021-08-16",
+    "description": "Appointed 27 June 2019 in Mette Frederiksen's first cabinet, succeeding Tommy Ahlers.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ane_Halsboe-J%C3%B8rgensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Member of the Folketing (Social Democrats)",
+    "organization": "Folketing",
+    "start_date": "2011",
+    "end_date": null,
+    "description": "First elected at the 2011 general election with 5,171 personal votes; re-elected in 2015 (8,285 votes) and 2019 (4,977 votes).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ane_Halsboe-J%C3%B8rgensen",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  }
+]
