@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Prime Minister of Bulgaria",
+    "organization": "Government of Bulgaria (Radev Government)",
+    "start_date": "2026-05-08",
+    "end_date": null,
+    "description": "Assumed office on 8 May 2026, serving alongside Galab Donev, Atanas Pekanov and Ivo Hristov under Prime Minister Rumen Radev.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Aleksandar_Pulev"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Economy, Investment and Industry",
+    "organization": "Ministry of Economy and Industry (Radev Government)",
+    "start_date": "2026-05-08",
+    "end_date": null,
+    "description": "Assumed office on 8 May 2026, succeeding Irina Shtonova.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Aleksandar_Pulev"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Innovation and Growth",
+    "organization": "Ministry of Innovation and Growth (Donev Caretaker Government)",
+    "start_date": "2022-08-02",
+    "end_date": "2023-06-06",
+    "description": "Served from 2 August 2022, succeeding Daniel Lorer, in Galab Donev's caretaker government.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Aleksandar_Pulev"
+    ]
+  }
+]
