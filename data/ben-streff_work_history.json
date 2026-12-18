@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for East",
+    "organization": "Chamber of Deputies (LSAP)",
+    "start_date": "2026-06-09",
+    "end_date": null,
+    "description": "Took his seat on 9 June 2026 as next in line after Lenert resigned for the Council of State; had come second in East in 2023 without direct election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ben_Streff"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Berdorf Communal Council",
+    "organization": "Commune of Berdorf (LSAP)",
+    "start_date": "2023-11-02",
+    "end_date": null,
+    "description": "Elected in the delayed 8 October 2023 communal election (second place) and took office on 2 November 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ben_Streff"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President of LSAP East; LSAP Party Manager",
+    "organization": "LSAP",
+    "start_date": "2021-04",
+    "end_date": "2026-01",
+    "description": "Became LSAP East president in April 2021 and party manager in June 2022, organising the 2023 communal and general-election campaigns; left the manager post in January 2026 to work for the Ministry of Education.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ben_Streff"
+    ]
+  }
+]
