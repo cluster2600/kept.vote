@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Energy",
+    "organization": "Ministry of Climate and Enterprise (Government of Sweden, Kristersson II Cabinet)",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "description": "Appointed energy minister in the December 2026 cabinet reorganisation, succeeding Ebba Busch, after rumours he would leave the cabinet.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl-Oskar_Bohlin"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Civil Defence",
+    "organization": "Ministry of Defence (Government of Sweden, Kristersson I Cabinet)",
+    "start_date": "2022-10-18",
+    "end_date": "2026-12-04",
+    "description": "First holder of the recreated civil-defence portfolio (first since 1947), with responsibility for crisis management and civil protection; succeeded in the portfolio by Tobias Karlström.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl-Oskar_Bohlin"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Riksdag for Dalarna County",
+    "organization": "Riksdag (Moderate Party)",
+    "start_date": "2010-10-04",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl-Oskar_Bohlin"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Chairman (acting from 2019) of the Committee on Industry and Trade",
+    "organization": "Riksdag (Moderate Party)",
+    "start_date": "2019-02",
+    "end_date": "2022-10",
+    "description": "Appointed acting chairman in February 2019 during Lars Hjälmered's paternity leave; became the Moderate housing-policy spokesperson in May 2019 and committee chairman responsible for industry and energy policy in 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Carl-Oskar_Bohlin"
+    ]
+  }
+]
