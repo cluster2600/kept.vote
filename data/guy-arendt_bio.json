@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Democratic Party (DP)",
   "birth_date": "1954-04-13",
-  "bio": "Guy Arendt is a Luxembourgish DP politician born in Luxembourg City who has served as a Chamber deputy for Centre since 21 November 2023."
+  "bio": "Guy Arendt is a Luxembourgish DP politician born in Luxembourg City who has served as a Chamber deputy for Centre since 21 November 2023.",
+  "portrait": {
+    "file": "guy-arendt.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Guy_Arendt%2C_Concert_en_m%C3%A9moire_des_victimes_de_la_Shoah-102.jpg",
+    "author": "Jwh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrieved": "2026-12-18"
+  }
 }

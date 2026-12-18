@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Christian Social People's Party (CSV)",
   "birth_date": "1968-12-30",
-  "bio": "Marc Lies is a Luxembourgish CSV politician born in Echternach who has served as a Chamber deputy for Centre since 28 July 2009 and as mayor of Hesperange since 2009."
+  "bio": "Marc Lies is a Luxembourgish CSV politician born in Echternach who has served as a Chamber deputy for Centre since 28 July 2009 and as mayor of Hesperange since 2009.",
+  "portrait": {
+    "file": "marc-lies.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Marc_Lies_09-2022.jpg",
+    "author": "GilPe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }
