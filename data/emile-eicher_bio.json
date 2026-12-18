@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Christian Social People's Party (CSV)",
   "birth_date": "1955-06-30",
-  "bio": "Emile Eicher is a Luxembourgish CSV politician who has served as a member of the Chamber of Deputies for the North constituency since 28 July 2009. Born in Clervaux, he is a long-serving CSV parliamentarian from northern Luxembourg."
+  "bio": "Emile Eicher is a Luxembourgish CSV politician who has served as a member of the Chamber of Deputies for the North constituency since 28 July 2009. Born in Clervaux, he is a long-serving CSV parliamentarian from northern Luxembourg.",
+  "portrait": {
+    "file": "emile-eicher.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Emile_Eicher_%28cropped%29.jpg",
+    "author": "PlayMistyForMe at Luxembourgish Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrieved": "2026-12-18"
+  }
 }

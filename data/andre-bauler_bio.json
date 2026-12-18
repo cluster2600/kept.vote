@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Democratic Party (DP)",
   "birth_date": "1964-02-05",
-  "bio": "André Bauler is a Luxembourgish DP politician who has served as a Chamber deputy for North since 2009, except for a brief period as Secretary of State for Education/Research in 2013-2014. A former economics professor and mayor of Erpeldange (2011-2013), he became a Chamber vice-president in January 2026."
+  "bio": "André Bauler is a Luxembourgish DP politician who has served as a Chamber deputy for North since 2009, except for a brief period as Secretary of State for Education/Research in 2013-2014. A former economics professor and mayor of Erpeldange (2011-2013), he became a Chamber vice-president in January 2026.",
+  "portrait": {
+    "file": "andre-bauler.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Bauler%2C_Chambre_des_d%C3%A9put%C3%A9s_%28cropped%29.jpg",
+    "author": "YannickIpavec",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }
