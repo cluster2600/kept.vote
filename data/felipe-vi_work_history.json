@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "King of Spain",
+    "organization": "Spanish Crown (Royal Household)",
+    "start_date": "2014-06-19",
+    "end_date": null,
+    "description": "Ascended the throne at midnight on 19 June 2014 following Juan Carlos I's abdication; sworn in before the Cortes Generales the same day, pledging to be a loyal head of state who would listen, warn and advise, and defend the public interest.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prince of Asturias (heir apparent)",
+    "organization": "Spanish Crown",
+    "start_date": "1977",
+    "end_date": "2014-06-19",
+    "description": "Formally proclaimed Prince of Asturias in 1977 and swore allegiance to the Constitution and the King in parliament on his 18th birthday, 30 January 1986, fully accepting his role as successor to the Crown.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Military service (Spanish Armed Forces)",
+    "organization": "Spanish Army / Navy / Air Force",
+    "start_date": "1986",
+    "end_date": "1999",
+    "description": "Joined the Spanish Army in 1985 and completed military training with the Navy and Air Force as well as the Army; served with the 1st King's Inmemorial Infantry Regiment.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+    ]
+  }
+]

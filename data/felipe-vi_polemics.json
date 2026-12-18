@@ -1,0 +1,34 @@
+[
+  {
+    "id": "felipe-vi-pol-catalonia-2017",
+    "title": "Televised address during the Catalan independence crisis (2017)",
+    "period": "2017-10-03",
+    "category": "Constitutional crisis",
+    "description": "On 3 October 2017, following the Catalan independence referendum deemed illegal by Spanish authorities, Felipe delivered an unusually strongly worded televised address watched by more than 12 million people, condemning the referendum organisers for acting 'outside the law', accusing them of 'unacceptable disloyalty' and eroding harmony within Catalan society, and ordering the legitimate powers of the State to ensure constitutional order. The PP, PSOE and Ciudadanos applauded his commitment to legality; Unidos Podemos and Catalunya en Comú criticised the speech as paving the way for harsh intervention, and some PSOE leaders were upset he made no call to dialogue. The government then applied Article 155, dismissed the Catalan authorities, dissolved the regional parliament and called elections.",
+    "status": "political",
+    "confidence_score": 0.85,
+    "key_facts": [
+      "3 October 2017 — televised address condemning referendum organisers as acting outside the law with 'unacceptable disloyalty'",
+      "Speech watched by more than 12 million people; government then applied Article 155 direct rule"
+    ],
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+    ]
+  },
+  {
+    "id": "felipe-vi-pol-lucum-2020",
+    "title": "Lucum Foundation revelations and renunciation of paternal inheritance (2020)",
+    "period": "2020-03",
+    "category": "Royal finances",
+    "description": "On 15 March 2020, following The Daily Telegraph's revelation that Felipe appeared as second beneficiary (after his father) of the Lucum Foundation, recipient of a €65 million donation by King Abdullah of Saudi Arabia, the Royal Household stated Felipe would renounce any inheritance from his father and that Juan Carlos would lose his public stipend from the Royal Household budget. The household implied Felipe had known of the foundation and his beneficiary status since April 2019. In April 2022 the Household was placed fully under the Transparency Act with Court of Auditors oversight, and Felipe published his assets (EUR 2.6 million) for the first time.",
+    "status": "political",
+    "confidence_score": 0.8,
+    "key_facts": [
+      "March 2020 — revealed as second beneficiary of Lucum Foundation (€65m Saudi donation); renounces paternal inheritance, father loses public stipend",
+      "April 2022 — Household placed under Transparency Act; king publishes EUR 2.6m assets for first time"
+    ],
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+    ]
+  }
+]

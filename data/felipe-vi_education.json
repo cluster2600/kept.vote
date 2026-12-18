@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "institution": "Autonomous University of Madrid",
+    "qualification": "Degree in law",
+    "field": "Law",
+    "detail": "Graduated in law at the Autonomous University of Madrid, also completing several economics courses.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Georgetown University (Walsh School of Foreign Service)",
+    "qualification": "Master of Science in Foreign Service",
+    "field": "Foreign service / international affairs",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "Lakefield College School (Canada)",
+    "detail": "Attended high school at Lakefield College School in Ontario, Canada, after Santa María de los Rosales school in Madrid (1972–1984).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+    ]
+  }
+]
