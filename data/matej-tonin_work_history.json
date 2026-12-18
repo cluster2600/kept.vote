@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the European Parliament for Slovenia",
+    "organization": "European Parliament (NSi)",
+    "start_date": "2024-07-16",
+    "end_date": null,
+    "description": "Elected 9 June 2024 as NSi lead candidate, retaining the party's single seat from Ljudmila Novak.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Matej_Tonin"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia (NSi)",
+    "start_date": "2011-12-21",
+    "end_date": "2024-07-15",
+    "description": "Elected in 2011 after NSi's return to parliament and re-elected in 2014 and 2018; served until his European election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Matej_Tonin"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Speaker of the National Assembly",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2018-06-22",
+    "end_date": "2018-08-23",
+    "description": "Elected 13th Speaker on 22 June 2018; stepped down on 23 August 2018 when Dejan Židan succeeded him after the Šarec coalition formed.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Matej_Tonin"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister of Defence",
+    "organization": "Government of Slovenia (Janša III)",
+    "start_date": "2020-03-13",
+    "end_date": "2022-06-01",
+    "description": "Became defence minister in the 14th Government of Slovenia on 13 March 2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Matej_Tonin"
+    ]
+  }
+]
