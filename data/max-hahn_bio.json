@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Democratic Party (DP)",
   "birth_date": "1981-04-30",
-  "bio": "Max Hahn is a Luxembourgish Democratic Party politician who has served as Minister for Family Affairs since June 2023, succeeding Corinne Cahen; since November 2023 his portfolio also covers solidarity, living together and the reception of refugees. He was a member of the Chamber of Deputies from 2013 to 2023 and president of the Democratic and Liberal Youth from 2010 to 2013."
+  "bio": "Max Hahn is a Luxembourgish Democratic Party politician who has served as Minister for Family Affairs since June 2023, succeeding Corinne Cahen; since November 2023 his portfolio also covers solidarity, living together and the reception of refugees. He was a member of the Chamber of Deputies from 2013 to 2023 and president of the Democratic and Liberal Youth from 2010 to 2013.",
+  "portrait": {
+    "file": "max-hahn.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Max_Hahn_-_Bettembourg_01.jpg",
+    "author": "MMFE",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }
