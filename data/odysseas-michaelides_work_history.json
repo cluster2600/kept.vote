@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the House of Representatives for Nicosia",
+    "organization": "House of Representatives",
+    "start_date": "2026-05-25",
+    "end_date": null,
+    "description": "Serves as an MP since 25 May 2026 (elected in the 2026 legislative election for Nicosia).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Odysseas_Michaelides"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Auditor General of Cyprus",
+    "organization": "Audit Office of the Republic of Cyprus",
+    "start_date": "2014-04-11",
+    "end_date": "2024-09-18",
+    "description": "Served as auditor general from 11 April 2014 to 18 September 2024.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Odysseas_Michaelides"
+    ]
+  }
+]
