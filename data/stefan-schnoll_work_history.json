@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Landesrat for Transport, Infrastructure and Sports (Salzburg)",
+    "organization": "Government of Salzburg state",
+    "start_date": "2018-06",
+    "end_date": null,
+    "description": "Serves as Salzburg state councillor for transport, infrastructure and sports since June 2018.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Stefan_Schn%C3%B6ll"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Chairman of the Young People's Party (Junge ÖVP)",
+    "organization": "Junge ÖVP",
+    "start_date": "2017-05",
+    "end_date": null,
+    "description": "Nominated by Sebastian Kurz as successor as Young People's Party chairman in May 2017 after serving as its secretary general under Kurz; vice-president of the Youth of the European People's Party from 2013 to April 2017.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Stefan_Schn%C3%B6ll"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the National Council of Austria",
+    "organization": "National Council (ÖVP)",
+    "start_date": "2017-11",
+    "end_date": "2018-06",
+    "description": "Served as an MP from November 2017 to June 2018 before moving to the Salzburg state government.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Stefan_Schn%C3%B6ll"
+    ]
+  }
+]
