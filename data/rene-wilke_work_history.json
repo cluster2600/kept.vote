@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Health and Social Affairs of Brandenburg",
+    "organization": "Government of Brandenburg",
+    "start_date": "2026-03-18",
+    "end_date": null,
+    "description": "Assumed office on 18 March 2026, succeeding Britta Müller.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ren%C3%A9_Wilke"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of the Interior of Brandenburg",
+    "organization": "Government of Brandenburg",
+    "start_date": "2025-05-22",
+    "end_date": "2026-03-18",
+    "description": "Served from 22 May 2025, succeeding Katrin Lange; succeeded by Jan Redmann on moving to the health ministry.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ren%C3%A9_Wilke"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Lord Mayor (Oberbürgermeister) of Frankfurt (Oder)",
+    "organization": "City of Frankfurt (Oder)",
+    "start_date": "2018-05-06",
+    "end_date": "2025-05-22",
+    "description": "Ran as independent-backed candidate of the 'Frankfurt geht Besser' pact (his PDS-left party, local Greens, independents), won 43.4% in a five-candidate field on 18 March 2018 and was inaugurated on 6 May 2018 as the youngest mayor in the city's history.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ren%C3%A9_Wilke"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the Landtag of Brandenburg (Frankfurt (Oder))",
+    "organization": "Landtag of Brandenburg (PDS/Die Linke)",
+    "start_date": "2014-10-08",
+    "end_date": "2018-05-06",
+    "description": "Directly elected for Frankfurt (Oder) in 2014; previously elected to Frankfurt city council in 2014 where he led his caucus and chaired the urban development/economics committee. Joined the PDS in 2000 aged 16 and led its Frankfurt (Oder) district party from age 18 for twelve years.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ren%C3%A9_Wilke"
+    ]
+  }
+]
