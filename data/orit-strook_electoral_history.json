@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "election": "Israeli legislative election (National Union–NRP list)",
+    "date": "2006",
+    "role_sought": "Member of the Knesset (13th on joint list)",
+    "result": "Not elected; the alliance won only nine seats",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Orit_Strook"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Israeli legislative election",
+    "date": "2013",
+    "role_sought": "Member of the Knesset (The Jewish Home / Tkuma)",
+    "result": "Elected to the Knesset, serving 2013–2015",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Orit_Strook"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Israeli legislative election",
+    "date": "2015",
+    "role_sought": "Member of the Knesset",
+    "result": "Left the Knesset in 2015 and was not returned in subsequent elections until 2021",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Orit_Strook"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Israeli legislative election (Religious Zionist Party list)",
+    "date": "2021",
+    "role_sought": "Member of the Knesset (fifth on list)",
+    "result": "Returned to the Knesset as the alliance won six seats",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Orit_Strook"
+    ]
+  },
+  {
+    "id": 5,
+    "election": "Israeli legislative election (Religious Zionist Party list)",
+    "date": "2026",
+    "role_sought": "Member of the Knesset (third on list)",
+    "result": "Re-elected as the party won six seats",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Orit_Strook"
+    ]
+  }
+]
