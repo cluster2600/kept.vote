@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of Parliament for Thirteenth District, Gozo",
+    "organization": "House of Representatives of Malta (PN)",
+    "start_date": "2026-06-20",
+    "end_date": null,
+    "description": "Elected in the 2026 general election to the fifteenth legislature; serves as Shadow Minister for the Voluntary Sector and on the Gozo Affairs Committee.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Beppe_Galea"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "International Secretary of the Nationalist Party",
+    "organization": "Nationalist Party (Malta)",
+    "start_date": "2023-07",
+    "end_date": null,
+    "description": "Appointed in July 2023 and confirmed in January 2026 amid the leadership change.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Beppe_Galea"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Chairman of European Democrat Students",
+    "organization": "European Democrat Students (EPP student wing)",
+    "start_date": "2021-07-17",
+    "end_date": "2024-08-03",
+    "description": "First Maltese chairman of EDS from 17 July 2021, after vice-chair (2017) and secretary-general (2019) roles; succeeded by Francesco Sismondini.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Beppe_Galea"
+    ]
+  }
+]
