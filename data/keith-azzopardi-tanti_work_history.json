@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for EU Funds, Social Dialogue and Consumer Protection",
+    "organization": "Government of Malta",
+    "start_date": "2026-06-04",
+    "end_date": null,
+    "description": "Assumed office on 4 June 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Keith_Azzopardi_Tanti"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of Parliament for District 1",
+    "organization": "House of Representatives of Malta (Labour Party)",
+    "start_date": "2022",
+    "end_date": null,
+    "description": "Elected in the 2022 general election for District 1.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Keith_Azzopardi_Tanti"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Parliamentary Secretary for Youth, Research and Innovation",
+    "organization": "Government of Malta",
+    "start_date": "2022",
+    "end_date": "2026-04-27",
+    "description": "Served in the Maltese government from 2022 until 27 April 2026 before becoming a full minister.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Keith_Azzopardi_Tanti"
+    ]
+  }
+]
