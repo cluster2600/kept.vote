@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "institution": "Hebron Yeshiva",
+    "detail": "Pupil at the Hebron Yeshiva before higher education.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Michael_Malchieli"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Bayit VeGan College",
+    "field": "Education and Israel Heritage",
+    "detail": "Gained a BA in education and Israel Heritage from Bayit VeGan College.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Michael_Malchieli"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "Hebrew University of Jerusalem",
+    "field": "Public policy",
+    "detail": "Studied for a master's in public policy at the Hebrew University of Jerusalem; taught at Boys Town Jerusalem.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Michael_Malchieli"
+    ]
+  }
+]
