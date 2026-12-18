@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for South",
+    "organization": "Chamber of Deputies (ADR)",
+    "start_date": "2020-10-14",
+    "end_date": null,
+    "description": "Sworn in on 14 October 2020 after Gaston Gibéryen's resignation; stood third on the ADR South list in 2018 without direct election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Fred_Keup"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Leader of the ADR Parliamentary Group",
+    "organization": "Chamber of Deputies (ADR)",
+    "start_date": "2023-10",
+    "end_date": null,
+    "description": "Has led the ADR parliamentary group since October 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Fred_Keup"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President of the Alternative Democratic Reform Party (ADR)",
+    "organization": "ADR",
+    "start_date": "2022-03-03",
+    "end_date": "2024-03-17",
+    "description": "Presided over the ADR from 3 March 2022 to 17 March 2024, when Alexandra Schoos succeeded him.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Fred_Keup"
+    ]
+  }
+]
