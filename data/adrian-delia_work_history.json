@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of Parliament",
+    "organization": "House of Representatives of Malta (PN)",
+    "start_date": "2017-10-04",
+    "end_date": null,
+    "description": "Serving in parliament for the Seventh District (2017-2022) and Eighth District (2022- ).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Adrian_Delia"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Leader of the Nationalist Party; Leader of the Opposition",
+    "organization": "Nationalist Party (Malta)",
+    "start_date": "2017-09-17",
+    "end_date": "2020-10-03",
+    "description": "Won the 2017 PN leadership contest after Simon Busuttil's resignation following the general-election loss; opposition leader until 7 October 2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Adrian_Delia"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President of Birkirkara F.C.",
+    "organization": "Birkirkara Football Club",
+    "start_date": "2015-05-29",
+    "end_date": "2017-06-29",
+    "description": "Vice-president from June 2011 and president from 29 May 2015, resigning in June 2017 on entering active politics.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Adrian_Delia"
+    ]
+  }
+]
