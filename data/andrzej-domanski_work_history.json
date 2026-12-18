@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Prime Minister of Poland",
+    "organization": "Council of Ministers of the Republic of Poland (Third Tusk Cabinet)",
+    "start_date": "2026-11-20",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andrzej_Doma%C5%84ski"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Finance and Economy",
+    "organization": "Ministry of Finance of the Republic of Poland",
+    "start_date": "2023-12-13",
+    "end_date": null,
+    "description": "Held the title Minister of Finance until 24 July 2025, when the portfolio continued as Minister of Finance and Economy.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andrzej_Doma%C5%84ski"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Sejm for Warsaw (constituency 19)",
+    "organization": "Sejm of the Republic of Poland (Civic Coalition)",
+    "start_date": "2023-11-13",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andrzej_Doma%C5%84ski"
+    ]
+  }
+]

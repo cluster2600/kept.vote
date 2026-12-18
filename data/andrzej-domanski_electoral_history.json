@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "election": "Polish parliamentary election",
+    "date": "2019",
+    "role_sought": "Member of the Sejm",
+    "result": "Not elected, garnering 1,329 votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andrzej_Doma%C5%84ski"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Polish parliamentary election, Warsaw constituency 19",
+    "date": "2023",
+    "role_sought": "Member of the Sejm (Civic Coalition)",
+    "result": "Elected to the Sejm under the slogan 'the economy guy', having authored Civic Platform's economic programme",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Andrzej_Doma%C5%84ski"
+    ]
+  }
+]
