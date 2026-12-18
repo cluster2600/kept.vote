@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Science, Technology and Higher Education",
+    "organization": "Ministry of Science, Technology and Higher Education (XXIII Constitutional Government)",
+    "start_date": "2022-03-30",
+    "end_date": "2024-04-02",
+    "description": "Appointed in March 2022 as an independent, succeeding Manuel Heitor; served until 2 April 2024, when Fernando Alexandre succeeded her as Minister of Education, Science and Innovation.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Elvira_Fortunato"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Vice-Rector for Research, NOVA University Lisbon",
+    "organization": "NOVA University Lisbon",
+    "start_date": "2017",
+    "end_date": null,
+    "description": "Vice-rector since 2017, in charge of coordinating the university's research; professor in the Department of Materials Science at NOVA School of Science and Technology.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Elvira_Fortunato"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Professor and Institute Director, NOVA School of Science and Technology",
+    "organization": "NOVA School of Science and Technology",
+    "start_date": "1995",
+    "end_date": null,
+    "description": "Joined the faculty in 1995 and became director of the Institute of Nanostructures, Nanomodeling, and Nanofabrication in 1998; led the research team acclaimed for inventing the paper transistor in 2008. Elected member of the Academy of Engineering, European Academy of Sciences, Lisbon Academy of Sciences and Academia Europaea.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Elvira_Fortunato"
+    ]
+  }
+]
