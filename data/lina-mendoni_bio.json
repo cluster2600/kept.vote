@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Independent",
   "birth_date": "1960-04-01",
-  "bio": "Lina Mendoni is a Greek archaeologist and politician who has served as Minister of Culture since 27 June 2023, having previously been Minister of Culture and Sports from July 2019 to May 2023 in Mitsotakis's first cabinet. She holds a PhD in archaeology from the National and Kapodistrian University of Athens."
+  "bio": "Lina Mendoni is a Greek archaeologist and politician who has served as Minister of Culture since 27 June 2023, having previously been Minister of Culture and Sports from July 2019 to May 2023 in Mitsotakis's first cabinet. She holds a PhD in archaeology from the National and Kapodistrian University of Athens.",
+  "portrait": {
+    "file": "lina-mendoni.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lina_Mendoni_July_2020_cropped.jpg",
+    "author": "ΧΑΡΗΣ ΑΚΡΙΒΙΑΔΗΣ",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrieved": "2026-12-18"
+  }
 }
