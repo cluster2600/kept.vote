@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "election": "Israeli legislative election (Otzma Yehudit list)",
+    "date": "2019-09",
+    "role_sought": "Member of the Knesset (4th on list)",
+    "result": "Not elected; Otzma Yehudit fell below the electoral threshold (again in 2020, when he stood second)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Yitzhak_Wasserlauf"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Israeli legislative election (Otzma Yehudit list)",
+    "date": "2022",
+    "role_sought": "Member of the Knesset (5th on list)",
+    "result": "Elected to the 25th Knesset as the party won 14 mandates; sworn in 15 November 2022",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Yitzhak_Wasserlauf"
+    ]
+  }
+]
