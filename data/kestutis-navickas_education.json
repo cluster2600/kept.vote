@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "institution": "Vilnius University",
+    "field": "History",
+    "detail": "Bachelor's degree in history in 1999.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/K%C4%99stutis_Navickas_(born_1970)"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Mykolas Romeris University",
+    "field": "Sustainable Development Management and Administration",
+    "detail": "Master's degree in Sustainable Development Management and Administration in 2009; earlier graduated from a Kaunas vocational technical school as an electrical mechanic in 1988.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/K%C4%99stutis_Navickas_(born_1970)"
+    ]
+  }
+]
