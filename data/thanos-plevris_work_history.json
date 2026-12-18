@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Migration and Asylum",
+    "organization": "Ministry of Migration and Asylum (Mitsotakis II Cabinet)",
+    "start_date": "2025-06-28",
+    "end_date": null,
+    "description": "Assumed office in June 2025 (28 June per infobox; cabinet table: 30 June 2025), succeeding Makis Voridis.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Thanos_Plevris"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Health",
+    "organization": "Ministry of Health (Mitsotakis I Cabinet)",
+    "start_date": "2021-08-31",
+    "end_date": "2023-05-26",
+    "description": "Served from 31 August 2021, succeeding Vasilis Kikilias, until May 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Thanos_Plevris"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Hellenic Parliament",
+    "organization": "Hellenic Parliament (New Democracy)",
+    "start_date": "2019-07-07",
+    "end_date": null,
+    "description": "MP since 7 July 2019; practising lawyer in Athens.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Thanos_Plevris"
+    ]
+  }
+]
