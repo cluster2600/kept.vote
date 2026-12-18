@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "institution": "Nancy 2 University",
+    "field": "History",
+    "detail": "Received his maîtrise in history in 2005 after graduating from Lycée Michel-Rodange in 2001.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Serge_Wilmes"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of Luxembourg",
+    "field": "Contemporary European History",
+    "detail": "Received a second-level master's in Contemporary European History in 2006.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Serge_Wilmes"
+    ]
+  }
+]
