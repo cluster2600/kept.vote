@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "institution": "Paris Nanterre University",
+    "qualification": "Licence",
+    "field": "History",
+    "years": "1999",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Olivia_Gr%C3%A9goire"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Sciences Po",
+    "years": "2001",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Olivia_Gr%C3%A9goire"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "ESSEC Business School",
+    "qualification": "Master's degree",
+    "field": "Marketing",
+    "years": "2002",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Olivia_Gr%C3%A9goire"
+    ]
+  }
+]

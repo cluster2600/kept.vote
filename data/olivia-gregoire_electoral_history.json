@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "French legislative election, Paris' 12th constituency",
+    "date": "2017",
+    "role_sought": "Member of the National Assembly (LREM)",
+    "result": "Elected with 56.36% of the second-round vote, defeating Philippe Goujon (LR)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Olivia_Gr%C3%A9goire"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "French legislative election, Paris' 12th constituency",
+    "date": "2022",
+    "role_sought": "Member of the National Assembly (Ensemble)",
+    "result": "Re-elected; replaced by substitute Fanta Berete after entering government",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Olivia_Gr%C3%A9goire"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "French snap legislative election, Paris' 12th constituency",
+    "date": "2024",
+    "role_sought": "Member of the National Assembly (Ensemble)",
+    "result": "Re-elected, resuming the seat on 8 July 2024",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Olivia_Gr%C3%A9goire"
+    ]
+  }
+]
