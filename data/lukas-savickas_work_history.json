@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Energy",
+    "organization": "Ministry of Energy of Lithuania (Sinkevičius Cabinet)",
+    "start_date": "2026-07-14",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lukas_Savickas"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Seimas (multi-member constituency)",
+    "organization": "Seimas of the Republic of Lithuania (Union of Democrats 'For Lithuania')",
+    "start_date": "2024-11-14",
+    "end_date": null,
+    "description": "Re-elected in 2024 after joining the Union of Democrats 'For Lithuania' in 2022; first elected to the Seimas in 2020 for the Lithuanian Farmers and Greens Union, serving on the Economics Committee and as deputy chair of the Committee for the Future.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lukas_Savickas"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Adviser to Prime Minister Saulius Skvernelis (economic strategy and public administration reform)",
+    "organization": "Office of the Prime Minister of Lithuania",
+    "start_date": "2016",
+    "end_date": "2020",
+    "description": "Later became First Deputy Chancellor of the Government, coordinating competitiveness and investment-environment initiatives.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lukas_Savickas"
+    ]
+  }
+]

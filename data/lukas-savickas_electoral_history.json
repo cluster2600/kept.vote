@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "election": "Lithuanian parliamentary election",
+    "date": "2020",
+    "role_sought": "Member of the Seimas (Lithuanian Farmers and Greens Union)",
+    "result": "Elected to the Seimas; served on the Committee on Economics and as deputy chair of the Committee for the Future",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lukas_Savickas"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Lithuanian parliamentary election (multi-member constituency)",
+    "date": "2024",
+    "role_sought": "Member of the Seimas (Union of Democrats 'For Lithuania')",
+    "result": "Re-elected to the Seimas, taking office on 14 November 2024",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lukas_Savickas"
+    ]
+  }
+]

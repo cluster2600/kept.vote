@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "institution": "University of York",
+    "qualification": "Bachelor of Arts (BA)",
+    "field": "Politics and International Relations",
+    "years": "2011",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lukas_Savickas"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Maastricht University",
+    "qualification": "Master's degree (MA)",
+    "field": "European Public Affairs",
+    "years": "2012",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lukas_Savickas"
+    ]
+  }
+]
