@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Labour and Economy",
+    "organization": "Government of Belgium (De Wever Government)",
+    "start_date": "2025-02-03",
+    "end_date": null,
+    "description": "Assumed office on 3 February 2025, succeeding Pierre-Yves Dermagne.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/David_Clarinval"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Agriculture",
+    "organization": "Government of Belgium (De Croo/De Wever Governments)",
+    "start_date": "2020-10-01",
+    "end_date": null,
+    "description": "In office since 1 October 2020, succeeding Denis Ducarme.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/David_Clarinval"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Deputy Prime Minister of Belgium",
+    "organization": "Government of Belgium",
+    "start_date": "2022-04-21",
+    "end_date": null,
+    "description": "Deputy prime minister since 21 April 2022 under Alexander De Croo and continuing under Bart De Wever; also held a deputy-premiership stint 30 November 2019 to 1 October 2020 under Sophie Wilmès.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/David_Clarinval"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister of the Middle Class, SMEs, Self-Employed, Social Integration and Urban Policy",
+    "organization": "Government of Belgium (De Croo Government)",
+    "start_date": "2020-10-01",
+    "end_date": "2025-02-03",
+    "description": "Served from 1 October 2020 to 3 February 2025, succeeding Denis Ducarme and succeeded by Eléonore Simonet.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/David_Clarinval"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Minister of Budget",
+    "organization": "Government of Belgium (Wilmès Government)",
+    "start_date": "2019-10-27",
+    "end_date": "2020-10-01",
+    "description": "Served from 27 October 2019, succeeding Sophie Wilmès; succeeded by Eva De Bleeker.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/David_Clarinval"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Mayor of Bièvre",
+    "organization": "Bièvre municipality",
+    "start_date": "2001-01-01",
+    "end_date": null,
+    "description": "Mayor of Bièvre since 1 January 2001; after studying political science at the Université catholique de Louvain he worked as an assistant to the Mouvement Réformateur in the Chamber of Representatives.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/David_Clarinval"
+    ]
+  }
+]
