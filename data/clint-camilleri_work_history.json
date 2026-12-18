@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Gozo and Planning",
+    "organization": "Ministry for Gozo (Government of Malta, Abela Cabinet)",
+    "start_date": "2020-01-20",
+    "end_date": null,
+    "description": "Appointed Gozo minister on 20 January 2020, succeeding Justyne Caruana, who had resigned due to a corruption scandal.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Acting Minister for Agriculture, Fisheries, Animal Rights and Consumer Protection",
+    "organization": "Ministry for Agriculture (Government of Malta)",
+    "start_date": "2020-01-15",
+    "end_date": "2020-01-19",
+    "description": "Acting agriculture minister for four days in January 2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Parliamentary Secretary for Agriculture, Fisheries and Animal Rights",
+    "organization": "Ministry for Agriculture (Government of Malta)",
+    "start_date": "2017-06-09",
+    "end_date": "2020-01-15",
+    "description": "Served as parliamentary secretary for agriculture, fisheries and animal rights from 2017 to 2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the House of Representatives of Malta (13th District)",
+    "organization": "Parliament of Malta (Labour Party)",
+    "start_date": "2017-06-24",
+    "end_date": null,
+    "description": "Contested the 2017 election for parliament and won in the 13th electoral district; serving since 24 June 2017.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Mayor of Qala Local Council",
+    "organization": "Qala Local Council (Gozo)",
+    "start_date": "2012",
+    "end_date": "2017",
+    "description": "Began his political career elected mayor of the Qala Local Council in 2012.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  }
+]

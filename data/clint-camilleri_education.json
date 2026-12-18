@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "institution": "University of Malta",
+    "field": "Architecture",
+    "detail": "Graduated from the University of Malta in architecture.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of Kentucky",
+    "field": "Civil engineering",
+    "detail": "Graduated from the University of Kentucky in civil engineering.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  }
+]

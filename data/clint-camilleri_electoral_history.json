@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "Qala local council election",
+    "date": "2012",
+    "role_sought": "Mayor of Qala (Labour Party)",
+    "result": "Elected mayor of the Qala Local Council in 2012, serving until 2017",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "European Parliament election (Malta)",
+    "date": "2014",
+    "role_sought": "Member of the European Parliament (Labour Party)",
+    "result": "Contested the 2014 European Parliament elections but lost",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Maltese general election, 13th District (Gozo)",
+    "date": "2017",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Elected to Parliament for the 13th electoral district in 2017",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clint_Camilleri"
+    ]
+  }
+]
