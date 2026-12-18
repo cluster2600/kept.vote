@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "institution": "University of Innsbruck",
+    "qualification": "Master's degree",
+    "field": "Economics",
+    "years": "1966",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of Innsbruck",
+    "qualification": "Dr. rer. oec. (doctorate)",
+    "field": "Economics",
+    "years": "1970",
+    "detail": "Doctoral dissertation: 'Kollektive Haushalte und gemeinwirtschaftliche Unternehmungen: Probleme ihrer Koordination'. Habilitation (university lecturer qualification) in 1975.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  }
+]

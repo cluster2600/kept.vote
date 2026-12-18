@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "role": "President of Austria",
+    "organization": "Presidency of Austria (Bundespräsidialkanzlei)",
+    "start_date": "2017-01-26",
+    "end_date": null,
+    "description": "Elected in December 2016 re-run with 53.8% after the Constitutional Court annulled the May 2016 run-off; re-elected in October 2022 with 56.2% in the first round.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Spokesperson (leader) of the Green Party",
+    "organization": "The Greens – The Green Alternative (Austria)",
+    "start_date": "1997-12-13",
+    "end_date": "2008-10-03",
+    "description": "Longest-serving leader in the party's history; led the Greens through the 1999, 2002 and 2006 elections with rising vote shares, and resigned after losses in 2008.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the National Council",
+    "organization": "National Council of Austria (Green Party)",
+    "start_date": "1994-11-07",
+    "end_date": "2012-07-05",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Parliamentary leader of the Greens in the National Council",
+    "organization": "National Council of Austria",
+    "start_date": "1999-10",
+    "end_date": "2008",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Professor of Economics (extraordinary professor); Dean of the Faculty of Economics 1990–1994",
+    "organization": "University of Vienna",
+    "start_date": "1980",
+    "end_date": "2009",
+    "description": "Professor of economics at the University of Vienna from 1980; dean of the economics faculty 1990–1994; retired in February 2009.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Associate Professor",
+    "organization": "University of Innsbruck",
+    "start_date": "1976",
+    "end_date": "1980",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Research Fellow",
+    "organization": "Berlin Social Science Center (WZB)",
+    "start_date": "1972",
+    "end_date": "1974",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Scientific Assistant, Institute for Public Finance",
+    "organization": "University of Innsbruck",
+    "start_date": "1968",
+    "end_date": "1971",
+    "description": "Scientific assistant to Clemens August Andreae at Innsbruck's Institute for Public Finance.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+    ]
+  }
+]
