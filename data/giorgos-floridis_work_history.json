@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Justice",
+    "organization": "Ministry of Justice (Mitsotakis II Cabinet)",
+    "start_date": "2023-06-27",
+    "end_date": null,
+    "description": "Assumed office on 27 June 2023, succeeding Philip Spyropoulos.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Giorgos_Floridis"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Public Order",
+    "organization": "Government of Greece (Simitis Cabinet)",
+    "start_date": "2003",
+    "end_date": "2004",
+    "description": "Previously public-order minister, succeeding Michalis Chrisochoidis in the Simitis government.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Giorgos_Floridis"
+    ]
+  }
+]
