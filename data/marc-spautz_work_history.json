@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Labour",
+    "organization": "Government of Luxembourg (Frieden-Bettel Government)",
+    "start_date": "2025-12-11",
+    "end_date": null,
+    "description": "Assumed office on 11 December 2025; left his Chamber seat the same day.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marc_Spautz"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister (Juncker-Asselborn II Government)",
+    "organization": "Government of Luxembourg (Juncker-Asselborn II)",
+    "start_date": "2013-04-30",
+    "end_date": "2013-12-04",
+    "description": "Occupied several ministerial portfolios between 30 April and 4 December 2013.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marc_Spautz"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Chamber of Deputies for South",
+    "organization": "Chamber of Deputies (CSV)",
+    "start_date": "2004-07-13",
+    "end_date": "2025-12-11",
+    "description": "MP for the South constituency from 13 July 2004 to 11 December 2025 (except April-December 2013 while minister).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marc_Spautz"
+    ]
+  }
+]
