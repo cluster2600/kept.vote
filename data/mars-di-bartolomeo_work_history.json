@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Vice-President of the Chamber of Deputies",
+    "organization": "Chamber of Deputies (LSAP)",
+    "start_date": "2018-12-06",
+    "end_date": null,
+    "description": "Vice-president from 6 December 2018 under President Fernand Etgen and again from 21 November 2023 under Claude Wiseler, serving alongside Michel Wolter and André Bauler.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Mars_Di_Bartolomeo"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "President of the Chamber of Deputies of Luxembourg",
+    "organization": "Chamber of Deputies",
+    "start_date": "2013",
+    "end_date": "2018-12-06",
+    "description": "Presided over the Chamber from 2013 to 6 December 2018, when Fernand Etgen succeeded him.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Mars_Di_Bartolomeo"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Chamber of Deputies for South",
+    "organization": "Chamber of Deputies (LSAP)",
+    "start_date": "1989-07-18",
+    "end_date": null,
+    "description": "MP for South from 18 July 1989 to 31 July 2004, then again since 5 December 2013.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Mars_Di_Bartolomeo"
+    ]
+  }
+]
