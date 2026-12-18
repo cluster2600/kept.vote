@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Prime Minister of Slovakia",
+    "organization": "Government of Slovakia (Fico's Fourth Cabinet)",
+    "start_date": "2023-10-25",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Defence",
+    "organization": "Ministry of Defence of the Slovak Republic",
+    "start_date": "2023-10-25",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of the Interior",
+    "organization": "Ministry of the Interior of the Slovak Republic",
+    "start_date": "2012-04-04",
+    "end_date": "2018-03-22",
+    "description": "Resigned as interior minister and deputy prime minister on 22 March 2018 after mass protests following the murder of investigative journalist Ján Kuciak; opposition had also criticised his purchase of shares from a shareholder later investigated for tax fraud.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Deputy Prime Minister of Slovakia",
+    "organization": "Government of Slovakia (Fico's Third Cabinet)",
+    "start_date": "2012-04-04",
+    "end_date": "2018-03-22",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Minister of the Interior",
+    "organization": "Ministry of the Interior of the Slovak Republic",
+    "start_date": "2006-07-04",
+    "end_date": "2010-07-08",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Deputy Prime Minister of Slovakia",
+    "organization": "Government of Slovakia (Fico's First Cabinet)",
+    "start_date": "2006-07-04",
+    "end_date": "2010-07-08",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Member of the National Council of Slovakia",
+    "organization": "National Council of the Slovak Republic (Smer-SD)",
+    "start_date": "2018-03-22",
+    "end_date": "2018-12-31",
+    "description": "Resigned his seat on 31 December 2018, effectively retiring from politics until the 2023 parliamentary election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Member of the National Council of Slovakia",
+    "organization": "National Council of the Slovak Republic (Smer-SD)",
+    "start_date": "2010-07-08",
+    "end_date": "2012-04-04",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 9,
+    "role": "Member of the National Council of Slovakia",
+    "organization": "National Council of the Slovak Republic (Smer-SD)",
+    "start_date": "2002-10-15",
+    "end_date": "2006-07-04",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  }
+]

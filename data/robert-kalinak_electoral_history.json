@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "election": "Slovak parliamentary election",
+    "date": "2002",
+    "role_sought": "Member of the National Council (Smer-SD)",
+    "result": "Elected to the National Council on 15 October 2002",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Slovak parliamentary election",
+    "date": "2006",
+    "role_sought": "Member of the National Council (Smer-SD)",
+    "result": "Re-elected; became deputy prime minister and interior minister in Robert Fico's first cabinet",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Slovak parliamentary election",
+    "date": "2010",
+    "role_sought": "Member of the National Council (Smer-SD)",
+    "result": "Re-elected to the National Council from 8 July 2010",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Slovak parliamentary election",
+    "date": "2012",
+    "role_sought": "Member of the National Council (Smer-SD)",
+    "result": "Re-elected in Smer-SD's majority victory; became deputy prime minister and interior minister again",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+    ]
+  }
+]
