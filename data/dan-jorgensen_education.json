@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "institution": "Aarhus University",
+    "qualification": "Master's degree",
+    "field": "Political science",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of Washington",
+    "field": "Political science",
+    "detail": "Studied political science at the University of Washington in Seattle.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  }
+]

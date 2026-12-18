@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "election": "European Parliament election in Denmark",
+    "date": "2004",
+    "role_sought": "Member of the European Parliament",
+    "result": "Elected with 10,350 personal votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "European Parliament election in Denmark",
+    "date": "2009",
+    "role_sought": "Member of the European Parliament",
+    "result": "Re-elected with 233,266 personal votes, the fourth-highest personal vote ever achieved by a Dane in a European election",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Danish general election, Funen constituency",
+    "date": "2015",
+    "role_sought": "Member of the Folketing",
+    "result": "Elected to the Folketing",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Danish general election, Funen constituency",
+    "date": "2019",
+    "role_sought": "Member of the Folketing",
+    "result": "Re-elected to the Folketing",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": 5,
+    "election": "Danish general election, Funen constituency",
+    "date": "2022",
+    "role_sought": "Member of the Folketing",
+    "result": "Re-elected to the Folketing; left the seat in August 2024 to become European Commissioner",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  }
+]

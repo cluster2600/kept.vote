@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "role": "European Commissioner for Energy and Housing",
+    "organization": "European Commission (Von der Leyen II)",
+    "start_date": "2024-12-01",
+    "end_date": null,
+    "description": "First European Commissioner for Housing; Denmark's nominee, announced in late August 2024.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Development Cooperation and Global Climate Policy",
+    "organization": "Government of Denmark (Frederiksen II Cabinet)",
+    "start_date": "2022-12-15",
+    "end_date": "2024-08-29",
+    "description": "Launched the Copenhagen Climate Ministerial and co-facilitated the COP28 global stocktake negotiations; the ministerial office was abolished on his departure.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Climate, Energy and Utilities",
+    "organization": "Government of Denmark (Frederiksen I Cabinet)",
+    "start_date": "2019-06-27",
+    "end_date": "2022-12-15",
+    "description": "Drove the Climate Act's binding 70% emissions-reduction target for 2030, the December 2020 North Sea agreement ending new oil and gas exploration, and the June 2022 green tax reform introducing a CO2 tax on industry.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen",
+      "https://cphpost.dk/2020-06-19/news/parliament-passes-climate-law-to-cut-emissions-by-70-percent-by-2030"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister for Food, Agriculture and Fisheries",
+    "organization": "Government of Denmark (Thorning-Schmidt II Cabinet)",
+    "start_date": "2013-12-12",
+    "end_date": "2015-06-28",
+    "description": "Signed the February 2014 regulation banning ritual slaughter without prior stunning.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Member of the Folketing for Funen",
+    "organization": "Folketing (Parliament of Denmark)",
+    "start_date": "2015-06-18",
+    "end_date": "2024-08-29",
+    "description": "Social Democratic spokesperson on migration until 2017, vice-chair of the parliamentary group, and vice-chair of the Danish NATO Parliamentary Assembly delegation (2015–2019).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Member of the European Parliament for Denmark",
+    "organization": "European Parliament (Social Democrats delegation)",
+    "start_date": "2004-07-20",
+    "end_date": "2013-12-12",
+    "description": "Vice-chair of the Environment, Public Health and Food Safety Committee from 2004; president of the animal welfare intergroup.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  }
+]

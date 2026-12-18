@@ -1,0 +1,72 @@
+[
+  {
+    "id": "climate-act-70-percent",
+    "title": "Make the 70% greenhouse gas reduction target for 2030 legally binding",
+    "description": "Denmark's climate agreement set a binding target to reduce territorial greenhouse gas emissions by 70% by 2030 compared with 1990, on the way to a climate-neutral society by 2050 at the latest. As climate minister, Jørgensen drove the legislation and subsequent delivery agreements, including the June 2022 green tax reform introducing a CO2 tax on industrial companies.",
+    "date_made": "2020-06-18",
+    "category": "Climate",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "The Climate Act (LOV nr 965 af 26/06/2020) states the statutory purpose of reducing emissions 70% by 2030 versus 1990 and achieving climate neutrality by 2050. Delivery is under way through sector agreements — the June 2022 green tax reform and the June 2024 Green Tripartite agreement introducing a CO2 tax on agriculture, the first such tax in the world — but the 2030 target date has not yet been reached, so the outcome is in progress rather than kept.",
+    "key_evidence": [
+      "18 June 2020 — Parliament passes the Climate Act with a broad majority, committing Denmark to cut emissions 70% by 2030 versus 1990 (Copenhagen Post).",
+      "Climate Act §1 (LOV nr 965 af 26/06/2020): the purpose is to reduce greenhouse gas emissions in 2030 by 70% compared with 1990 and to achieve a climate-neutral society by 2050 at the latest (Retsinformation).",
+      "June 2022 — green tax reform introduces a CO2 tax on industrial companies; Jørgensen says Denmark is more than two-thirds of the way to the 2030 goal."
+    ],
+    "feasibility": "demanding",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "Meeting a 70% economy-wide cut by 2030 required successive sector agreements (energy, transport, agriculture, industry) and annual climate action plans under the Act; the target is binding in law but delivery depends on measures across multiple terms.",
+    "feasibility_source_url": [
+      "https://cphpost.dk/2020-06-19/news/parliament-passes-climate-law-to-cut-emissions-by-70-percent-by-2030",
+      "https://retsinformation.dk/eli/lta/2020/965"
+    ],
+    "source_url": [
+      "https://cphpost.dk/2020-06-19/news/parliament-passes-climate-law-to-cut-emissions-by-70-percent-by-2030",
+      "https://retsinformation.dk/eli/lta/2020/965",
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://cphpost.dk/2020-06-19/news/parliament-passes-climate-law-to-cut-emissions-by-70-percent-by-2030",
+      "outcome": "https://retsinformation.dk/eli/lta/2020/965",
+      "institution": "Folketing (Climate Act, LOV nr 965 af 26/06/2020); Ministry of Climate, Energy and Utilities",
+      "deadline": "2030-12-31",
+      "measure": "Binding statutory target: greenhouse gas emissions down 70% by 2030 versus 1990; climate-neutral society by 2050 at the latest."
+    }
+  },
+  {
+    "id": "north-sea-oil-phaseout-2050",
+    "title": "End new oil and gas exploration in the North Sea, with extraction phased out by 2050",
+    "description": "In December 2020 the government agreed to end all new oil and gas exploration in the North Sea, cancel the ongoing eighth licensing round and all future rounds, and set 2050 as the cutoff date for extraction. Jørgensen announced the decision as climate minister, saying Denmark was 'putting a final end to the fossil era'.",
+    "date_made": "2020-12-03",
+    "category": "Energy",
+    "status": "kept",
+    "confidence_score": 0.88,
+    "reasoning": "The official December 2020 announcement records the 2050 cutoff date for oil and gas extraction and the cancellation of the eighth licensing round and all future rounds, matching the decision reported by the BBC the same week. No new exploration licensing rounds have been held since; existing production continues only within the phase-out horizon to 2050.",
+    "key_evidence": [
+      "3 December 2020 — North Sea agreement introduces a 2050 cutoff date for oil and gas extraction and cancels all future licensing rounds (Ministry of Climate, Energy and Utilities).",
+      "December 2020 — BBC reports Denmark will end all new oil and gas exploration; climate minister Jørgensen: 'We are now putting a final end to the fossil era.'"
+    ],
+    "feasibility": "feasible",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "Exploration licensing is a state competence exercised through licensing rounds; cancelling future rounds required only a political agreement and administrative decisions, while the 2050 cutoff gives existing operators a defined wind-down horizon.",
+    "feasibility_source_url": [
+      "https://en.kefm.dk/news/news-archive/2020/dec/denmark-introduces-cutoff-date-of-2050-for-oil-and-gas-extraction-in-the-north-sea-cancels-all-future-licensing-rounds",
+      "https://www.bbc.com/news/business-55184580"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/business-55184580",
+      "https://en.kefm.dk/news/news-archive/2020/dec/denmark-introduces-cutoff-date-of-2050-for-oil-and-gas-extraction-in-the-north-sea-cancels-all-future-licensing-rounds"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://www.bbc.com/news/business-55184580",
+      "outcome": "https://en.kefm.dk/news/news-archive/2020/dec/denmark-introduces-cutoff-date-of-2050-for-oil-and-gas-extraction-in-the-north-sea-cancels-all-future-licensing-rounds",
+      "institution": "Government of Denmark (Ministry of Climate, Energy and Utilities); Folketing North Sea agreement parties",
+      "deadline": "2050-12-31",
+      "measure": "2050 cutoff date for oil and gas extraction; eighth and all future licensing rounds cancelled."
+    }
+  }
+]

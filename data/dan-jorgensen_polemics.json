@@ -1,0 +1,34 @@
+[
+  {
+    "id": "dan-jorgensen-pol-nose-2020",
+    "title": "Formal parliamentary criticism ('nose') for delaying biofuel negotiations",
+    "period": "2020-06",
+    "category": "Parliamentary oversight",
+    "description": "In June 2020 Jørgensen received a 'nose' (næse), a formal criticism voted by a majority in the Folketing, for delaying negotiations with other political parties on biofuels.",
+    "status": "political",
+    "confidence_score": 0.8,
+    "key_facts": [
+      "June 2020 — Folketing majority issues formal criticism of the climate minister over delayed biofuel negotiations"
+    ],
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  },
+  {
+    "id": "dan-jorgensen-pol-gas-pipeline",
+    "title": "Criticism over continued fossil fuel infrastructure build-out (gas pipeline)",
+    "period": "2019-2022",
+    "category": "Climate policy",
+    "description": "Despite Denmark's green-transition agreements, Jørgensen was criticised for allowing companies to continue building fossil fuel infrastructure, including a 115 km natural gas pipeline costing about $113 million. In a formal answer to parliament he confirmed the pipeline would not reduce carbon emissions in the short term nor add jobs in Denmark. Critics, including the National Climate Council, argued the pace of emissions reductions was not fast enough.",
+    "status": "political",
+    "confidence_score": 0.75,
+    "key_facts": [
+      "Criticised for permitting continued fossil fuel infrastructure such as a 115 km natural gas pipeline",
+      "Confirmed to parliament the pipeline would not cut emissions short-term or add Danish jobs",
+      "National Climate Council called for further political steps to speed reductions"
+    ],
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+    ]
+  }
+]
