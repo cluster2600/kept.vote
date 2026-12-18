@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "institution": "Tel Aviv University",
+    "qualification": "Law degree",
+    "field": "Law",
+    "detail": "Studied law at Tel Aviv University; later a partner at his father's law firm, Herzog, Fox & Ne'eman.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Cornell University",
+    "detail": "Gained advanced academic education at Cornell University while attending Ramaz School in New York during his father's tenure as Israel's UN ambassador.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "New York University",
+    "detail": "Also studied at New York University during his New York school years.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+    ]
+  }
+]

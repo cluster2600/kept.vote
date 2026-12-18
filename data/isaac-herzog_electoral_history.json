@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "election": "Israeli legislative election",
+    "date": "2003",
+    "role_sought": "Member of the Knesset (Labor Party)",
+    "result": "Elected to the Knesset for the first time",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Israeli legislative election",
+    "date": "2006",
+    "role_sought": "Member of the Knesset (Labor Party)",
+    "result": "Re-elected; topped the Labor primary vote but took the second list spot reserved after the party leader",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Israeli legislative election",
+    "date": "2009",
+    "role_sought": "Member of the Knesset (Labor Party)",
+    "result": "Re-elected after again topping the Labor primary vote",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Israeli legislative election",
+    "date": "2013",
+    "role_sought": "Member of the Knesset (Labor Party)",
+    "result": "Re-elected; became Labor leader in November 2013 and Leader of the Opposition",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+    ]
+  },
+  {
+    "id": 5,
+    "election": "Israeli legislative election (Zionist Union leader)",
+    "date": "2015",
+    "role_sought": "Prime Minister candidate (Zionist Union)",
+    "result": "Zionist Union won 24 seats to Likud's 30, becoming the largest opposition faction; Netanyahu formed the government",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+    ]
+  },
+  {
+    "id": 6,
+    "election": "Israeli presidential election (Knesset ballot)",
+    "date": "2021-06-02",
+    "role_sought": "President of Israel",
+    "result": "Elected with 87 votes against Miriam Peretz's 26 — the most votes for any presidential candidate in Israel's history; sworn in on 7 July 2021",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+    ]
+  }
+]
