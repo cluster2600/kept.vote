@@ -1,0 +1,39 @@
+[
+  {
+    "id": "eu-accession-2013",
+    "title": "Complete EU accession: win the membership referendum and join the EU in 2013",
+    "description": "Milanović's premiership was concentrated on completing Croatia's accession: his government held the EU membership referendum on 22 January 2012 and brought the accession process to completion, with Croatia joining the European Union on 1 July 2013 as its 28th member state.",
+    "date_made": "2012-01-22",
+    "category": "Foreign policy / European Union",
+    "status": "kept",
+    "confidence_score": 0.88,
+    "reasoning": "The referendum on 22 January 2012 backed membership by about 66% (BBC), meeting the domestic condition for accession. Croatia then completed ratification by all member states — including settling the Ljubljanska banka dispute with Slovenia in March 2013 — and joined the EU on 1 July 2013 (BBC, May 2013 preview of accession).",
+    "key_evidence": [
+      "22 January 2012 — EU membership referendum: about 66% of voters in favour (BBC).",
+      "11 March 2013 — Milanović signs Ljubljanska banka memorandum with Slovenia's Janša; Slovenia ratifies Croatia's accession treaty on 2 April 2013.",
+      "1 July 2013 — Croatia joins the European Union as the 28th member state (BBC accession coverage, May 2013)."
+    ],
+    "feasibility": "demanding",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "Completion depended on the referendum result and ratification by all 27 member states, including Slovenia, whose blockade over the border dispute had previously stalled accession; the March 2013 memorandum removed that obstacle.",
+    "feasibility_source_url": [
+      "https://www.bbc.com/news/world-europe-16670298",
+      "https://www.bbc.com/news/world-europe-22386837",
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-16670298",
+      "https://www.bbc.com/news/world-europe-22386837",
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://www.bbc.com/news/world-europe-16670298",
+      "outcome": "https://www.bbc.com/news/world-europe-22386837",
+      "institution": "Government of Croatia (Prime Minister Milanović); Parliament (Sabor)",
+      "deadline": "2013-07-01",
+      "measure": "Croatia joined the European Union as the 28th member state on 1 July 2013 after the 66% referendum majority."
+    }
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "election": "Croatian parliamentary election (SDP leader)",
+    "date": "2007",
+    "role_sought": "Prime Minister (SDP president)",
+    "result": "SDP won 56 seats to HDZ's 66 in the closest election since independence; Milanović remained in opposition after HDZ formed a majority",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Croatian parliamentary election (Kukuriku Coalition leader)",
+    "date": "2011",
+    "role_sought": "Prime Minister",
+    "result": "Kukuriku Coalition won with 81 seats, an absolute majority; became prime minister on 23 December 2011",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Croatian parliamentary election (Croatia is Growing leader)",
+    "date": "2015",
+    "role_sought": "Prime Minister",
+    "result": "Coalition lost; Patriotic Coalition and Bridge of Independent Lists formed a government and he handed over office on 22 January 2016",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Croatian parliamentary election (People's Coalition leader)",
+    "date": "2016",
+    "role_sought": "Prime Minister",
+    "result": "HDZ won a majority of seats; Milanović announced he would not seek another term as SDP president",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 5,
+    "election": "Croatian presidential election",
+    "date": "2019-12-22",
+    "role_sought": "President of Croatia (SDP candidate)",
+    "result": "Won first round with a 29.55% plurality (562,779 votes), ahead of incumbent Kolinda Grabar-Kitarović (26.65%)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 6,
+    "election": "Croatian presidential election run-off",
+    "date": "2020-01-05",
+    "role_sought": "President of Croatia",
+    "result": "Won the run-off against Grabar-Kitarović by a margin of close to 105,000 votes; became the 5th President of Croatia",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 7,
+    "election": "Croatian presidential election",
+    "date": "2024-12",
+    "role_sought": "President of Croatia (incumbent)",
+    "result": "First place in the first round with 49% of the vote, short of an outright majority, forcing a January 2025 run-off",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 8,
+    "election": "Croatian presidential election run-off",
+    "date": "2025-01",
+    "role_sought": "President of Croatia (incumbent)",
+    "result": "Re-elected with 74.69% of votes against Dragan Primorac, the highest presidential vote share since independence in 1991",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  }
+]

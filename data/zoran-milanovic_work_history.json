@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "role": "President of Croatia",
+    "organization": "Office of the President of Croatia",
+    "start_date": "2020-02-19",
+    "end_date": null,
+    "description": "Won the January 2020 run-off against incumbent Kolinda Grabar-Kitarović; re-elected in January 2025 with 74.69% in the run-off.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prime Minister of Croatia",
+    "organization": "Government of Croatia (Kukuriku Coalition)",
+    "start_date": "2011-12-23",
+    "end_date": "2016-01-22",
+    "description": "Led the Kukuriku Coalition to victory in the December 2011 election (81 seats); his government held the EU accession referendum and completed Croatia's EU entry on 1 July 2013, and handed over to Tihomir Orešković on 22 January 2016.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87",
+      "https://www.bbc.com/news/world-europe-16670298"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President of the Social Democratic Party (SDP)",
+    "organization": "Social Democratic Party of Croatia",
+    "start_date": "2007-06-02",
+    "end_date": "2016-11-26",
+    "description": "Won the SDP leadership in June 2007 succeeding Ivica Račan; re-elected in 2012 and April 2016; succeeded by Davor Bernardić on 26 November 2016.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Leader of the Opposition",
+    "organization": "Croatian Parliament (Sabor)",
+    "start_date": "2016-01-22",
+    "end_date": "2016-11-26",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Leader of the Opposition",
+    "organization": "Croatian Parliament (Sabor)",
+    "start_date": "2007-06-02",
+    "end_date": "2011-12-23",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Adviser to the Croatian Mission to NATO and the European Union",
+    "organization": "Ministry of Foreign Affairs of Croatia (Brussels)",
+    "start_date": "1996",
+    "end_date": "1999",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Assistant to the Minister of Foreign Affairs for Political Multilateral Affairs",
+    "organization": "Ministry of Foreign Affairs of Croatia",
+    "start_date": "2003",
+    "end_date": "2003",
+    "description": "Briefly assistant to Foreign Minister Tonino Picula in 2003; SDP's liaison for NATO matters after the 2000 elections.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Ministry of Foreign Affairs official (incl. OSCE mission in Nagorno-Karabakh)",
+    "organization": "Ministry of Foreign Affairs of Croatia",
+    "start_date": "1993",
+    "end_date": "1996",
+    "description": "Joined the foreign ministry in 1993 under Ivo Sanader; served with an OSCE peacekeeping mission in Nagorno-Karabakh in 1994.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+    ]
+  }
+]
