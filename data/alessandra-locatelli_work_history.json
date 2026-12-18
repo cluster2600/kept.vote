@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Disabilities",
+    "organization": "Government of Italy (Meloni Cabinet)",
+    "start_date": "2022-10-22",
+    "end_date": null,
+    "description": "Assumed office on 22 October 2022, succeeding Erika Stefani.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alessandra_Locatelli"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Family and Disability",
+    "organization": "Government of Italy (Conte I Cabinet)",
+    "start_date": "2019-07-10",
+    "end_date": "2019-09-05",
+    "description": "Designated on 10 July 2019 to replace Lorenzo Fontana and sworn in the same day; succeeded by Elena Bonetti in September 2019.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alessandra_Locatelli"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Chamber of Deputies (Lombardy 2)",
+    "organization": "Chamber of Deputies (League)",
+    "start_date": "2018-03-23",
+    "end_date": "2021-02-17",
+    "description": "Elected to the Chamber of Deputies in the Lombardy 2 constituency in 2018, serving in the XVIII legislature until February 2021.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alessandra_Locatelli"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Como city politician (League city secretary; city council)",
+    "organization": "Como (League / Northern League)",
+    "start_date": "2016-03",
+    "end_date": null,
+    "description": "Became city secretary of the Northern League in Como in March 2016 and was elected to Como City Council in the 2017 local elections, serving as deputy mayor (vicesindaco).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alessandra_Locatelli"
+    ]
+  }
+]
