@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Foreign Affairs",
+    "organization": "Ministry for Foreign Affairs (Government of Sweden)",
+    "start_date": "2026-12-04",
+    "end_date": null,
+    "description": "Appointed in the Kristersson II cabinet reshuffle of 4 December 2026, succeeding Maria Malmer Stenergard.",
+    "source_url": [
+      "https://government.se/government-of-sweden/ministry-for-foreign-affairs/ebba-busch",
+      "https://www.sverigesradio.se/artikel/sweden-gets-new-foreign-minister-in-cabinet-reshuffle"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Deputy Prime Minister",
+    "organization": "Government of Sweden",
+    "start_date": "2022-10-18",
+    "end_date": "2026-12-04",
+    "source_url": [
+      "https://www.government.se/press-releases/2022/10/swedens-new-government/",
+      "https://www.sverigesradio.se/artikel/sweden-gets-new-foreign-minister-in-cabinet-reshuffle"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister for Energy",
+    "organization": "Ministry of Climate and Enterprise",
+    "start_date": "2022-10-18",
+    "end_date": "2026-12-04",
+    "source_url": [
+      "https://www.government.se/press-releases/2022/10/swedens-new-government/"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister for Business and Industry",
+    "organization": "Ministry of Climate and Enterprise",
+    "start_date": "2022-10-18",
+    "end_date": "2026-12-04",
+    "source_url": [
+      "https://www.government.se/press-releases/2022/10/swedens-new-government/"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Leader of the Christian Democrats",
+    "organization": "Christian Democrats (KD)",
+    "start_date": "2015-04-25",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ebba_Busch",
+      "https://sverigesradio.se/sida/artikel.aspx?programid=2054&artikel=6115971"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Member of the Riksdag",
+    "organization": "Riksdag (Västra Götaland County East constituency)",
+    "start_date": "2018-09-23",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ebba_Busch"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Member of Uppsala City Council",
+    "organization": "Uppsala Municipality",
+    "start_date": "2010-05",
+    "end_date": "2015-04",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ebba_Busch"
+    ]
+  }
+]

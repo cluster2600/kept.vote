@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "Uppsala municipal election",
+    "date": "2010",
+    "role_sought": "City councillor, Uppsala Municipality",
+    "result": "Elected to Uppsala city council as the Christian Democrats' top name on the ballot, with 1,679 personal votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ebba_Busch"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Swedish general election, Västra Götaland County East",
+    "date": "2018",
+    "role_sought": "Member of the Riksdag",
+    "result": "Elected to the Riksdag",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ebba_Busch"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Swedish general election, Västra Götaland County East",
+    "date": "2022",
+    "role_sought": "Member of the Riksdag",
+    "result": "Re-elected to the Riksdag",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ebba_Busch"
+    ]
+  }
+]

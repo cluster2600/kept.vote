@@ -1,0 +1,72 @@
+[
+  {
+    "id": "electricity-compensation-2022",
+    "title": "Pay SEK 55 billion in electricity price compensation in southern Sweden (zones SE3–SE4)",
+    "description": "Nine days before the September 2022 election, Kristersson and Busch jointly promised electricity bill subsidies. On 27 October 2022 they announced retroactive high-cost protection of about SEK 55 billion for households and businesses in price zones SE3 and SE4, covering consumption from October 2021 to September 2022 and financed from Svenska kraftnät congestion revenues.",
+    "date_made": "2022-10-27",
+    "category": "Energy",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The compensation was put in place and paid out from 20 February 2023 to electricity consumers in SE3 and SE4 for the October 2021–September 2022 period, administered by the Swedish Social Insurance Agency; Eurofound records that 4.3 million households had received a subsidy by February 2023. Limiting payment to zones SE3–SE4 was part of the announced design.",
+    "key_evidence": [
+      "September 2022 — Kristersson, Busch, Åkesson and Pehrson jointly promise electricity subsidies nine days before the election (The Local).",
+      "27 October 2022 — SEK 55 billion high-cost protection for zones SE3–SE4 announced by Kristersson and Busch (The Local).",
+      "20 February 2023 — Roll-out: first subsidies paid in SE3/SE4; 4.3 million households had received support by February 2023 (Eurofound)."
+    ],
+    "feasibility": "feasible",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "Financing came from Svenska kraftnät congestion (bottleneck) revenues following the August 2022 assignment to the transmission system operator, so no new tax financing was required. The main design constraint was eligibility by price zone, assessed by the Energy Markets Inspectorate.",
+    "feasibility_source_url": [
+      "https://www.thelocal.se/20221027/swedens-new-government-announces-55bn-kronor-power-price-subsidy/",
+      "https://static.eurofound.europa.eu/covid19db/cases/SE-2022-45_2818.html"
+    ],
+    "source_url": [
+      "https://www.thelocal.se/20221027/swedens-new-government-announces-55bn-kronor-power-price-subsidy/",
+      "https://static.eurofound.europa.eu/covid19db/cases/SE-2022-45_2818.html",
+      "https://en.wikipedia.org/wiki/Ebba_Busch"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://www.thelocal.se/20221027/swedens-new-government-announces-55bn-kronor-power-price-subsidy/",
+      "outcome": "https://static.eurofound.europa.eu/covid19db/cases/SE-2022-45_2818.html",
+      "institution": "Ministry of Climate and Enterprise; Svenska kraftnät; Swedish Social Insurance Agency",
+      "measure": "Retroactive compensation paid for October 2021–September 2022 consumption in SE3–SE4; roll-out on 20 February 2023."
+    }
+  },
+  {
+    "id": "sd-cooperation-2019",
+    "title": "Open cooperation negotiations with the Sweden Democrats in the Riksdag",
+    "description": "In March 2019 Busch announced that the Christian Democrats were ready to start negotiations with the Sweden Democrats in the Riksdag, the first party leader to express a willingness to cooperate with SD.",
+    "date_made": "2019-03-21",
+    "category": "Parliamentary cooperation",
+    "status": "kept",
+    "confidence_score": 0.88,
+    "reasoning": "The announced opening led to the Tidö Agreement presented on 14 October 2022 by the Moderate Party, the Christian Democrats, the Liberals and the Sweden Democrats. The government's November 2022 statement of political priorities records the Sweden Democrats cooperating with the Moderate–Christian Democrat–Liberal government in the Riksdag under that agreement.",
+    "key_evidence": [
+      "21 March 2019 — Busch announces KD is ready to negotiate with SD (SVT).",
+      "14 October 2022 — Tidö Agreement presented by M, KD, L and SD.",
+      "November 2022 — Government priorities statement: the Sweden Democrats are cooperating with the Government (government.se)."
+    ],
+    "feasibility": "demanding",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "Formal cooperation required agreement from the other Tidö parties and policy concessions by SD; KD alone could not deliver it. Those conditions were met in the 2022 negotiations after the election.",
+    "feasibility_source_url": [
+      "https://government.se/articles/2022/11/the-governments-political-priorities",
+      "https://www.svt.se/nyheter/inrikes/kd-ledaren-oppnar-for-sd-samarbete"
+    ],
+    "source_url": [
+      "https://www.svt.se/nyheter/inrikes/kd-ledaren-oppnar-for-sd-samarbete",
+      "https://government.se/articles/2022/11/the-governments-political-priorities",
+      "https://en.wikipedia.org/wiki/Ebba_Busch"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://www.svt.se/nyheter/inrikes/kd-ledaren-oppnar-for-sd-samarbete",
+      "outcome": "https://government.se/articles/2022/11/the-governments-political-priorities",
+      "institution": "Christian Democrats (party leadership); Riksdag party cooperation",
+      "measure": "Formal Tidö cooperation agreement concluded in October 2022, with SD cooperating with the government in the Riksdag."
+    }
+  }
+]
