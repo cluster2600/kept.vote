@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Digital Governance",
+    "organization": "Ministry of Digital Governance (Mitsotakis II Cabinet)",
+    "start_date": "2023-06-27",
+    "end_date": null,
+    "description": "Assumed office on 27 June 2023, succeeding Sokratis Katsikas.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dimitris_Papastergiou"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Mayor of Trikala",
+    "organization": "Municipality of Trikala",
+    "start_date": "2014",
+    "end_date": "2023",
+    "description": "Served as mayor of Trikala from 2014 to 2023 before joining the government.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dimitris_Papastergiou"
+    ]
+  }
+]
