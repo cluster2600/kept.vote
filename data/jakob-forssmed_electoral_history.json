@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "election": "Swedish general election, Stockholm County",
+    "date": "2014",
+    "role_sought": "Member of the Riksdag (Christian Democrats)",
+    "result": "Elected to the Riksdag, taking office on 29 September 2014",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jakob_Forssmed"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Swedish general election, Stockholm County",
+    "date": "2018",
+    "role_sought": "Member of the Riksdag (Christian Democrats)",
+    "result": "Re-elected to the Riksdag",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jakob_Forssmed"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Swedish general election, Stockholm County",
+    "date": "2022",
+    "role_sought": "Member of the Riksdag (Christian Democrats)",
+    "result": "Re-elected to the Riksdag",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jakob_Forssmed"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Swedish general election, Stockholm County",
+    "date": "2026",
+    "role_sought": "Member of the Riksdag (Christian Democrats)",
+    "result": "Re-elected to the Riksdag (continuous tenure since 2014)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jakob_Forssmed"
+    ]
+  }
+]
