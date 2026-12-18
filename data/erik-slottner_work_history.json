@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Public Administration",
+    "organization": "Ministry of Finance (Government of Sweden, Kristersson Cabinets)",
+    "start_date": "2022-10-18",
+    "end_date": "2026-12-04",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Erik_Slottner"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Deputy Mayor of Stockholm for the Elderly and Security (municipal commissioner)",
+    "organization": "City of Stockholm",
+    "start_date": "2018",
+    "end_date": "2022",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Erik_Slottner"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Leader of the Christian Democrats in Stockholm City Hall",
+    "organization": "City of Stockholm (Christian Democrats)",
+    "start_date": "2014",
+    "end_date": "2022",
+    "description": "Succeeded by Nike Örbrink in 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Erik_Slottner"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the Riksdag for Stockholm Municipality",
+    "organization": "Riksdag (Christian Democrats)",
+    "start_date": "2018-02-05",
+    "end_date": "2018-09-24",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Erik_Slottner"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Chairman of the Young Christian Democrats",
+    "organization": "Young Christian Democrats (KD youth league)",
+    "start_date": "2004",
+    "end_date": "2005",
+    "description": "Succeeded by Ella Bohlin in 2005.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Erik_Slottner"
+    ]
+  }
+]
