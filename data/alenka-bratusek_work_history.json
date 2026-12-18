@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister of Slovenia",
+    "organization": "Government of Slovenia",
+    "start_date": "2013-03-20",
+    "end_date": "2014-09-18",
+    "description": "Elected prime minister-designate on 27 February 2013 after Janez Janša's government lost a no-confidence vote; formed her government on 20 March 2013 and submitted her resignation on 5 May 2014.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alenka_Bratu%C5%A1ek"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Infrastructure",
+    "organization": "Government of Slovenia (Golob Government)",
+    "start_date": "2023-01-24",
+    "end_date": "2026-06-04",
+    "description": "Returned as infrastructure minister in January 2023 (also acting natural-resources/spatial-planning minister October-December 2023), having held the infrastructure portfolio in 2018-2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alenka_Bratu%C5%A1ek"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Deputy Prime Minister of Slovenia",
+    "organization": "Government of Slovenia (Šarec Government)",
+    "start_date": "2018-09-13",
+    "end_date": "2020-03-13",
+    "description": "Served as deputy prime minister alongside Miro Cerar, Karl Erjavec, Andrej Bertoncelj and Jernej Pikalo under Marjan Šarec.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alenka_Bratu%C5%A1ek"
+    ]
+  }
+]
