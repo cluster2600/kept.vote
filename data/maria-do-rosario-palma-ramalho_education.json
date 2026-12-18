@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "institution": "Universidade Católica Portuguesa",
+    "field": "Law",
+    "detail": "Degree in Law from the Faculty of Law of the Universidade Católica Portuguesa.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Maria_do_Ros%C3%A1rio_Palma_Ramalho"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of Lisbon",
+    "field": "Law (master's and doctorate)",
+    "detail": "Master's and doctorate from the Faculty of Law of the University of Lisbon.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Maria_do_Ros%C3%A1rio_Palma_Ramalho"
+    ]
+  }
+]
