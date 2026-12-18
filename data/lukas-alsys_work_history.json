@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Culture",
+    "organization": "Ministry of Culture (21st Government of Lithuania, Sinkevičius Cabinet)",
+    "start_date": "2026-07-14",
+    "end_date": null,
+    "description": "Sworn in with the 21st government on 14 July 2026, succeeding Vaida Aleknavičienė.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lukas_Alsys"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Chancellor of the Ministry of Culture",
+    "organization": "Ministry of Culture",
+    "start_date": "2025",
+    "end_date": "2026-07-14",
+    "description": "Served as chancellor (chief administrative officer) of the Ministry of Culture from 2025 until his ministerial appointment in July 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lukas_Alsys"
+    ]
+  }
+]
