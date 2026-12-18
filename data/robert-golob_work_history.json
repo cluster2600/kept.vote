@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister of Slovenia",
+    "organization": "Government of Slovenia",
+    "start_date": "2022-06-01",
+    "end_date": "2026-06-04",
+    "description": "Appointed by the National Assembly on 25 May 2022 after winning 41 seats; formed a Freedom Movement-Social Democrats-Left coalition and expanded the number of ministries following the November 2022 referendum.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Golob"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Leader of the Freedom Movement",
+    "organization": "Freedom Movement (Slovenia)",
+    "start_date": "2022-01-26",
+    "end_date": null,
+    "description": "Took over the small Green Actions Party in January 2022 and renamed it the Freedom Movement, leading it into the 2022 election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Golob"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia (Freedom Movement)",
+    "start_date": "2022",
+    "end_date": null,
+    "description": "Entered the National Assembly with the Freedom Movement's 41-seat victory in the April 2022 election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Golob"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "State Secretary at the Ministry of Economic Affairs",
+    "organization": "Government of Slovenia",
+    "start_date": "1999-05",
+    "end_date": "2000-06",
+    "description": "Served as state secretary in Janez Drnovšek's LDS government; Nova Gorica city councillor from 2002 to 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Robert_Golob"
+    ]
+  }
+]
