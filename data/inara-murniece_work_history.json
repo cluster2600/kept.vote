@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of Latvia (National Alliance)",
+    "start_date": "2011-10-17",
+    "end_date": null,
+    "description": "Elected in 2011 and re-elected in 2014, 2018 and 2022; chaired the Human Rights and Public Affairs Commission in the 11th Saeima.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/In%C4%81ra_M%C5%ABrniece"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Speaker of the Saeima",
+    "organization": "Saeima of Latvia",
+    "start_date": "2014-11-04",
+    "end_date": "2022-11-01",
+    "description": "Elected Speaker in 2014 and again for the 13th Saeima in 2018, serving until Edvards Smiltēns succeeded her in November 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/In%C4%81ra_M%C5%ABrniece"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister for Defence",
+    "organization": "Government of Latvia (Kariņš Cabinet)",
+    "start_date": "2022-12-14",
+    "end_date": "2023-09-15",
+    "description": "Became defence minister on 14 December 2022 and served until Andris Sprūds succeeded her.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/In%C4%81ra_M%C5%ABrniece"
+    ]
+  }
+]
