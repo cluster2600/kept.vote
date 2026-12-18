@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "President of Democratic Alignment (DIPA)",
+    "organization": "Democratic Alignment (DIPA)",
+    "start_date": "2018-10-21",
+    "end_date": null,
+    "description": "Leads DIPA since 21 October 2018.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marios_Garoyian"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "President of the House of Representatives of Cyprus",
+    "organization": "House of Representatives",
+    "start_date": "2008-03-06",
+    "end_date": "2011-06-02",
+    "description": "10th President (Speaker) of the House of Representatives from 6 March 2008 to 2 June 2011.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marios_Garoyian"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President of the Democratic Party (DIKO)",
+    "organization": "Democratic Party (DIKO)",
+    "start_date": "2006-10-22",
+    "end_date": "2013-12-02",
+    "description": "Led DIKO from 22 October 2006 to 2 December 2013.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marios_Garoyian"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the House of Representatives for Nicosia",
+    "organization": "House of Representatives (DIKO, later DIPA)",
+    "start_date": "2006-06-01",
+    "end_date": null,
+    "description": "MP for Nicosia District since 1 June 2006, continuously re-elected (currently for DIPA).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marios_Garoyian"
+    ]
+  }
+]
