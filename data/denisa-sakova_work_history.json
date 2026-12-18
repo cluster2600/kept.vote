@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Prime Minister of Slovakia",
+    "organization": "Government of Slovakia (Fourth Fico Cabinet)",
+    "start_date": "2023-10-25",
+    "end_date": null,
+    "description": "Assumed office on 25 October 2023, serving alongside Robert Kaliňák, Peter Kmec and Tomáš Taraba.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Denisa_Sakov%C3%A1"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Economy",
+    "organization": "Ministry of Economy (Government of Slovakia, Fourth Fico Cabinet)",
+    "start_date": "2023-10-25",
+    "end_date": null,
+    "description": "Appointed on 25 October 2023, succeeding Peter Dovhun.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Denisa_Sakov%C3%A1"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Deputy Leader of Voice – Social Democracy (Hlas-SD)",
+    "organization": "Hlas-SD",
+    "start_date": "2020",
+    "end_date": null,
+    "description": "Deputy leader since 2020, part of the group of Direction (Smer-SD) dissidents who formed Hlas after the 2020 election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Denisa_Sakov%C3%A1"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the National Council of the Slovak Republic",
+    "organization": "National Council (Direction - Social Democracy / Hlas-SD)",
+    "start_date": "2020-03-21",
+    "end_date": "2023-10-25",
+    "description": "Served as an MP from 2020, leaving parliament on becoming economy minister in October 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Denisa_Sakov%C3%A1"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Minister of the Interior",
+    "organization": "Ministry of the Interior (Government of Slovakia, Pellegrini Cabinet)",
+    "start_date": "2018-04-26",
+    "end_date": "2020-03-21",
+    "description": "Took over the ministry in April 2018 following Robert Kaliňák's resignation in the wake of the murder of Ján Kuciak; succeeded Peter Pellegrini (acting) and was succeeded by Roman Mikulec.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Denisa_Sakov%C3%A1"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Secretary of State, Ministry of the Interior",
+    "organization": "Ministry of the Interior",
+    "start_date": "2016",
+    "end_date": "2018-04-26",
+    "description": "Joined Direction - Social Democracy in 2016 and became Secretary of State under her political mentor, Interior Minister Robert Kaliňák.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Denisa_Sakov%C3%A1"
+    ]
+  }
+]
