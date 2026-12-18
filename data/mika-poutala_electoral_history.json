@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "election": "Finnish municipal election, Espoo",
+    "date": "2021",
+    "role_sought": "Espoo City Councillor (Christian Democrats)",
+    "result": "Elected with 969 votes",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Mika_Poutala"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Finnish parliamentary election",
+    "date": "2023",
+    "role_sought": "Member of Parliament (Christian Democrats)",
+    "result": "Elected to Parliament in the 2023 parliamentary elections",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Mika_Poutala"
+    ]
+  }
+]
