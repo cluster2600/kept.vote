@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Croatian Parliament (Sabor)",
+    "organization": "Sabor (HDZ)",
+    "start_date": "2024-05-16",
+    "end_date": null,
+    "description": "MP since 16 May 2024; previously briefly in parliament from June 2021 before resigning his seat on becoming minister in April 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marin_Pileti%C4%87"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Labour, Pension System, Family and Social Policy",
+    "organization": "Government of Croatia (Plenković Cabinets)",
+    "start_date": "2022-04-29",
+    "end_date": "2026-02-20",
+    "description": "Appointed on 29 April 2022, succeeding Josip Aladrović; resigned on 20 February 2026 and was succeeded by Alen Ružić.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marin_Pileti%C4%87"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Mayor of Novska",
+    "organization": "City of Novska",
+    "start_date": "2017",
+    "end_date": "2021",
+    "description": "Mayor of Novska from 2017 to 2021, after deputy mayor (2009-2013) and deputy prefect of Sisak-Moslavina County (2014-2017); worked as an elementary school teacher before politics.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marin_Pileti%C4%87"
+    ]
+  }
+]
