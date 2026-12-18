@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "election": "Lithuanian parliamentary election",
+    "date": "2012",
+    "role_sought": "Member of the Seimas (LSDP)",
+    "result": "Elected to the Seimas",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Raminta_Popovien%C4%97"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Lithuanian parliamentary election",
+    "date": "2016",
+    "role_sought": "Member of the Seimas (LSDP)",
+    "result": "Re-elected to the Seimas",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Raminta_Popovien%C4%97"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Lithuanian parliamentary election",
+    "date": "2020",
+    "role_sought": "Member of the Seimas (LSDP)",
+    "result": "Re-elected to the Seimas (continuous tenure since 2012)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Raminta_Popovien%C4%97"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Lithuanian parliamentary election",
+    "date": "2024",
+    "role_sought": "Member of the Seimas (LSDP)",
+    "result": "Re-elected; appointed Minister of Education, Science and Sport in December 2024",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Raminta_Popovien%C4%97"
+    ]
+  }
+]
