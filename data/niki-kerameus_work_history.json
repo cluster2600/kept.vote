@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Labour and Social Security (Labour and Social Welfare)",
+    "organization": "Ministry of Labour and Social Security (Mitsotakis II Cabinet)",
+    "start_date": "2024-06-14",
+    "end_date": null,
+    "description": "Assumed office on 14 June 2024, succeeding Domna Michailidou, after the June 2024 reshuffle following the European elections.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Niki_Kerameus"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of the Interior",
+    "organization": "Ministry of the Interior (Mitsotakis II Cabinet)",
+    "start_date": "2023-06-27",
+    "end_date": "2024-06-14",
+    "description": "Served from 27 June 2023, succeeding Calliope Spanou; succeeded by Theodoros Livanios.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Niki_Kerameus"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Education and Religious Affairs",
+    "organization": "Government of Greece (Mitsotakis I Cabinet)",
+    "start_date": "2019",
+    "end_date": "2023-06-27",
+    "description": "Previously education minister in Mitsotakis's first government before moving to the interior ministry in 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Niki_Kerameus"
+    ]
+  }
+]
