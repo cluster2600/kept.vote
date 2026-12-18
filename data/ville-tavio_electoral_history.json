@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "election": "Finnish municipal election, Turku",
+    "date": "2012",
+    "role_sought": "Turku City Councillor (Finns Party)",
+    "result": "First elected to Turku City Council in October 2012",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ville_Tavio"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Finnish parliamentary election",
+    "date": "2015",
+    "role_sought": "Member of Parliament (Finns Party)",
+    "result": "First elected to the Parliament of Finland in April 2015",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ville_Tavio"
+    ]
+  }
+]
