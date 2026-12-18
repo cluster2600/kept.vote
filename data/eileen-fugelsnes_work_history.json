@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Research and Higher Education",
+    "organization": "Ministry of Education and Research (Government of Norway, Støre Cabinet)",
+    "start_date": "2026-09-11",
+    "end_date": null,
+    "description": "Appointed in the cabinet reshuffle of 11 September 2026, succeeding Sigrun Gjerlow Aasland.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Eileen_Fugelsnes"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "State Secretary to the Minister of Research and Higher Education",
+    "organization": "Ministry of Education and Research (Støre Cabinet)",
+    "start_date": "2025-02-14",
+    "end_date": "2026-09-11",
+    "description": "Appointed following the Centre Party's withdrawal from government in February 2025, serving under Minister Sigrun Gjerlow Aasland; succeeded by Ida Pinnerød.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Eileen_Fugelsnes"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Chief of Staff to the Governing Mayor of Oslo",
+    "organization": "Oslo Municipality (Governing Mayor Raymond Johansen)",
+    "start_date": "2021",
+    "end_date": "2023",
+    "description": "Served as chief of staff to Oslo Governing Mayor Raymond Johansen from 2021 to 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Eileen_Fugelsnes"
+    ]
+  }
+]
