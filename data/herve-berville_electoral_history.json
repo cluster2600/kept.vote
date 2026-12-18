@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "French legislative election, Côtes-d'Armor's 2nd constituency",
+    "date": "2017",
+    "role_sought": "Member of the National Assembly (LREM)",
+    "result": "Elected to the National Assembly",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Herv%C3%A9_Berville"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "French legislative election, Côtes-d'Armor's 2nd constituency",
+    "date": "2022",
+    "role_sought": "Member of the National Assembly (Ensemble)",
+    "result": "Re-elected; replaced by substitute Chantal Bouloux on entering government in July 2022",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Herv%C3%A9_Berville"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "French snap legislative election, Côtes-d'Armor's 2nd constituency",
+    "date": "2024",
+    "role_sought": "Member of the National Assembly (Ensemble)",
+    "result": "Re-elected, resuming the seat on 8 July 2024",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Herv%C3%A9_Berville"
+    ]
+  }
+]
