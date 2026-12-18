@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Mayor of Luxembourg City",
+    "organization": "City of Luxembourg (DP)",
+    "start_date": "1982-01-01",
+    "end_date": null,
+    "description": "Mayor from 1 January 1982 to 18 August 1999, and again since 17 December 2013.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lydie_Polfer"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Chamber of Deputies for Centre",
+    "organization": "Chamber of Deputies (DP)",
+    "start_date": "2009-07-08",
+    "end_date": null,
+    "description": "Deputy for the Centre constituency since 8 July 2009 (previously 18 July 1994 to 8 June 1999, and 1989-1990); also served as deputy prime minister and minister for foreign affairs, and as an MEP, in earlier national/European roles.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lydie_Polfer"
+    ]
+  }
+]
