@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the House of Representatives for Nicosia",
+    "organization": "House of Representatives (DISY)",
+    "start_date": "2006-06-01",
+    "end_date": null,
+    "description": "MP for Nicosia since 1 June 2006, continuously re-elected; earlier MP for Paphos from 6 June 1996 to 6 October 1999.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Averof_Neofytou"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "President of the Democratic Rally (DISY)",
+    "organization": "Democratic Rally (DISY)",
+    "start_date": "2013-05-11",
+    "end_date": "2023-03-11",
+    "description": "Led DISY from 11 May 2013 until succeeded by Annita Demetriou on 11 March 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Averof_Neofytou"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister (Clerides Governments)",
+    "organization": "Government of Cyprus",
+    "start_date": "1992-01-01",
+    "end_date": "2003-02-28",
+    "description": "Held ministerial office in the 1990s-early 2000s record (offices recorded from 1 January 1992 and 25 August 1999 to 28 February 2003) under President Glafcos Clerides.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Averof_Neofytou"
+    ]
+  }
+]
