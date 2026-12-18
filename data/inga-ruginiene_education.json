@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "institution": "Vilnius University",
+    "qualification": "Master's degree (MPH)",
+    "field": "Public health",
+    "years": "2005",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Kaunas Forestry and Environmental Engineering College",
+    "qualification": "Bachelor's degree (B.Sc.)",
+    "field": "Forest management",
+    "years": "2015",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "Mykolas Romeris University",
+    "qualification": "Master's degree (LL.M.)",
+    "field": "Labour law",
+    "years": "2022",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  }
+]

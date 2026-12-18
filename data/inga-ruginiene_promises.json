@@ -1,0 +1,101 @@
+[
+  {
+    "id": "pension-reform-2025",
+    "title": "Reform second-pillar pensions: voluntary participation and greater flexibility",
+    "description": "Ruginienė drafted amendments to the Law on the Accumulation of Pensions at the Ministry of Social Security and Labour, scrapping automatic enrolment in favour of a voluntary accumulation model, with opportunities to opt out, suspend or adjust contributions, and wider withdrawal possibilities.",
+    "date_made": "2025",
+    "category": "Pensions / social security",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The government approved the ministry's proposals (LRT), and the Seimas adopted the amendments in June 2025 to apply from 2026: the ministry states the reform ensures voluntary membership and discontinues automatic enrolment. The commitment was therefore enacted in the form proposed.",
+    "key_evidence": [
+      "Government approves second-pillar changes drafted by the Social Security and Labour Ministry under Minister Ruginienė, including scrapping automatic enrolment (LRT).",
+      "Seimas adopts the amendments proposed by the ministry; the reformed scheme applies from 2026 with voluntary membership (Ministry of Social Security and Labour)."
+    ],
+    "feasibility": "feasible",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "Pension accumulation rules are set by ordinary law, and the governing LSDP-led majority supported the changes; the Constitutional Court ruling referenced by the ministry favoured the voluntary design.",
+    "feasibility_source_url": [
+      "https://socmin.lrv.lt/en/news/reform-approved-second-pillar-pension-scheme-to-become-more-attractive-and-flexible/",
+      "https://lrt.lt/en/news-in-english/19/2550774/lithuanian-government-approves-changes-to-retirement-saving-system"
+    ],
+    "source_url": [
+      "https://lrt.lt/en/news-in-english/19/2550774/lithuanian-government-approves-changes-to-retirement-saving-system",
+      "https://socmin.lrv.lt/en/news/reform-approved-second-pillar-pension-scheme-to-become-more-attractive-and-flexible/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://lrt.lt/en/news-in-english/19/2550774/lithuanian-government-approves-changes-to-retirement-saving-system",
+      "outcome": "https://socmin.lrv.lt/en/news/reform-approved-second-pillar-pension-scheme-to-become-more-attractive-and-flexible/",
+      "institution": "Ministry of Social Security and Labour; Seimas of the Republic of Lithuania",
+      "measure": "Amendments adopted in June 2025 applying from 2026: voluntary second-pillar membership replacing automatic enrolment."
+    }
+  },
+  {
+    "id": "minimum-wage-2026",
+    "title": "Increase the minimum monthly wage",
+    "description": "Presenting her government priorities in August 2025, Ruginienė said her administration would focus on increasing the minimum monthly wage, accelerating pension growth and revising social support to better assist low-income families.",
+    "date_made": "2025-08",
+    "category": "Labour / incomes",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The government-approved 2026 state budget raises the minimum monthly wage by 11.1%, from EUR 1,038 to EUR 1,153, in force from 1 January 2026 (Ministry of Finance). The increase implements the stated priority in the first budget of her government.",
+    "key_evidence": [
+      "August 2025 — Ruginienė presents priorities including increasing the minimum monthly wage.",
+      "2026 draft budget approved by the government: minimum monthly wage rises 11.1% from EUR 1,038 to EUR 1,153 (Ministry of Finance)."
+    ],
+    "feasibility": "feasible",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "The minimum wage is set by government resolution within the annual budget; the 11.1% rise was costed in the 2026 budget presented by the Ministry of Finance.",
+    "feasibility_source_url": [
+      "https://finmin.lrv.lt/en/news/government-approved-the-draft-state-budget-for-2026-RBOn/"
+    ],
+    "source_url": [
+      "https://lrt.lt/en/news-in-english/19/2642318/lithuanian-pm-nominee-outlines-priorities-on-budget-social-policy",
+      "https://finmin.lrv.lt/en/news/government-approved-the-draft-state-budget-for-2026-RBOn/",
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://lrt.lt/en/news-in-english/19/2642318/lithuanian-pm-nominee-outlines-priorities-on-budget-social-policy",
+      "outcome": "https://finmin.lrv.lt/en/news/government-approved-the-draft-state-budget-for-2026-RBOn/",
+      "institution": "Government of Lithuania (Ministry of Finance; Ministry of Social Security and Labour)",
+      "measure": "Minimum monthly wage increased from EUR 1,038 to EUR 1,153 from 1 January 2026."
+    }
+  },
+  {
+    "id": "defence-spending-5-percent",
+    "title": "Stick to military spending targets of 5–6% of GDP",
+    "description": "As prime-minister nominee in August 2025, Ruginienė said she would stick to Lithuania's military spending targets and maintain the previous government's plan to increase defence spending to 5–6% of GDP, treating national security as a priority.",
+    "date_made": "2025-08",
+    "category": "Defence",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The 2026 state budget approved under her government allocates EUR 4.8 billion to defence, 5.38% of GDP — within the stated 5–6% range — implementing the State Defence Council decision to allocate at least 5% of GDP to defence in 2026–2030 (Ministry of Finance).",
+    "key_evidence": [
+      "August 2025 — PM nominee Ruginienė says she will stick to military spending targets (LRT).",
+      "2026 budget: EUR 4.8 billion for defence, 5.38% of GDP, described as the largest defence funding in history (Ministry of Finance)."
+    ],
+    "feasibility": "demanding",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "Sustaining defence spending above 5% of GDP requires successive annual budgets and revenue measures; the 2026 allocation sits inside the pledged range, but the multi-year path depends on future budgets.",
+    "feasibility_source_url": [
+      "https://finmin.lrv.lt/en/news/government-approved-the-draft-state-budget-for-2026-RBOn/",
+      "https://www.lrt.lt/en/news-in-english/19/2636054/pm-nominee-ruginiene-says-she-ll-stick-to-lithuania-s-military-spending-targets"
+    ],
+    "source_url": [
+      "https://www.lrt.lt/en/news-in-english/19/2636054/pm-nominee-ruginiene-says-she-ll-stick-to-lithuania-s-military-spending-targets",
+      "https://finmin.lrv.lt/en/news/government-approved-the-draft-state-budget-for-2026-RBOn/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://www.lrt.lt/en/news-in-english/19/2636054/pm-nominee-ruginiene-says-she-ll-stick-to-lithuania-s-military-spending-targets",
+      "outcome": "https://finmin.lrv.lt/en/news/government-approved-the-draft-state-budget-for-2026-RBOn/",
+      "institution": "Government of Lithuania (Ministry of Finance; State Defence Council)",
+      "measure": "2026 defence allocation of EUR 4.8 billion, 5.38% of GDP, within the pledged 5–6% range."
+    }
+  }
+]

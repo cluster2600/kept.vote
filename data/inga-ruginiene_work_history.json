@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Social Security and Labour",
+    "organization": "Ministry of Social Security and Labour (Government of Lithuania)",
+    "start_date": "2026-07-14",
+    "end_date": null,
+    "description": "Returned to the ministry in the Sinkevičius cabinet after resigning as prime minister in June 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97",
+      "https://www.lrt.lt/en/news-in-english/19/2969119/ruginiene-resigns-as-lithuanian-prime-minister"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prime Minister of Lithuania",
+    "organization": "Government of Lithuania",
+    "start_date": "2025-09-25",
+    "end_date": "2026-07-14",
+    "description": "19th prime minister. Approved by the Seimas on 26 August 2025 and sworn in on 25 September 2025; cabinet resigned on 23 June 2026 and she served in a caretaker capacity until 14 July 2026.",
+    "source_url": [
+      "https://lrv.lt/en/news/the-20th-government-of-the-republic-of-lithuania-takes-office-yArh/",
+      "https://www.lrt.lt/en/news-in-english/19/2969119/ruginiene-resigns-as-lithuanian-prime-minister"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Social Security and Labour",
+    "organization": "Ministry of Social Security and Labour (Government of Lithuania)",
+    "start_date": "2024-12-12",
+    "end_date": "2025-09-25",
+    "description": "Minister in the Paluckas cabinet; continued as acting minister after the cabinet's dissolution on 4 August 2025 until becoming prime minister.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97",
+      "https://socmin.lrv.lt/en/news/reform-approved-second-pillar-pension-scheme-to-become-more-attractive-and-flexible/"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the Seimas",
+    "organization": "Seimas of the Republic of Lithuania (LSDP list, multi-member constituency)",
+    "start_date": "2024-11-14",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "President",
+    "organization": "Lithuanian Trade Union Confederation",
+    "start_date": "2018-05-04",
+    "end_date": "2024-11-13",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Vice-President",
+    "organization": "European Trade Union Confederation",
+    "start_date": "2023",
+    "end_date": "2024",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Chair",
+    "organization": "Lithuanian Federation of Forest and Wood Workers' Trade Unions",
+    "start_date": "2014",
+    "end_date": "2018",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Vice-Chair",
+    "organization": "Lithuanian Federation of Forest and Wood Workers' Trade Unions",
+    "start_date": "2012",
+    "end_date": "2014",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  },
+  {
+    "id": 9,
+    "role": "Vilnius Region Director",
+    "organization": "S Stata",
+    "start_date": "2008",
+    "end_date": "2010",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  },
+  {
+    "id": 10,
+    "role": "Public Health Specialist",
+    "organization": "State Environmental Health Center",
+    "start_date": "2005",
+    "end_date": "2008",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Inga_Ruginien%C4%97"
+    ]
+  }
+]
