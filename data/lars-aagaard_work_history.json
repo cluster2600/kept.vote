@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "role": "Minister without portfolio",
+    "organization": "Government of Denmark (Frederiksen III Cabinet)",
+    "start_date": "2026-11-30",
+    "end_date": null,
+    "description": "Returned to the government on 30 November 2026 as minister without portfolio in Mette Frederiksen's third cabinet, after the taxation minister went on leave.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lars_Aagaard",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Climate, Energy and Utilities",
+    "organization": "Ministry of Climate, Energy and Utilities (Frederiksen II Cabinet)",
+    "start_date": "2022-12-15",
+    "end_date": "2026-06-03",
+    "description": "Brought in on 15 December 2022 in the new SVM (Frederiksen II) government, succeeding Dan Jørgensen; served until the Frederiksen III cabinet took office on 3 June 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lars_Aagaard",
+      "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+    ]
+  }
+]
