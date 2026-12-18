@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister of Bulgaria",
+    "organization": "Government of Bulgaria (Petkov Government)",
+    "start_date": "2021-12-13",
+    "end_date": "2022-08-02",
+    "description": "Served from 13 December 2021, succeeding Stefan Yanev (caretaker), until 2 August 2022, when Galab Donev's caretaker government followed.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Kiril_Petkov"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Co-Leader of We Continue the Change",
+    "organization": "We Continue the Change (PP)",
+    "start_date": "2021-09-19",
+    "end_date": "2025-06-25",
+    "description": "Co-founded the party in 2021 and co-led it with Assen Vassilev from 19 September 2021 until 25 June 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Kiril_Petkov"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Economy and Industry",
+    "organization": "Government of Bulgaria (Yanev Caretaker Government)",
+    "start_date": "2021-05-12",
+    "end_date": "2021-09-16",
+    "description": "Served as caretaker economy minister from 12 May to 16 September 2021 before founding PP and becoming prime minister.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Kiril_Petkov"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the National Assembly of Bulgaria",
+    "organization": "National Assembly (We Continue the Change)",
+    "start_date": "2022-10-19",
+    "end_date": "2025-07-03",
+    "description": "MP from 19 October 2022 to 3 July 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Kiril_Petkov"
+    ]
+  }
+]
