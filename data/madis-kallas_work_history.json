@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Regional and Rural Affairs",
+    "organization": "Government of Estonia (Kaja Kallas III Cabinet)",
+    "start_date": "2023-04-17",
+    "end_date": "2024-04-16",
+    "description": "Sworn in on 17 April 2023 in Kaja Kallas's third cabinet, succeeding Urmas Kruuse; succeeded by Lauri Läänemets as caretaker in April 2024.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Madis_Kallas"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of the Environment",
+    "organization": "Government of Estonia (Kaja Kallas II Cabinet)",
+    "start_date": "2022-07-18",
+    "end_date": "2023-04-17",
+    "description": "In office from 18 July 2022 to 17 April 2023, succeeding Erki Savisaar and succeeded by Kristen Michal.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Madis_Kallas"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Mayor of Saaremaa Municipality",
+    "organization": "Saaremaa Municipality",
+    "start_date": "2017",
+    "end_date": "2022",
+    "description": "Served two terms as mayor of Saaremaa Municipality: 2017-2020 and again 2021-2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Madis_Kallas"
+    ]
+  }
+]
