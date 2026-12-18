@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "institution": "Trinity College Dublin",
+    "qualification": "Degree",
+    "field": "Law and Political Science",
+    "detail": "Earned a Law and Political Science degree at Trinity College Dublin before enrolling in medicine.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jack_Chambers_(politician)"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Royal College of Surgeons in Ireland",
+    "qualification": "Medical degree",
+    "field": "Medicine",
+    "detail": "Graduated in medicine in 2020 after interrupting his studies early in his political career.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jack_Chambers_(politician)"
+    ]
+  }
+]

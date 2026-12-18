@@ -1,0 +1,69 @@
+[
+  {
+    "id": "ndp-review-2025",
+    "title": "Complete the early review of the National Development Plan by July 2025",
+    "description": "The Programme for Government agreed in January 2025 prioritised an early review of the National Development Plan, to be completed in July 2025 and encompassing all public capital investment. Chambers is the minister responsible for public expenditure and the National Development Plan.",
+    "date_made": "2025-01",
+    "category": "Infrastructure / capital investment",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The updated National Development Plan was published on 22 July 2025, within the pledged July 2025 timeframe, setting out EUR 275.4 billion in public capital investment for 2026 to 2035. The department's National Development Plan page records the July 2025 review as implementing the Programme for Government commitments.",
+    "key_evidence": [
+      "Programme for Government 2025: prioritise early review of the National Development Plan, completed in July 2025, encompassing all public capital investment.",
+      "22 July 2025 — Government publishes updated National Development Plan with EUR 275.4 billion investment to 2035 (Department of the Taoiseach)."
+    ],
+    "feasibility": "feasible",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "The review fell within the Public Expenditure minister's remit and the government's programme; capital ceilings were set through thenormal budgetary process, with Exchequer and non-Exchequer funding identified in the plan.",
+    "feasibility_source_url": [
+      "https://gov.ie/en/department-of-the-taoiseach/press-releases/government-publishes-updated-national-development-plan"
+    ],
+    "source_url": [
+      "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/publications/national-development-plan",
+      "https://gov.ie/en/department-of-the-taoiseach/press-releases/government-publishes-updated-national-development-plan"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/publications/national-development-plan",
+      "outcome": "https://gov.ie/en/department-of-the-taoiseach/press-releases/government-publishes-updated-national-development-plan",
+      "institution": "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "deadline": "2025-07-31",
+      "measure": "Updated National Development Plan published 22 July 2025 with EUR 275.4 billion capital investment to 2035."
+    }
+  },
+  {
+    "id": "budget-2025-welfare-12",
+    "title": "Increase core weekly social welfare payments by EUR 12 in Budget 2025",
+    "description": "Budget 2025, presented by Chambers as Minister for Finance on 1 October 2024, included a social protection package under which core weekly social welfare rates would increase by EUR 12 from January 2025, with proportionate increases for qualified adults.",
+    "date_made": "2024-10-01",
+    "category": "Social welfare / budget",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "RTÉ reported on 30 September 2024 that coalition leaders had agreed a EUR 2.7 billion social protection package with core rates rising EUR 12 per week. When the Budget 2025 measures took effect in January 2025, The Journal confirmed that all weekly social welfare payments increased by EUR 12, within a package described as the largest social welfare package in the history of the State.",
+    "key_evidence": [
+      "30 September 2024 — RTÉ: EUR 2.7bn social protection package agreed; core social welfare rates to increase by EUR 12 per week.",
+      "January 2025 — Budget 2025 measures take effect: all weekly social welfare payments increase by EUR 12 (The Journal)."
+    ],
+    "feasibility": "feasible",
+    "feasibility_basis": "analysis",
+    "feasibility_note": "Welfare rates are set in the annual Social Welfare legislation following the budget; the increase was funded within the Budget 2025 social protection package presented by the Minister for Finance.",
+    "feasibility_source_url": [
+      "https://www.rte.ie/news/budget-2025/2024/0930/1472821-budget-measures/",
+      "https://thejournal.ie/budget-2025-changes-today-6562540-Jan2025"
+    ],
+    "source_url": [
+      "https://www.rte.ie/news/budget-2025/2024/0930/1472821-budget-measures/",
+      "https://thejournal.ie/budget-2025-changes-today-6562540-Jan2025"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-18",
+      "commitment": "https://www.rte.ie/news/budget-2025/2024/0930/1472821-budget-measures/",
+      "outcome": "https://thejournal.ie/budget-2025-changes-today-6562540-Jan2025",
+      "institution": "Department of Finance (Budget 2025); Department of Social Protection",
+      "deadline": "2025-01-31",
+      "measure": "Core weekly social welfare payments increased by EUR 12 from January 2025."
+    }
+  }
+]

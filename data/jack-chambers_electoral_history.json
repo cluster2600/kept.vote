@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "election": "Fingal County Council local election, Castleknock",
+    "date": "2014",
+    "role_sought": "County councillor",
+    "result": "Elected, topping the poll in the Castleknock local electoral area",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jack_Chambers_(politician)"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Irish general election, Dublin West",
+    "date": "2016",
+    "role_sought": "Teachta Dála",
+    "result": "Elected to Dáil Éireann",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jack_Chambers_(politician)"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Irish general election, Dublin West",
+    "date": "2020",
+    "role_sought": "Teachta Dála",
+    "result": "Re-elected to Dáil Éireann",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jack_Chambers_(politician)"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Irish general election, Dublin West",
+    "date": "2024",
+    "role_sought": "Teachta Dála",
+    "result": "Re-elected to Dáil Éireann as Fianna Fáil's director of elections for that campaign",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jack_Chambers_(politician)"
+    ]
+  }
+]

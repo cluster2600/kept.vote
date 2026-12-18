@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "law_name": "Budget 2025 (Finance (No. 2) Act 2024)",
+    "year": "2024",
+    "area": "Budget / taxation and social welfare",
+    "description": "Chambers presented Budget 2025 to the Dáil on 1 October 2024 as Minister for Finance. The budget's social protection package included a EUR 12 per week increase in core weekly social welfare payments from January 2025, described by RTÉ and The Journal as the largest social welfare package in the history of the State.",
+    "source_url": [
+      "https://www.rte.ie/news/budget-2025/2024/0930/1472821-budget-measures/",
+      "https://www.gov.ie/en/publication/e8315-budget-2025",
+      "https://thejournal.ie/budget-2025-changes-today-6562540-Jan2025"
+    ]
+  },
+  {
+    "id": 2,
+    "law_name": "National Development Plan Review 2025",
+    "year": "2025",
+    "area": "Infrastructure / capital investment",
+    "description": "The updated National Development Plan published on 22 July 2025 sets out EUR 275.4 billion in public capital investment for 2026 to 2035, described by the government as the largest capital investment plan in the history of the State. Chambers, as Minister for Public Expenditure, was quoted on the review's priorities of housing, water and energy infrastructure, roads and public transport.",
+    "source_url": [
+      "https://gov.ie/en/department-of-the-taoiseach/press-releases/government-publishes-updated-national-development-plan",
+      "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/publications/national-development-plan"
+    ]
+  }
+]
