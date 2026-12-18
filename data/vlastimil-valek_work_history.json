@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Prime Minister of the Czech Republic",
+    "organization": "Government of the Czech Republic (Fiala Cabinet)",
+    "start_date": "2021-12-17",
+    "end_date": "2025-12-15",
+    "description": "Served as deputy prime minister from 17 December 2021 to 15 December 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Vlastimil_V%C3%A1lek"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Health",
+    "organization": "Ministry of Health (Fiala Cabinet)",
+    "start_date": "2021-11-28",
+    "end_date": "2025-12-15",
+    "description": "Minister of health from 28 November 2021 to 15 December 2025; both preceded and succeeded in the post by Adam Vojtěch.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Vlastimil_V%C3%A1lek"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "First Vice-Chair of TOP 09",
+    "organization": "TOP 09",
+    "start_date": "2023-11-11",
+    "end_date": "2025-11-08",
+    "description": "Elected first vice-chair on 11 November 2023 when Markéta Pekarová Adamová was confirmed as party chair unopposed; served until 8 November 2025, succeeded by Jiří Pospíšil.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Vlastimil_V%C3%A1lek"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the Chamber of Deputies of the Czech Republic",
+    "organization": "Chamber of Deputies (TOP 09)",
+    "start_date": "2017-10-21",
+    "end_date": null,
+    "description": "Member since 21 October 2017, representing TOP 09; joined the party in 2013 after election as a non-partisan for TOP 09 in Brno-Líšeň in 2010.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Vlastimil_V%C3%A1lek"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Radiologist, Brno University Hospital",
+    "organization": "Brno University Hospital",
+    "start_date": "1985",
+    "end_date": null,
+    "description": "Graduated in radiodiagnostics from Masaryk University in 1985 and the same year joined the staff of Brno University Hospital.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Vlastimil_V%C3%A1lek"
+    ]
+  }
+]
