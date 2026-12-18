@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "election": "Finnish parliamentary election, Tavastia constituency",
+    "date": "2015",
+    "role_sought": "Member of Parliament (Social Democratic Party)",
+    "result": "Elected to the Finnish Parliament for the SDP from Tavastia in 2015",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ville_Skinnari"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Finnish parliamentary election, Tavastia constituency",
+    "date": "2019",
+    "role_sought": "Member of Parliament (Social Democratic Party)",
+    "result": "Re-elected to Parliament for the 2019-2023 term",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ville_Skinnari"
+    ]
+  }
+]
