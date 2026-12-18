@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "role": "King of Denmark",
+    "organization": "House of Denmark (Danish Monarchy)",
+    "start_date": "2024-01-14",
+    "end_date": null,
+    "description": "Succeeded his mother Margrethe II following her abdication signed in the Council of State on 14 January 2024; proclaimed king from the balcony of Christiansborg Palace the same day.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frederik_X_of_Denmark"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Crown Prince of Denmark (heir apparent)",
+    "organization": "House of Denmark",
+    "start_date": "1972-01-14",
+    "end_date": "2024-01-14",
+    "description": "Became crown prince on his mother Margrethe II's accession on 14 January 1972.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frederik_X_of_Denmark"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "First Secretary",
+    "organization": "Danish Embassy in Paris (Ministry of Foreign Affairs)",
+    "start_date": "1998-10",
+    "end_date": "1999-10",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frederik_X_of_Denmark"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Staff Officer, Defence Command Denmark; Senior Lecturer, Institute of Strategy",
+    "organization": "Danish Armed Forces / Royal Danish Defence College",
+    "start_date": "2002",
+    "end_date": null,
+    "description": "Completed leadership training at the Royal Danish Defence College (2001–2002), served as staff officer at Defence Command Denmark in 2002–2003, and from 2003 as a senior lecturer at the College's Institute of Strategy; trained in all three services including the Frogman Corps.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frederik_X_of_Denmark"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Attaché (three-month post), Danish Mission to the United Nations",
+    "organization": "Danish Mission to the United Nations, New York",
+    "start_date": "1994",
+    "end_date": "1994",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Frederik_X_of_Denmark"
+    ]
+  }
+]
