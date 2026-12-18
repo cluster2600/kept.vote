@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "election": "Vilnius city council election",
+    "date": "2019",
+    "role_sought": "Vilnius City Councillor (Freedom Party)",
+    "result": "Elected and became a councillor at the beginning of 2020",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ewelina_Dobrowolska"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Lithuanian parliamentary election",
+    "date": "2020",
+    "role_sought": "Member of the Seimas (Freedom Party)",
+    "result": "Elected to the Seimas in 2020, taking office on 13 November 2020",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ewelina_Dobrowolska"
+    ]
+  }
+]

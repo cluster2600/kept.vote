@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Justice",
+    "organization": "Ministry of Justice (Šimonytė Cabinet)",
+    "start_date": "2020-12-11",
+    "end_date": "2024-12-12",
+    "description": "Appointed on 7 December 2020, succeeding Elvinas Jankevicius; succeeded by Rimantas Mockus in December 2024.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ewelina_Dobrowolska"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Seimas",
+    "organization": "Seimas (Freedom Party)",
+    "start_date": "2020-11-13",
+    "end_date": null,
+    "description": "Elected in the 2020 parliamentary election on the Freedom Party list and a member continuously since.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ewelina_Dobrowolska"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Vilnius City Councillor",
+    "organization": "Vilnius City Council",
+    "start_date": "2020-01",
+    "end_date": null,
+    "description": "Ran for Vilnius City Council in 2019 and became a councillor at the beginning of 2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ewelina_Dobrowolska"
+    ]
+  }
+]
