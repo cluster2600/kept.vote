@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "European Parliament election in Sweden",
+    "date": "2019",
+    "role_sought": "Member of the European Parliament (Centre Party list, third place)",
+    "result": "Not elected despite 20,683 personal votes, as the Centre Party won two seats",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Emma_Ytterell"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "European Parliament succession (Sweden)",
+    "date": "2021-02-04",
+    "role_sought": "Member of the European Parliament (Centre Party)",
+    "result": "Took Fredrick Federley's vacated seat on 4 February 2021, aged 28 Sweden's youngest MEP at the time",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Emma_Ytterell"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "European Parliament election in Sweden",
+    "date": "2024",
+    "role_sought": "Member of the European Parliament (Centre Party)",
+    "result": "Continued as MEP until her appointment as environment minister in December 2026",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Emma_Ytterell"
+    ]
+  }
+]
