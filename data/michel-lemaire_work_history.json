@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for North",
+    "organization": "Chamber of Deputies (ADR)",
+    "start_date": "2025-11-20",
+    "end_date": null,
+    "description": "Serving as a North deputy since 20 November 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Michel_Lemaire"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "President of ADRenalin",
+    "organization": "ADRenalin (ADR youth organisation)",
+    "start_date": "2017",
+    "end_date": "2022",
+    "description": "Presided over ADRenalin, the ADR youth organisation, from 2017 to 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Michel_Lemaire"
+    ]
+  }
+]
