@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "President of the House of Representatives of Cyprus",
+    "organization": "House of Representatives",
+    "start_date": "2021-06-10",
+    "end_date": null,
+    "description": "Assumed the speakership on 10 June 2021.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Annita_Demetriou"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "President of the Democratic Rally (DISY)",
+    "organization": "Democratic Rally (DISY)",
+    "start_date": "2023-03-11",
+    "end_date": null,
+    "description": "Became DISY president on 11 March 2023, succeeding Averof Neofytou and thereby becoming leader of the opposition.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Annita_Demetriou"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the House of Representatives for Larnaca",
+    "organization": "House of Representatives (DISY)",
+    "start_date": "2016-06-02",
+    "end_date": null,
+    "description": "MP for Larnaca since 2 June 2016; before parliament she worked at the University of Cyprus (public relations officer and lecturer in international relations) and as a special associate presenting Capital TV's central news bulletin.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Annita_Demetriou"
+    ]
+  }
+]
