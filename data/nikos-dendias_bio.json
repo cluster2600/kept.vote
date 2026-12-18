@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "New Democracy",
   "birth_date": "1959-10-07",
-  "bio": "Nikolaos 'Nikos' Dendias is a Greek lawyer and New Democracy politician who has served as Minister for National Defence since 27 June 2023, having previously held the same post from November 2014 to January 2015 under Antonis Samaras. He was Minister for Foreign Affairs from July 2019 to May 2023 and has been an MP for Athens since 2004, active in New Democracy since 1978. He holds law degrees from Athens, UCL and LSE."
+  "bio": "Nikolaos 'Nikos' Dendias is a Greek lawyer and New Democracy politician who has served as Minister for National Defence since 27 June 2023, having previously held the same post from November 2014 to January 2015 under Antonis Samaras. He was Minister for Foreign Affairs from July 2019 to May 2023 and has been an MP for Athens since 2004, active in New Democracy since 1978. He holds law degrees from Athens, UCL and LSE.",
+  "portrait": {
+    "file": "nikos-dendias.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nikolaos_Dendias_-_Europa-Forum_Wachau.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }
