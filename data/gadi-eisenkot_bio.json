@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Yashar",
   "birth_date": "1960-05-19",
-  "bio": "Gad 'Gadi' Eisenkot is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026, succeeding Benjamin Netanyahu. He was the IDF's 21st Chief of the General Staff (2015-2019), overseeing ground-forces strengthening and the 'Gideon' multi-year plan, entered politics in 2022, served as minister without portfolio (2023-2024), and founded/led Yashar from September 2025. He holds degrees from Tel Aviv University, Haifa University and the US Army War College."
+  "bio": "Gad 'Gadi' Eisenkot is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026, succeeding Benjamin Netanyahu. He was the IDF's 21st Chief of the General Staff (2015-2019), overseeing ground-forces strengthening and the 'Gideon' multi-year plan, entered politics in 2022, served as minister without portfolio (2023-2024), and founded/led Yashar from September 2025. He holds degrees from Tel Aviv University, Haifa University and the US Army War College.",
+  "portrait": {
+    "file": "gadi-eisenkot.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_%28cropped%29.jpg",
+    "author": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrieved": "2026-12-18"
+  }
 }
