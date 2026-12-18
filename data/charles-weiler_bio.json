@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Christian Social People's Party (CSV)",
   "birth_date": "1986-09-18",
-  "bio": "Charles 'Charel' Weiler is a Luxembourgish CSV politician who has served as a Chamber deputy for North since 24 October 2023 and as mayor of Diekirch since 11 July 2023. He is the son of Lucien Weiler, Chamber President from 2004 to 2009."
+  "bio": "Charles 'Charel' Weiler is a Luxembourgish CSV politician who has served as a Chamber deputy for North since 24 October 2023 and as mayor of Diekirch since 11 July 2023. He is the son of Lucien Weiler, Chamber President from 2004 to 2009.",
+  "portrait": {
+    "file": "charles-weiler.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Charel_Weiler_2026_%28cropped%29.jpg",
+    "author": "Anthony Dehez / European Commission",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }

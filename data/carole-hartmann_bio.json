@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Democratic Party (DP)",
   "birth_date": "1987-06-03",
-  "bio": "Carole Hartmann is a Luxembourgish DP politician who first took office in the Chamber for East on 6 December 2018 succeeding Lex Delles and was re-elected in 2023. Mayor of Echternach since 2023 and DP president since April 2025, she was previously a women's-national-team table-tennis player."
+  "bio": "Carole Hartmann is a Luxembourgish DP politician who first took office in the Chamber for East on 6 December 2018 succeeding Lex Delles and was re-elected in 2023. Mayor of Echternach since 2023 and DP president since April 2025, she was previously a women's-national-team table-tennis player.",
+  "portrait": {
+    "file": "carole-hartmann.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Echternach_09-2024%2C_Carole_Hartmann_%28102%29.jpg",
+    "author": "GilPe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-18"
+  }
 }
