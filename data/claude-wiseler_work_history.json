@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "President of the Chamber of Deputies",
+    "organization": "Chamber of Deputies (Luxembourg)",
+    "start_date": "2023-11-21",
+    "end_date": null,
+    "description": "Assumed the Chamber presidency on 21 November 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Claude_Wiseler"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "President of the Christian Social People's Party (CSV)",
+    "organization": "CSV",
+    "start_date": "2021",
+    "end_date": "2023",
+    "description": "Led the CSV from 2021 to 2023; previously the party's candidate for Prime Minister in the 2018 general election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Claude_Wiseler"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Chamber of Deputies for Centre",
+    "organization": "Chamber of Deputies (CSV)",
+    "start_date": "2013-12-05",
+    "end_date": null,
+    "description": "MP for the Centre constituency since 5 December 2013 (previously 1999-2004); served as a minister in the Juncker-Asselborn I and II governments from 2004 to 2013 between his parliamentary terms.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Claude_Wiseler"
+    ]
+  }
+]
