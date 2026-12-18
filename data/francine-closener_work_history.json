@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for Centre",
+    "organization": "Chamber of Deputies (LSAP)",
+    "start_date": "2018",
+    "end_date": null,
+    "description": "Elected in 2018 and re-elected to represent the Centre constituency in 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Francine_Closener"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Co-President of the Luxembourg Socialist Workers' Party (LSAP)",
+    "organization": "LSAP",
+    "start_date": "2022",
+    "end_date": null,
+    "description": "Became LSAP co-president in 2022 alongside Dan Biancalana.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Francine_Closener"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Secretary of State at the Ministry of the Economy",
+    "organization": "Government of Luxembourg",
+    "start_date": "2013",
+    "end_date": "2018-12-05",
+    "description": "Appointed secretary of state in the 2013 coalition government; resigned on 5 December 2018.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Francine_Closener"
+    ]
+  }
+]
