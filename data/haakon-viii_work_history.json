@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "King of Norway",
+    "organization": "Norwegian Monarchy",
+    "start_date": "2026-08-28",
+    "end_date": null,
+    "description": "Succeeded his father Harald V on his death on 28 August 2026; took the oath of allegiance to the Constitution in the Storting on 1 September 2026 under the motto 'Alt for Norge' (All for Norway).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Haakon,_Crown_Prince_of_Norway"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Crown Prince of Norway (heir apparent)",
+    "organization": "Norwegian Monarchy",
+    "start_date": "1991-01-17",
+    "end_date": "2026-08-28",
+    "description": "Became crown prince when his grandfather Olav V died and Harald V acceded on 17 January 1991; served as regent several times during Harald's illness, was appointed UNDP goodwill ambassador in 2003, and founded Global Dignity with Pekka Himanen and John Hope Bryant in 2006.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Haakon,_Crown_Prince_of_Norway"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Naval Officer (Lieutenant, Royal Norwegian Navy)",
+    "organization": "Royal Norwegian Navy",
+    "start_date": "1995",
+    "end_date": "1996",
+    "description": "Graduated from the Norwegian Naval Academy in 1995 and spent a year serving on various naval vessels with the rank of lieutenant; later completed the Army's paratrooper course (2016) and holds admiral/general ranks in the three services.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Haakon,_Crown_Prince_of_Norway"
+    ]
+  }
+]

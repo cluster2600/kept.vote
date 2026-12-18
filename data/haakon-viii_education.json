@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "institution": "Norwegian Naval Academy",
+    "qualification": "Naval academy graduate (officer)",
+    "field": "Naval warfare / military studies",
+    "years": "1995",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Haakon,_Crown_Prince_of_Norway"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "University of California, Berkeley",
+    "qualification": "Bachelor of Arts (BA)",
+    "field": "Political science",
+    "years": "1999",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Haakon,_Crown_Prince_of_Norway"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "London School of Economics",
+    "qualification": "Master of Science (MSc)",
+    "field": "Development studies (international trade and Africa)",
+    "years": "2003",
+    "detail": "Also attended lectures at the University of Oslo and completed the Norwegian Ministry of Foreign Affairs' civil-servant introductory course in 2001.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Haakon,_Crown_Prince_of_Norway"
+    ]
+  }
+]
