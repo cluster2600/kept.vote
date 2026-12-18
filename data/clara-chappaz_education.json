@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "institution": "ESSEC Business School",
+    "field": "Master's degree",
+    "detail": "Holds an ESSEC Business School master's (MS).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clara_Chappaz"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Harvard Business School",
+    "field": "MBA",
+    "detail": "Holds an MBA from Harvard Business School.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Clara_Chappaz"
+    ]
+  }
+]
