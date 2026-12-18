@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for East",
+    "organization": "Chamber of Deputies (ADR)",
+    "start_date": "2023-10-24",
+    "end_date": null,
+    "description": "Elected in the 2023 general election for the East constituency.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexandra_Schoos"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "President of the Alternative Democratic Reform Party (ADR)",
+    "organization": "ADR",
+    "start_date": "2024-03-17",
+    "end_date": null,
+    "description": "Assumed the ADR presidency on 17 March 2024, succeeding Fred Keup.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alexandra_Schoos"
+    ]
+  }
+]
