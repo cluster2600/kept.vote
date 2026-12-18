@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Justice",
+    "organization": "Ministry of Justice (Government of Slovakia, Fourth Fico Cabinet)",
+    "start_date": "2023-10-25",
+    "end_date": null,
+    "description": "Became Minister of Justice in October 2023 in Fico's Fourth Cabinet, succeeding Jana Dubovcová.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Boris_Susko"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Attorney",
+    "organization": "Private legal practice",
+    "start_date": "2005",
+    "end_date": "2023",
+    "description": "Active as an attorney between 2005 and 2023, alongside teaching at Comenius University and Danubius University.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Boris_Susko"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "State Secretary, Ministry of the Environment",
+    "organization": "Ministry of the Environment",
+    "start_date": "2016",
+    "end_date": "2020",
+    "description": "Served as a state secretary at the Ministry of Environment from 2016 to 2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Boris_Susko"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the National Council of the Slovak Republic",
+    "organization": "National Council (Direction - Social Democracy)",
+    "start_date": "2012",
+    "end_date": "2023-10-25",
+    "description": "Won a National Council seat in the 2012 parliamentary election on the Smer-SD list, served 2012-2016, and returned to parliament for 2020-2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Boris_Susko"
+    ]
+  }
+]
