@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "election": "Swedish general election, Stockholm County",
+    "date": "2014",
+    "role_sought": "Member of the Riksdag (Moderate Party)",
+    "result": "Elected to the Riksdag, taking office on 29 September 2014",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Niklas_Wykman"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Swedish general election, Stockholm County",
+    "date": "2018",
+    "role_sought": "Member of the Riksdag (Moderate Party)",
+    "result": "Re-elected to the Riksdag",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Niklas_Wykman"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Swedish general election, Stockholm County",
+    "date": "2022",
+    "role_sought": "Member of the Riksdag (Moderate Party)",
+    "result": "Re-elected; appointed Minister for Financial Markets in October 2022 and on leave from the Riksdag since",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Niklas_Wykman"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "Swedish general election, Stockholm County",
+    "date": "2026",
+    "role_sought": "Member of the Riksdag (Moderate Party)",
+    "result": "Re-elected to the Riksdag (continuous tenure since 2014, on ministerial leave since 2022)",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Niklas_Wykman"
+    ]
+  }
+]
