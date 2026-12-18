@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the European Parliament for Slovenia",
+    "organization": "European Parliament (Freedom Movement)",
+    "start_date": "2024-07-16",
+    "end_date": null,
+    "description": "Elected to the European Parliament in 2024, leaving the defence ministry.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marjan_%C5%A0arec"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prime Minister of Slovenia",
+    "organization": "Government of Slovenia (13th Government)",
+    "start_date": "2018-09-13",
+    "end_date": "2020-03-13",
+    "description": "Elected head of government on 17 August 2018 after LMŠ won 13 seats; resigned on 27 January 2020 following the finance minister's resignation over health-legislation changes.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marjan_%C5%A0arec"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Defence",
+    "organization": "Government of Slovenia (Golob Government)",
+    "start_date": "2022-06-01",
+    "end_date": "2024-07-16",
+    "description": "Served as defence minister under Robert Golob from June 2022 until his European election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marjan_%C5%A0arec"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "President of the List of Marjan Šarec (LMŠ)",
+    "organization": "List of Marjan Šarec",
+    "start_date": "2014-05-31",
+    "end_date": "2022-06-27",
+    "description": "Founded/led LMŠ from 2014; mayor of Kamnik (2010-2018) before entering the National Assembly in 2018.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Marjan_%C5%A0arec"
+    ]
+  }
+]
