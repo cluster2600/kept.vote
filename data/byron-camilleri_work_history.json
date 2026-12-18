@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Education and Sports",
+    "organization": "Government of Malta (Abela Cabinet)",
+    "start_date": "2026-06-04",
+    "end_date": null,
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Byron_Camilleri"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister for Home Affairs, Security and Employment",
+    "organization": "Ministry for Home Affairs, Security and Employment (Government of Malta)",
+    "start_date": "2020-01-15",
+    "end_date": "2026-06-04",
+    "description": "Appointed home affairs minister by Robert Abela in January 2020 (initially Home Affairs, Law Enforcement and National Security), re-appointed after the 2022 election with additional portfolios (Security, Reforms and Equality), and succeeded by Glenn Bedingfield in June 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Byron_Camilleri"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of Parliament for District 4",
+    "organization": "Parliament of Malta",
+    "start_date": "2017-06-24",
+    "end_date": null,
+    "description": "First elected in 2017; re-elected in 2022 and again in the 2026 general election (contesting Districts 2 and 4, elected from District 4).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Byron_Camilleri"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Government Whip",
+    "organization": "Parliament of Malta (Government of Malta)",
+    "start_date": "2017-06-09",
+    "end_date": "2020-01-15",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Byron_Camilleri"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Mayor of Fgura",
+    "organization": "Fgura Local Council",
+    "start_date": "2010",
+    "end_date": "2017",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Byron_Camilleri"
+    ]
+  }
+]

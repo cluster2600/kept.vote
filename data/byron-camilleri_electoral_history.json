@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "election": "Maltese general election, District 4",
+    "date": "2017",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Elected to the Thirteenth Legislature of Malta",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Byron_Camilleri"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "Maltese general election, District 4",
+    "date": "2022",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Re-elected to the Fourteenth Legislature of Malta",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Byron_Camilleri"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "Maltese general election, Districts 2 and 4",
+    "date": "2026",
+    "role_sought": "Member of Parliament (Labour Party)",
+    "result": "Elected from District 4 and retained his parliamentary seat",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Byron_Camilleri"
+    ]
+  }
+]
