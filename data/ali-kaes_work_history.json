@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for North",
+    "organization": "Chamber of Deputies (CSV)",
+    "start_date": "2004",
+    "end_date": "2023",
+    "description": "Represented the North constituency in the national legislature from 2004 to 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ali_Kaes"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Mayor of Tandel",
+    "organization": "Commune of Tandel",
+    "start_date": "2006-01-01",
+    "end_date": "2023",
+    "description": "First mayor of Tandel when the commune was created by merger on 1 January 2006; served until 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ali_Kaes"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Mayor of Bastendorf",
+    "organization": "Former commune of Bastendorf",
+    "start_date": "1994-01-01",
+    "end_date": "2005-12-31",
+    "description": "Mayor of Bastendorf from 1994 until its merger into Tandel; previously a Bastendorf councillor (1989-1993).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ali_Kaes"
+    ]
+  }
+]
