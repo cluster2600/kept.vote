@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "role": "First President of the Court of Audit",
+    "organization": "Cour des comptes (France)",
+    "start_date": "2026-02-23",
+    "end_date": null,
+    "description": "Chosen by President Emmanuel Macron in early 2026 to succeed Pierre Moscovici; the decision sparked opposition criticism as she was until then part of the government.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Public Action and Accounts",
+    "organization": "Ministry of Public Action and Accounts (Government of France)",
+    "start_date": "2024-12-23",
+    "end_date": "2026-02-22",
+    "description": "Appointed minister for public accounts in François Bayrou's government in December 2024, retained under Sébastien Lecornu (title changed to Public Action and Accounts in the second Lecornu government), and succeeded by David Amiel.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Ambassador and Permanent Representative of France to the OECD",
+    "organization": "Permanent Representation of France to the OECD, Paris",
+    "start_date": "2022",
+    "end_date": "2024",
+    "description": "Appointed in 2022 succeeding Muriel Pénicaud; left the post on returning to government at the end of 2024.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister of Ecological Transition and Territorial Cohesion",
+    "organization": "Ministry of Ecological Transition (Government of France)",
+    "start_date": "2022-05-22",
+    "end_date": "2022-07-04",
+    "description": "Resigned just over a month into the post after losing her 2022 legislative election contest to Socialist Jérôme Guedj.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Minister of Public Transformation and Service",
+    "organization": "Ministry of Public Transformation and Service (Government of France)",
+    "start_date": "2020-07-06",
+    "end_date": "2022-05-20",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Secretary of State for European Affairs",
+    "organization": "Ministry for Europe and Foreign Affairs (Government of France)",
+    "start_date": "2019-03-27",
+    "end_date": "2020-07-06",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Member of the National Assembly for Essonne's 6th constituency",
+    "organization": "National Assembly of France (LREM)",
+    "start_date": "2017-06-21",
+    "end_date": "2019-04-30",
+    "description": "Member of the Finance Committee and La République En Marche! whip in the Finance Committee (2017–2018).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Economist (Eurozone analysis)",
+    "organization": "Exane BNP Paribas",
+    "start_date": "2009",
+    "end_date": "2012",
+    "description": "Worked as an economist in charge of Eurozone analysis for Exane BNP Paribas from 2009 to 2012, then at insurer AXA on global public policy, data protection and climate change from September 2014.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  }
+]

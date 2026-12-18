@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "institution": "HEC Paris",
+    "qualification": "Master's degree in management",
+    "field": "Management",
+    "years": "2009",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Harvard University (Harvard Kennedy School of Government)",
+    "qualification": "Master of Public Administration (MPA)",
+    "years": "2014",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+    ]
+  }
+]
