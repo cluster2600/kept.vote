@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Agriculture, Food and Viticulture; Minister for Consumer Protection",
+    "organization": "Government of Luxembourg (Frieden-Bettel Government)",
+    "start_date": "2023-11-17",
+    "end_date": null,
+    "description": "Assumed office on 17 November 2023 in Luc Frieden's government.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Martine_Hansen"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Sport",
+    "organization": "Government of Luxembourg (Frieden-Bettel Government)",
+    "start_date": "2025-12-11",
+    "end_date": null,
+    "description": "Assumed the sports portfolio on 11 December 2025 in addition to agriculture and consumer protection.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Martine_Hansen"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Chamber of Deputies for North",
+    "organization": "Chamber of Deputies (CSV)",
+    "start_date": "2013-12-04",
+    "end_date": "2023-11-17",
+    "description": "Elected in 2013, second on the CSV North list with 16,838 votes; served until joining the government in November 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Martine_Hansen"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister for Higher Education and Research",
+    "organization": "Government of Luxembourg (Juncker-Asselborn II)",
+    "start_date": "2013-04-30",
+    "end_date": "2013-12-04",
+    "description": "Sworn in on 30 April 2013 after resignations created vacancies; oversaw reform of state financial aid for higher-education studies before the government resigned on 11 July 2013.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Martine_Hansen"
+    ]
+  }
+]
