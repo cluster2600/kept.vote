@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Unity (New Unity)",
   "birth_date": "1962-12-30",
-  "bio": "Arvils Ašeradens is a Latvian Unity politician who served as Minister of Economics and Deputy Prime Minister in Māris Kučinskis's cabinet (2016-2019) and as Minister of Finance from December 2022 to May 2026. He holds a 1986 University of Latvia master's in economic geography."
+  "bio": "Arvils Ašeradens is a Latvian Unity politician who served as Minister of Economics and Deputy Prime Minister in Māris Kučinskis's cabinet (2016-2019) and as Minister of Finance from December 2022 to May 2026. He holds a 1986 University of Latvia master's in economic geography.",
+  "portrait": {
+    "file": "arvils-aseradens.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arvils_A%C5%A1eradens_2022.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-18"
+  }
 }
