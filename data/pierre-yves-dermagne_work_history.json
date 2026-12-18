@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Belgian Federal Parliament",
+    "organization": "Federal Parliament (PS)",
+    "start_date": "2024",
+    "end_date": null,
+    "description": "Elected to the federal parliament in the 2024 Belgian federal election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Pierre-Yves_Dermagne"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Economy and Employment",
+    "organization": "Government of Belgium (De Croo Government)",
+    "start_date": "2020-10-01",
+    "end_date": "2025-02-03",
+    "description": "Served from 1 October 2020, succeeding Nathalie Muylle; succeeded by David Clarinval. In October 2021 he advocated reducing the work week from five days to four.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Pierre-Yves_Dermagne"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Walloon Minister of Local Government and Housing",
+    "organization": "Walloon Government",
+    "start_date": "2019-09-13",
+    "end_date": "2020-10-01",
+    "description": "Served from 13 September 2019, succeeding Valérie De Bue; succeeded by Christophe Collignon. Earlier served as Walloon minister for local authorities from 26 January to 28 July 2017, temporarily succeeding Paul Furlan after his resignation.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Pierre-Yves_Dermagne"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Mayor of Rochefort",
+    "organization": "Rochefort municipality",
+    "start_date": "2018-12-03",
+    "end_date": null,
+    "description": "Won the 2018 communal elections in Rochefort with 2,109 votes over François Bellot and took office on 3 December 2018; previously provincial councillor for Namur (from 2006), municipal councillor, political secretary in Eliane Tillieux's cabinet (2009) and first alderman of Rochefort (from 2012).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Pierre-Yves_Dermagne"
+    ]
+  }
+]
