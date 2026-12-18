@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Chamber of Deputies for Centre",
+    "organization": "Chamber of Deputies (Déi Gréng)",
+    "start_date": "2024-07-11",
+    "end_date": null,
+    "description": "Returned to the Chamber on 11 July 2024; previously served from 6 December 2018 to 24 October 2023 after replacing Sam Tanson, and failed re-election in 2023 with 8,556 votes.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Djuna_Bernard"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Co-President of Déi Gréng",
+    "organization": "Déi Gréng",
+    "start_date": "2019-03-16",
+    "end_date": null,
+    "description": "Won the Green co-presidency in March 2019 (serving with Meris Šehović since July 2020); re-elected unopposed in March 2021.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Djuna_Bernard"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Vice-President of the Chamber of Deputies",
+    "organization": "Chamber of Deputies",
+    "start_date": "2019-10-10",
+    "end_date": "2023-10-24",
+    "description": "Elected vice-president in October 2019 succeeding Henri Kox, serving with Mars Di Bartolomeo and Claude Wiseler under President Fernand Etgen.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Djuna_Bernard"
+    ]
+  }
+]
