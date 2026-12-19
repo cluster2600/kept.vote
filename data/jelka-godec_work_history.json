@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2022-05-13",
+    "end_date": null,
+    "description": "Elected MP for the Celje–Šentjur constituency.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jelka_Godec"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "State secretary of the Office of the Prime Minister",
+    "organization": "Government of Slovenia",
+    "start_date": "2020",
+    "end_date": "2022",
+    "description": "Served as state secretary in the Prime Minister's office.",
+    "category": "Executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jelka_Godec"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2014-08-01",
+    "end_date": "2020-03-26",
+    "description": "First term as MP for the Celje–Šentjur constituency.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jelka_Godec"
+    ]
+  }
+]
