@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly (Slovenia)",
+    "start_date": "2022-05-13",
+    "end_date": null,
+    "description": "Elected representative for the Novo Mesto – Krško constituency.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Tamara_Vonta"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly (Slovenia)",
+    "start_date": "2011-12-21",
+    "end_date": "2013-04-01",
+    "description": "Served as MP for the Ljubljana Center – Šiška III constituency.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Tamara_Vonta"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Vice President",
+    "organization": "Parliamentary Assembly of the Council of Europe",
+    "start_date": "2023",
+    "end_date": null,
+    "description": "Serves as a vice president of the PACE.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Tamara_Vonta"
+    ]
+  }
+]
