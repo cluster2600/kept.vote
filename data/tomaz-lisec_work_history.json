@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly (Slovenia)",
+    "start_date": "2011-12-21",
+    "end_date": null,
+    "description": "Incumbent member of the Slovenian parliament representing the Novo Mesto–Sevnica constituency.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Toma%C5%BE_Lisec"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Municipal councillor",
+    "organization": "Sevnica Municipality",
+    "start_date": "2006",
+    "end_date": null,
+    "description": "Serves on the municipal council of Sevnica.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Toma%C5%BE_Lisec",
+      "https://www.zvezoskop.si/en/people/140/"
+    ]
+  }
+]
