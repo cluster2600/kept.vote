@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly (Slovenia)",
+    "start_date": "2018-06-03",
+    "end_date": null,
+    "description": "Incumbent MP representing the Vič‑Rudnik I constituency.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alenka_Jeraj"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly (Slovenia)",
+    "start_date": "2004-10-03",
+    "end_date": "2014-07-13",
+    "description": "Served as MP for the Vič‑Rudnik I constituency.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alenka_Jeraj",
+      "https://nova24tv.si/poslanka-alenka-jeraj-sds-je-danes-mocna-kot-ni-bila-se-nikoli/"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President of the Women's Wing",
+    "organization": "Slovenian Democratic Party",
+    "start_date": "2021",
+    "end_date": null,
+    "description": "Leads the women's section of the party.",
+    "category": "party position",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alenka_Jeraj",
+      "https://nova24tv.si/poslanka-alenka-jeraj-sds-je-danes-mocna-kot-ni-bila-se-nikoli/"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "President of the Women's Wing",
+    "organization": "Slovenian Democratic Party",
+    "start_date": "2009",
+    "end_date": "2017",
+    "description": "Previously headed the women's wing of the party.",
+    "category": "party position",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Alenka_Jeraj",
+      "https://nova24tv.si/poslanka-alenka-jeraj-sds-je-danes-mocna-kot-ni-bila-se-nikoli/"
+    ]
+  }
+]
