@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2022-05-13",
+    "end_date": null,
+    "description": "Elected representative for the Novo Mesto–Brežice constituency.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Nata%C5%A1a_Av%C5%A1i%C4%8D_Bogovi%C4%8D"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Group leader of the Freedom Movement",
+    "organization": "Freedom Movement parliamentary group",
+    "start_date": "2024",
+    "end_date": null,
+    "description": "Leads the Freedom Movement's parliamentary group.",
+    "category": "Party leadership",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Nata%C5%A1a_Av%C5%A1i%C4%8D_Bogovi%C4%8D"
+    ]
+  }
+]
