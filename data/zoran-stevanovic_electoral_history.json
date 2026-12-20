@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "election": "2022 parliamentary election",
+    "date": "2022",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected",
+    "detail": "Resni.ca ran but did not win any seats.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Stevanovi%C4%87_(politician)"
+    ]
+  },
+  {
+    "id": 2,
+    "election": "2024 European Parliament election",
+    "date": "2024",
+    "role_sought": "Member of the European Parliament",
+    "result": "Not elected",
+    "detail": "Led the party list, receiving 14,603 preferential votes, placed 9th among candidates.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Stevanovi%C4%87_(politician)"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "2026 parliamentary election",
+    "date": "2026",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "vote_share": "5.49%",
+    "detail": "Resni.ca won 5 seats; Stevanović was elected and subsequently chosen as Speaker on 10 April 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Stevanovi%C4%87_(politician)"
+    ]
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "role": "President of the National Assembly of Slovenia (Speaker)",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2026-04-10",
+    "end_date": null,
+    "description": "Elected as Speaker of the National Assembly.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Stevanovi%C4%87_(politician)"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2026-04-10",
+    "end_date": null,
+    "description": "Elected MP in the 2026 parliamentary election.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Stevanovi%C4%87_(politician)"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "President",
+    "organization": "Resni.ca",
+    "start_date": "2021-01-14",
+    "end_date": null,
+    "description": "Founded and leads the anti‑system party Resni.ca.",
+    "category": "political party leadership",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Stevanovi%C4%87_(politician)",
+      "https://www.zurnal24.si/gorenjska/zoran-stevanovic-nasa-prva-ambicija-so-parlamentarne-volitve-361854"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member",
+    "organization": "Kranj City Council",
+    "start_date": "2018-11-18",
+    "end_date": "2022-11-20",
+    "description": "Served on the municipal council of Kranj.",
+    "category": "local politics",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Stevanovi%C4%87_(politician)",
+      "https://www.24ur.com/novice/slovenija/v-kranju-v-mestnem-svetu-slavi-stevanovica.html"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Police officer",
+    "organization": "Slovenian Police",
+    "start_date": "2000",
+    "end_date": "2011",
+    "description": "Worked as a police officer before entering politics.",
+    "category": "career",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Zoran_Stevanovi%C4%87_(politician)",
+      "https://vecer.com/slovenija/stranpoti-zorana-stevanovica-med-drugim-razkrivamo-zakaj-je-pred-leti-zapustil-policijske-vrste-10254783"
+    ]
+  }
+]
