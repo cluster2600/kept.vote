@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2022-05-13",
+    "end_date": null,
+    "description": "Elected representative for the Ljubljana Center constituency.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lucija_Tacer_Perlin",
+      "https://www.dz-rs.si/wps/portal/en/Home/pos/Deputies/izbranP?idOsebe=P410"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Youth delegate to the United Nations",
+    "organization": "United Nations",
+    "start_date": "2020",
+    "end_date": "2021",
+    "description": "Represented Slovenia as a youth delegate at UN meetings.",
+    "category": "International representation",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lucija_Tacer_Perlin",
+      "https://gibanjesvoboda.si/poslanec/lucija-tacer/"
+    ]
+  }
+]
