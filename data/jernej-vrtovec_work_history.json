@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Infrastructure and Energy",
+    "organization": "Government of Slovenia",
+    "start_date": "2026-06-04",
+    "end_date": null,
+    "description": "Deputy Prime Minister and Minister of Infrastructure and Energy in the cabinet of Prime Minister Janez Janša.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jernej_Vrtovec"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2022-05-13",
+    "end_date": null,
+    "description": "Elected representative for New Slovenia.",
+    "category": "legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jernej_Vrtovec"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Infrastructure",
+    "organization": "Government of Slovenia",
+    "start_date": "2020-03-13",
+    "end_date": "2022-06-01",
+    "description": "Minister in the 14th Government of Slovenia under Prime Minister Janez Janša.",
+    "category": "political office",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jernej_Vrtovec",
+      "https://www.gov.si/drzavni-organi/vlada/o-vladi/pretekle-vlade/14-vlada-republike-slovenije-od-13-marca-2020-do-1-junija-2022/",
+      "https://www.dz-rs.si/wps/portal/Home/pos/pp/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zivSy9Hb283Q0N3I2CTA0CXYycfIMNjA2cvc30w_EpMHEy0I8iRr8BDuBIpH48CqLwG1-QGxoa6qioCAAWN32T/dz/d5/L2dBISEvZ0FBIS9nQSEh/"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "President of New Slovenia",
+    "organization": "New Slovenia (NSi) party",
+    "start_date": "2025-09",
+    "end_date": null,
+    "description": "Elected party president at the party congress.",
+    "category": "party leadership",
+    "source_url": [
+      "https://www.rtvslo.si/slovenija/jernej-vrtovec-je-novi-predsednik-nove-slovenije/757298"
+    ]
+  }
+]
