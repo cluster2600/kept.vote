@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2014-07-13",
+    "end_date": null,
+    "description": "Elected representative serving continuously in the lower house of the Slovenian Parliament.",
+    "category": "Legislative",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dejan_%C5%BDidan"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Speaker of the National Assembly",
+    "organization": "National Assembly of Slovenia",
+    "start_date": "2018-08-23",
+    "end_date": "2020-03-03",
+    "description": "Presided over parliamentary sessions and represented the Assembly.",
+    "category": "Legislative leadership",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dejan_%C5%BDidan"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Agriculture, Forestry and Food",
+    "organization": "Government of Slovenia",
+    "start_date": "2010-05-05",
+    "end_date": "2018-08",
+    "description": "Oversaw agricultural, forestry and food policy in successive governments.",
+    "category": "Executive",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Dejan_%C5%BDidan"
+    ]
+  }
+]
