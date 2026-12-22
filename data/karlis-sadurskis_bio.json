@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Unity; formerly Civic Union/New Era Party",
   "birth_date": "1959-10-11",
-  "bio": "Kārlis Šadurskis is a Latvian mathematician-politician who sat in the Saeima from 2002 to 2011, served as Minister of Education and Science (2002-2004), and was an MEP for Latvia in the EPP group from December 2011 to June 2014. A Riga Technical University academic from 1986, he holds doctorates in technology (1986) and mathematics (1992)."
+  "bio": "Kārlis Šadurskis is a Latvian mathematician-politician who sat in the Saeima from 2002 to 2011, served as Minister of Education and Science (2002-2004), and was an MEP for Latvia in the EPP group from December 2011 to June 2014. A Riga Technical University academic from 1986, he holds doctorates in technology (1986) and mathematics (1992).",
+  "portrait": {
+    "file": "karlis-sadurskis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:12.Saeimas_deput%C4%81ts_K%C4%81rlis_%C5%A0adurskis_%2815978344936%29.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-22"
+  }
 }

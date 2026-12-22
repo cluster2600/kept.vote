@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Latvian Green Party (Union of Greens and Farmers)",
   "birth_date": "1966-07-25",
-  "bio": "Raimonds Bergmanis is a Latvian Green Party politician and former Olympic weightlifter who served as Minister of Defence from July 2015 to January 2019, succeeding Raimonds Vējonis after his presidential election. A three-time Olympian (1992, 1996, 2000) who set 21 Latvian records and carried Latvia's flag in 1992, he was elected to parliament in 2014."
+  "bio": "Raimonds Bergmanis is a Latvian Green Party politician and former Olympic weightlifter who served as Minister of Defence from July 2015 to January 2019, succeeding Raimonds Vējonis after his presidential election. A three-time Olympian (1992, 1996, 2000) who set 21 Latvian records and carried Latvia's flag in 1992, he was elected to parliament in 2014.",
+  "portrait": {
+    "file": "raimonds-bergmanis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:12.Saeimas_deput%C4%81ts_Raimonds_Bergmanis_%2815818566157%29.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-22"
+  }
 }
