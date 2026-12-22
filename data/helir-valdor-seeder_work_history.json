@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Riigikogu",
+    "organization": "Riigikogu of Estonia (Isamaa)",
+    "start_date": "2007",
+    "end_date": null,
+    "description": "Serving in the 15th Riigikogu after earlier parliamentary service.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Helir-Valdor_Seeder"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Leader of Isamaa (Pro Patria and Res Publica Union)",
+    "organization": "Isamaa",
+    "start_date": "2017-05-13",
+    "end_date": "2023-05-11",
+    "description": "Elected chairman on 13 May 2017 and led the party until May 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Helir-Valdor_Seeder"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Agriculture",
+    "organization": "Government of Estonia (Ansip Cabinets)",
+    "start_date": "2007-04-06",
+    "end_date": "2014-03-26",
+    "description": "Agriculture minister from April 2007 to March 2014.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Helir-Valdor_Seeder"
+    ]
+  }
+]
