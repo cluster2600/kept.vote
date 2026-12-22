@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Education and Science",
+    "organization": "Government of Latvia (Kariņš Cabinet)",
+    "start_date": "2019-01-23",
+    "end_date": "2021-06-03",
+    "description": "Served in the Kariņš cabinet from 23 January 2019 to 3 June 2021.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ilga_%C5%A0uplinska"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the 13th Saeima",
+    "organization": "Saeima of Latvia (New Conservative Party)",
+    "start_date": "2018-11-06",
+    "end_date": "2022-11-01",
+    "description": "Sat from 6 November 2018 to 31 January 2019, then again from 8 June 2021 to 1 November 2022 after leaving the ministry.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ilga_%C5%A0uplinska"
+    ]
+  }
+]
