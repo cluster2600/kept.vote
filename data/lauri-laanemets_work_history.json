@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of the Interior",
+    "organization": "Government of Estonia (Kallas/Michal Cabinets)",
+    "start_date": "2022-07-18",
+    "end_date": "2025-03-11",
+    "description": "Sworn in on 18 July 2022 in Kaja Kallas's second cabinet and retained in the third and Michal cabinets.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lauri_L%C3%A4%C3%A4nemets"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Leader of the Social Democratic Party",
+    "organization": "Social Democratic Party (Estonia)",
+    "start_date": "2022-02-05",
+    "end_date": null,
+    "description": "Elected SDE chairman by the general assembly on 5 February 2022 after leading its youth wing (2011-2013).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lauri_L%C3%A4%C3%A4nemets"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Riigikogu",
+    "organization": "Riigikogu of Estonia (SDE)",
+    "start_date": "2019-06-13",
+    "end_date": null,
+    "description": "Took Marina Kaljurand's substitute seat in June 2019 after her European election.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lauri_L%C3%A4%C3%A4nemets"
+    ]
+  }
+]
