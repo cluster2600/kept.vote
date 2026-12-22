@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "role": "Speaker of the Seimas",
+    "organization": "Seimas of Lithuania",
+    "start_date": "2025-09-10",
+    "end_date": null,
+    "description": "Assumed the Seimas speakership on 10 September 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Juozas_Olekas"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Seimas",
+    "organization": "Seimas of Lithuania (LSDP)",
+    "start_date": "2024-10-27",
+    "end_date": null,
+    "description": "Serving since 27 October 2024; previously an MP from 1996 to 2012.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Juozas_Olekas"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the European Parliament",
+    "organization": "European Parliament (LSDP/S&D)",
+    "start_date": "2019-07-02",
+    "end_date": "2024-07-15",
+    "description": "Served as an MEP from July 2019 to July 2024.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Juozas_Olekas"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister of National Defence",
+    "organization": "Government of Lithuania",
+    "start_date": "2012-12-13",
+    "end_date": "2016-12-13",
+    "description": "Defence minister under Algirdas Butkevičius (2012-2016), having held the post in 2006-2008 under Gediminas Kirkilas.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Juozas_Olekas"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Minister of Health",
+    "organization": "Government of Lithuania",
+    "start_date": "2003",
+    "end_date": "2004",
+    "description": "Health minister in 1990 and again in 2003-2004.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Juozas_Olekas"
+    ]
+  }
+]
