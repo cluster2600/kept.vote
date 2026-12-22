@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Foreign Affairs",
+    "organization": "Government of Estonia (Kallas III / Michal Cabinets)",
+    "start_date": "2023-04-17",
+    "end_date": null,
+    "description": "Appointed on 17 April 2023 and continuing in Kristen Michal's cabinet.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Margus_Tsahkna"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Defence",
+    "organization": "Government of Estonia (Ratas Cabinet)",
+    "start_date": "2016-11-23",
+    "end_date": "2017-06-12",
+    "description": "Defence minister under Jüri Ratas, succeeding Hannes Hanso.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Margus_Tsahkna"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Social Protection",
+    "organization": "Government of Estonia (Rõivas II Cabinet)",
+    "start_date": "2015-04-09",
+    "end_date": "2016-11-23",
+    "description": "Social-protection minister under Taavi Rõivas from April 2015.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Margus_Tsahkna"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Leader of Eesti 200",
+    "organization": "Estonia 200",
+    "start_date": "2023-11-19",
+    "end_date": "2024-08-31",
+    "description": "Led Estonia 200 from November 2023 to August 2024 after leading Pro Patria/Isamaa in 2015-2017.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Margus_Tsahkna"
+    ]
+  }
+]
