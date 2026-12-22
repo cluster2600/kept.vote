@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Prime Minister of Lithuania",
+    "organization": "Government of Lithuania (Šimonytė Cabinet)",
+    "start_date": "2020-12-11",
+    "end_date": "2024-12-12",
+    "description": "Took office on 11 December 2020 after Homeland Union won a plurality in 2020; lost the 2019 and 2024 presidential run-offs to Gitanas Nausėda.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ingrida_%C5%A0imonyt%C4%97"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Leader of the Opposition",
+    "organization": "Seimas of Lithuania (Homeland Union)",
+    "start_date": "2024-11-14",
+    "end_date": null,
+    "description": "Serving as opposition leader since 14 November 2024.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ingrida_%C5%A0imonyt%C4%97"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Seimas for Antakalnis",
+    "organization": "Seimas of Lithuania (Homeland Union)",
+    "start_date": "2016-11-14",
+    "end_date": null,
+    "description": "Elected independently in 2016 for Antakalnis, Vilnius, and re-elected in 2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ingrida_%C5%A0imonyt%C4%97"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister of Finance",
+    "organization": "Government of Lithuania (Kubilius II Cabinet)",
+    "start_date": "2009-07-07",
+    "end_date": "2012-12-13",
+    "description": "Finance minister tasked with stimulating the economy after the Great Recession, having risen through the ministry's tax division.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ingrida_%C5%A0imonyt%C4%97"
+    ]
+  }
+]
