@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Prime Minister of Croatia",
+    "organization": "Government of Croatia (Plenković Cabinets)",
+    "start_date": "2020-07-23",
+    "end_date": null,
+    "description": "Serving as deputy prime minister since 23 July 2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Tomo_Medved"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Croatian Veterans",
+    "organization": "Government of Croatia (Orešković/Plenković Cabinets)",
+    "start_date": "2016-03-21",
+    "end_date": null,
+    "description": "Presented by Prime Minister Tihomir Orešković on 15 March 2016 and confirmed on 21 March 2016 with 88 votes.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Tomo_Medved"
+    ]
+  }
+]
