@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Public Administration",
+    "organization": "Government of Estonia (Ratas/Kallas Cabinets)",
+    "start_date": "2021-01-26",
+    "end_date": "2022-06-03",
+    "description": "Third public-administration tenure from January 2021 to June 2022, having served in 2017-2018 and 2019-2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jaak_Aab"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Education and Research",
+    "organization": "Government of Estonia (Ratas Cabinet)",
+    "start_date": "2020-11-25",
+    "end_date": "2021-01-26",
+    "description": "Education minister from November 2020 to January 2021.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jaak_Aab"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Social Affairs",
+    "organization": "Government of Estonia (Ansip Cabinet)",
+    "start_date": "2005-04-13",
+    "end_date": "2007-04-05",
+    "description": "Social-affairs minister from April 2005 to April 2007.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jaak_Aab"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Member of the Riigikogu",
+    "organization": "Riigikogu of Estonia (Centre Party)",
+    "start_date": "2002-02",
+    "end_date": "2003-03",
+    "description": "MP from February 2002 to March 2003 between Võhma mayoralties (1994-1996, 1998-2002).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Jaak_Aab"
+    ]
+  }
+]
