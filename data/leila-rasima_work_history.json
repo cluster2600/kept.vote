@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Saeima for Latgallia",
+    "organization": "Saeima of Latvia (The Progressives)",
+    "start_date": "2022-11-01",
+    "end_date": null,
+    "description": "Serving since 1 November 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Leila_Rasima"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Rēzekne Municipal Councillor",
+    "organization": "Rēzekne Municipality",
+    "start_date": "2021",
+    "end_date": null,
+    "description": "Elected councillor in the 2021 municipal elections.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Leila_Rasima"
+    ]
+  }
+]
