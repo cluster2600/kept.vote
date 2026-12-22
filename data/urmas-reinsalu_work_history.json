@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "role": "Leader of Isamaa",
+    "organization": "Isamaa (Fatherland)",
+    "start_date": "2023-05-11",
+    "end_date": null,
+    "description": "Serving as party leader since 11 May 2023, having previously led Pro Patria/Isamaa from January 2012 to June 2015.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Urmas_Reinsalu"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Foreign Affairs",
+    "organization": "Government of Estonia (Ratas II / Kallas Cabinets)",
+    "start_date": "2022-07-18",
+    "end_date": "2023-04-17",
+    "description": "Foreign minister from July 2022 to April 2023, having previously served from 29 April 2019 to 26 January 2021.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Urmas_Reinsalu"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Justice",
+    "organization": "Government of Estonia (Rõivas/Ratas Cabinets)",
+    "start_date": "2015-04-09",
+    "end_date": "2019-04-29",
+    "description": "Justice minister from April 2015 to April 2019 under Taavi Rõivas and Jüri Ratas.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Urmas_Reinsalu"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister of Defence",
+    "organization": "Government of Estonia (Ansip Cabinet)",
+    "start_date": "2012-05-11",
+    "end_date": "2014-03-26",
+    "description": "Appointed defence minister on 11 May 2012 replacing Mart Laar; succeeded by Sven Mikser.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Urmas_Reinsalu"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Member of the Riigikogu",
+    "organization": "Riigikogu of Estonia (Isamaa)",
+    "start_date": "2007",
+    "end_date": "2023",
+    "description": "MP from 2007 to 2013 and again 2014 to 2015 between ministerial terms.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Urmas_Reinsalu"
+    ]
+  }
+]
