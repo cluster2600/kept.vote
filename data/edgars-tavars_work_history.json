@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Saeima for Semigallia",
+    "organization": "Saeima of Latvia (Latvian Green Party)",
+    "start_date": "2021-01-07",
+    "end_date": null,
+    "description": "Serving for Semigallia since 7 January 2021.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Edgars_Tavars"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Leader of the Latvian Green Party",
+    "organization": "Latvian Green Party",
+    "start_date": "2011",
+    "end_date": null,
+    "description": "Serving as Green Party leader since 2011.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Edgars_Tavars"
+    ]
+  }
+]
