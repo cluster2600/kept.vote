@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of Latvia (Union of Greens and Farmers)",
+    "start_date": "2018-11-06",
+    "end_date": null,
+    "description": "Serving since 6 November 2018; previously a deputy from 17 October 2011 to 23 January 2014.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Uldis_Augulis"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Welfare",
+    "organization": "Government of Latvia",
+    "start_date": "2023-09-15",
+    "end_date": "2025-02-26",
+    "description": "Third welfare tenure in Evika Siliņa's cabinet, having also served 2009-2010 and 2014-2016.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Uldis_Augulis"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister for Transport",
+    "organization": "Government of Latvia",
+    "start_date": "2010-11-03",
+    "end_date": "2011-10-25",
+    "description": "Transport minister under Valdis Dombrovskis (2010-2011) and again between 2016 and 2019; acting justice minister March-April 2010.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Uldis_Augulis"
+    ]
+  }
+]
