@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Socialist Party of Latvia",
   "birth_date": "1970-08-16",
-  "bio": "Artūrs Rubiks is a Latvian Socialist Party politician, son of Alfrēds Rubiks and brother of Raimonds Rubiks, who was a deputy of the 9th to 12th Saeimas (2006-2022), usually running on Harmony lists."
+  "bio": "Artūrs Rubiks is a Latvian Socialist Party politician, son of Alfrēds Rubiks and brother of Raimonds Rubiks, who was a deputy of the 9th to 12th Saeimas (2006-2022), usually running on Harmony lists.",
+  "portrait": {
+    "file": "arturs-rubiks.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Saeima_-_10.Saeimas_deput%C4%81ts_Art%C5%ABrs_Rubiks.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-22"
+  }
 }
