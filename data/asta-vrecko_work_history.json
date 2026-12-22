@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Culture",
+    "organization": "Government of Slovenia (Golob Government)",
+    "start_date": "2022-06-01",
+    "end_date": "2026-06-04",
+    "description": "Heard by the National Assembly committee on 31 May 2022 and began her mandate on 1 June 2022 in the Freedom Movement–SD–Left coalition.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Asta_Vre%C4%8Dko"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Coordinator of Levica (The Left)",
+    "organization": "The Left (Slovenia)",
+    "start_date": "2023-09-02",
+    "end_date": null,
+    "description": "Became Levica coordinator in September 2023; co-coordinator serving with Luka Mesec since November 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Asta_Vre%C4%8Dko"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Ljubljana City Councillor",
+    "organization": "City of Ljubljana (The Left)",
+    "start_date": "2018",
+    "end_date": null,
+    "description": "Elected in the 2018 local elections as one of the Left's three Ljubljana councillors.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Asta_Vre%C4%8Dko"
+    ]
+  }
+]
