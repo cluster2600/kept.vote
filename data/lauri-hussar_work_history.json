@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "President (Speaker) of the Riigikogu",
+    "organization": "Riigikogu of Estonia",
+    "start_date": "2023-04-10",
+    "end_date": null,
+    "description": "Elected Speaker on 10 April 2023 by 59 votes to Martin Helme's 20; re-elected in 2025 by 51 votes to Helir-Valdor Seeder's 42.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lauri_Hussar"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Riigikogu",
+    "organization": "Riigikogu of Estonia (Estonia 200)",
+    "start_date": "2023-04-10",
+    "end_date": null,
+    "description": "Serving in the 15th Riigikogu since 10 April 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lauri_Hussar"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Leader of Eesti 200",
+    "organization": "Estonia 200",
+    "start_date": "2022-10-15",
+    "end_date": "2023-11-19",
+    "description": "Defeated incumbent Kristina Kallas 101-94 in the 2022 leadership election; Viimsi council chair (2021-2023) before parliament.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Lauri_Hussar"
+    ]
+  }
+]
