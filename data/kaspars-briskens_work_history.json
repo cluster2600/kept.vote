@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister for Transport",
+    "organization": "Government of Latvia (Siliņa Cabinet)",
+    "start_date": "2023-09-15",
+    "end_date": "2025-02-26",
+    "description": "Became transport minister on 15 September 2023 after election as the Progressives' prime-ministerial candidate.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Kaspars_Bri%C5%A1kens"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Saeima for Vidzeme",
+    "organization": "Saeima of Latvia (The Progressives)",
+    "start_date": "2022-11-01",
+    "end_date": "2026-11-03",
+    "description": "Elected for Vidzeme in the 2022 election; contested the 2026 election but failed to be re-elected.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Kaspars_Bri%C5%A1kens"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Deputy Chairman of the Board, airBaltic; RB Rail Board/Strategy Head",
+    "organization": "airBaltic; RB Rail (Rail Baltica)",
+    "start_date": "2012",
+    "end_date": "2020",
+    "description": "AirBaltic deputy chairman 2012-2020 through restructuring and A220-300 ordering; RB Rail board member and head of strategy/development, including Riga Airport's Rail Baltica inclusion.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Kaspars_Bri%C5%A1kens"
+    ]
+  }
+]
