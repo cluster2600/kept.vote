@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Harmony",
   "birth_date": "1966-06-23",
-  "bio": "Jānis Tutins is a Latvian Harmony politician born in Rēzekne who was a deputy of the 9th, 10th, 11th and 12th Saeimas, his last recorded term beginning on 4 November 2014."
+  "bio": "Jānis Tutins is a Latvian Harmony politician born in Rēzekne who was a deputy of the 9th, 10th, 11th and 12th Saeimas, his last recorded term beginning on 4 November 2014.",
+  "portrait": {
+    "file": "janis-tutins.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Saeima_-_10.Saeimas_deput%C4%81ts_J%C4%81nis_Tutins.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-22"
+  }
 }

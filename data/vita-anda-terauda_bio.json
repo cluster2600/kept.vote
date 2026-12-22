@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Development/For!",
   "birth_date": "1962-05-19",
-  "bio": "Vita Anda Tērauda is a US-born Latvian politician-journalist elected to the 13th Saeima (2018-2022) for Development/For!. A Voice of America journalist in Washington (1984-1988), she holds American University (1983) and Johns Hopkins (1990) degrees in international relations, economics and Soviet politics."
+  "bio": "Vita Anda Tērauda is a US-born Latvian politician-journalist elected to the 13th Saeima (2018-2022) for Development/For!. A Voice of America journalist in Washington (1984-1988), she holds American University (1983) and Johns Hopkins (1990) degrees in international relations, economics and Soviet politics.",
+  "portrait": {
+    "file": "vita-anda-terauda.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vita_T%C4%93rauda_in_2018.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-22"
+  }
 }
