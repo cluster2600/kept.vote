@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Agriculture, Forestry and Food",
+    "organization": "Government of Slovenia (Janša Government)",
+    "start_date": "2026-06-04",
+    "end_date": null,
+    "description": "Assumed office on 4 June 2026, succeeding Mateja Čalušić's agriculture portfolio.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Janez_Cigler_Kralj"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia (NSi)",
+    "start_date": "2022",
+    "end_date": null,
+    "description": "Serving as an MP since 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Janez_Cigler_Kralj"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Labour, Family, Social Affairs and Equal Opportunity",
+    "organization": "Government of Slovenia (Janša III)",
+    "start_date": "2020-03-13",
+    "end_date": "2022-06-01",
+    "description": "Served in the third Janša cabinet from March 2020 to June 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Janez_Cigler_Kralj"
+    ]
+  }
+]
