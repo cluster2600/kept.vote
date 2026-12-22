@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Prime Minister of Croatia",
+    "organization": "Government of Croatia (Plenković Cabinets)",
+    "start_date": "2019-07-19",
+    "end_date": null,
+    "description": "Serving as deputy prime minister since 19 July 2019.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Davor_Bo%C5%BEinovi%C4%87"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of the Interior",
+    "organization": "Government of Croatia (Plenković Cabinets)",
+    "start_date": "2017-06-09",
+    "end_date": null,
+    "description": "Interior minister since 9 June 2017.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Davor_Bo%C5%BEinovi%C4%87"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Defence",
+    "organization": "Government of Croatia (Kosor Cabinet)",
+    "start_date": "2010-12-29",
+    "end_date": "2011-12-23",
+    "description": "Served as defence minister under Jadranka Kosor from December 2010 to December 2011.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Davor_Bo%C5%BEinovi%C4%87"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Ambassador to Serbia and Montenegro; Head of Mission to NATO",
+    "organization": "Ministry of Foreign Affairs of Croatia",
+    "start_date": "2002",
+    "end_date": "2008",
+    "description": "Ambassador to Serbia and Montenegro (2002-2004), President Mesić's chief of staff (2004-2005), then NATO mission head (2005-2008).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Davor_Bo%C5%BEinovi%C4%87"
+    ]
+  }
+]
