@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Defence",
+    "organization": "Government of Estonia (Kallas/Michal Cabinets)",
+    "start_date": "2022-07-18",
+    "end_date": "2026-09-16",
+    "description": "Served from 18 July 2022 to September 2026 under Kaja Kallas and Kristen Michal.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Hanno_Pevkur"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of the Interior",
+    "organization": "Government of Estonia (Rõivas Cabinets)",
+    "start_date": "2014-03-26",
+    "end_date": "2016-11-23",
+    "description": "Interior minister in Taavi Rõivas's first and second cabinets.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Hanno_Pevkur"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Minister of Justice",
+    "organization": "Government of Estonia (Ansip Cabinet)",
+    "start_date": "2012-12-10",
+    "end_date": "2014-03-26",
+    "description": "Appointed justice minister on 10 December 2012.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Hanno_Pevkur"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Minister of Social Affairs",
+    "organization": "Government of Estonia (Ansip Cabinet)",
+    "start_date": "2009-02-23",
+    "end_date": "2012-12-10",
+    "description": "Replaced Maret Maripuu on 23 February 2009 after the pension-delivery scandal.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Hanno_Pevkur"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "Member of the Riigikogu",
+    "organization": "Riigikogu of Estonia (Reform Party)",
+    "start_date": "2007-03-04",
+    "end_date": "2022-07-18",
+    "description": "MP in the 11th Riigikogu (2007-2009) and again 2016-2022, becoming deputy speaker on 23 October 2017.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Hanno_Pevkur"
+    ]
+  }
+]
