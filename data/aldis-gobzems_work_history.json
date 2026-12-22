@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the 13th Saeima",
+    "organization": "Saeima of Latvia (Who Owns the State?)",
+    "start_date": "2018-11-06",
+    "end_date": "2022-11-01",
+    "description": "Served from 6 November 2018 to 1 November 2022 as the party's prime-ministerial candidate.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Aldis_Gobzems"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prime-ministerial nominee",
+    "organization": "Government of Latvia (formateur)",
+    "start_date": "2018-11-26",
+    "end_date": "2018-12-10",
+    "description": "Nominated by President Raimonds Vējonis on 26 November 2018 to form a government; nomination revoked on 10 December after failed negotiations.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Aldis_Gobzems"
+    ]
+  }
+]
