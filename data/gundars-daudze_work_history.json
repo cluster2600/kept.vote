@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the 14th Saeima",
+    "organization": "Saeima of Latvia (For Latvia and Ventspils)",
+    "start_date": "2022-11-01",
+    "end_date": null,
+    "description": "Serving in the 14th Saeima since 1 November 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gundars_Daudze"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Speaker of the Saeima",
+    "organization": "Saeima of Latvia (9th Saeima)",
+    "start_date": "2007-09-24",
+    "end_date": "2010-11-02",
+    "description": "Presided over the 9th Saeima from September 2007 to November 2010.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gundars_Daudze"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Head of the Chancery of the President of Latvia",
+    "organization": "Chancellery of the President of Latvia",
+    "start_date": "2011-07-08",
+    "end_date": "2014-11-03",
+    "description": "Led the presidential chancery from July 2011 to November 2014.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Gundars_Daudze"
+    ]
+  }
+]
