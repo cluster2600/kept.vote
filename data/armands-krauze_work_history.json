@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Agriculture",
+    "organization": "Government of Latvia (Siliņa Cabinet)",
+    "start_date": "2023-09-15",
+    "end_date": "2026-05-14",
+    "description": "Served from 15 September 2023 until May 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Armands_Krauze"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of Latvia (Latvian Farmers' Union)",
+    "start_date": "2014",
+    "end_date": "2023",
+    "description": "MP from 2014 to 2023, returning to parliament in 2026 after the ministry.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Armands_Krauze"
+    ]
+  }
+]
