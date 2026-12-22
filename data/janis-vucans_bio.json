@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Latvijai un Ventspilij",
   "birth_date": "1956-02-09",
-  "bio": "Jānis Vucāns is a Latvian mathematician-politician who was a deputy of the 11th, 12th and 13th Saeima for the Union of Greens and Farmers, beginning his term on 17 October 2011. President of the Baltic Sea Parliamentary Conference in 2015-2016, he graduated from the University of Latvia."
+  "bio": "Jānis Vucāns is a Latvian mathematician-politician who was a deputy of the 11th, 12th and 13th Saeima for the Union of Greens and Farmers, beginning his term on 17 October 2011. President of the Baltic Sea Parliamentary Conference in 2015-2016, he graduated from the University of Latvia.",
+  "portrait": {
+    "file": "janis-vucans.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Saeima_-_10.Saeimas_deput%C4%81ts_J%C4%81nis_Vuc%C4%81ns.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-22"
+  }
 }
