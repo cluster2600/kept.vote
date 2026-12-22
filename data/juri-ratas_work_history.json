@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the European Parliament for Estonia",
+    "organization": "European Parliament (Isamaa)",
+    "start_date": "2024-07-16",
+    "end_date": null,
+    "description": "Serving as an MEP since 16 July 2024 after leaving the Riigikogu.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/J%C3%BCri_Ratas"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Prime Minister of Estonia",
+    "organization": "Government of Estonia (Ratas I and II Cabinets)",
+    "start_date": "2016-11-23",
+    "end_date": "2021-01-26",
+    "description": "Sworn in on 23 November 2016 after Taavi Rõivas's coalition split; formed a second cabinet in April 2019 with Isamaa and EKRE.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/J%C3%BCri_Ratas"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Riigikogu for Tallinn",
+    "organization": "Riigikogu of Estonia (Centre Party)",
+    "start_date": "2007-04-02",
+    "end_date": "2024-07-15",
+    "description": "MP from 2007 to 2024, Riigikogu vice-president (2007-2016) and second deputy speaker in 2015.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/J%C3%BCri_Ratas"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Mayor of Tallinn",
+    "organization": "City of Tallinn",
+    "start_date": "2005-11-15",
+    "end_date": "2007-04-05",
+    "description": "Became mayor aged 27 in 2005 and initiated the European Green Capital Award programme.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/J%C3%BCri_Ratas"
+    ]
+  }
+]
