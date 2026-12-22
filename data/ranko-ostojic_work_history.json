@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Deputy Prime Minister of Croatia",
+    "organization": "Government of Croatia (Milanović Cabinet)",
+    "start_date": "2013-07-15",
+    "end_date": "2016-01-22",
+    "description": "Deputy prime minister from July 2013 to January 2016 alongside the interior portfolio.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ranko_Ostoji%C4%87"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of the Interior",
+    "organization": "Government of Croatia (Milanović Cabinet)",
+    "start_date": "2011-12-23",
+    "end_date": "2016-01-22",
+    "description": "11th interior minister from December 2011; final months marked by 39,000+ migrants entering via Serbia by 22 September 2015.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ranko_Ostoji%C4%87"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the Croatian Parliament",
+    "organization": "Sabor of Croatia (SDP)",
+    "start_date": "2007",
+    "end_date": "2011",
+    "description": "One-term MP in the 6th Sabor chairing internal affairs and national security; runner-up in the 2009 Split mayoral race (34.7%).",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ranko_Ostoji%C4%87"
+    ]
+  }
+]
