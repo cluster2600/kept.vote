@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Mayor of Ljubljana",
+    "organization": "City of Ljubljana",
+    "start_date": "2026-12-21",
+    "end_date": null,
+    "description": "Elected mayor on 29 November 2026 and started his term on 21 December 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Luka_Mesec"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Deputy Prime Minister; Minister of Labour, Family, Social Affairs and Equal Opportunity",
+    "organization": "Government of Slovenia (Golob Government)",
+    "start_date": "2022-06-01",
+    "end_date": "2026-06-04",
+    "description": "Served alongside Tanja Fajon and Klemen Boštjančič; steered the September 2025 pension reform contested by unions and civil society.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Luka_Mesec"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Slovenia (The Left)",
+    "start_date": "2026-04-10",
+    "end_date": null,
+    "description": "Returned to parliament in the 2026 election (Left–Vesna alliance won five seats); previously an MP from 1 August 2014 to 1 June 2022, re-elected in 2018 and 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Luka_Mesec"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Coordinator of The Left",
+    "organization": "The Left (Levica)",
+    "start_date": "2017-06-24",
+    "end_date": "2023-09-02",
+    "description": "Founded/coordinated the unified Left party from 2017, stepping down in 2023; elected co-coordinator with Asta Vrečko on 14 November 2025.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Luka_Mesec"
+    ]
+  }
+]
