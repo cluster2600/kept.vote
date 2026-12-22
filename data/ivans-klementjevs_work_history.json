@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of Latvia (Harmony)",
+    "start_date": "2006",
+    "end_date": null,
+    "description": "Member since 2006 for the Harmony party after Riga council service.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ivans_Klementjevs"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Riga City Councillor",
+    "organization": "Riga City Council (National Harmony Party)",
+    "start_date": "2001",
+    "end_date": "2005",
+    "description": "Entered politics as a Riga councillor from 2001 to 2005.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ivans_Klementjevs"
+    ]
+  }
+]
