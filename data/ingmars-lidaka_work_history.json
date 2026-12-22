@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of Latvia (Union of Greens and Farmers)",
+    "start_date": "2006",
+    "end_date": null,
+    "description": "Long-serving Greens/Farmers deputy; resigned in March 2018 to become head of Riga Zoo and was later re-elected to the 14th Saeima.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ingm%C4%81rs_L%C4%ABdaka"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Head of Riga Zoo",
+    "organization": "Riga Zoo",
+    "start_date": "2018-03",
+    "end_date": null,
+    "description": "Left parliament in March 2018 to lead Riga Zoo after earlier PR work there.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ingm%C4%81rs_L%C4%ABdaka"
+    ]
+  }
+]
