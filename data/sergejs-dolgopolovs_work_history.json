@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Riga City Council",
+    "organization": "Riga City Council (Latvia First)",
+    "start_date": "2025",
+    "end_date": null,
+    "description": "Elected in the 2025 Riga election on the Latvia First list after an unsuccessful 2024 European bid for Sovereign Power.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergey_Dolgopolov"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of Latvia (Harmony)",
+    "start_date": "2006",
+    "end_date": "2022",
+    "description": "Deputy of the 9th-13th Saeimas; stood in 2022 when Harmony's list failed the 5% threshold and subsequently left the party.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergey_Dolgopolov"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Deputy Mayor of Riga",
+    "organization": "Riga City Council",
+    "start_date": "2001",
+    "end_date": "2005",
+    "description": "Served as Riga deputy mayor from 2001 to 2005 before entering the Saeima.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Sergey_Dolgopolov"
+    ]
+  }
+]
