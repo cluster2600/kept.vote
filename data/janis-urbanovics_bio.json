@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Harmony (SDPS); formerly National Harmony Party",
   "birth_date": "1959-03-23",
-  "bio": "Jānis Urbanovičs is a Latvian politician and author who sat in the Saeima continuously from 1994 to 2022. He chaired the National Harmony Party (2005-2010), headed the Harmony Centre alliance, and has chaired the merged Harmony party (2010-2014 and again since 2019)."
+  "bio": "Jānis Urbanovičs is a Latvian politician and author who sat in the Saeima continuously from 1994 to 2022. He chaired the National Harmony Party (2005-2010), headed the Harmony Centre alliance, and has chaired the merged Harmony party (2010-2014 and again since 2019).",
+  "portrait": {
+    "file": "janis-urbanovics.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:J%C4%81nis_Urbanovi%C4%8Ds%2C_2004-08-16.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-22"
+  }
 }
