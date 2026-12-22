@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Economics",
+    "organization": "Government of Latvia (Kariņš Cabinet)",
+    "start_date": "2019-01-31",
+    "end_date": "2020-03-20",
+    "description": "Approved on 23 January 2019 and served until stepping down in March 2020 after the security-clearance revocation.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ralfs_Nemiro"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the 13th Saeima",
+    "organization": "Saeima of Latvia (KPV LV)",
+    "start_date": "2018-11-06",
+    "end_date": "2022-11-01",
+    "description": "Served from 6 November 2018 to 1 November 2022, taking leave for the ministry.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ralfs_Nemiro"
+    ]
+  }
+]
