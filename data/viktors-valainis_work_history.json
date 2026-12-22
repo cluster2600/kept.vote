@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Economics",
+    "organization": "Government of Latvia (Siliņa/Kulbergs Cabinets)",
+    "start_date": "2023-09-15",
+    "end_date": "2026-11-17",
+    "description": "Began work as economics minister on 15 September 2023 under Evika Siliņa.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Viktors_Valainis"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Saeima for Semigallia",
+    "organization": "Saeima of Latvia (Reform Party, Unity, LZS)",
+    "start_date": "2011-10-17",
+    "end_date": "2023-09-15",
+    "description": "Served from 17 October 2011 until joining the government in September 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Viktors_Valainis"
+    ]
+  }
+]
