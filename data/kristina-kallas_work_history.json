@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Education and Research",
+    "organization": "Government of Estonia (Kallas III / Michal Cabinets)",
+    "start_date": "2023-04-17",
+    "end_date": null,
+    "description": "Serving since 17 April 2023.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Kristina_Kallas"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Leader of Eesti 200",
+    "organization": "Estonia 200",
+    "start_date": "2024-08-31",
+    "end_date": null,
+    "description": "Incumbent leader since 31 August 2024, having co-founded the party in November 2018 and led it to October 2022.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Kristina_Kallas"
+    ]
+  }
+]
