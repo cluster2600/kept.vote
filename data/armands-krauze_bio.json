@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Latvian Farmers' Union",
   "birth_date": "1970-06-10",
-  "bio": "Armands Krauze is a Latvian Farmers' Union politician who served as Minister of Agriculture from September 2023 to May 2026 in Evika Siliņa's government. He previously sat in the Saeima from 2014 to 2023 and returned in 2026."
+  "bio": "Armands Krauze is a Latvian Farmers' Union politician who served as Minister of Agriculture from September 2023 to May 2026 in Evika Siliņa's government. He previously sat in the Saeima from 2014 to 2023 and returned in 2026.",
+  "portrait": {
+    "file": "armands-krauze.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:12.Saeimas_deput%C4%81ts_Armands_Krauze_%2815382064644%29.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-22"
+  }
 }

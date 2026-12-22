@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "National Alliance",
   "birth_date": "1974-03-21",
-  "bio": "Edvīns Šnore is a Latvian film director and National Alliance politician born in Saulkrasti who was elected to four-year Saeima terms in 2014 and 2018. After political science in Norway and a Latvia master's, he completed a 2013 doctorate on the Western European view of the Holodomor."
+  "bio": "Edvīns Šnore is a Latvian film director and National Alliance politician born in Saulkrasti who was elected to four-year Saeima terms in 2014 and 2018. After political science in Norway and a Latvia master's, he completed a 2013 doctorate on the Western European view of the Holodomor.",
+  "portrait": {
+    "file": "edvins-snore.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:12.Saeimas_deput%C4%81ts_Edv%C4%ABns_%C5%A0nore_%2815983707225%29.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-22"
+  }
 }
