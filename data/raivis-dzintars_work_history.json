@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of Latvia (National Alliance)",
+    "start_date": "2010-10-02",
+    "end_date": "2026-11-03",
+    "description": "Elected at the 2010 parliamentary election and served until November 2026.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Raivis_Dzintars"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Chairman of the National Alliance",
+    "organization": "National Alliance (Latvia)",
+    "start_date": "2011",
+    "end_date": null,
+    "description": "Alliance candidate for prime minister in 2011 (seats rose 8 to 14), later co-chairman with Gaidis Bērziņš and then chairman.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Raivis_Dzintars"
+    ]
+  }
+]
