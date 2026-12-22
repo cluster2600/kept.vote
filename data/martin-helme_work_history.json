@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Leader of the Conservative People's Party (EKRE)",
+    "organization": "EKRE",
+    "start_date": "2020-07-04",
+    "end_date": null,
+    "description": "Serving as EKRE chairman since 4 July 2020.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Martin_Helme"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Minister of Finance",
+    "organization": "Government of Estonia (Ratas II Cabinet)",
+    "start_date": "2019-04-29",
+    "end_date": "2021-01-26",
+    "description": "Served from April 2019 until the Ratas cabinet's January 2021 resignation following his US-election radio comments.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Martin_Helme"
+    ]
+  }
+]
