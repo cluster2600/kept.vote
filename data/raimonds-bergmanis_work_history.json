@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Defence",
+    "organization": "Government of Latvia (Straujuma/Kučinskis Cabinets)",
+    "start_date": "2015-07-07",
+    "end_date": "2019-01-23",
+    "description": "Became minister after Raimonds Vējonis was elected President; served under Laimdota Straujuma and Māris Kučinskis.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Raimonds_Bergmanis"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the Saeima",
+    "organization": "Saeima of Latvia (Greens/Farmers)",
+    "start_date": "2014",
+    "end_date": "2019-01-23",
+    "description": "Elected to parliament in 2014 for the Union of Greens and Farmers alliance.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Raimonds_Bergmanis"
+    ]
+  }
+]
