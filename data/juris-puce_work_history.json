@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "role": "Minister of Environmental Protection and Regional Development",
+    "organization": "Government of Latvia (Kariņš Cabinet)",
+    "start_date": "2019-01-23",
+    "end_date": "2020-11-12",
+    "description": "Served from 23 January 2019 to 12 November 2020 after election to the 13th Saeima for Development/For!.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Juris_P%C5%ABce"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Member of the 13th Saeima",
+    "organization": "Saeima of Latvia (Development/For!)",
+    "start_date": "2018",
+    "end_date": "2022-11-01",
+    "description": "Elected in the 2018 parliamentary election to the 13th Saeima; Riga City Council deputy and party fraction leader (2017-2018) before national office.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Juris_P%C5%ABce"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "State Secretary at the Ministry of Economics",
+    "organization": "Ministry of Economics of Latvia",
+    "start_date": "2010-01-08",
+    "end_date": "2013",
+    "description": "Became state secretary on 8 January 2010 and resigned shortly after the November 2013 Zolitūde shopping-centre roof collapse.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Juris_P%C5%ABce"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Chairman of For Latvia's Development",
+    "organization": "For Latvia's Development",
+    "start_date": "2014-11-29",
+    "end_date": null,
+    "description": "Elected party chairman at the 29 November 2014 congress after the party missed the 5% threshold that year.",
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Juris_P%C5%ABce"
+    ]
+  }
+]
