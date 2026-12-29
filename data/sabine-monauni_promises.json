@@ -1,0 +1,51 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Cut greenhouse gas emissions by 2030",
+    "description": "As environment minister she presented the Climate Strategy 2050 with the aim of cutting greenhouse gas emissions by 50 percent by 2030 compared with 1990. The target was raised to 55 percent in 2023, with net zero to follow by 2050.",
+    "date_made": "2022-11-02",
+    "category": "Climate",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "The target year is 2030, so the result is still open. The government's monitoring report of November 2026 says the three main goals of the Energy Strategy 2030 are on their target paths at half-time. The same report says too few fossil heating systems are being replaced by renewable ones to follow the path of the climate target.",
+    "key_evidence": [
+      "The monitoring report of November 2026 finds the three main energy goals on their target paths at half-time.",
+      "The same report finds the share of renewable systems among replaced fossil heating systems clearly too low for the climate target."
+    ],
+    "source_url": [
+      "https://www.presseportal.ch/de/pm/100000148/100897643",
+      "https://www.presseportal.ch/de/pm/100000148/100902131",
+      "https://www.presseportal.ch/de/pm/100000148/100943380"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.presseportal.ch/de/pm/100000148/100897643",
+      "outcome": "https://www.presseportal.ch/de/pm/100000148/100943380"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Draw up a national culture strategy",
+    "description": "The government programme for 2025-2029, which she signed as minister responsible for culture, promised a culture strategy to make the value of culture more visible and to set fair working conditions in the sector.",
+    "date_made": "2025-10-07",
+    "category": "Culture",
+    "status": "in_progress",
+    "confidence_score": 0.85,
+    "reasoning": "A consultation workshop on the strategy took place on 17 September 2026, where representatives of culture, municipalities and the administration discussed the current draft. No final strategy was found by the end of December 2026. The programme runs until 2029.",
+    "key_evidence": [
+      "The programme of October 2025 announces a culture strategy.",
+      "A draft was discussed at a consultation workshop on 17 September 2026."
+    ],
+    "source_url": [
+      "https://www.regierungsprogramm.li/Portal/UserFiles/files/Broschuere_Regierungsprogramm_2025-2029.pdf",
+      "https://www.presseportal.ch/de/pm/100000148/100942381"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.regierungsprogramm.li/Portal/UserFiles/files/Broschuere_Regierungsprogramm_2025-2029.pdf",
+      "outcome": "https://www.presseportal.ch/de/pm/100000148/100942381"
+    }
+  }
+]

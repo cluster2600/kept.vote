@@ -1,0 +1,156 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Reform the pension system to make it sustainable",
+    "description": "The 2023 programme of Demòcrates, whose list Espot led while serving as Head of Government, said the party would reform the pension system to make it sustainable for future generations. In the investiture debate of May 2023 he proposed a state pact on the reform, and in May 2025 he said that without a consensus the government would table its own bill by the end of that year.",
+    "date_made": "2023-03",
+    "category": "Social affairs",
+    "status": "broken",
+    "confidence_score": 0.8,
+    "reasoning": "On 14 December 2026, in his review of the legislature, Espot acknowledged that the pension reform was one of the electoral commitments that would remain unfulfilled in this term. He said that Demòcrates and Ciutadans Compromesos had a text ready with the measures they consider necessary. The verdict covers this legislature, which had not formally ended when this was written.",
+    "key_evidence": [
+      "The 2023 programme pledged to reform the pension system to make it sustainable.",
+      "In May 2025 Espot set the end of that year as the limit for tabling a bill if there was no consensus.",
+      "In December 2026 he listed the reform among the commitments left pending."
+    ],
+    "source_url": [
+      "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "https://www.altaveu.com/actualitat/politica/espot-proposa-resta-partits-pactes-estat-ue-reforma-pensions_48180_102.html",
+      "https://www.altaveu.com/actualitat/afers-socials/govern-posa-calendari-reforma-pensions-hi-ha-acord-final-any-es-fara-unilateralment_66683_102.html",
+      "https://www.altaveu.com/actualitat/politica/espot-vol-enllestir-feina-legislativa-abans-convocar-eleccions_82167_102.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "outcome": "https://www.altaveu.com/actualitat/politica/espot-vol-enllestir-feina-legislativa-abans-convocar-eleccions_82167_102.html"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Exempt women who have an abortion from criminal liability",
+    "description": "The 2023 programme of Demòcrates said the party would keep working to exempt women who decide to end a pregnancy from criminal liability, in a way compatible with preserving Andorra's institutional system.",
+    "date_made": "2023-03",
+    "category": "Justice",
+    "status": "in_progress",
+    "confidence_score": 0.85,
+    "reasoning": "The government approved a bill amending article 117 of the Criminal Code on 28 October 2026. It removes criminal liability for the woman and keeps it for medical staff. On 14 December 2026 the bill was still before the Consell General, and Espot said he hoped it would pass in January 2027.",
+    "key_evidence": [
+      "The government approved the bill on 28 October 2026.",
+      "The bill keeps penalties for third parties who carry out an abortion.",
+      "It had not been passed by parliament in mid-December 2026."
+    ],
+    "source_url": [
+      "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "https://www.bondia.ad/politica/el-govern-aprova-la-despenalitzacio-parcial-de-l-avortament",
+      "https://www.altaveu.com/actualitat/politica/espot-sobre-coprincep-episcopal-avortament-mai-ens-ha-dit-retirar-llei_82178_102.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "outcome": "https://www.altaveu.com/actualitat/politica/espot-sobre-coprincep-episcopal-avortament-mai-ens-ha-dit-retirar-llei_82178_102.html"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Hold a referendum on the EU association agreement before ratification",
+    "description": "The 2023 programme of Demòcrates said that ratification of the association agreement with the European Union, which it expected during 2024, would be preceded by a binding referendum in Andorra.",
+    "date_made": "2023-03",
+    "category": "European affairs",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "The agreement was signed in Brussels in October 2026 and still needed the European Parliament's consent. On 1 December 2026 Espot said it would be irresponsible to hold the referendum at the same time as the general election, so the next government would have to call it. The referendum has therefore not been held, while the commitment not to ratify without one has been maintained.",
+    "key_evidence": [
+      "The programme foresaw ratification in 2024, preceded by a referendum.",
+      "The government presented the rules for the consultation on 30 July 2026.",
+      "On 1 December 2026 Espot left the referendum to the next government."
+    ],
+    "source_url": [
+      "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "https://www.bondia.ad/politica/referendum-si-o-si",
+      "https://www.vilaweb.cat/noticies/espot-referendum-acord-ue/",
+      "https://www.bondia.ad/politica/espot-deixa-el-referendum-al-nou-govern-amb-energia-renovada"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "outcome": "https://www.bondia.ad/politica/espot-deixa-el-referendum-al-nou-govern-amb-energia-renovada"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Raise the minimum wage to 60% of the average wage",
+    "description": "The 2023 programme of Demòcrates said the minimum wage would keep rising until it reached 60% of the average wage, as set out in the European Social Charter.",
+    "date_made": "2023-03",
+    "category": "Economy",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "On 14 December 2026 Espot announced a 4.6% rise to 1,640.77 euros a month from 1 January 2027. He said this would reach the 60% target for the first time, measured against the average wage published by the social security fund (CASS) in July. The rise had been announced but was not yet in force when this was written; the minimum wage then stood at 1,568.67 euros.",
+    "key_evidence": [
+      "The minimum wage was 1,568.67 euros a month in December 2026.",
+      "It is due to rise to 1,640.77 euros on 1 January 2027.",
+      "The 60% figure is the government's own calculation, as reported by the press."
+    ],
+    "source_url": [
+      "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "https://www.altaveu.com/actualitat/economia/salari-minim-arribara-164077-euros-gener-pujada-46_82170_102.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "outcome": "https://www.altaveu.com/actualitat/economia/salari-minim-arribara-164077-euros-gener-pujada-46_82170_102.html"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Introduce a support programme for buying a first home",
+    "description": "The 2023 programme of Demòcrates said it would implement a programme for access to a first home, with public resources to help buyers obtain and pay for a mortgage.",
+    "date_made": "2023-03",
+    "category": "Housing",
+    "status": "kept",
+    "confidence_score": 0.75,
+    "reasoning": "The programme is in operation. In December 2026 Bondia reported Espot's figures: 52 people had used it, with more than 15 million euros in guaranteed loans and an average non-repayable subsidy of 60,000 euros per purchase. The verdict concerns the creation of the scheme, not its effect on access to housing. The figures come from the government.",
+    "key_evidence": [
+      "52 people had joined the scheme by mid-December 2026.",
+      "The guaranteed amount exceeded 15 million euros."
+    ],
+    "source_url": [
+      "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "https://www.bondia.ad/politica/el-salari-minim-pujara-un-4-6-al-gener-i-se-situara-en-els-1-640-77-euros"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "outcome": "https://www.bondia.ad/politica/el-salari-minim-pujara-un-4-6-al-gener-i-se-situara-en-els-1-640-77-euros"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Tax foreign investment in real estate",
+    "description": "The 2023 programme of Demòcrates said it would tax foreign investment in real estate and home purchases by non-residents, with the revenue assigned to affordable housing and economic diversification projects.",
+    "date_made": "2023-03",
+    "category": "Housing",
+    "status": "kept",
+    "confidence_score": 0.7,
+    "reasoning": "The tax was created in February 2024, according to Espot's policy speech of June 2026, which put the revenue at 39.3 million euros by then. In December 2026 Bondia reported that nearly 50 million euros had been collected. The verdict covers the creation and collection of the tax. The sources read do not show how the revenue was spent, so the part of the pledge on its use is not assessed.",
+    "key_evidence": [
+      "The tax on foreign real estate investment was created in February 2024.",
+      "Nearly 50 million euros had been collected by December 2026, according to the government."
+    ],
+    "source_url": [
+      "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "https://democrates.ad/wp-content/uploads/2026/07/Intervencio_Xavier_Espot_DOP_2026.pdf",
+      "https://www.bondia.ad/politica/el-salari-minim-pujara-un-4-6-al-gener-i-se-situara-en-els-1-640-77-euros"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+      "outcome": "https://www.bondia.ad/politica/el-salari-minim-pujara-un-4-6-al-gener-i-se-situara-en-els-1-640-77-euros"
+    }
+  }
+]

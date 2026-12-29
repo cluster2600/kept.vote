@@ -1,0 +1,64 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Fundamental Law of Vatican City State (Legge Fondamentale dello Stato della Città del Vaticano)",
+    "year": "2026",
+    "area": "Constitution",
+    "description": "Signed on 31 July 2026, it replaces the 2023 Fundamental Law. It incorporates his Motu Proprio of 19 November 2025, which ended the rule that only a cardinal could preside over the Pontifical Commission, and clarifies the duties of the President and the Secretary General of the Governorate.",
+    "source_url": [
+      "https://www.vaticannews.va/en/pope/news/2026-07/pope-leo-xiv-new-fundamental-law-vatican-city-state.print.html",
+      "https://www.vatican.va/content/leo-xiv/en/apost_letters/documents/20251119-il-governatorato.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Motu Proprio \"Coniuncta cura\" on the financial investments of the Holy See",
+    "year": "2025",
+    "area": "Public finance",
+    "description": "Dated 29 September 2025, it repeals the 2022 instruction under which the Institute for the Works of Religion (IOR) alone managed the Holy See's financial assets. The IOR is still generally used, but intermediaries in other states may be chosen when the competent bodies find that more efficient or convenient.",
+    "source_url": [
+      "https://www.vatican.va/content/leo-xiv/it/apost_letters/documents/20250929-coniuncta-cura.html",
+      "https://abc13.com/amp/post/pope-leo-xiv-starts-correct-francis-more-problematic-financial-decisions-vatican-bank/17950767/"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Chirograph \"Vinculum unitatis et caritatis\" on Holy See fundraising",
+    "year": "2025",
+    "area": "Public finance",
+    "description": "Dated 29 September 2025, it abolishes the donations commission (Commissio de donationibus pro Sancta Sede) that Pope Francis had set up in February 2025, cancels its statute and provides for a working group to propose a new fundraising structure.",
+    "source_url": [
+      "https://www.vatican.va/content/leo-xiv/it/letters/2025/documents/20250929-chirografo-vinculum-unitatis.html"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "General Regulations and Staff Regulations of the Roman Curia (Regolamento Generale; Regolamento del Personale)",
+    "year": "2025",
+    "area": "Public administration",
+    "description": "Two sets of rules dated 23 November 2025 on how the offices of the Holy See work and on their staff. They were approved for a trial period of five years and apply from 1 January 2026.",
+    "source_url": [
+      "https://www.vatican.va/content/leo-xiv/it/motu_proprio/documents/20251123-regolamento-generale-curia-romana.html"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "New Statute of the Supervisory and Financial Information Authority (ASIF)",
+    "year": "2026",
+    "area": "Financial supervision",
+    "description": "By chirograph of 25 June 2026 he approved a new statute for the authority in charge of financial supervision and financial intelligence for the Holy See and Vatican City State, replacing the one approved in December 2020.",
+    "source_url": [
+      "https://www.vatican.va/content/leo-xiv/en/letters/2026/documents/20260625-chirografo-asif.html"
+    ]
+  },
+  {
+    "id": "leg-6",
+    "law_name": "Inter-Dicasterial Commission on Artificial Intelligence",
+    "year": "2026",
+    "area": "Technology",
+    "description": "Approved in an audience of 3 May 2026 and published on 16 May 2026. The commission brings together seven Holy See institutions to share information on artificial intelligence, including policies on its use within the Holy See.",
+    "source_url": [
+      "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/05/16/260516b.html"
+    ]
+  }
+]

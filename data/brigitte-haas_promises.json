@@ -1,0 +1,78 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Complete a national security strategy",
+    "description": "The government programme of October 2025 said that work on an integrated security strategy would be continued and completed. Haas repeated the aim to ambassadors in November 2025, saying the country still lacked a comprehensive national security strategy.",
+    "date_made": "2025-10-07",
+    "category": "Security",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "Haas and the interior minister presented the finished strategy on 8 June 2026, eight months after the programme was adopted. In November 2026 she described it as the government's first security policy strategy. The commitment was to complete the strategy; its 34 measures are a separate task that is still to be carried out.",
+    "key_evidence": [
+      "The programme of October 2025 says work on the strategy will be continued and completed.",
+      "The strategy was presented on 8 June 2026 with five fields of action, 13 goals and 34 measures."
+    ],
+    "source_url": [
+      "https://www.regierungsprogramm.li/Portal/UserFiles/files/Broschuere_Regierungsprogramm_2025-2029.pdf",
+      "https://www.regierung.li/files/attachments/20251114-ambassadors-information-day.pdf",
+      "https://www.presseportal.ch/de/pm/100000148/100940526",
+      "https://www.regierung.li/files/attachments/20261102-rede-botschafterinformationstag-2026.pdf"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.regierungsprogramm.li/Portal/UserFiles/files/Broschuere_Regierungsprogramm_2025-2029.pdf",
+      "outcome": "https://www.presseportal.ch/de/pm/100000148/100940526"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Secure the long-term financing of the state pension (AHV)",
+    "description": "Haas's government programme for 2025-2029 promised measures to secure the old-age and survivors' insurance (AHV) in the long term, taking demographic change into account.",
+    "date_made": "2025-10-07",
+    "category": "Social policy",
+    "status": "in_progress",
+    "confidence_score": 0.85,
+    "reasoning": "The government sent parliament a package on 6 October 2026: a higher contribution rate and a larger state contribution from 2028, a retirement age rising in steps to 66, and a one-off payment of CHF 100 million. Parliament debated the bill in first reading on 6 November 2026 and approved the extraordinary state contribution. The second reading was still to come, so the reform is not yet law.",
+    "key_evidence": [
+      "The bill raises the contribution rate to 8.7 percent from 2028 and the retirement age in steps to 66.",
+      "Parliament dealt with the bill in first reading on 6 November 2026; a second reading is still needed."
+    ],
+    "source_url": [
+      "https://www.regierungsprogramm.li/Portal/UserFiles/files/Broschuere_Regierungsprogramm_2025-2029.pdf",
+      "https://www.presseportal.ch/de/pm/100000148/100942822",
+      "https://www.landtag.li/beschluesse"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.regierungsprogramm.li/Portal/UserFiles/files/Broschuere_Regierungsprogramm_2025-2029.pdf",
+      "outcome": "https://www.landtag.li/beschluesse"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Slow the growth of state spending",
+    "description": "The government programme for 2025-2029 said it would be necessary to slow the growth of expenditure so that needed spending and investment remain possible.",
+    "date_made": "2025-10-07",
+    "category": "Public finance",
+    "status": "in_progress",
+    "confidence_score": 0.6,
+    "reasoning": "The 2027 budget plans operating expenditure 1.6 percent higher, and the financial plan for 2027-2030 assumes average growth of 1.2 percent a year. These are planned figures. Whether growth really slows can only be judged from the final accounts of the coming years.",
+    "key_evidence": [
+      "The 2027 budget plans CHF 17 million, or 1.6 percent, more operating expenditure.",
+      "The financial plan for 2027-2030 assumes average growth in operating expenditure of 1.2 percent a year."
+    ],
+    "source_url": [
+      "https://www.regierungsprogramm.li/Portal/UserFiles/files/Broschuere_Regierungsprogramm_2025-2029.pdf",
+      "https://www.presseportal.ch/de/pm/100000148/100942486",
+      "https://www.presseportal.ch/de/pm/100000148/100942487"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.regierungsprogramm.li/Portal/UserFiles/files/Broschuere_Regierungsprogramm_2025-2029.pdf",
+      "outcome": "https://www.presseportal.ch/de/pm/100000148/100942487"
+    }
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "work-1",
+    "role": "Sovereign Prince of Monaco (Prince souverain)",
+    "organization": "Principality of Monaco",
+    "start_date": "2005-04",
+    "end_date": null,
+    "description": "Hereditary head of state. He succeeded Rainier III on 6 April 2005. His accession was celebrated on 12 July 2005 and his enthronement on 17 November 2005.",
+    "source_url": [
+      "https://monaco-hebdo.com/dossier/vingt-ans-de-regne-dalbert-ii-quelle-direction-pour-les-vingt-prochaines-annees/",
+      "https://www.diplomatie.gouv.fr/fr/dossiers-pays/monaco/relations-bilaterales/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Founder",
+    "organization": "Prince Albert II of Monaco Foundation (Fondation Prince Albert II de Monaco)",
+    "start_date": "2006-06",
+    "end_date": null,
+    "description": "Foundation created in 2006 to work on climate, the ocean and biodiversity.",
+    "source_url": [
+      "https://www.palais.mc/sas-le-prince-albert-2",
+      "https://monaco-hebdo.com/dossier/vingt-ans-de-regne-dalbert-ii-quelle-direction-pour-les-vingt-prochaines-annees/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "President",
+    "organization": "Monaco National Olympic Committee (Comité olympique monégasque)",
+    "start_date": "1994",
+    "end_date": null,
+    "description": "Listed by the International Olympic Committee as president of the national committee since 1994.",
+    "source_url": [
+      "https://www.olympics.com/ioc/hsh-the-sovereign-prince-albert-ii"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Head of Monaco's delegation to the General Assembly",
+    "organization": "United Nations",
+    "start_date": "1993",
+    "end_date": null,
+    "description": "Has led the Monegasque delegation to the UN General Assembly since Monaco was admitted to the organisation in 1993.",
+    "source_url": [
+      "https://www.palais.mc/sas-le-prince-albert-2"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Member",
+    "organization": "International Olympic Committee",
+    "start_date": "1985",
+    "end_date": null,
+    "description": "IOC member since 1985. He chaired its Sport and Environment commission (2014-2015) and its Sustainability and Legacy commission (2015-2026).",
+    "source_url": [
+      "https://www.olympics.com/ioc/hsh-the-sovereign-prince-albert-ii"
+    ]
+  }
+]

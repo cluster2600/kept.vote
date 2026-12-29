@@ -1,0 +1,27 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Withhold approval from a time-limit rule on abortion",
+    "description": "In June 2026, when signatures were being collected for the initiative to allow abortion in the first twelve weeks, Alois said in an interview that he would use his right of veto if it was accepted.",
+    "date_made": "2026-06-16",
+    "category": "Social policy",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "Parliament approved the initiative on 2 September 2026 by 13 votes to 12. On 20 October 2026 the Princely House announced that he would withhold his sanction, so the bill does not become law. The status only records that he did what he had said; it does not assess the decision.",
+    "key_evidence": [
+      "In June 2026 he answered yes when asked whether he would use his veto.",
+      "On 20 October 2026 the Princely House announced that he would withhold his sanction from the bill."
+    ],
+    "source_url": [
+      "https://fuerstenhaus.li/wp-content/uploads/2026/06/20260616-vaterland-fristenloesung.pdf",
+      "https://fuerstenhaus.li/wp-content/uploads/2026/10/20261020-Medienmitteilung-aus-dem-Furstenhaus-Initiative-Fristenlosung-Englisch.pdf",
+      "https://www.bbc.co.uk/news/articles/c9dwedep38po"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://fuerstenhaus.li/wp-content/uploads/2026/06/20260616-vaterland-fristenloesung.pdf",
+      "outcome": "https://fuerstenhaus.li/wp-content/uploads/2026/10/20261020-Medienmitteilung-aus-dem-Furstenhaus-Initiative-Fristenlosung-Englisch.pdf"
+    }
+  }
+]

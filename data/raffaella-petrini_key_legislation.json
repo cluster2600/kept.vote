@@ -1,0 +1,33 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Law No. X on judicial, administrative, customs and notarial fees (Legge N. X)",
+    "year": "2025",
+    "area": "Public administration",
+    "description": "Issued on 22 August 2025 by the Pontifical Commission she presides over and in force from 1 September 2025. It sets the fees due to the Governorate for permits, certificates, documents and services and adds to the road traffic rules. The President of the Governorate updates the fee tables by ordinance.",
+    "source_url": [
+      "https://vaticanstate.va/it/stato-e-governo/legislazione-e-normativa/normativa-generale.html?download=297:legge-x-sui-diritti-segreteria-e-tabelle-diritti-segreteria-del-22-agosto-2025",
+      "https://www.vaticannews.va/en/pope/news/2025-11/pope-leo-xiv-motu-proprio-presidency-vatican-city-commission.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Additional Act to the customs cooperation protocol with Italy's Customs and Monopolies Agency (Atto aggiuntivo)",
+    "year": "2026",
+    "area": "Customs",
+    "description": "Petrini signed it on 23 December 2026 with the agency's director general, Roberto Alesse. It moves to a computer system the customs accounting for the State's stamps and coins, under a protocol of 27 February 2025.",
+    "source_url": [
+      "https://vaticanstate.va/it/component/content/article/firmato-in-vaticano-latto-aggiuntivo-al-protocollo-di-collaborazione-doganale-tra-il-governatorato-e-lagenzia-delle-dogane-e-dei-monopoli.html?catid=39&Itemid=312"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Memorandum of understanding with Poste Italiane on stamps and coins (Protocollo d'Intesa)",
+    "year": "2026",
+    "area": "Public services",
+    "description": "Petrini signed it on 22 December 2026 with Giuseppe Lasco, director general of Poste Italiane. The non-exclusive agreement provides for the sale of Vatican stamps and coins through Italian post offices.",
+    "source_url": [
+      "https://vaticanstate.va/it/component/content/article/vaticano-e-poste-italiane-firmano-un-protocollo-dintesa-per-la-filatelia-e-la-numismatica.html?catid=39&Itemid=312"
+    ]
+  }
+]

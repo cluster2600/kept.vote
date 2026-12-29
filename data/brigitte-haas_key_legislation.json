@@ -1,0 +1,55 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Government Programme 2025-2029 (Regierungsprogramm)",
+    "year": "2025",
+    "area": "Government policy",
+    "description": "Sets the coalition's aims for the four-year term. The government adopted it on 7 October 2025 and parliament took note of it on 7 November 2025.",
+    "source_url": [
+      "https://www.presseportal.ch/de/pm/100000148/100935795",
+      "https://www.landtag.li/beschluesse/2025"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Finance Act 2026 (Finanzgesetz)",
+    "year": "2025",
+    "area": "Public finance",
+    "description": "Approves the national budget for 2026. Haas signed the act as Prime Minister.",
+    "source_url": [
+      "https://www.gesetze.li/chrono/pdf/2025556000?version=0"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Strategy for an integrated security policy",
+    "year": "2026",
+    "area": "Security",
+    "description": "First national security strategy, presented by Haas and Interior Minister Hubert Büchel on 8 June 2026. It has five fields of action, 13 strategic goals and 34 measures.",
+    "source_url": [
+      "https://www.presseportal.ch/de/pm/100000148/100940526"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "National budget 2027 (Landesvoranschlag)",
+    "year": "2026",
+    "area": "Public finance",
+    "description": "Budget prepared by her finance ministry and approved by parliament on 6 November 2026. The draft expected a surplus of CHF 58 million in the income statement after financial income, and a deficit of CHF 79 million from operations alone.",
+    "source_url": [
+      "https://www.presseportal.ch/de/pm/100000148/100942486",
+      "https://www.landtag.li/beschluesse",
+      "https://www.regierung.li/files/attachments/20250410-curriculum-vitae-regierungschefin-brigitte-haas-en.pdf"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "\"Fit for the Future\" administration project (Fit für die Zukunft)",
+    "year": "2026",
+    "area": "Public administration",
+    "description": "Project launched in November 2026 to keep the national administration efficient and close to citizens. The government names simpler procedures, more digital services and a review of tasks as aims.",
+    "source_url": [
+      "https://www.regierung.li/medienportal-medium/16182/235133/0/medienmitteilung"
+    ]
+  }
+]

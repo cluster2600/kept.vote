@@ -1,0 +1,50 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Table a civil union bill for same-sex couples",
+    "description": "In the summer of 2026 his government committed to tabling a bill by the end of the year giving same-sex couples a civil union. He said himself that the text would probably be presented in the autumn or the following winter.",
+    "date_made": "2026-07-28",
+    "category": "Civil rights",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "On 10 December 2026 he confirmed that the bill would not be tabled before the end of 2026 as announced, so the year-end date was missed. The government now aims for the first quarter of 2027. He explained the delay by continuing talks with the archbishopric. The commitment is still open, so it is not marked as broken.",
+    "key_evidence": [
+      "The government had committed on 29 June 2026 to table a text before the end of the year.",
+      "On 10 December 2026 the date was moved to the first quarter of 2027."
+    ],
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/menton/a-monaco-l-idee-d-une-union-civile-pour-les-couples-de-meme-sexe-fait-son-chemin-le-mariage-restera-reserve-aux-couples-heterosexuels-3393061.html",
+      "https://monaco-hebdo.com/politique/union-civile-a-monaco-le-gouvernement-reporte-son-texte-au-premier-trimestre-2027/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/menton/a-monaco-l-idee-d-une-union-civile-pour-les-couples-de-meme-sexe-fait-son-chemin-le-mariage-restera-reserve-aux-couples-heterosexuels-3393061.html",
+      "outcome": "https://monaco-hebdo.com/politique/union-civile-a-monaco-le-gouvernement-reporte-son-texte-au-premier-trimestre-2027/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Start interim renovation of the Fontvieille shopping centre",
+    "description": "In his New Year address of 16 January 2026, renovation works at the Fontvieille shopping centre were announced to begin very shortly, to keep the site attractive until the main project planned for 2028.",
+    "date_made": "2026-01-16",
+    "category": "Infrastructure",
+    "status": "kept",
+    "confidence_score": 0.65,
+    "reasoning": "In December 2026 the works to improve the public areas were reported as almost finished. This record covers only the interim works. The main rebuilding project is still being negotiated, and he said it would have to be thoroughly revised if the talks failed.",
+    "key_evidence": [
+      "The improvement works on the public areas were reported as almost finished on 24 December 2026.",
+      "Vacant units are due to receive new activities from 2027."
+    ],
+    "source_url": [
+      "https://www.monaco-tribune.com/en/2026/01/government-new-year-objectives-minister-of-state-takes-stock-and-sets-course-for-2026/",
+      "https://monaco-hebdo.com/economie/nouveau-centre-commercial-de-fontvieille-et-si-le-projet-naboutissait-pas/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.monaco-tribune.com/en/2026/01/government-new-year-objectives-minister-of-state-takes-stock-and-sets-course-for-2026/",
+      "outcome": "https://monaco-hebdo.com/economie/nouveau-centre-commercial-de-fontvieille-et-si-le-projet-naboutissait-pas/"
+    }
+  }
+]

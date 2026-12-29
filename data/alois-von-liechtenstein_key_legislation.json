@@ -1,0 +1,35 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Amendment of the Marriage Act (Ehegesetz): marriage for all couples",
+    "year": "2024",
+    "area": "Civil rights",
+    "description": "Opens marriage to same-sex couples. Parliament passed it on 16 May 2024, Alois signed it on behalf of the Prince, and it took effect on 1 January 2025.",
+    "source_url": [
+      "https://www.gesetze.li/chrono/pdf/2024261000",
+      "https://www.landtag.li/beschluesse/2024"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Accession to the International Monetary Fund (IMF)",
+    "year": "2024",
+    "area": "Public finance",
+    "description": "Alois called for membership in his National Day speech of August 2024. Voters approved accession on 22 September 2024 with 55.8 percent in favour.",
+    "source_url": [
+      "https://fuerstenhaus.li/wp-content/uploads/2024/08/Staatsfeiertag-2024_E_WebsiteVersion.pdf",
+      "https://www.abstimmungen.li/resultat/33"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Reform of the Princely House Law (Hausgesetz)",
+    "year": "2026",
+    "area": "Constitution",
+    "description": "The princely family changed the order of succession so that the first-born child inherits the throne regardless of sex. The change applies only to future descendants and leaves the present line of succession as it is.",
+    "source_url": [
+      "https://www.bbc.com/news/articles/cn9nnxrxg4qo",
+      "https://www.srf.ch/news/international/fuerstenhaus-im-wandel-liechtenstein-oeffnet-die-thronfolge-fuer-frauen"
+    ]
+  }
+]

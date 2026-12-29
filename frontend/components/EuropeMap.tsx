@@ -30,6 +30,10 @@ interface Tip {
   y: number;
 }
 
+/** Microstates last: SVG paints in order, so a larger neighbour drawn after
+ *  them would cover their dot (Italy over San Marino and Vatican City). */
+const DRAW_ORDER = [...EUROPE_COUNTRIES].sort((a, b) => Number(!!a.dot) - Number(!!b.dot));
+
 /** Map of Europe, from the Atlantic to the Urals, and the Levant. Countries
  *  with politicians link to the home page filtered to them; the geometry
  *  comes pre-projected from lib/map/europe.ts (scripts/build-europe-map.mjs). */
@@ -65,7 +69,7 @@ export default function EuropeMap({ covered, others, selected, allHref, labels }
           onPointerMove={track}
           onPointerLeave={() => setTip(null)}
         >
-          {EUROPE_COUNTRIES.map((c, i) => {
+          {DRAW_ORDER.map((c, i) => {
             if (!c.code) {
               return <path key={i} d={c.d} className="fill-slate-100/70" aria-hidden />;
             }

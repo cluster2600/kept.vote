@@ -1,0 +1,45 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Andorran general election 2019 (head of the Demòcrates national list)",
+    "date": "2019-04-07",
+    "role_sought": "Head of Government",
+    "result": "List came first with 11 of 28 seats, without an absolute majority",
+    "vote_share": "35.13% (national list)",
+    "source_url": [
+      "https://www.rtva.ad/ca/noticies/politica/democrates-guanya-eleccions-perd-majoria-absoluta",
+      "https://www.diariandorra.ad/nacional/190615/xavier-espot-presidira-executiva-democrata_49622.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Investiture vote in the Consell General, May 2019",
+    "date": "2019-05-15",
+    "role_sought": "Head of Government",
+    "result": "Elected in the first ballot with 17 votes; Pere López (Partit Socialdemòcrata) received 7 and 4 councillors abstained",
+    "source_url": [
+      "https://www.bondia.ad/politica/espot-es-investit-cap-de-govern-amb-els-vots-de-democrates-liberals-i-cc"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Andorran general election 2023 (head of the Demòcrates coalition's national list)",
+    "date": "2023-04-02",
+    "role_sought": "Head of Government",
+    "result": "Lists came first with 16 of 28 seats, an absolute majority",
+    "source_url": [
+      "https://www.diariandorra.ad/noticies/nacional/2023/04/03/da_guanya_per_ko_218662_1125.html",
+      "https://www.elnacional.cat/ca/politica/democrates-guanya-eleccions-andorra-2023-concordia-dona-sorpresa_1000845_102.html"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Investiture vote in the Consell General, May 2023",
+    "date": "2023-05-10",
+    "role_sought": "Head of Government",
+    "result": "Elected with 17 votes; Cerni Escalé (Concòrdia) received 5 and there were 6 abstentions",
+    "source_url": [
+      "https://www.consellgeneral.ad/ca/noticies/el-sindic-general-proclama-xavier-espot-zamora-com-a-nou-cap-de-govern-dandorra-2"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "work-1",
+    "role": "President of the Governorate and of the Pontifical Commission for Vatican City State",
+    "organization": "Governorate of Vatican City State",
+    "start_date": "2025-03-01",
+    "end_date": null,
+    "description": "Appointed by Pope Francis on 15 February 2025 with effect from 1 March 2025. The Fundamental Law then reserved the presidency of the Commission to cardinals; Pope Leo XIV removed that rule in November 2025.",
+    "source_url": [
+      "https://www.vaticannews.va/en/pope/news/2025-02/pope-francis-appointment-sr-raffaella-petrini-vatican-governorat.html",
+      "https://www.vaticannews.va/en/pope/news/2025-11/pope-leo-xiv-motu-proprio-presidency-vatican-city-commission.html"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of the Commission for Confidential Matters (Commissione di Materie Riservate)",
+    "organization": "Holy See",
+    "start_date": "2026-02",
+    "end_date": null,
+    "description": "Appointed by Pope Leo XIV in February 2026 to the body that decides, case by case, which economic acts of the Holy See and the State stay confidential.",
+    "source_url": [
+      "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/02/03/260203c.html",
+      "https://www.vaticannews.va/fr/pape/news/2026-02/s-ur-raffaella-petrini-nouvelle-membre-de-la-commission-des-aff.print.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of the Dicastery for Bishops",
+    "organization": "Roman Curia",
+    "start_date": "2022-07-13",
+    "end_date": null,
+    "description": "Appointed by Pope Francis on 13 July 2022, while Secretary General of the Governorate.",
+    "source_url": [
+      "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2022/07/13/220713b.html"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Secretary General of the Governorate of Vatican City State",
+    "organization": "Governorate of Vatican City State",
+    "start_date": "2021-11-04",
+    "end_date": "2025-02",
+    "description": "Appointed by Pope Francis on 4 November 2021, coming from the Congregation for the Evangelization of Peoples.",
+    "source_url": [
+      "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/11/04/211104d.html"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Official of the Congregation for the Evangelization of Peoples",
+    "organization": "Roman Curia",
+    "start_date": "2005",
+    "end_date": "2021-11",
+    "description": "Staff official of the Curia department for missionary work until her move to the Governorate.",
+    "source_url": [
+      "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/11/04/211104d.html"
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Put the abortion proposal to a vote in spring 2025",
+    "description": "In an interview published on 1 April 2025 he said the National Council's proposal on abortion would be voted during the spring 2025 session, very probably on 15 May.",
+    "date_made": "2025-04-01",
+    "category": "Civil rights",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The National Council voted on the proposal on 15 May 2025, the date he had given, and adopted it by 19 votes to 2. The commitment was about holding the vote. The law itself did not change, because the government declined in November 2025 to turn the proposal into a bill.",
+    "key_evidence": [
+      "The vote took place on 15 May 2025: 19 for, 2 against.",
+      "The government announced on 26 November 2025 that it would not follow up."
+    ],
+    "source_url": [
+      "https://monaco-hebdo.com/politique/thomas-brezzo-interview-mars-2025/",
+      "https://monaco-hebdo.com/politique/ivg-le-conseil-national-veut-mettre-fin-a-une-situation-hypocrite/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://monaco-hebdo.com/politique/thomas-brezzo-interview-mars-2025/",
+      "outcome": "https://monaco-hebdo.com/politique/ivg-le-conseil-national-veut-mettre-fin-a-une-situation-hypocrite/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Keep the National Council mobilised to leave the FATF grey list by June 2026",
+    "description": "In June 2025 he committed to keeping the National Council fully mobilised alongside the government so that Monaco would leave the grey list of the Financial Action Task Force (FATF, Gafi in French) as early as June 2026.",
+    "date_made": "2025-06-11",
+    "category": "Financial regulation",
+    "status": "compromise",
+    "confidence_score": 0.75,
+    "reasoning": "Monaco left the FATF grey list on 30 October 2026, about four months after the date he had given. The National Council unanimously adopted a proposal linked to the grey list on 2 April 2026, on foreign entities that own property in Monaco. The result depended mainly on the government, the courts and the FATF, not on the National Council alone.",
+    "key_evidence": [
+      "The National Council adopted a proposal linked to the grey list on 2 April 2026; it needs a government bill to become law.",
+      "The FATF removed Monaco from the list on 30 October 2026, not in June."
+    ],
+    "source_url": [
+      "https://www.monaco-tribune.com/2025/06/monaco-face-a-la-liste-grise-europeenne-une-determination-sans-faille/",
+      "https://en.ilsole24ore.com/art/monte-carlo-drops-off-the-grey-list-for-money-laundering-AJ6axpzB",
+      "https://monaco-hebdo.com/politique/conseil-national-des-desaffectations-en-serie-pour-doper-le-logement-des-monegasques/",
+      "https://monaco-hebdo.com/dossier/monaco-et-la-chine-un-rapprochement-assume-dans-un-monde-polarise/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.monaco-tribune.com/2025/06/monaco-face-a-la-liste-grise-europeenne-une-determination-sans-faille/",
+      "outcome": "https://en.ilsole24ore.com/art/monte-carlo-drops-off-the-grey-list-for-money-laundering-AJ6axpzB"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Obtain a state housing agency (agence domaniale)",
+    "description": "In April 2025 he described the creation of a state housing agency as an important point of his group's programme and said it was about to be set up, to serve Monegasques in state-owned housing better.",
+    "date_made": "2025-04-01",
+    "category": "Housing",
+    "status": "kept",
+    "confidence_score": 0.65,
+    "reasoning": "In the 2027 budget debate of December 2026, a councillor of his group welcomed the setting up of the agency, and its launch was listed among the points obtained from the government. The sources read do not describe the agency's staff or results, so the confidence is moderate.",
+    "key_evidence": [
+      "In December 2026 councillor Maryse Battaglia cited the setting up of the agency as progress in managing state housing.",
+      "The launch of the agency is listed among the points councillors obtained from the government."
+    ],
+    "source_url": [
+      "https://monaco-hebdo.com/politique/thomas-brezzo-interview-mars-2025/",
+      "https://monaco-hebdo.com/politique/le-budget-de-letat-2027-adopte-par-19-voix-malgre-des-desaccords-persistants/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://monaco-hebdo.com/politique/thomas-brezzo-interview-mars-2025/",
+      "outcome": "https://monaco-hebdo.com/politique/le-budget-de-letat-2027-adopte-par-19-voix-malgre-des-desaccords-persistants/"
+    }
+  }
+]

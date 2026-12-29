@@ -1,0 +1,52 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Election of the President of the National Council, by its members",
+    "date": "2026-04",
+    "role_sought": "President of the National Council",
+    "result": "Re-elected (20 votes for, 4 blank)",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/conseil-national-thomas-brezzo-reelu-president-avec-quelques-tensions/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Election of the President of the National Council, by its members",
+    "date": "2025-04",
+    "role_sought": "President of the National Council",
+    "result": "Re-elected, sole candidate (22 votes for, 1 blank)",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/thomas-brezzo-reelu-a-la-presidence-du-conseil-national/"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Election of the President of the National Council, by its members",
+    "date": "2024-04",
+    "role_sought": "President of the National Council",
+    "result": "Elected (22 votes for, 1 blank)",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/thomas-brezzo-elu-president-du-conseil-national/"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "National election 2023 (Élections nationales)",
+    "date": "2023-02",
+    "role_sought": "National Councillor, L'Union list",
+    "result": "Elected (the list won all 24 seats)",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/presidence-du-conseil-national-thomas-brezzo-remplace-brigitte-boccone-pages/"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "National election 2018 (Élections nationales)",
+    "date": "2018-02",
+    "role_sought": "National Councillor, Priorité Monaco (Primo !) list",
+    "result": "Elected",
+    "source_url": [
+      "https://www.nicematin.com/politique/et-les-24-elus-du-nouveau-conseil-national-sont-207624"
+    ]
+  }
+]

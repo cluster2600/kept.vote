@@ -1,0 +1,29 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "University of Salzburg",
+    "qualification": "Master's degree in law",
+    "years": "1988-1993",
+    "source_url": [
+      "https://fuerstenhaus.li/en/the-princely-house/h-s-h-hereditary-prince-alois/"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "Royal Military Academy Sandhurst",
+    "qualification": "Officer training, followed by six months with the Coldstream Guards",
+    "years": "1987-1988",
+    "source_url": [
+      "https://fuerstenhaus.li/en/the-princely-house/h-s-h-hereditary-prince-alois/"
+    ]
+  },
+  {
+    "id": "edu-3",
+    "institution": "Liechtenstein Gymnasium",
+    "qualification": "Matura",
+    "years": "1979-1987",
+    "source_url": [
+      "https://fuerstenhaus.li/en/the-princely-house/h-s-h-hereditary-prince-alois/"
+    ]
+  }
+]

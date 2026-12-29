@@ -1,0 +1,28 @@
+[
+  {
+    "id": "prom-2",
+    "title": "Launch a second phase of the national housing plan",
+    "description": "In May 2025 the Prince said the government was working on a second phase of the national housing plan for Monegasques, with new state-owned housing projects for more than 100 flats already announced.",
+    "date_made": "2025-05-14",
+    "category": "Housing",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "A second phase covering 2025-2029 was opened, with 387 to 407 more homes announced. In December 2026 National Councillor Franck Julien said 170 homes were being added to 420 already committed. These homes are planned or under way rather than delivered, and a councillor noted that no new homes would be delivered in 2027.",
+    "key_evidence": [
+      "The second phase (2025-2029) was reported in April 2026 with 387 to 407 additional homes.",
+      "In the 2027 budget debate, 170 additional homes were added to 420 already committed.",
+      "No delivery of new homes is expected in 2027."
+    ],
+    "source_url": [
+      "https://monaco-hebdo.com/politique/projet-immobilier-de-lannonciade-ii-prince-albert-ii-jai-bon-espoir-que-lon-puisse-presenter-ce-projet-dans-les-deux-ou-trois-mois-a-venir/",
+      "https://monaco-hebdo.com/politique/le-budget-de-letat-2027-adopte-par-19-voix-malgre-des-desaccords-persistants/",
+      "https://monaco-hebdo.com/dossier/logement-des-monegasques-un-plan-trop-couteux/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://monaco-hebdo.com/politique/projet-immobilier-de-lannonciade-ii-prince-albert-ii-jai-bon-espoir-que-lon-puisse-presenter-ce-projet-dans-les-deux-ou-trois-mois-a-venir/",
+      "outcome": "https://monaco-hebdo.com/politique/le-budget-de-letat-2027-adopte-par-19-voix-malgre-des-desaccords-persistants/"
+    }
+  }
+]

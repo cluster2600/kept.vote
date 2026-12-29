@@ -1,0 +1,43 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "State budget for 2027 (Budget primitif 2027)",
+    "year": "2026",
+    "area": "Public finance",
+    "description": "Budget presented by his government and adopted by the National Council on 17 December 2026. Of 22 councillors present, 19 voted for, one against and two abstained.",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/le-budget-de-letat-2027-adopte-par-19-voix-malgre-des-desaccords-persistants/"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Rebuilding the waste treatment plant on its present site (CTVD)",
+    "year": "2026",
+    "area": "Environment and infrastructure",
+    "description": "His government keeps the choice of rebuilding the plant in Monaco rather than sending waste abroad, citing legal risks and the cost of outsourcing. In the 2027 budget, 100 of the 150 million euros set aside were moved to the constitutional reserve fund. Members of the National Council asked for the cost to be known before any commitment.",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/centre-de-traitement-et-de-valorisation-des-dechets-100-millions-deuros-mis-en-reserve-mais-le-projet-reste-a-trancher/"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Steps to leave the FATF grey list",
+    "year": "2026",
+    "area": "Financial regulation",
+    "description": "He chaired the national committee against money laundering that prepared Monaco's progress reports to the Financial Action Task Force. The FATF removed Monaco from its grey list on 30 October 2026, after placing it under enhanced monitoring in June 2024, before he took office.",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/blanchiment-et-corruption-monaco-continue-de-renforcer-son-arsenal-reglementaire-et-prepare-lavenir/",
+      "https://en.ilsole24ore.com/art/monte-carlo-drops-off-the-grey-list-for-money-laundering-AJ6axpzB"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Refusal of the National Council's proposal on budget laws (proposition de loi n° 270)",
+    "year": "2025",
+    "area": "Institutions",
+    "description": "In autumn 2025 his government decided not to turn the National Council's proposal to update the law on budgets into a government bill, citing the operational needs of the administration. The President of the National Council criticised the decision and the lack of prior discussion.",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/proposition-de-loi-sur-le-budget-le-gouvernement-dit-non/"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Veto of the abortion bill passed by parliament",
+    "period": "2026",
+    "category": "Institutions",
+    "description": "Alois withheld his sanction from a citizens' initiative on abortion that parliament had approved. The initiative committee said a single individual was overriding a decision backed by almost a quarter of eligible voters and passed by parliament. The Princely House said the reform was not compatible with adequate protection of unborn life, and that he was open to lifting the advertising ban and to better counselling and support for women.",
+    "status": "political",
+    "key_facts": [
+      "Parliament approved the initiative by 13 votes to 12 in September 2026.",
+      "It was the first time in his reign that he used the veto.",
+      "The Princely House announced the decision on 20 October 2026."
+    ],
+    "source_url": [
+      "https://www.theguardian.com/world/2026/oct/23/liechtenstein-princes-surreal-abortion-veto-dismays-campaigners",
+      "https://www.bbc.co.uk/news/articles/c9dwedep38po",
+      "https://fuerstenhaus.li/wp-content/uploads/2026/10/20261020-Medienmitteilung-aus-dem-Furstenhaus-Initiative-Fristenlosung-Englisch.pdf"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Veto announcement of 2011 and referendum on the princely veto",
+    "period": "2011-2012",
+    "category": "Institutions",
+    "description": "Before the referendum of September 2011 on decriminalising abortion, Alois announced that he would veto the change. Voters rejected the plan with 52.3 percent. Campaigners who found his powers too great then started an initiative to remove the veto over nationwide votes; in July 2012, 76 percent of voters chose to keep it. Alois welcomed the result as a confirmation of the partnership between the people and the royal house.",
+    "status": "resolved",
+    "key_facts": [
+      "The 2011 abortion proposal was rejected by 52.3 percent to 47.7 percent.",
+      "In 2012, 76 percent voted to keep the princely veto over nationwide ballots."
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/world-europe-18649156",
+      "https://www.nbcnews.com/id/wbna44567918"
+    ]
+  }
+]

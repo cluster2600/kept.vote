@@ -1,0 +1,47 @@
+[
+  {
+    "id": "work-1",
+    "role": "Pope; Sovereign of Vatican City State",
+    "organization": "Holy See and Vatican City State",
+    "start_date": "2025-05-08",
+    "end_date": null,
+    "description": "Elected on 8 May 2025. Under Article 1 of the Fundamental Law the Pope is Sovereign of Vatican City State and holds full power of government: legislative, executive and judicial.",
+    "source_url": [
+      "https://www.rfi.fr/en/international/20250508-robert-francis-prevost-elected-first-american-pope-takes-name-leo-xiv",
+      "https://vaticanstate.va/en/state-and-government/legislation-and-regulations/fundamental-laws-of-the-state.html?download=315:legge-fondamentale-dello-stato-della-citta-del-vaticano-del-31-luglio-2026"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of the Pontifical Commission for Vatican City State",
+    "organization": "Pontifical Commission for Vatican City State",
+    "start_date": "2023-10-04",
+    "end_date": "2025-05",
+    "description": "Appointed by Pope Francis on 4 October 2023 to the body that exercises the State's legislative function, together with membership of several dicasteries of the Roman Curia.",
+    "source_url": [
+      "https://www.vaticannews.va/en/pope/news/2025-05/biography-of-robert-francis-prevost-pope-leo-xiv.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Prefect of the Dicastery for Bishops; President of the Pontifical Commission for Latin America",
+    "organization": "Roman Curia",
+    "start_date": "2023-01-30",
+    "end_date": "2025-05",
+    "description": "Named by Pope Francis on 30 January 2023 to head the department of the Roman Curia responsible for bishops. Created cardinal on 30 September 2023.",
+    "source_url": [
+      "https://www.vaticannews.va/en/pope/news/2025-05/biography-of-robert-francis-prevost-pope-leo-xiv.html"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Bishop of Chiclayo",
+    "organization": "Diocese of Chiclayo, Peru",
+    "start_date": "2015-09-26",
+    "end_date": "2023",
+    "description": "Apostolic Administrator of the diocese from November 2014, then Bishop from September 2015. He was elected second vice-president of the Peruvian Episcopal Conference in March 2018.",
+    "source_url": [
+      "https://www.vaticannews.va/en/pope/news/2025-05/biography-of-robert-francis-prevost-pope-leo-xiv.html"
+    ]
+  }
+]

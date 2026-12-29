@@ -1,0 +1,20 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "University of Zurich",
+    "qualification": "Licentiate in Law (lic. iur.)",
+    "years": "1995-2001",
+    "source_url": [
+      "https://www.regierung.li/files/attachments/20250410-curriculum-vitae-regierungschefin-brigitte-haas-en.pdf"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "Swiss federal examination",
+    "qualification": "Federal Baccalaureate Type E",
+    "years": "1987-1990",
+    "source_url": [
+      "https://www.regierung.li/files/attachments/20250410-curriculum-vitae-regierungschefin-brigitte-haas-en.pdf"
+    ]
+  }
+]

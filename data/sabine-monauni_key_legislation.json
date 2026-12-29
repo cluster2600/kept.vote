@@ -1,0 +1,59 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Climate Strategy 2050 (Klimastrategie 2050)",
+    "year": "2022",
+    "area": "Climate",
+    "description": "Shows how Liechtenstein can reach net-zero greenhouse gas emissions by 2050. The government adopted it on 31 October 2022 and parliament approved it on 2 December 2022.",
+    "source_url": [
+      "https://www.presseportal.ch/de/pm/100000148/100897643",
+      "https://www.landtag.li/beschluesse/2022"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Amendment of the Emissions Trading Act (Emissionshandelsgesetz)",
+    "year": "2023",
+    "area": "Climate",
+    "description": "Raised the national target for cutting greenhouse gas emissions by 2030 from 40 to 55 percent compared with 1990. Parliament passed it on 2 March 2023.",
+    "source_url": [
+      "https://www.presseportal.ch/de/pm/100000148/100933136",
+      "https://www.landtag.li/beschluesse/2023"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Act on temporary emergency measures in the casino market",
+    "year": "2022",
+    "area": "Economy",
+    "description": "Prepared by her ministry. The government proposed a moratorium on new casino licences until 31 December 2025, and parliament passed the act on 4 November 2022.",
+    "source_url": [
+      "https://www.presseportal.ch/de/pm/100000148/100896023",
+      "https://www.landtag.li/beschluesse/2022",
+      "https://www.regierung.li/files/attachments/curriculum-vitae-regierungschefin-stellvertreterin-english.pdf"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Solar panel obligation and stricter building energy rules (rejected by voters)",
+    "year": "2024",
+    "area": "Energy",
+    "description": "Two bills passed by parliament on 6 September 2023 while she was the minister responsible for the environment. Voters rejected both on 21 January 2024: the solar obligation with 66.6 percent against and the building rules with 65.2 percent against.",
+    "source_url": [
+      "https://www.landtag.li/beschluesse/2023",
+      "https://www.abstimmungen.li/resultat/28",
+      "https://www.abstimmungen.li/resultat/29",
+      "https://www.regierung.li/files/attachments/curriculum-vitae-regierungschefin-stellvertreterin-english.pdf"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Reorganisation of the Office of the Environment (Amt für Umwelt)",
+    "year": "2026",
+    "area": "Environment",
+    "description": "Split the office into two from 1 August 2026: the Office for Environmental Protection and the Office for Forests, Nature and Agriculture.",
+    "source_url": [
+      "https://www.presseportal.ch/de/pm/100000148/100941155"
+    ]
+  }
+]

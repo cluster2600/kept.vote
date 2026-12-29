@@ -1,0 +1,77 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "National housing plan for Monegasques (Plan national pour le logement des Monégasques)",
+    "year": "2019",
+    "area": "Housing",
+    "description": "Plan launched by the Prince in March 2019 to build 1,831 state-owned flats over fifteen years, a net gain of 1,363. The state audit commission (Commission supérieure des comptes) counted 633 flats delivered by the end of 2024, close to the initial target, and also noted delays and weaknesses in steering the plan.",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/conseil-national-des-desaffectations-en-serie-pour-doper-le-logement-des-monegasques/",
+      "https://monaco-hebdo.com/dossier/logement-des-monegasques-un-plan-trop-couteux/"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Law no. 1.481 on civil solidarity contracts (Loi n° 1.481 relative aux contrats civils de solidarité)",
+    "year": "2019",
+    "area": "Civil rights",
+    "description": "Law of 17 December 2019 opening a civil contract to all couples, whether of the same or different sex. The National Council adopted it unanimously before promulgation by the Prince. It did not change the rules on parentage or adoption.",
+    "source_url": [
+      "https://legimonaco.mc/tnc/loi/2019/12-17-1.481/",
+      "https://www.bfmtv.com/societe/monaco-reconnait-l-union-civile-pour-tous-les-couples_AN-201912060091.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Abortion law of 2009 (Loi n° 1.359) and the decision to keep the current framework",
+    "year": "2009",
+    "area": "Health and civil rights",
+    "description": "Law no. 1.359 of 20 April 2009 created a prenatal coordination and family support centre and amended the abortion article of the Penal Code. In 2025, when the National Council asked for full decriminalisation, the Prince said the framework set in 2009 and 2019 was balanced and should stay.",
+    "source_url": [
+      "https://legimonaco.mc/tnc/loi/2009/04-20-1.359/",
+      "https://monaco-hebdo.com/politique/depenalisation-totale-de-livg-le-gouvernement-enterre-la-proposition-de-loi-des-conseillers-nationaux/"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Mareterra land extension into the sea",
+    "year": "2024",
+    "area": "Urban planning",
+    "description": "New district built on land reclaimed from the Mediterranean, inaugurated in December 2024. It added six hectares, about 3% of Monaco's territory. France 3 reported that environmental groups said marine life had been destroyed, and that scientists had been engaged to move and monitor protected species.",
+    "source_url": [
+      "https://www.palais.mc/sas-le-prince-albert-2",
+      "https://france3-regions.francetvinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/menton/on-ne-mesure-pas-les-consequences-de-ces-artificialisations-un-nouveau-quartier-bati-sur-la-mediterranee-a-monaco-3071014.html"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Negotiations on an association agreement with the European Union",
+    "year": "2023",
+    "area": "Foreign policy",
+    "description": "The Prince set the limits of Monaco's mandate, chiefly keeping the conditions in which nationals and residents live, work and find housing. In September 2023 the talks were suspended because the EU's requirements could not be reconciled with those limits.",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/accord-dassociation-monaco-union-europeenne-les-negociations-sont-suspendues-mais-le-dialogue-se-poursuit/"
+    ]
+  },
+  {
+    "id": "leg-6",
+    "law_name": "Climate targets in Monaco's national contribution",
+    "year": "2025",
+    "area": "Climate",
+    "description": "At COP30 in November 2025 the Prince restated Monaco's target of cutting greenhouse gas emissions by 67.6% by 2035 compared with 1990. The earlier target was a 55% cut by 2030.",
+    "source_url": [
+      "https://monaco-hebdo.com/actualites/international/cop30-face-aux-derives-ideologiques-albert-ii-plaide-pour-la-science/",
+      "https://monaco-hebdo.com/dossier/vingt-ans-de-regne-dalbert-ii-quelle-direction-pour-les-vingt-prochaines-annees/"
+    ]
+  },
+  {
+    "id": "leg-7",
+    "law_name": "Official apology for the wartime deportation of Jews",
+    "year": "2015",
+    "area": "Historical memory",
+    "description": "On 27 August 2015 the Prince asked forgiveness for the handover of Jews to the Nazi occupiers in France by Monaco's authorities in 1942, and unveiled a monument to the victims. A government review he had ordered recommended a programme to return seized property.",
+    "source_url": [
+      "https://www.latimes.com/world/europe/la-fg-monaco-jews-deportation-apology-20150827-story.html"
+    ]
+  }
+]

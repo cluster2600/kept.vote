@@ -1,0 +1,43 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Proposal no. 267 to decriminalise abortion (proposition de loi n° 267)",
+    "year": "2025",
+    "area": "Civil rights",
+    "description": "Proposal by the National Council, adopted under his presidency on 15 May 2025 by 19 votes to 2. The government declined to turn it into a bill in November 2025, so it did not become law.",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/ivg-le-conseil-national-veut-mettre-fin-a-une-situation-hypocrite/",
+      "https://monaco-hebdo.com/politique/depenalisation-totale-de-livg-le-gouvernement-enterre-la-proposition-de-loi-des-conseillers-nationaux/"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Proposal no. 270 to reform the law on budgets (proposition de loi n° 270)",
+    "year": "2025",
+    "area": "Institutions",
+    "description": "Proposal by the National Council, in 23 articles, to update the technical rules for state budgets. The government declined to turn it into a bill in autumn 2025, citing the operational needs of the administration. He criticised the decision and the lack of prior discussion.",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/proposition-de-loi-sur-le-budget-le-gouvernement-dit-non/"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "State budget for 2027 (Budget primitif 2027)",
+    "year": "2026",
+    "area": "Public finance",
+    "description": "Adopted on 17 December 2026 by 19 votes, with one against and two abstentions. He called the budget a success, saying that councillors had obtained what they wanted from the government on many points.",
+    "source_url": [
+      "https://monaco-hebdo.com/politique/le-budget-de-letat-2027-adopte-par-19-voix-malgre-des-desaccords-persistants/"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Law on the judiciary (projet de loi sur la magistrature)",
+    "year": "2020",
+    "area": "Justice",
+    "description": "Bill on the judiciary, voted by the National Council on 30 June 2020 while he chaired the legislation committee. He explained the text in an interview after the vote.",
+    "source_url": [
+      "https://monaco-hebdo.com/actualites/judiciaire/thomas-brezzo-interview-loi-magistrature/"
+    ]
+  }
+]

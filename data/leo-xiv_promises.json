@@ -1,0 +1,26 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Convene the cardinals again around 29 June 2026",
+    "description": "At the close of the extraordinary consistory of 7-8 January 2026, he proposed that the cardinals meet again later in the year, for two days, around the Solemnity of Saints Peter and Paul (29 June).",
+    "date_made": "2026-01-08",
+    "category": "Governance",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The commitment named a period and a length: around 29 June 2026, for two days. The Holy See's published record shows an extraordinary consistory dated 26-27 June 2026, opened by the Pope with the cardinals on 26 June. The verdict concerns the meeting being held, not its results.",
+    "key_evidence": [
+      "On 8 January 2026 he proposed a further consistory around the Solemnity of Saints Peter and Paul, lasting two days.",
+      "The extraordinary consistory of 26-27 June 2026 opened with a Mass he celebrated with the cardinals on 26 June."
+    ],
+    "source_url": [
+      "https://www.vatican.va/content/leo-xiv/en/speeches/2026/january/documents/20260108-concistoro-straordinario.html",
+      "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20260626-messa-concistoro.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.vatican.va/content/leo-xiv/en/speeches/2026/january/documents/20260108-concistoro-straordinario.html",
+      "outcome": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20260626-messa-concistoro.html"
+    }
+  }
+]
