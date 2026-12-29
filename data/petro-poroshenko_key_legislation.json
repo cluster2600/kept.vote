@@ -1,0 +1,63 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Repeal of Ukraine's non-aligned status",
+    "year": "2014",
+    "area": "Foreign and security policy",
+    "description": "Poroshenko submitted the bill in December 2014 and parliament passed it on 23 December 2014 with 303 votes, amending the laws on domestic and foreign policy and national security.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/241359.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Decommunisation laws (including Law No. 317-VIII)",
+    "year": "2015",
+    "area": "Historical memory",
+    "description": "Poroshenko signed the four laws on 15 May 2015. One of them, Law No. 317-VIII, condemned the communist and Nazi regimes and banned propaganda of their symbols. The Venice Commission and OSCE/ODIHR said in December 2015 that it pursued legitimate aims but was too broad and its sanctions disproportionate.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/312592.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Law on the High Anti-Corruption Court",
+    "year": "2018",
+    "area": "Justice",
+    "description": "Passed on 7 June 2018, signed by Poroshenko on 11 June and in force from 14 June 2018. It created a specialised court for corruption cases.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/511967.html"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Constitutional amendment on EU and NATO membership",
+    "year": "2019",
+    "area": "Constitution",
+    "description": "Poroshenko signed the amendment in parliament on 19 February 2019. It commits Ukraine to becoming a member of the European Union and NATO.",
+    "source_url": [
+      "https://www.rferl.org/a/ukraine-president-signs-constitutional-amendment-on-nato-eu-membership/29779430.html"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Law on ensuring the functioning of Ukrainian as the state language (Закон «Про забезпечення функціонування української мови як державної»)",
+    "year": "2019",
+    "area": "Language policy",
+    "description": "Passed by parliament on 25 April 2019 and signed by Poroshenko on 15 May 2019, five days before the end of his term.",
+    "source_url": [
+      "https://www.slovoidilo.ua/promise/51997.html"
+    ]
+  },
+  {
+    "id": "leg-6",
+    "law_name": "Decree introducing martial law for 30 days",
+    "year": "2018",
+    "area": "Security",
+    "description": "After Russian forces fired on and seized Ukrainian ships near the Kerch Strait, Poroshenko decreed martial law and parliament backed it on 26 November 2018. It applied for 30 days in 10 regions, and he announced its end on 26 December 2018.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/548325.html",
+      "https://www.rferl.org/a/ukraine-ends-martial-law/29677677.html"
+    ]
+  }
+]

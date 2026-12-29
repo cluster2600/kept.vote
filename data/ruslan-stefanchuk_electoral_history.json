@@ -1,0 +1,25 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2019 Ukrainian parliamentary election",
+    "date": "2019-07-21",
+    "role_sought": "People's Deputy, number 2 on the national list of Servant of the People",
+    "result": "Elected",
+    "vote_share": "43.16% (party list)",
+    "source_url": [
+      "https://www.ukrinform.net/rubric-elections/2748306-cec-counts-100-percent-of-vote-in-ukraines-parliamentary-elections.html",
+      "https://lb.ua/file/person/4574_stefanchuk_ruslan_oleksiyovich.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Vote in the Verkhovna Rada for its Chairman",
+    "date": "2021-10-08",
+    "role_sought": "Chairman of the Verkhovna Rada",
+    "result": "Elected",
+    "vote_share": "261 votes in the 450-seat parliament",
+    "source_url": [
+      "https://www.rferl.org/a/ukraine-new-parliament-speaker/31499557.html"
+    ]
+  }
+]

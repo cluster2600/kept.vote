@@ -1,0 +1,36 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Law on Law-making Activity (Закон «Про правотворчу діяльність», bill No. 5707)",
+    "year": "2023",
+    "area": "Legislative process",
+    "description": "Stefanchuk registered the bill with other deputies on 25 June 2021; parliament passed it on 24 August 2023 with 291 votes as Law No. 3354-IX. It sets the stages for preparing legislation and a hierarchy of legal acts.",
+    "source_url": [
+      "https://www.slovoidilo.ua/promise/55259.html",
+      "https://www.ukrinform.ua/rubric-polytics/3752754-vr-uhvalila-zakon-pro-pravotvorcu-dialnist.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Law on personal voting by People's Deputies (bill No. 2148)",
+    "year": "2019",
+    "area": "Parliamentary rules",
+    "description": "Passed on 19 December 2019, it made voting in place of another deputy a criminal offence punishable by a fine, with the possible loss of the seat after a final conviction. BBC News Ukrainian names Stefanchuk as the author of the law.",
+    "source_url": [
+      "https://www.bbc.com/ukrainian/features-58787768",
+      "https://www.slovoidilo.ua/promise/53389.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Bill for a new Civil Code (проєкт Цивільного кодексу України, No. 15150)",
+    "year": "2026",
+    "area": "Civil law",
+    "description": "A bill, not yet a law. Stefanchuk announced its registration on 22 January 2026 after almost six years of work by a working group. It passed its first reading on 28 April 2026 with 254 votes. In September 2026 he said the second-reading text would bring the code into force one year after martial law ends.",
+    "source_url": [
+      "https://www.ukrinform.ua/rubric-polytics/4083129-u-radi-zareestruvali-novu-redakciu-civilnogo-kodeksu-ukraini.html",
+      "https://www.ukrinform.ua/rubric-society/4117513-rada-uhvalila-u-persomu-citanni-novij-civilnij-kodeks.html",
+      "https://www.ukrinform.ua/rubric-polytics/4168081-novij-civilnij-kodeks-zapracue-za-rik-pisla-zaversenna-voennogo-stanu-stefancuk.html"
+    ]
+  }
+]

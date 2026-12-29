@@ -1,0 +1,127 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Sign the economic part of the EU Association Agreement",
+    "description": "His 2014 presidential election programme said he would sign the economic part of the Association Agreement with the EU as soon as possible. He repeated the promise in his inaugural speech on 7 June 2014.",
+    "date_made": "2014-03-30",
+    "category": "European integration",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "Poroshenko signed the economic part in Brussels on 27 June 2014, twenty days after taking office. The political part had been signed in March 2014 by Prime Minister Arseniy Yatsenyuk.",
+    "key_evidence": [
+      "30 March 2014: promise in the election programme",
+      "27 June 2014: agreement signed at the EU summit in Brussels"
+    ],
+    "source_url": [
+      "https://www.slovoidilo.ua/promise/21460.html",
+      "https://www.bbc.com/news/world-europe-28052645"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.slovoidilo.ua/promise/21460.html",
+      "outcome": "https://www.bbc.com/news/world-europe-28052645"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Visa-free travel to the EU within the first year",
+    "description": "His 2014 election programme promised visa-free travel with the European Union within the first year of his presidency.",
+    "date_made": "2014-03-30",
+    "category": "European integration",
+    "status": "compromise",
+    "confidence_score": 0.8,
+    "reasoning": "The goal was reached, but two years late: visa-free travel began on 11 June 2017, three years after he took office. Slovo i Dilo rates the promise as not fulfilled because the deadline was missed. The decision depended on the EU as well as on Ukraine.",
+    "key_evidence": [
+      "March 2014: programme promises visa-free travel within a year",
+      "September 2015: talks still under way",
+      "11 June 2017: visa-free travel begins"
+    ],
+    "source_url": [
+      "https://www.slovoidilo.ua/promise/21453.html",
+      "https://carnegieendowment.org/europe/strategic-europe/2017/06/ukrainians-travel-visa-free"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.slovoidilo.ua/promise/21453.html",
+      "outcome": "https://carnegieendowment.org/europe/strategic-europe/2017/06/ukrainians-travel-visa-free"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Sell the Roshen confectionery group if elected President",
+    "description": "In an interview with the German newspaper Bild published on 2 April 2014, Poroshenko said that if elected he would sell the Roshen group.",
+    "date_made": "2014-04-02",
+    "category": "Conflict of interest",
+    "status": "broken",
+    "confidence_score": 0.85,
+    "reasoning": "Roshen was not sold. In January 2016 Poroshenko said he had signed an agreement transferring his share to an independent blind trust. In 2025 the Kyiv Independent reported that the shares were formally owned by his son. Slovo i Dilo rates the promise as not fulfilled.",
+    "key_evidence": [
+      "2 April 2014: 'If I am elected, I will be honest and sell the Roshen Concern'",
+      "18 September 2015: no share sold (Slovo i Dilo)",
+      "14 January 2016: he announces a transfer to a blind trust",
+      "2025: shares formally owned by his son (Kyiv Independent)"
+    ],
+    "source_url": [
+      "https://en.interfax.com.ua/news/economic/198849.html",
+      "https://www.slovoidilo.ua/promise/21503.html",
+      "https://kyivindependent.com/what-we-learned-from-ukrainian-officials-wealth-disclosures/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://en.interfax.com.ua/news/economic/198849.html",
+      "outcome": "https://www.slovoidilo.ua/promise/21503.html"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "The military operation in the east will last hours, not months",
+    "description": "On 26 May 2014, the day after the presidential election, Poroshenko said the anti-terrorist operation in eastern Ukraine could not and would not last two or three months, but hours.",
+    "date_made": "2014-05-26",
+    "category": "Security",
+    "status": "broken",
+    "confidence_score": 0.9,
+    "reasoning": "The fighting did not end within hours or months. A truce was signed on 5 September 2014 after almost five months of fighting, and the conflict with Russian-backed forces continued through his presidency. The outcome also depended on Russia and the armed groups it backed.",
+    "key_evidence": [
+      "26 May 2014: the operation 'will last hours'",
+      "5 September 2014: ceasefire deal after almost five months of fighting"
+    ],
+    "source_url": [
+      "https://www.slovoidilo.ua/promise/37693.html",
+      "https://www.bbc.com/news/world-europe-29082574"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.slovoidilo.ua/promise/37693.html",
+      "outcome": "https://www.bbc.com/news/world-europe-29082574"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Anti-Corruption Court law passed in the first half of 2018",
+    "description": "On 5 May 2018, as President, Poroshenko said the bill on the Anti-Corruption Court would pass its second reading in the first half of 2018.",
+    "date_made": "2018-05-05",
+    "category": "Justice",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "Parliament passed the law on 7 June 2018. Poroshenko signed it on 11 June and it came into force on 14 June 2018, within the period he had named.",
+    "key_evidence": [
+      "5 May 2018: promise to have the law passed in the first half of the year",
+      "7 June 2018: law passed",
+      "14 June 2018: law in force"
+    ],
+    "source_url": [
+      "https://www.slovoidilo.ua/promise/46921.html",
+      "https://en.interfax.com.ua/news/general/511967.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.slovoidilo.ua/promise/46921.html",
+      "outcome": "https://en.interfax.com.ua/news/general/511967.html"
+    }
+  }
+]

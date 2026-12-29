@@ -1,0 +1,46 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Treason case over coal supplies from occupied Donbas",
+    "period": "2021-present",
+    "type": "Criminal investigation",
+    "description": "Poroshenko was notified of suspicion in 2021 of high treason and aiding terrorist organisations, over purchases of coal in 2014-2015 from areas held by Russian-backed forces. On 19 January 2022 a Kyiv court refused to remand him in custody and released him under conditions. The State Bureau of Investigation said it completed its investigation on 2 September 2022. In March 2025 a court gave the defence until 15 April 2025 to finish reading the case file.",
+    "status": "ongoing",
+    "outcome": "No judgment. The Kyiv Independent wrote in July 2026 that the case had seen little progress since the charges.",
+    "court": "Pecherskyi District Court, Kyiv (measures during the investigation)",
+    "presumption_note": "Poroshenko has not been convicted and is presumed innocent. He rejects the charges as politically motivated.",
+    "key_facts": [
+      "2021: charged with high treason and aiding terrorist organisations",
+      "19 January 2022: court rejects the prosecution's request for detention",
+      "11 March 2025: time limit set for reading the case file",
+      "Up to 15 years in prison if convicted"
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/ukraine-poroshenko-treason-detention/31661598.html",
+      "https://www.ukrinform.ua/rubric-economy/3969437-sud-obmeziv-porosenku-termini-oznajomlenna-z-vugilnou-spravou.html",
+      "https://kyivindependent.com/supreme-court-upholds-zelenskys-sanctions-against-his-political-nemesis-poroshenko/"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Poroshenko's lawsuit against the sanctions imposed on him",
+    "period": "2025-present",
+    "type": "Administrative case (Poroshenko is the claimant)",
+    "description": "On 13 February 2025 President Zelensky put into force a National Security and Defence Council decision imposing indefinite sanctions on Poroshenko, including an asset freeze. Poroshenko calls them unconstitutional and politically motivated and sued in the Supreme Court. The Cassation Administrative Court rejected the claim on 10 July 2026, with separate opinions from two of the five judges. The President's sanctions commissioner said the ruling showed the sanctions were lawful. Legal experts quoted by the Kyiv Independent question sanctions on Ukrainian citizens without a court decision.",
+    "status": "appeal_pending",
+    "outcome": "Claim rejected at first instance on 10 July 2026. The Grand Chamber of the Supreme Court began hearing the appeal on 24 November 2026; the next hearing is set for 26 January 2027.",
+    "court": "Supreme Court of Ukraine (Cassation Administrative Court; Grand Chamber on appeal)",
+    "presumption_note": "The sanctions are an executive measure, not a criminal conviction.",
+    "key_facts": [
+      "13 February 2025: sanctions decree signed",
+      "10 July 2026: claim rejected",
+      "24 November 2026: Grand Chamber opens the appeal hearing",
+      "26 January 2027: next hearing"
+    ],
+    "source_url": [
+      "https://kyivindependent.com/supreme-court-upholds-zelenskys-sanctions-against-his-political-nemesis-poroshenko/",
+      "https://en.interfax.com.ua/news/general/1241618.html",
+      "https://en.interfax.com.ua/news/general/1241793.html"
+    ]
+  }
+]

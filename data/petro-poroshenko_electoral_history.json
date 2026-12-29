@@ -1,0 +1,68 @@
+[
+  {
+    "id": "elec-1",
+    "election": "1998 Ukrainian parliamentary election",
+    "date": "1998",
+    "role_sought": "People's Deputy, constituency No. 12 (Vinnytsia)",
+    "result": "Elected",
+    "source_url": [
+      "https://lb.ua/file/person/1307_poroshenko_petro_oleksiyovich.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2002 Ukrainian parliamentary election",
+    "date": "2002",
+    "role_sought": "People's Deputy, constituency No. 12 (Vinnytsia)",
+    "result": "Elected",
+    "source_url": [
+      "https://lb.ua/file/person/1307_poroshenko_petro_oleksiyovich.html"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2012 Ukrainian parliamentary election",
+    "date": "2012",
+    "role_sought": "People's Deputy, constituency No. 12 (Vinnytsia), independent",
+    "result": "Elected",
+    "source_url": [
+      "https://lb.ua/file/person/1307_poroshenko_petro_oleksiyovich.html"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2014 Ukrainian presidential election",
+    "date": "2014-05-25",
+    "role_sought": "President of Ukraine",
+    "result": "Elected in the first round",
+    "vote_share": "54.7% (9,857,308 votes)",
+    "source_url": [
+      "https://lb.ua/file/person/1307_poroshenko_petro_oleksiyovich.html",
+      "https://www.cvk.gov.ua/wp-content/uploads/2018/10/protokol_cvk_25052014.pdf"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "2019 Ukrainian presidential election",
+    "date": "2019-04-21",
+    "role_sought": "President of Ukraine",
+    "result": "Not elected (lost the run-off to Volodymyr Zelensky)",
+    "vote_share": "24.45% (run-off)",
+    "source_url": [
+      "https://lb.ua/file/person/1307_poroshenko_petro_oleksiyovich.html",
+      "https://www.bbc.com/news/world-europe-48007487"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "2019 Ukrainian parliamentary election",
+    "date": "2019-07-21",
+    "role_sought": "People's Deputy, number 1 on the national list of European Solidarity",
+    "result": "Elected",
+    "vote_share": "8.10% (party list)",
+    "source_url": [
+      "https://lb.ua/file/person/1307_poroshenko_petro_oleksiyovich.html",
+      "https://www.ukrinform.net/rubric-elections/2748306-cec-counts-100-percent-of-vote-in-ukraines-parliamentary-elections.html"
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Panama Papers: offshore company set up while President",
+    "period": "2016",
+    "category": "Conflict of interest",
+    "description": "Documents leaked in April 2016 showed that in August 2014 Poroshenko became the sole shareholder of Prime Asset Partners Limited in the British Virgin Islands, a holding company for the Roshen group. Journalists and Transparency International said that starting a company while President, and not declaring it, might be illegal. Poroshenko denied wrongdoing. His representatives said the company held no active assets and was part of a restructuring to help sell Roshen. Prosecution officials said there was no evidence of a crime.",
+    "status": "no_charges",
+    "key_facts": [
+      "August 2014: Poroshenko becomes sole shareholder of the company",
+      "It did not appear in his financial disclosures; his advisers said it held no assets",
+      "April 2016: prosecution officials say there is no evidence of a crime"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/world-europe-35958762",
+      "https://offshoreleaks.icij.org/stories/petro-poroshenko"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Blocked trips abroad as an opposition deputy",
+    "period": "2023-2025",
+    "category": "Parliament",
+    "description": "On 1 December 2023 border guards did not let Poroshenko leave Ukraine for meetings in Poland and the United States; he called it an obstacle to his team's diplomatic work. The Security Service (SBU) said Russia planned to use a meeting he had planned with Hungarian Prime Minister Viktor Orbán in an information operation, and that parliament's leadership had therefore not allowed the trip. In April 2025 his party said parliament's Chairman had blocked a trip to the United States; the Chairman said the request came too late and was not parliamentary work.",
+    "status": "political",
+    "key_facts": [
+      "1 December 2023: Poroshenko says border guards stopped him despite a signed travel order",
+      "2 December 2023: the SBU links the decision to a planned meeting with Viktor Orbán",
+      "2 April 2025: European Solidarity says a second trip was blocked"
+    ],
+    "source_url": [
+      "https://www.slovoidilo.ua/2023/12/01/novyna/polityka/poroshenko-zayavyv-prykordonnyky-ne-vypustyly-joho-ukrayiny-vidryadzhennya",
+      "https://www.slovoidilo.ua/2023/12/02/novyna/bezpeka/sbu-poyasnyla-chomu-poroshenku-skasuvaly-vidryadzhennya",
+      "https://kyivindependent.com/parliament-speaker-stefanchuk-blocks-poroshenkos-us-trip-to-international-security-conference-party-says/"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "European Solidarity blocks the rostrum of parliament",
+    "period": "2025",
+    "category": "Parliament",
+    "description": "Deputies of his party blocked the rostrum of parliament in February 2025 in protest at the sanctions against him, which they called political repression; Chairman Ruslan Stefanchuk called the action shameful. Poroshenko suspended the blockade on 25 February 2025 so that votes on EU, IMF and military laws could go ahead. The party blocked the rostrum again on 18 November 2025, stopping a vote on the dismissal of two ministers, because it demanded the resignation of the whole government.",
+    "status": "political",
+    "key_facts": [
+      "13 February 2025: the sitting is suspended after the rostrum is blocked",
+      "25 February 2025: Poroshenko says the party suspends the blockade",
+      "18 November 2025: a vote on dismissing two ministers does not take place"
+    ],
+    "source_url": [
+      "https://global.espreso.tv/ukraines-parliament-work-blocked-by-mps-protesting-political-repression",
+      "https://lb.ua/news/2025/02/25/662574_poroshenko_ies_stavit_pid_sumniv.html",
+      "https://www.ukrinform.ua/rubric-polytics/4059978-evrosolidarnist-blokue-tribunu-radi.html"
+    ]
+  }
+]
