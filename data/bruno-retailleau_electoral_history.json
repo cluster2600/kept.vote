@@ -1,0 +1,76 @@
+[
+  {
+    "id": "elec-1",
+    "election": "National Assembly by-election, Vendée 4th constituency",
+    "date": "1994-11-27",
+    "role_sought": "Deputy",
+    "result": "Elected",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=6689"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Senate election, Vendée",
+    "date": "2004-09-26",
+    "role_sought": "Senator",
+    "result": "Elected",
+    "source_url": [
+      "https://www.senat.fr/senateur/retailleau_bruno04033b.html"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Senate election, Vendée",
+    "date": "2014-09-28",
+    "role_sought": "Senator",
+    "result": "Re-elected",
+    "source_url": [
+      "https://www.senat.fr/senateur/retailleau_bruno04033b.html"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Senate election, Vendée",
+    "date": "2020-09-27",
+    "role_sought": "Senator",
+    "result": "Re-elected",
+    "source_url": [
+      "https://www.senat.fr/senateur/retailleau_bruno04033b.html"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Les Républicains leadership election, second round",
+    "date": "2022-12",
+    "role_sought": "Party president",
+    "result": "Not elected",
+    "vote_share": "46.3%",
+    "source_url": [
+      "https://www.francebleu.fr/infos/politique/eric-ciotti-elu-president-du-parti-les-republicains-avec-53-7-des-voix-8401172"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Les Républicains leadership election",
+    "date": "2025-05-18",
+    "role_sought": "Party president",
+    "result": "Elected",
+    "vote_share": "74.31%",
+    "source_url": [
+      "https://republicains.fr/actualites/2025/05/18/election-du-president-des-republicains-resultats-du-vote/"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Senate election, Vendée (head of list Union pour la Vendée)",
+    "date": "2026-09-27",
+    "role_sought": "Senator",
+    "result": "Re-elected",
+    "vote_share": "62.48%",
+    "source_url": [
+      "https://www.resultats-elections.interieur.gouv.fr/Senatoriales2026/ensemble_geographique/52/85/index.html",
+      "https://www.senat.fr/senateur/retailleau_bruno04033b.html"
+    ]
+  }
+]

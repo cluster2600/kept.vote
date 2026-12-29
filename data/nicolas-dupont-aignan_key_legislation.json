@@ -1,0 +1,43 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Yerres council decision suspending some municipal aid for authors of offences",
+    "year": "2026",
+    "area": "Local security and social aid",
+    "description": "On 7 December 2026 the Yerres council, on his initiative as mayor, voted to allow some optional municipal aid (driving-licence and youth grants, youth centre activities) to be suspended for up to six months, renewable, for people reported by the police for offences in the town. The town's social action centre adopted a similar rule on 26 November for its optional aid. The city says each case is examined individually and essential needs are protected. The three opposition councillors voted against and called the measure populist.",
+    "source_url": [
+      "https://www.yerres.fr/les-actualites/communique-de-presse-suspension-de-certaines-aides-municipales-aux-delinquants-et-a-leur-famille/",
+      "https://actu.fr/ile-de-france/yerres_91691/cette-ville-de-l-essonne-vote-la-suspension-temporaire-des-aides-municipales-et-sociales-aux-jeunes-delinquants_65176134.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Bill to apply a reduced 5.5% VAT rate to energy spending",
+    "year": "2022",
+    "area": "Tax and energy",
+    "description": "Bill he filed in the National Assembly on 29 November 2022 to apply a reduced VAT rate of 5.5% to energy spending. This record covers the filing of the bill, not its adoption.",
+    "source_url": [
+      "https://www.nosdeputes.fr/nicolas-dupont-aignan"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Bill to repeal the Covid-19 vaccination requirement for staff",
+    "year": "2022",
+    "area": "Health and work",
+    "description": "Bill he filed in the National Assembly on 8 July 2022 to repeal the vaccination requirement and return the staff concerned to their posts. This record covers the filing of the bill, not its adoption.",
+    "source_url": [
+      "https://www.nosdeputes.fr/nicolas-dupont-aignan"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "National Assembly information report no. 1423 on the fight against tax havens",
+    "year": "2013",
+    "area": "Tax evasion",
+    "description": "Co-rapporteur with Alain Bocquet of the foreign affairs committee's report on tax havens, filed on 9 October 2013 after a fact-finding mission set up on 14 November 2012. It is a parliamentary report, not a law.",
+    "source_url": [
+      "https://www.assemblee-nationale.fr/14/rap-info/i1423.asp"
+    ]
+  }
+]

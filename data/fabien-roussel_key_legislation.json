@@ -1,0 +1,33 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Law no. 2025-106 of 5 February 2025 on improving the coverage of care and devices specific to breast cancer treatment (loi visant à améliorer la prise en charge des soins et dispositifs spécifiques au traitement du cancer du sein)",
+    "year": "2025",
+    "area": "Health",
+    "description": "Private member's bill tabled by Roussel and colleagues on 16 April 2024 (no. 2519). The Assembly adopted it on 30 May 2024, the Senate amended it on 30 October 2024, and the Assembly gave final approval on 28 January 2025, after Roussel had left Parliament. The law covers in full, within health-insurance tariff limits, care and devices specific to breast cancer treatment, and creates a flat-rate payment for some items that are not reimbursed.",
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/16/dossiers/prise_en_charge_integrale_cancer_du_sein"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Private member's bill to raise wages in line with inflation (proposition de loi visant à augmenter les salaires en fonction de l'inflation, no. 432)",
+    "year": "2022",
+    "area": "Wages",
+    "description": "Bill tabled by Roussel on 2 November 2022 and referred to the social affairs committee. The Assembly's file lists no later stage.",
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/deputes/PA720692/documents?typeDocument=proposition&legislature=archive",
+      "https://www.assemblee-nationale.fr/dyn/16/dossiers/augmenter_salaires_inflation"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Draft resolution against the normalisation of hate speech in public debate (proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public)",
+    "year": "2021",
+    "area": "Justice",
+    "description": "Non-binding resolution by Roussel inviting the justice minister to have ineligibility considered more often as an additional penalty for incitement to hatred. Justice Minister Éric Dupond-Moretti said he feared it would be exploited during an election campaign and that judges should stay free to decide. The Assembly rejected it on 2 December 2021 by 32 votes to 22.",
+    "source_url": [
+      "https://lcp.fr/actualites/ineligibilite-pour-incitation-a-la-haine-dupond-moretti-craint-une-instrumentalisation"
+    ]
+  }
+]

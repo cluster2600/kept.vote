@@ -2,21 +2,21 @@
   {
     "id": "pol-1",
     "title": "European Parliament parliamentary-assistants embezzlement case ('fake jobs')",
-    "period": "2004–2016 (facts); conviction 31 March 2025; appeal verdict scheduled 7 July 2026",
+    "period": "2004–2016 (facts); convicted 31 March 2025; guilt upheld on appeal 7 July 2026; cassation hearing 4 March 2027",
     "category": "criminal",
-    "description": "Marine Le Pen and other FN/RN figures were prosecuted for détournement de fonds publics (embezzlement of public funds): people contracted as European Parliament assistants to FN MEPs between 2004 and 2016 were found to have worked for the party rather than on parliamentary duties. Prosecutors characterised the diversion scheme as up to ~EUR 4.6 million; the court's fraud finding was put at ~EUR 2.9 million, and the party had paid EUR 3.5 million in damages to the Parliament.\n\nFIRST INSTANCE — Paris tribunal correctionnel, 31 March 2025: Le Pen was CONVICTED and sentenced to 4 years' imprisonment (2 years firm, to be served under electronic monitoring, and 2 years suspended), a EUR 100,000 fine, and — critically — 5 years of ineligibility (inéligibilité) WITH PROVISIONAL EXECUTION (exécution provisoire), i.e. immediately enforceable despite appeal. The provisional execution triggered the immediate loss of her departmental councillor mandate (confirmed by the Conseil d'État) and, as things stand, bars her from the 2027 presidential election. In total 25 defendants were convicted (including 9 former MEPs); the RN as a legal entity was fined EUR 2 million (EUR 1M firm) plus EUR 1M confiscation.\n\nAPPEAL — Paris Court of Appeal: Le Pen appealed (11 April 2025). The court expedited the case to allow a ruling before the 2027 race; the appeal trial ran 13 January–12 February 2026. The Parquet général requested confirmation of the conviction and 5 years of ineligibility but — unlike at first instance — explicitly did NOT request provisional execution; reports put the requested custodial element at around 4 years with most of it suspended. The defence sought acquittal or a reduced sentence.\n\nCURRENT STATUS AS OF JUNE 2026: The appeal verdict is scheduled for 7 JULY 2026 (announced for 13:30). No appeal ruling has yet been issued. Le Pen therefore remains convicted at first instance and currently ineligible under provisional execution. The 7 July 2026 ruling is decisive: if the conviction and ineligibility are confirmed she cannot run in 2027; if she is acquitted or the ineligibility is lifted/declined provisional execution, her candidacy could be revived. She has floated Jordan Bardella as the RN's alternative candidate.",
+    "description": "Marine Le Pen and other FN/RN figures were prosecuted for détournement de fonds publics (embezzlement of public funds): people contracted as European Parliament assistants to FN MEPs between 2004 and 2016 were found to have worked for the party rather than on parliamentary duties. Prosecutors characterised the diversion scheme as up to ~EUR 4.6 million; the court's fraud finding was put at ~EUR 2.9 million, and the party had paid EUR 3.5 million in damages to the Parliament.\n\nFIRST INSTANCE — Paris tribunal correctionnel, 31 March 2025: Le Pen was CONVICTED and sentenced to 4 years' imprisonment (2 years firm, to be served under electronic monitoring, and 2 years suspended), a EUR 100,000 fine, and — critically — 5 years of ineligibility (inéligibilité) WITH PROVISIONAL EXECUTION (exécution provisoire), i.e. immediately enforceable despite appeal. The provisional execution triggered the immediate loss of her departmental councillor mandate (confirmed by the Conseil d'État). In total 25 defendants were convicted (including 9 former MEPs); the RN as a legal entity was fined EUR 2 million (EUR 1M firm) plus EUR 1M confiscation.\n\nAPPEAL — Paris Court of Appeal: Le Pen appealed (11 April 2025). The court expedited the case to allow a ruling before the 2027 race; the appeal trial ran 13 January–12 February 2026. The Parquet général requested confirmation of the conviction and 5 years of ineligibility but — unlike at first instance — explicitly did NOT request provisional execution; reports put the requested custodial element at around 4 years with most of it suspended. The defence sought acquittal or a reduced sentence.\n\nAPPEAL RULING — 7 July 2026: The Paris Court of Appeal upheld her guilt. It sentenced her to three years in prison, two of them suspended, a EUR 100,000 fine and 45 months of ineligibility, 30 of them suspended. She announced that she was a candidate in the 2027 presidential election and appealed to the Cour de cassation. On 16 December 2026 that court declined to refer the eleven constitutional questions raised by her defence.\n\nSTATUS IN DECEMBER 2026: The conviction is not final. The cassation hearing is set for 4 March 2027, and the ruling is expected about four weeks later. She denies wrongdoing and is presumed innocent until the Cour de cassation rules.",
     "status": "judicial",
     "confidence_score": 0.97,
     "key_facts": [
       "Offence: détournement de fonds publics (embezzlement of EU Parliament funds), 2004–2016",
       "First-instance conviction: Paris tribunal correctionnel, 31 March 2025",
       "Sentence: 4 years prison (2 firm under electronic monitoring, 2 suspended); EUR 100,000 fine; 5 years ineligibility WITH provisional execution",
-      "Provisional execution applied immediately, costing her a local mandate and barring 2027 candidacy pending appeal (Conseil d'État confirmed the automatic resignation)",
+      "Provisional execution applied immediately and cost her a local mandate (the Conseil d'État confirmed the automatic resignation)",
       "25 defendants convicted in total; RN as a party fined EUR 2M (EUR 1M firm) + EUR 1M confiscation",
       "Appeal trial: Paris Court of Appeal, 13 January–12 February 2026",
       "Prosecution on appeal requested 5 years ineligibility but WITHOUT provisional execution",
-      "Appeal verdict scheduled for 7 July 2026 (13:30) — NOT yet delivered as of June 2026",
-      "Outcome will determine eligibility for the 2027 presidential election"
+      "Appeal ruling, 7 July 2026: guilt upheld; 3 years prison (2 suspended), EUR 100,000 fine, 45 months of ineligibility (30 suspended)",
+      "Not final: hearing before the Cour de cassation on 4 March 2027"
     ],
     "source_url": [
       "https://lcp.fr/actualites/justice-marine-le-pen-condamnee-a-cinq-ans-d-ineligibilite-avec-execution-immediate-pour",
@@ -24,7 +24,14 @@
       "https://www.publicsenat.fr/actualites/politique/marine-le-pen-sera-jugee-en-appel-du-13-janvier-au-12-fevrier-2026-dans-laffaire-des-assistants-parlementaires-du-fn",
       "https://www.france24.com/fr/france/20260211-proc%C3%A8s-rn-marine-le-pen-dans-l-attente-de-la-date-de-la-d%C3%A9cision-en-appel",
       "https://www.franceinfo.fr/politique/marine-le-pen/proces-en-appel-de-marine-le-pen-la-decision-de-la-cour-qui-se-prononcera-sur-l-ineligibilite-de-la-leader-du-rn-sera-rendue-le-7-juillet_7799435.html",
-      "https://www.touteleurope.eu/institutions/proces-en-appel-des-assistants-du-rn-le-parquet-requiert-la-confirmation-des-condamnations-et-des-peines-d-ineligibilite/"
+      "https://www.touteleurope.eu/institutions/proces-en-appel-des-assistants-du-rn-le-parquet-requiert-la-confirmation-des-condamnations-et-des-peines-d-ineligibilite/",
+      "https://www.cours-appel.justice.fr/sites/default/files/2026-07/20260707%20-%20CA%20Paris%20-%20CP.pdf",
+      "https://www.leclubdesjuristes.com/justice/affaire-des-assistants-parlementaires-du-fn-coup-darret-a-la-candidature-de-marine-le-pen-16827/",
+      "https://www.leclubdesjuristes.com/justice/affaire-des-assistants-du-fn-les-multiples-pourvois-vont-ils-ralentir-la-procedure-17134/",
+      "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/",
+      "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
+      "https://www.lalibre.be/dernieres-depeches/2026/12/18/proces-marine-le-pen-marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-HU44XDZOHRB45IKQTICYXES2MA/",
+      "https://www.publicsenat.fr/actualites/politique/presidentielle-marine-le-pen-est-candidate-et-se-pourvoit-en-cassation"
     ]
   },
   {
@@ -152,6 +159,40 @@
     ],
     "source_url": [
       "https://www.ina.fr/ina-eclaire-actu/presidentielle-2017-le-debat-entre-marine-le-pen-et-emmanuel-macron"
+    ]
+  },
+  {
+    "id": "pol-9",
+    "title": "Judicial investigation into the financing of the 2022 presidential campaign and other RN campaigns",
+    "period": "2024-present",
+    "category": "judicial",
+    "description": "A judicial investigation opened in July 2024 concerns suspected illegal financing of several campaigns, including Marine Le Pen's 2022 presidential campaign. In December 2026 two former associates, Frédéric Chatillon and Axel Loustau, were placed under formal investigation over suspected overbilling. The sources cited do not report any charge against Marine Le Pen in this investigation. In July 2024 her lawyer said she had never been questioned about it and that no precise allegation had been put to her.",
+    "status": "ongoing",
+    "key_facts": [
+      "July 2024: the Paris prosecutor said the offences examined included a loan from a legal entity to a candidate, fraud against a public body and forgery.",
+      "Her lawyer, Rodolphe Bosselut, described the procedure as unfair because the accusation was vague and could not be answered.",
+      "4 December 2026: Frédéric Chatillon and Axel Loustau were placed under formal investigation (mis en examen); this is not a finding of guilt."
+    ],
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/soupcons-de-financement-illegal-la-campagne-presidentielle-de-marine-le-pen-en-2022-visee-par-une-enquete-sur-ses-comptes",
+      "https://www.dhnet.be/dernieres-depeches/2026/12/04/enquete-sur-les-campagnes-du-rn-deux-anciens-proches-de-marine-le-pen-mis-en-examen-F2HPOZXGQ5FFTAVDV5FK2TZUVY/"
+    ]
+  },
+  {
+    "id": "pol-10",
+    "title": "Suspected leaks of confidential investigation details from the Interior Ministry to the RN",
+    "period": "2026",
+    "category": "judicial",
+    "description": "In November 2026 the Paris prosecutor confirmed an investigation into possible breaches of professional and investigative secrecy, after reports that a former senior Interior Ministry official, prefect Hugues Moutouh, was suspected of passing on information about inquiries into the RN's campaign financing. He was removed from his post. Marine Le Pen said the search of the party's headquarters did not implicate the RN or herself.",
+    "status": "ongoing",
+    "key_facts": [
+      "9 November 2026: investigators searched the headquarters of the Rassemblement National.",
+      "20 November 2026: prosecutors said nobody had been formally implicated.",
+      "27 November 2026: Marine Le Pen said the search did not call the RN into question and that otherwise her own office would have been searched."
+    ],
+    "source_url": [
+      "https://fr.euronews.com/2026/11/20/france-enquete-sur-des-fuites-presumees-dinformations-judiciaires-vers-le-rassemblement-na",
+      "https://www.france24.com/fr/france/20261127-marine-le-pen-soutient-bardella-et-veut-obliger-les-journalistes-%C3%A0-respecter-le-secret-des-enqu%C3%AAtes"
     ]
   }
 ]

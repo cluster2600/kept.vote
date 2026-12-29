@@ -189,5 +189,81 @@
       "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024.pdf",
       "https://www.sfen.org/rgn/3-flamanville-des-premiers-electrons-a-la-pleine-puissance/"
     ]
+  },
+  {
+    "id": "attal-promise-wheelchair-reimbursement",
+    "title": "Cover the full cost of wheelchairs for those who need them",
+    "description": "In his general policy statement of 30 January 2024, Prime Minister Attal said the state would take full charge of reimbursing the wheelchairs of people who need them, a commitment first announced by the President in 2023.",
+    "date_made": "2024-01-30",
+    "category": "Health and disability",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "Full reimbursement by the national health insurance took effect on 1 December 2025, under a later government. The ministry reported that 138,000 people obtained a fully covered wheelchair in the first year. Franceinfo reported that users confirmed the reimbursement but described longer waiting times.",
+    "key_evidence": [
+      "The reform took effect on 1 December 2025, after Attal had left office.",
+      "The ministry counted 138,000 beneficiaries in one year, covered at 100% by the health insurance.",
+      "Users and a member of the monitoring committee described long delays."
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024.pdf",
+      "https://handicap.gouv.fr/prise-en-charge-integrale-des-fauteuils-roulants-en-un-138-000-personnes-ont-beneficie-de-la-reforme",
+      "https://www.franceinfo.fr/sante/handicap/les-delais-sont-hyper-longs-bilan-mitige-un-an-apres-la-reforme-du-remboursement-des-fauteuils-roulants_8308227.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024.pdf",
+      "outcome": "https://handicap.gouv.fr/prise-en-charge-integrale-des-fauteuils-roulants-en-un-138-000-personnes-ont-beneficie-de-la-reforme"
+    }
+  },
+  {
+    "id": "attal-promise-abolish-ass",
+    "title": "Abolish the specific solidarity allowance (ASS) and move recipients to the RSA",
+    "description": "In his general policy statement of 30 January 2024, Prime Minister Attal said the government would propose abolishing the allocation de solidarité spécifique, paid to unemployed people whose unemployment benefit has run out, and moving it to the RSA.",
+    "date_made": "2024-01-30",
+    "category": "Welfare and employment",
+    "status": "broken",
+    "confidence_score": 0.75,
+    "reasoning": "The allowance was not abolished. The government's public service site, checked on 1 April 2026, still describes how unemployed people whose rights have run out can receive it. Attal left office on 5 September 2024, eight months after taking up the post.",
+    "key_evidence": [
+      "The abolition was announced to the National Assembly on 30 January 2024.",
+      "The official information page on the ASS was still in force on 1 April 2026."
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024.pdf",
+      "https://www.service-public.fr/particuliers/vosdroits/F12484"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024.pdf",
+      "outcome": "https://www.service-public.fr/particuliers/vosdroits/F12484"
+    }
+  },
+  {
+    "id": "attal-promise-unemployment-insurance",
+    "title": "Go further in reforming unemployment insurance",
+    "description": "In his general policy statement of 30 January 2024, Prime Minister Attal said the reform of unemployment insurance had to go further. His government then prepared a decree due by 1 July 2024, with new rules from December 2024.",
+    "date_made": "2024-01-30",
+    "category": "Welfare and employment",
+    "status": "broken",
+    "confidence_score": 0.7,
+    "reasoning": "Attal suspended the reform himself on 30 June 2024, after the first round of the legislative election and a day before the decree was due. The existing rules were extended to 31 July instead. He said that publishing the decree would have been seen as forcing the reform through; his office said it was not buried and could be discussed again.",
+    "key_evidence": [
+      "The decree was due by 1 July 2024 and the new rules from December 2024.",
+      "The Prime Minister suspended the reform on 30 June 2024.",
+      "The planned decree would have cut the maximum benefit period from 18 to 15 months for people under 57."
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024.pdf",
+      "https://www.publicsenat.fr/actualites/politique/pourquoi-le-gouvernement-a-suspendu-la-reforme-de-lassurance-chomage",
+      "https://www.france24.com/fr/france/20240630-france-le-gouvernement-met-en-pause-sa-r%C3%A9forme-controvers%C3%A9e-de-l-assurance-ch%C3%B4mage"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024.pdf",
+      "outcome": "https://www.publicsenat.fr/actualites/politique/pourquoi-le-gouvernement-a-suspendu-la-reforme-de-lassurance-chomage"
+    }
   }
 ]

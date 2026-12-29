@@ -35,5 +35,38 @@
       "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024.pdf",
       "https://france3-regions.franceinfo.fr/grand-est/marne/reims/uniforme-a-l-ecole-pourquoi-l-experimentation-n-ira-pas-plus-loin-apres-deux-ans-d-essai-3290268.html"
     ]
+  },
+  {
+    "id": "attal-legislation-juvenile-justice-2025",
+    "law_name": "Law No. 2025-568 of 23 June 2025 on the authority of the justice system towards juvenile offenders and their parents",
+    "year": "2025",
+    "area": "Justice",
+    "description": "Private member's bill tabled by Gabriel Attal on 15 October 2024 and finally adopted on 19 May 2025. On 19 June 2025 the Constitutional Council struck down five of its fifteen articles and part of a sixth, citing the principle that criminal liability is reduced for minors according to age; the rest was promulgated on 23 June 2025.",
+    "source_url": [
+      "https://www.senat.fr/dossier-legislatif/ppl24-343.html",
+      "https://www.conseil-constitutionnel.fr/decision/2025/2025886DC.htm",
+      "https://www.franceinfo.fr/replay-jt/france-2/8-heures/justice-des-mineurs-six-articles-de-la-loi-attal-censures-par-le-conseil-constitutionnel_7326237.html"
+    ]
+  },
+  {
+    "id": "attal-legislation-abaya-ban-2023",
+    "law_name": "Ban on abaya-type dress in public schools",
+    "year": "2023",
+    "area": "Education",
+    "description": "Decision taken as Minister of National Education and applied from the 2023 school year. In September 2024 the Conseil d'État ruled that the minister could lawfully ban pupils from wearing abaya-type dress in public schools.",
+    "source_url": [
+      "https://www.conseil-etat.fr/actualites/laicite-l-interdiction-du-port-de-tenues-de-type-abaya-a-l-ecole-est-conforme-a-la-loi",
+      "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-complement-d-enquete-j-ai-decide-qu-on-ne-pourrait-plus-porter-l-abaya-a-l-ecole-les-coulisses-d-une-operation-de-communication-en-2023-qui-a-fait-bondir-la-popularite-de-gabriel-attal_8278169.html"
+    ]
+  },
+  {
+    "id": "attal-legislation-credit-cancellation-2024",
+    "law_name": "Decree of 21 February 2024 cancelling budget credits",
+    "year": "2024",
+    "area": "Public finances",
+    "description": "Decree signed as Prime Minister that cancelled the equivalent of 10 billion euros of public spending in several fields. Two parliamentary reports linked a cut of about 53 million euros in the civil security programme to the order of two Canadair aircraft instead of the four planned; franceinfo notes that the decree itself does not mention the aircraft.",
+    "source_url": [
+      "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-gouvernement-attal-a-t-il-coupe-dans-le-budget-de-la-securite-civile-entrainant-l-annulation-de-la-commande-de-deux-canadair_8063753.html"
+    ]
   }
 ]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Posts described as antisemitic or conspiracist shared on his Facebook accounts",
+    "period": "2026",
+    "category": "Public statements",
+    "description": "On 9 December 2026 Mediapart reported that at least six antisemitic or conspiracist messages written by others had been shared between June and September on Jean-Luc Mélenchon's official and personal Facebook accounts. His team said these were sharing errors by moderators and transmission errors between the candidate and his staff, that nobody involved was malicious, and that internal checks had been tightened. Mélenchon said he was sad to see Mediapart relay what he called a campaign accusing him of antisemitism.",
+    "status": "political",
+    "key_facts": [
+      "Four of the six posts were on the official page and were later deleted by LFI, according to franceinfo",
+      "Two posts on the personal account were still online on 10 December 2026, according to franceinfo",
+      "LFI attributed all six to handling errors"
+    ],
+    "source_url": [
+      "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
+      "https://www.franceinfo.fr/politique/melenchon/que-disent-les-posts-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323626.html"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Entry ban announced by Israel",
+    "period": "2026",
+    "category": "Foreign relations",
+    "description": "On 12 November 2026 Israel's foreign ministry announced that Jean-Luc Mélenchon was barred from entering the country, citing his party's \"extremely hostile position towards Israel\". Israel's foreign minister said the ban also covered LFI group chair Mathilde Panot. French foreign minister Jean-Noël Barrot called the decision \"demagogic\", while also criticising LFI's use of the Israeli-Palestinian conflict. Mélenchon said he had not asked to enter and regretted that the Israeli government was pursuing him in this way.",
+    "status": "political",
+    "key_facts": [
+      "Israel accused LFI of a position extremely hostile to Israel",
+      "France's foreign minister called the ban a demagogic decision",
+      "Mélenchon said he was banned from a territory he had not asked to enter"
+    ],
+    "source_url": [
+      "https://www.france24.com/fr/france/20261112-isra%C3%ABl-interdit-entr%C3%A9e-territoire-jean-luc-m%C3%A9lenchon-lfi-gauche-radicale-gaza-colonies",
+      "https://lcp.fr/actualites/israel-interdit-son-territoire-a-jean-luc-melenchon-la-reponse-cinglante-du-gouvernement"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Dispute with the government over the violence of 17 October 2026",
+    "period": "2026",
+    "category": "Public order",
+    "description": "After clashes and looting on the margins of the 17 October 2026 demonstrations, Prime Minister Sébastien Lecornu accused La France insoumise of political responsibility and of providing excuses to those who committed violence. Jean-Luc Mélenchon, who took part in the Paris march, criticised the policing strategy, accused the prime minister of having \"played with fire\", and said that those who shared his fight had no business in looting. Mediapart then reported that the claim that LFI was behind the movement was disputed within the intelligence services.",
+    "status": "political",
+    "key_facts": [
+      "The prime minister spoke of a dangerous and cynical reversal of responsibilities",
+      "Mélenchon called on supporters to stay out of looting and destruction",
+      "HuffPost, citing Mediapart, reported that intelligence officials contested the accusation against LFI"
+    ],
+    "source_url": [
+      "https://www.france24.com/fr/france/20261017-apr%C3%A8s-les-violences-en-marge-du-17-octobre-s%C3%A9bastien-lecornu-et-jean-luc-m%C3%A9lenchon-s-%C3%A9charpent",
+      "https://www.huffingtonpost.fr/politique/article/lfi-accusee-a-tort-pour-les-violences-du-17-octobre-cet-article-de-mediapart-fait-bondir-les-insoumis_342113.html"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Accusations of antisemitism over public statements since October 2023",
+    "period": "2023-2026",
+    "category": "Public statements",
+    "description": "Since the Hamas attack of 7 October 2023, opponents and some organisations have accused Jean-Luc Mélenchon of feeding or downplaying antisemitism. The statements cited include a June 2024 blog post calling antisemitism in France \"residual\", remarks at a February 2026 meeting on how the name Epstein is pronounced, which the human rights league LDH condemned, and a June 2026 speech saying that the form of resistance to occupation was open to discussion under international law. He rejects the accusations, says he has never failed in his duty towards the Jewish community, and says LFI has never approved methods of combat that harm defenceless civilians.",
+    "status": "political",
+    "key_facts": [
+      "In December 2023 he said he felt abandoned by those he had defended all his life",
+      "On 27 February 2026 the LDH denounced remarks with \"conspiracist and antisemitic content\"",
+      "In December 2026 he described the accusations as a campaign against him"
+    ],
+    "source_url": [
+      "https://www.francetvinfo.fr/monde/proche-orient/israel-palestine/guerre-israel-hamas-jean-luc-melenchon-se-defend-face-aux-accusations-d-antisemitisme_6229194.html",
+      "https://www.politico.eu/article/emmanuel-macron-gabriel-attal-jean-luc-melenchon-antisemitic-assault-france-left/",
+      "https://www.humanite.fr/politique/antisemitisme/prononciation-du-nom-epstein-la-ldh-condamne-les-propos-de-melenchon",
+      "https://www.20minutes.fr/politique/4231442-20260626-attaque-7-octobre-melenchon-caractere-terroriste-massacres-affaire-discute",
+      "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs"
+    ]
+  }
+]

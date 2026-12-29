@@ -283,7 +283,7 @@ def examine(slug: str) -> tuple[dict, dict[str, list[str]]]:
         if section not in validate_profile.SECTIONS:
             problems[section] = ["unknown section"]
             continue
-        current = [] if new else load(DATA / f"{slug}_{section}.json", [])
+        current = [] if new else load(section_file(slug, section), [])
         ids = {str(r.get("id")) for r in current}
         for record in records:
             key = f"{section}/{record.get('id')}"
@@ -390,6 +390,16 @@ def cmd_check(args) -> int:
     return 1 if bad else 0
 
 
+def section_file(slug: str, section: str) -> Path:
+    """Return the file the site reads for a section.
+
+    build_d1.py imports the files under the full address last, and they replace
+    the whole section, so records added to the short-prefix file would not show.
+    """
+    full = DATA / f"{SITE_SLUGS.get(slug, slug)}_{section}.json"
+    return full if full.exists() else DATA / f"{slug}_{section}.json"
+
+
 def cmd_install(args) -> int:
     total = 0
     for slug in args.slugs:
@@ -424,7 +434,7 @@ def cmd_install(args) -> int:
         elif draft.get("bio_changes") and passed("bio"):
             save(DATA / f"{slug}_bio.json", {**load(DATA / f"{slug}_bio.json"), **draft["bio_changes"]}, 2)
         for section in (CORE_SECTIONS if new else set()) | set(added):
-            path = DATA / f"{slug}_{section}.json"
+            path = section_file(slug, section)
             save(path, load(path, []) + added.get(section, []), 2)
         campaign = draft.get("campaign")
         if campaign and passed("campaign"):
@@ -432,6 +442,8 @@ def cmd_install(args) -> int:
             proposals = [p for p in campaign.get("proposals", []) if passed(f"campaign/{p['id']}")]
             bio = load(DATA / f"{slug}_bio.json")
             election["candidates"][SITE_SLUGS.get(slug, slug)] = {**campaign, "name": bio["name"], "proposals": proposals}
+            others = election.get("others", {})
+            others["names"] = [o for o in others.get("names", []) if o["name"] != bio["name"]]
             save(ELECTION, election, 2)
             print(f"  campaign: {len(proposals)}/{len(campaign.get('proposals', []))} proposals")
     print(f"{total} records {'would be ' if args.dry_run else ''}installed")

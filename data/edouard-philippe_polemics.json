@@ -25,5 +25,71 @@
     "category": "Enquête judiciaire — finances publiques locales",
     "status": "Enquête en cours devant un juge d'instruction — aucune mise en examen notifiée publiquement à ce jour",
     "source_url": "https://www.franceinfo.fr/politique/edouard-philippe/detournement-de-fonds-publics-favoritisme-prise-illegale-d-interets-ce-que-l-on-sait-de-l-enquete-a-venir-au-havre-visant-edouard-philippe-candidat-a-la-presidentielle-2027_8016002.html"
+  },
+  {
+    "id": "ep-pol-80kmh",
+    "title": "Contestation de la limitation à 80 km/h sur les routes secondaires",
+    "period": "2018-2026",
+    "category": "Politique publique",
+    "description": "Annoncée le 9 janvier 2018 et appliquée le 1er juillet 2018, la limitation à 80 km/h a été contestée par des associations d'automobilistes et de motards, des élus locaux et des ministres. Édouard Philippe la défendait au nom de la sécurité routière, en estimant qu'elle sauverait 300 à 400 vies par an. Selon LCP, la mesure a été l'un des éléments déclencheurs du mouvement des « gilets jaunes ». Le 25 juin 2026, il a déclaré ne pas s'être trompé sur l'objectif, mais qu'il procéderait autrement, en laissant plus de marge aux départements.",
+    "status": "political",
+    "key_facts": [
+      "Mesure annoncée le 9 janvier 2018, en vigueur le 1er juillet 2018",
+      "Objectif avancé par le Premier ministre : sauver 300 à 400 vies par an",
+      "Le 25 juin 2026 : « si je devais le refaire, je le referais autrement »"
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/societe/securite-routiere/limitation-de-la-vitesse-a-80-km-h/routes-secondaires-a-80-km-h-le-decret-a-ete-publie-au-journal-officiel_2806167.html",
+      "https://lcp.fr/actualites/si-je-devais-le-refaire-je-le-referais-autrement-le-mea-culpa-d-edouard-philippe-sur-les"
+    ]
+  },
+  {
+    "id": "ep-pol-diner-le-pen-2024",
+    "title": "Dîner avec Marine Le Pen révélé en juillet 2024",
+    "period": "2024",
+    "category": "Vie politique",
+    "description": "Le 9 juillet 2024, sur TF1, Édouard Philippe reconnaît avoir dîné avec Marine Le Pen, après une révélation du quotidien Libération. Il explique que tous deux se connaissaient peu et dit avoir constaté des désaccords très profonds sur de nombreux sujets. Le président du MoDem, François Bayrou, y voit un « mauvais signal à l'égard du pays ».",
+    "status": "political",
+    "key_facts": [
+      "Dîner révélé par Libération et reconnu sur TF1 le 9 juillet 2024",
+      "François Bayrou critique la démarche ; Édouard Philippe répond qu'elle ne le dérange pas"
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/elections/legislatives/edouard-philippe-admet-avoir-dine-avec-marine-le-pen-francois-bayrou-y-voit-un-mauvais-signal_6657783.html"
+    ]
+  },
+  {
+    "id": "ep-pol-presidentielle-anticipee-2025",
+    "title": "Appel à une élection présidentielle anticipée",
+    "period": "2025",
+    "category": "Vie politique",
+    "description": "Le 7 octobre 2025, après la démission du Premier ministre Sébastien Lecornu, Édouard Philippe demande sur RTL à Emmanuel Macron, dont il a été le premier chef de gouvernement, d'organiser une élection présidentielle anticipée une fois le budget 2026 adopté. Il précise ne pas être favorable à une démission immédiate et brutale. L'entourage du président écarte alors l'hypothèse d'une démission.",
+    "status": "political",
+    "key_facts": [
+      "Déclaration sur RTL le 7 octobre 2025",
+      "Départ demandé après l'adoption du budget, et non immédiatement",
+      "Hypothèse d'une démission écartée par l'entourage d'Emmanuel Macron"
+    ],
+    "source_url": [
+      "https://lcp.fr/actualites/edouard-philippe-appelle-emmanuel-macron-a-organiser-une-presidentielle-anticipee-apres",
+      "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/demission-de-sebastien-lecornu-edouard-philippe-demande-a-emmanuel-macron-d-organiser-une-election-presidentielle-anticipee-apres-l-adoption-du-budget_7537306.html"
+    ]
+  },
+  {
+    "id": "ep-pol-parquet-havre-2026",
+    "title": "Enquête du parquet du Havre visant la communauté urbaine qu'il préside",
+    "period": "2026",
+    "category": "Enquête judiciaire - finances publiques locales",
+    "description": "Le 24 novembre 2026, le parquet du Havre confirme avoir ouvert une enquête à la suite d'un signalement pour détournement de fonds publics à la communauté urbaine Le Havre Seine Métropole, présidée par Édouard Philippe. L'ancienne directrice générale adjointe Cornelia Findeisen accuse la collectivité de financer avec de l'argent public les frais liés à l'enquête parisienne sur la Cité numérique. Édouard Philippe dénonce une « vendetta judiciaire » et affirme qu'il répondra à toutes les questions de la justice. Les sources ne font état d'aucune mise en cause judiciaire personnelle d'Édouard Philippe dans cette enquête ; la présomption d'innocence s'applique.",
+    "status": "ongoing",
+    "key_facts": [
+      "Ouverture d'une enquête confirmée par le parquet du Havre le 24 novembre 2026",
+      "Enquête distincte de l'information judiciaire menée à Paris sur la Cité numérique",
+      "Édouard Philippe dénonce une « vendetta judiciaire »"
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/politique/edouard-philippe/une-enquete-ouverte-apres-un-signalement-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe_8297676.html",
+      "https://www.sudradio.fr/societe/affaire-du-havre-ce-quont-dit-aux-juges-edouard-philippe-et-la-plaignante"
+    ]
   }
 ]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "elec-1",
+    "election": "European Parliament election 2019 (France)",
+    "date": "2019-05-26",
+    "role_sought": "Member of the European Parliament, head of the Parti socialiste – Place publique list",
+    "result": "Elected",
+    "vote_share": "6.19%",
+    "source_url": [
+      "https://www.france24.com/fr/france/20240605-rapha%C3%ABl-glucksmann-ou-l-espoir-d-un-bon-r%C3%A9sultat-aux-europ%C3%A9ennes-mais-pour-quoi-faire",
+      "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "European Parliament election 2024 (France)",
+    "date": "2024-06-09",
+    "role_sought": "Member of the European Parliament, head of the Parti socialiste – Place publique list",
+    "result": "Elected",
+    "vote_share": "13.83%",
+    "source_url": [
+      "https://www.france24.com/fr/france/20240614-le-programme-du-nouveau-front-populaire-respecte-t-il-les-conditions-fix%C3%A9es-par-rapha%C3%ABl-glucksmann",
+      "https://www.france24.com/en/europe/20240626-rapha%C3%ABl-glucksmann-the-man-who-revived-france-s-centre-left"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Social-democratic primary for the 2027 presidential election",
+    "date": "2026-10-11",
+    "role_sought": "Presidential candidate of the Parti socialiste and Place publique",
+    "result": "Won in the first round",
+    "vote_share": "66.17%",
+    "source_url": [
+      "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la",
+      "https://fr.euronews.com/2026/10/12/primaire-sociale-democrate-large-victoire-de-raphael-glucksmann-des-le-premier-tour"
+    ]
+  }
+]

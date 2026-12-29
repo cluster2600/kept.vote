@@ -37,5 +37,27 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Gabriel_Attal"
     ]
+  },
+  {
+    "id": "attal-election-2022-legislative",
+    "election": "2022 French legislative election",
+    "date": "2022-06",
+    "role_sought": "Deputy for Hauts-de-Seine's 10th constituency",
+    "result": "Elected",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche/19016",
+      "https://attalpresident.fr/gabriel-attal"
+    ]
+  },
+  {
+    "id": "attal-election-2024-renaissance-congress",
+    "election": "2024 Renaissance party congress (internal party vote)",
+    "date": "2024-11-24",
+    "role_sought": "Head of the only list for the party's National Council (Conseil national)",
+    "result": "Elected",
+    "vote_share": "93.18%",
+    "source_url": [
+      "https://www.franceinfo.fr/politique/la-republique-en-marche/congres-de-renaissance-la-liste-de-gabriel-attal-seule-en-lice-obtient-93-des-voix_6916976.html"
+    ]
   }
 ]

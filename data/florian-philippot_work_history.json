@@ -1,0 +1,75 @@
+[
+  {
+    "id": "work-1",
+    "role": "President",
+    "organization": "Les Patriotes",
+    "start_date": "2017-09",
+    "end_date": null,
+    "description": "Founded Les Patriotes as an association in May 2017 while he was vice-president of the National Front, then announced on 29 September 2017 that it was becoming a political party. He still leads it.",
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/philippot-transforme-son-association-les-patriotes-en-parti-77892",
+      "https://www.franceinfo.fr/politique/florian-philippot/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of the European Parliament (Est constituency)",
+    "organization": "European Parliament",
+    "start_date": "2014-07",
+    "end_date": "2019",
+    "description": "Elected in 2014 on the National Front list. He lost the seat at the May 2019 election, when he led the list of Les Patriotes.",
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/florian-philippot-portera-le-frexit-pour-les-europeennes-82874",
+      "https://france3-regions.franceinfo.fr/grand-est/moselle/regionales-2021-dans-le-grand-est-quel-avenir-politique-pour-florian-philippot-2146513.html",
+      "https://www.franceinfo.fr/elections/europeennes/europeennes-la-liste-les-patriotes-de-florian-philippot-obtient-0-7-des-voix-selon-notre-estimation-ipsos-sopra-steria_3456961.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Regional councillor",
+    "organization": "Grand Est Regional Council (Conseil régional du Grand Est)",
+    "start_date": "2015-12",
+    "end_date": "2021",
+    "description": "Elected at the end of 2015 on the National Front list. After leaving the party in September 2017 he formed and chaired a group named Les Patriotes with ten other councillors. It was his last elected office.",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/grand-est/moselle/regionales-2021-dans-le-grand-est-quel-avenir-politique-pour-florian-philippot-2146513.html",
+      "https://www.20minutes.fr/strasbourg/2137515-20170922-apres-demission-florian-philippot-groupe-fn-scinde-deux-grand"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Municipal councillor (opposition)",
+    "organization": "Municipality of Forbach (Moselle)",
+    "start_date": "2014",
+    "end_date": "2016-01",
+    "description": "Elected to the Forbach municipal council in 2014. He resigned in early January 2016, after being elected to the regional council.",
+    "source_url": [
+      "https://www.republicain-lorrain.fr/edition-de-forbach/2016/01/04/elu-a-la-region-florian-philippot-quitte-la-ville",
+      "https://france3-regions.franceinfo.fr/grand-est/moselle/regionales-2021-dans-le-grand-est-quel-avenir-politique-pour-florian-philippot-2146513.html"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Vice-President, in charge of strategy and communication",
+    "organization": "National Front (Front national)",
+    "start_date": "2012-07",
+    "end_date": "2017-09",
+    "description": "Appointed on 12 July 2012, less than a year after joining the party. On 20 September 2017 Marine Le Pen withdrew his portfolio because he would not give up the presidency of the association Les Patriotes, and he left the party the next day.",
+    "source_url": [
+      "https://www.lefigaro.fr/flash-actu/2012/07/12/97001-20120712FILWWW00558-f-philippot-devient-vice-president-du-fn.php",
+      "https://www.france24.com/fr/20170921-france-fn-front-national-florian-philippot-depart-marine-le-pen-politique"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Strategic director",
+    "organization": "Marine Le Pen's 2012 presidential campaign",
+    "start_date": "2011-10",
+    "end_date": "2012",
+    "description": "Named strategic director of the campaign in October 2011 and became one of the candidate's main spokespeople in the media.",
+    "source_url": [
+      "https://www.lexpress.fr/politique/florian-philippot-l-enarque-qui-conseille-le-pen_1038236.html",
+      "https://www.lefigaro.fr/flash-actu/2012/07/12/97001-20120712FILWWW00558-f-philippot-devient-vice-president-du-fn.php"
+    ]
+  }
+]

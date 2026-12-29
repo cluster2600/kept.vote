@@ -1,0 +1,82 @@
+[
+  {
+    "id": "work-1",
+    "role": "Mayor of Yerres (maire de Yerres)",
+    "organization": "City of Yerres",
+    "start_date": "2026-03",
+    "end_date": null,
+    "description": "Elected mayor by the municipal council at its first meeting on 22 March 2026, after his list won the municipal election in the first round.",
+    "source_url": [
+      "https://www.yerres.fr/les-actualites/retour-sur-le-conseil-municipal-dinstallation/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "President of Debout la France",
+    "organization": "Debout la France (Debout la République until 2014)",
+    "start_date": "2008",
+    "end_date": null,
+    "description": "Founded Debout la République in 2008; the party became Debout la France in 2014. Re-elected party president in November 2019 as the only candidate, and still its president when he launched his presidential campaign in September 2026.",
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/nicolas-dupont-aignan-reelu-a-la-tete-de-debout-la-france-146978",
+      "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/je-serai-le-seul-candidat-qui-propose-de-sortir-de-l-union-europeenne-dit-nicolas-dupont-aignan-qui-se-lance-dans-sa-quatrieme-campagne-presidentielle_8201024.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of the National Assembly for Essonne (député)",
+    "organization": "National Assembly (Assemblée nationale)",
+    "start_date": "1997-06",
+    "end_date": "2024-06",
+    "description": "Six consecutive terms. Sat with the RPR group from 1997, with the UMP group from 2002, and as a non-attached member from 2007 to 2024.",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=2721",
+      "https://www.assemblee-nationale.fr/dyn/deputes/PA1206"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Mayor of Yerres (maire de Yerres)",
+    "organization": "City of Yerres",
+    "start_date": "1995",
+    "end_date": "2017",
+    "description": "First period as mayor. He gave up the office in 2017, after being re-elected to the National Assembly, because of the law against holding both mandates.",
+    "source_url": [
+      "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan",
+      "https://actu.fr/ile-de-france/yerres_91691/municipales-2026-a-yerres-olivier-clodong-ne-se-represente-pas-et-soutient-son-mentor-nicolas-dupont-aignan_63739432.html"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Deputy secretary-general",
+    "organization": "Rassemblement pour la France (RPF)",
+    "start_date": "1999",
+    "end_date": "2000",
+    "description": "Joined the party of Charles Pasqua after founding the Debout la République group inside the RPR.",
+    "source_url": [
+      "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Director of studies, then secretary for the federations",
+    "organization": "Rassemblement pour la République (RPR)",
+    "start_date": "1997",
+    "end_date": "1999-01",
+    "description": "Appointed director of studies by Alain Juppé in 1997 and secretary for the federations by Philippe Séguin in 1998. Removed in January 1999 after publicly opposing ratification of the Treaty of Amsterdam.",
+    "source_url": [
+      "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Ministerial adviser (education, then environment)",
+    "organization": "Offices of ministers François Bayrou and Michel Barnier",
+    "start_date": "1993",
+    "end_date": "1995",
+    "description": "Chief of staff, then technical adviser to François Bayrou at the education ministry, then technical adviser to environment minister Michel Barnier.",
+    "source_url": [
+      "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan"
+    ]
+  }
+]

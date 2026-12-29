@@ -1,0 +1,44 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Municipal \"zero plastic\" plan (plan « zéro plastique »)",
+    "year": "2020",
+    "area": "Environment",
+    "description": "Plan presented by the mayor to reduce the use of plastic in Cannes, adopted by the municipal council on 22 June 2020.",
+    "source_url": [
+      "https://www.cannes.com/fr/index/actualites/archives/annee-2020/david-lisnard-lance-un-grand-plan-zero-plastique-a-cannes.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Social housing programme of the City of Cannes",
+    "year": "2024",
+    "area": "Housing",
+    "description": "In September 2024 the municipal council voted for 99 additional social housing units. Earlier that year the city had announced that it was no longer on the state's list of municipalities short of their social housing targets (carence), reporting 605 units planned or built in 2020-2022, or 119.5% of its target for the period.",
+    "source_url": [
+      "https://www.cannes.com/fr/index/actualites/annee-2024/octobre/la-municipalite-s-engage-pour-le-logement-des-familles-des-actifs-et-des-foyers-modestes.html",
+      "https://www.cannes.com/fr/index/cannes-soleil/grands-articles/n-245-fevrier-2024/la-mairie-de-cannes-sort-de-la-carence-grace-a-sa-politique-dynamique-de-construction-de-logements-a-loyers-moderes.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "3.6% cut in the municipal rates of local taxes",
+    "year": "2025",
+    "area": "Local taxation",
+    "description": "On 20 February 2025 the municipality voted to lower its own rates of local tax by 3.6%. The cut covers the municipal share of the property tax and the housing tax on second homes.",
+    "source_url": [
+      "https://www.cannes.com/fr/index/cannes-soleil/grands-articles/n-257-mars-2025/la-mairie-de-cannes-baisse-les-impots-communaux-1.html",
+      "https://www.lagazettefrance.fr/article/cannes-vitrine-de-la-rigueur-benefique-de-david-lisnard"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Hydrogen buses and production station of the Cannes Lérins authority",
+    "year": "2026",
+    "area": "Transport",
+    "description": "The intercommunal authority he chairs put its first hydrogen buses into service in June 2026, supplied by a local station that produces hydrogen by electrolysis. Fourteen buses were to be introduced over the following weeks, with 41 planned in the longer term.",
+    "source_url": [
+      "https://www.cannes.com/fr/index/actualites/annee-2026/juin/les-premiers-bus-a-hydrogene-circulent-sur-le-bassin-cannois.html"
+    ]
+  }
+]

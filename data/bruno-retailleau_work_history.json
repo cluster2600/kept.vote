@@ -1,0 +1,96 @@
+[
+  {
+    "id": "work-1",
+    "role": "Deputy for Vendée (député)",
+    "organization": "National Assembly (Assemblée nationale)",
+    "start_date": "1994-11-27",
+    "end_date": "1997-04-21",
+    "description": "Sat for the 4th constituency of Vendée during the 10th legislature, without joining a parliamentary group.",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=6689",
+      "http://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA2538"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Senator for Vendée (sénateur)",
+    "organization": "Senate (Sénat)",
+    "start_date": "2004-10-01",
+    "end_date": "2024-10-21",
+    "description": "Elected in 2004 and re-elected in 2014 and 2020. His seat passed to a replacement after he joined the government.",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=6689"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "President of the General Council of Vendée (président du conseil général)",
+    "organization": "Vendée department",
+    "start_date": "2010",
+    "end_date": null,
+    "description": "Former office. He had first been elected to the general council in 1988.",
+    "source_url": [
+      "https://www.avecretailleau.fr/candidat",
+      "https://www.senat.fr/senateur/retailleau_bruno04033b.html"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "President of the Les Républicains group in the Senate (first the UMP group)",
+    "organization": "Senate (Sénat)",
+    "start_date": "2014",
+    "end_date": "2024",
+    "description": "Led the main right-wing group in the Senate until he entered the government of Michel Barnier.",
+    "source_url": [
+      "https://www.france24.com/fr/info-en-continu/20240921-bruno-retailleau-figure-d-une-droite-conservatrice-et-irritant-de-la-macronie",
+      "https://www.bfmtv.com/politique/gouvernement/gouvernement-bayrou-bruno-retailleau-conserve-le-ministere-de-l-interieur_AN-202412230528.html"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "President of the Regional Council of Pays de la Loire (président du conseil régional)",
+    "organization": "Pays de la Loire region",
+    "start_date": "2015",
+    "end_date": "2017-10",
+    "description": "Resigned because of the law on holding several offices at once and kept his seat in the Senate. Christelle Morançais succeeded him.",
+    "source_url": [
+      "https://www.avecretailleau.fr/candidat",
+      "https://www.20minutes.fr/politique/2154187-20171019-pays-loire-fait-christelle-morancais-remplace-bruno-retailleau-tete-region"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Minister of the Interior (ministre de l'Intérieur)",
+    "organization": "Government of France",
+    "start_date": "2024-09",
+    "end_date": "2025-10",
+    "description": "Appointed on 21 September 2024 in the Barnier government and kept in office on 23 December 2024 in the Bayrou government. He was named again in Sébastien Lecornu's first government in October 2025, which resigned the day after it was formed.",
+    "source_url": [
+      "https://www.france24.com/fr/info-en-continu/20240921-bruno-retailleau-figure-d-une-droite-conservatrice-et-irritant-de-la-macronie",
+      "https://www.bfmtv.com/politique/gouvernement/gouvernement-bayrou-bruno-retailleau-conserve-le-ministere-de-l-interieur_AN-202412230528.html",
+      "https://www.franceinfo.fr/monde/afrique/algerie/comment-la-france-et-l-algerie-tentent-de-tourner-la-page-de-deux-ans-de-crise-diplomatique_7993364.html"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "President of Les Républicains",
+    "organization": "Les Républicains (LR)",
+    "start_date": "2025-05-18",
+    "end_date": null,
+    "description": "Elected by party members against Laurent Wauquiez.",
+    "source_url": [
+      "https://republicains.fr/actualites/2025/05/18/election-du-president-des-republicains-resultats-du-vote/"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Senator for Vendée (sénateur)",
+    "organization": "Senate (Sénat)",
+    "start_date": "2025-11-13",
+    "end_date": null,
+    "description": "Took back his seat after leaving the government and was re-elected on 27 September 2026. Member of the committee on foreign affairs, defence and the armed forces. He is also a regional councillor of Pays de la Loire.",
+    "source_url": [
+      "https://www.senat.fr/senateur/retailleau_bruno04033b.html"
+    ]
+  }
+]

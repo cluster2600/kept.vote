@@ -8,5 +8,27 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Olivier_Becht"
     ]
+  },
+  {
+    "id": "elec-2",
+    "election": "French legislative election, Haut-Rhin 5th constituency",
+    "date": "2024-07",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "vote_share": "67%",
+    "source_url": [
+      "https://datan.fr/deputes/haut-rhin-68/depute_olivier-becht"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "French legislative election, Haut-Rhin 5th constituency",
+    "date": "2022-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "vote_share": "64.6%",
+    "source_url": [
+      "https://datan.fr/deputes/haut-rhin-68/depute_olivier-becht/legislature-16"
+    ]
   }
 ]

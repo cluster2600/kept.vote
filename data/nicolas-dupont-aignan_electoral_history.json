@@ -1,0 +1,132 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Municipal election in Yerres 2026",
+    "date": "2026-03-15",
+    "role_sought": "Mayor of Yerres (head of list)",
+    "result": "Elected",
+    "vote_share": "79.95%",
+    "source_url": [
+      "https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/11/91/91691/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Legislative election 2024, Essonne 8th constituency (second round)",
+    "date": "2024-07-07",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected",
+    "vote_share": "37.48%",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/legislatives/resultats-du-2nd-tour-des-legislatives-2024-nicolas-dupont-aignan-depute-depuis-1997-est-battu-dans-l-essonne_6652299.html"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Legislative election 2022, Essonne",
+    "date": "2022-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=2721"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Presidential election 2022 (first round)",
+    "date": "2022-04-10",
+    "role_sought": "President of the Republic",
+    "result": "Not elected (9th of 12)",
+    "vote_share": "2.06%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+      "https://www.franceinfo.fr/elections/presidentielle/resultats-presidentielle-2022-nicolas-dupont-aignan-arrive-en-9e-position-avec-2-3-des-suffrages-selon-notre-estimation-ipsos-sopra-steria_5067403.html"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "European Parliament election 2019",
+    "date": "2019-05-26",
+    "role_sought": "Member of the European Parliament (head of list)",
+    "result": "Not elected",
+    "vote_share": "3.51%",
+    "source_url": [
+      "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/europeennes-debout-la-france-obtient-3-6-des-voix-et-n-enverra-pas-de-deputes-au-parlement-europeens_3456617.html"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Legislative election 2017, Essonne 8th constituency (second round)",
+    "date": "2017-06-18",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "vote_share": "52.05%",
+    "source_url": [
+      "https://www.francetvinfo.fr/elections/presidentielle/resultats-legislatives-nicolas-dupont-aignan-reelu-dans-son-fief-en-essonne_2237771.html"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Presidential election 2017 (first round)",
+    "date": "2017-04-23",
+    "role_sought": "President of the Republic",
+    "result": "Not elected (6th)",
+    "vote_share": "4.70%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm",
+      "https://www.france24.com/fr/20170429-france-presidentielle-fn-marine-le-pen-nicolas-dupont-aignan-premier-ministre"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "Legislative election 2012, Essonne",
+    "date": "2012-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=2721"
+    ]
+  },
+  {
+    "id": "elec-9",
+    "election": "Presidential election 2012 (first round)",
+    "date": "2012-04-22",
+    "role_sought": "President of the Republic",
+    "result": "Not elected",
+    "vote_share": "1.79%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm",
+      "https://www.franceinfo.fr/elections/presidentielle/resultats-presidentielle-2022-nicolas-dupont-aignan-arrive-en-9e-position-avec-2-3-des-suffrages-selon-notre-estimation-ipsos-sopra-steria_5067403.html"
+    ]
+  },
+  {
+    "id": "elec-10",
+    "election": "Legislative election 2007, Essonne",
+    "date": "2007-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=2721"
+    ]
+  },
+  {
+    "id": "elec-11",
+    "election": "Legislative election 2002, Essonne",
+    "date": "2002-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=2721"
+    ]
+  },
+  {
+    "id": "elec-12",
+    "election": "Legislative election 1997, Essonne",
+    "date": "1997-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=2721"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "work-1",
+    "role": "Founder",
+    "organization": "La France humaniste (LFH)",
+    "start_date": "2025-06",
+    "end_date": null,
+    "description": "Announced the creation of his own political party in June 2025, two years before the presidential election. The movement publishes the programme on which he is standing in 2027.",
+    "source_url": [
+      "https://www.euronews.com/2025/06/25/former-french-prime-minister-dominique-de-villepin-launches-humanist-political-party",
+      "https://lafrancehumaniste.fr/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Founder and president",
+    "organization": "République solidaire",
+    "start_date": "2010-06",
+    "end_date": "2011-09",
+    "description": "Launched the party on 19 June 2010. He left its presidency in September 2011, saying he wanted to place himself outside any party responsibility ahead of the 2012 election.",
+    "source_url": [
+      "http://www.lefigaro.fr/flash-actu/2011/09/19/97001-20110919FILWWW00631-villepin-quitte-la-presidence-de-son-parti.php"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Prime Minister (Premier ministre)",
+    "organization": "Government of France",
+    "start_date": "2005-05",
+    "end_date": "2007-05",
+    "description": "Head of government under President Jacques Chirac. The National Assembly approved his general policy statement on 8 June 2005 by 363 votes to 178.",
+    "source_url": [
+      "https://unidivers.fr/dominique-de-villepin-candidature-presidentielle-programme-parrainages/",
+      "http://www.assemblee-nationale.fr/12/scrutins/jo0794.asp"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Minister of the Interior (ministre de l'Intérieur)",
+    "organization": "Government of France",
+    "start_date": "2004",
+    "end_date": "2005",
+    "description": "Interior minister under President Jacques Chirac, between his posts as foreign minister and Prime Minister.",
+    "source_url": [
+      "https://lafrancehumaniste.fr/dominique-de-villepin.html"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Minister of Foreign Affairs (ministre des Affaires étrangères)",
+    "organization": "Government of France",
+    "start_date": "2002-05",
+    "end_date": "2004-03",
+    "description": "Foreign minister under President Jacques Chirac. On 14 February 2003 he set out France's opposition to military action in Iraq before the UN Security Council.",
+    "source_url": [
+      "https://www.lcp.fr/actualites/dominique-de-villepin-nous-voulons-etre-presents-en-2027-429413",
+      "https://lafrancehumaniste.fr/dominique-de-villepin.html"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Secretary-General of the Presidency (secrétaire général de la présidence de la République)",
+    "organization": "Élysée Palace",
+    "start_date": "1995",
+    "end_date": "2002",
+    "description": "Headed the staff of the presidency under Jacques Chirac.",
+    "source_url": [
+      "https://lafrancehumaniste.fr/dominique-de-villepin.html"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Chief of staff to the foreign minister (directeur de cabinet)",
+    "organization": "Ministry of Foreign Affairs",
+    "start_date": "1993",
+    "end_date": "1995",
+    "description": "Chief of staff to Alain Juppé, then Minister of Foreign Affairs.",
+    "source_url": [
+      "https://lafrancehumaniste.fr/dominique-de-villepin.html"
+    ]
+  }
+]

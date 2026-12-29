@@ -1,0 +1,52 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Replace the 2012 'Valls circular' on residence permits for undocumented foreigners",
+    "description": "In a speech to prefects on 8 October 2024, the interior minister said a new circular would replace the 2012 text that guided prefects on exceptional admission to residence, and asked them to grant fewer permits.",
+    "date_made": "2024-10-08",
+    "category": "Immigration",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The commitment was to issue a new circular in place of the 2012 one. The new circular was published in January 2025, a little over three months later. It sets stricter criteria, including at least seven years in France. The verdict covers the issue of the text, not its effect on the number of permits.",
+    "key_evidence": [
+      "Public Sénat reported in October 2024 that one of two new circulars would replace the 2012 Valls circular",
+      "RFI detailed the new circular on 24 January 2025, with the expected stay rising from five to seven years"
+    ],
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/immigration-labrogation-de-la-circulaire-valls-voulue-par-bruno-retailleau-va-t-elle-avoir-un-effet-sur-le-nombre-de-regularisations",
+      "https://www.rfi.fr/fr/france/20250124-france-le-d%C3%A9tail-de-la-circulaire-retailleau-qui-durcit-les-conditions-de-r%C3%A9gularisation-des-sans-papiers"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.publicsenat.fr/actualites/politique/immigration-labrogation-de-la-circulaire-valls-voulue-par-bruno-retailleau-va-t-elle-avoir-un-effet-sur-le-nombre-de-regularisations",
+      "outcome": "https://www.rfi.fr/fr/france/20250124-france-le-d%C3%A9tail-de-la-circulaire-retailleau-qui-durcit-les-conditions-de-r%C3%A9gularisation-des-sans-papiers"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Pass a law against drug trafficking that creates a national prosecutor's office for organised crime",
+    "description": "In Marseille on 8 November 2024, the interior minister and Justice Minister Didier Migaud presented about thirty measures against drug trafficking, including a national prosecutor's office for organised crime, to be put to Parliament early the next year.",
+    "date_made": "2024-11-08",
+    "category": "Security and justice",
+    "status": "kept",
+    "confidence_score": 0.75,
+    "reasoning": "Parliament passed the law on 29 April 2025 and it was enacted on 13 June 2025, after the Constitutional Council struck down part of it. According to the Ministry of Justice, the text creates the national prosecutor's office, due to start in January 2026. The verdict covers the law and the creation of the office, not the effect on trafficking, and does not extend to every one of the thirty measures.",
+    "key_evidence": [
+      "The plan of 8 November 2024 included a national prosecutor's office for organised crime",
+      "Law no. 2025-532 was enacted on 13 June 2025",
+      "The Ministry of Justice says the text creates the office (Pnaco), planned for January 2026"
+    ],
+    "source_url": [
+      "https://www.rfi.fr/fr/france/20241109-france-retailleau-et-migaud-d%C3%A9voilent-leur-plan-contre-le-narcotrafic-malgr%C3%A9-le-scepticisme",
+      "https://www.senat.fr/dossier-legislatif/ppl23-735.html",
+      "https://www.justice.gouv.fr/actualites/actualite/adoption-loi-contre-narcotrafic-points-cles"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.rfi.fr/fr/france/20241109-france-retailleau-et-migaud-d%C3%A9voilent-leur-plan-contre-le-narcotrafic-malgr%C3%A9-le-scepticisme",
+      "outcome": "https://www.senat.fr/dossier-legislatif/ppl23-735.html"
+    }
+  }
+]

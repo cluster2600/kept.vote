@@ -1,26 +1,87 @@
 [
   {
-    "id": "eu-parliamentary-assistants-embezzlement",
-    "case": "Affaire des assistants parlementaires du Front national au Parlement européen (détournement de fonds publics)",
-    "period": "2004–2016 (faits) ; condamnation 1re instance 31 mars 2025 ; procès en appel 13 janvier – 12 février 2026",
-    "type": "appeal",
-    "description": "Marine Le Pen et le Rassemblement national (ex-Front national) sont poursuivis pour avoir mis en place, entre 2004 et 2016, un système alléguant l'emploi d'assistants parlementaires d'eurodéputés FN rémunérés sur des fonds du Parlement européen alors qu'ils travaillaient en réalité pour le parti. Le 31 mars 2025, le tribunal correctionnel de Paris l'a déclarée coupable de détournement de fonds publics. Elle a interjeté appel ; le procès en appel s'est tenu du 13 janvier au 12 février 2026 et la décision a été mise en délibéré.",
+    "id": "jus-1",
+    "case": "European Parliament assistants of the Front National (affaire des assistants parlementaires du Front National)",
+    "period": "2004-2016 (facts); 2025-present (judgments and appeals)",
+    "type": "criminal",
+    "description": "Marine Le Pen was prosecuted for embezzlement of public funds (détournement de fonds publics) as a Member of the European Parliament and for complicity in it as party president. The courts examined whether assistants paid by the European Parliament in fact worked for the national party. She was convicted at first instance on 31 March 2025 and again on appeal on 7 July 2026. All the defendants convicted on appeal have appealed to the Cour de cassation.",
     "status": "appeal_pending",
-    "outcome": "Condamnation de première instance (31 mars 2025) : 4 ans d'emprisonnement dont 2 ans avec sursis (la partie ferme aménageable sous bracelet électronique), 100 000 € d'amende, et 5 ans d'inéligibilité avec exécution provisoire (immédiate). Cette condamnation est NON DÉFINITIVE, frappée d'appel. En appel, le parquet général a requis le 3 février 2026 4 ans d'emprisonnement dont 1 an ferme, 100 000 € d'amende et 5 ans d'inéligibilité, mais SANS exécution provisoire. L'arrêt de la cour d'appel est attendu le 7 juillet 2026. Au 16 juin 2026, le verdict d'appel N'A PAS encore été rendu et n'est donc pas connu.",
-    "court": "Tribunal correctionnel de Paris (1re instance) ; Cour d'appel de Paris (appel)",
-    "presumption_note": "La condamnation de mars 2025 est non définitive car frappée d'appel : Marine Le Pen est présumée innocente tant que l'arrêt d'appel n'a pas été rendu (délibéré au 7 juillet 2026). L'exécution provisoire de l'inéligibilité prononcée en première instance la rendait toutefois immédiatement inéligible dans l'attente de l'appel.",
+    "outcome": "First instance, 31 March 2025: four years in prison, two of them suspended, a 100,000 euro fine and five years of ineligibility applied immediately. Appeal, 7 July 2026: guilt upheld; three years in prison, two of them suspended, a 100,000 euro fine and 45 months of ineligibility, 30 of them suspended. Her cassation appeal is due to be heard on 4 March 2027.",
+    "court": "Tribunal judiciaire de Paris (2025); Cour d'appel de Paris (2026); Cour de cassation (pending)",
+    "presumption_note": "The conviction is not final. The cassation appeal is suspensive and Marine Le Pen is presumed innocent until the Cour de cassation rules. She denies wrongdoing.",
     "key_facts": [
-      "Condamnation de 1re instance le 31 mars 2025 : 4 ans dont 2 avec sursis, 100 000 € d'amende, 5 ans d'inéligibilité avec exécution provisoire.",
-      "L'exécution provisoire de l'inéligibilité, fondée sur la loi de 2016 sur la moralisation de la vie publique, prend effet immédiatement malgré l'appel, l'empêchant a priori de se présenter à la présidentielle de 2027.",
-      "Procès en appel devant la cour d'appel de Paris du 13 janvier au 12 février 2026 ; réquisitions du parquet général le 3 février 2026 : 5 ans d'inéligibilité SANS exécution provisoire.",
-      "Arrêt de la cour d'appel mis en délibéré et attendu le 7 juillet 2026 à 13h30 ; au 16 juin 2026 il n'est pas encore rendu."
+      "The court of appeal put the diverted funds at 2.8 million euros and found that the MEPs concerned did not enrich themselves personally.",
+      "The court of appeal acquitted defendants for certain periods, finding that the conditions of the offences were not met.",
+      "16 December 2026: the Cour de cassation declined to refer eleven priority constitutional questions (QPC) raised by her defence.",
+      "18 December 2026: she said she saw no reason for now to withdraw her cassation appeal.",
+      "The ruling is expected about four weeks after the hearing, in late March or early April 2027."
     ],
     "source_url": [
-      "https://www.publicsenat.fr/actualites/politique/proces-rn-marine-le-pen-et-8-eurodeputes-reconnus-coupables-de-detournement-de-fonds-publics",
-      "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-condamnee-a-quatre-ans-de-prison-et-cinq-ans-d-ineligibilite-avec-execution-provisoire-au-proces-des-assistants-parlementaires-du-fn_7157157.html",
-      "https://www.france24.com/fr/france/20260211-proc%C3%A8s-rn-marine-le-pen-dans-l-attente-de-la-date-de-la-d%C3%A9cision-en-appel",
-      "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-argent-public-a-ete-siphonne-goutte-apres-goutte-au-proces-en-appel-de-marine-le-pen-cinq-ans-d-ineligibilite-requis-mais-sans-execution-provisoire_7781789.html",
-      "https://fr.wikipedia.org/wiki/Affaire_des_assistants_parlementaires_du_Front_national_au_Parlement_europ%C3%A9en"
+      "https://www.cours-appel.justice.fr/sites/default/files/2026-07/20260707%20-%20CA%20Paris%20-%20CP.pdf",
+      "https://www.leclubdesjuristes.com/justice/affaire-des-assistants-parlementaires-du-fn-coup-darret-a-la-candidature-de-marine-le-pen-16827/",
+      "https://lcp.fr/actualites/justice-marine-le-pen-condamnee-a-cinq-ans-d-ineligibilite-avec-execution-immediate-pour",
+      "https://www.leclubdesjuristes.com/justice/affaire-des-assistants-du-fn-les-multiples-pourvois-vont-ils-ralentir-la-procedure-17134/",
+      "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/",
+      "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
+      "https://www.lalibre.be/dernieres-depeches/2026/12/18/proces-marine-le-pen-marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-HU44XDZOHRB45IKQTICYXES2MA/",
+      "https://www.publicsenat.fr/actualites/politique/presidentielle-marine-le-pen-est-candidate-et-se-pourvoit-en-cassation"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Le Pen v. prefect of Pas-de-Calais: loss of her departmental council seat",
+    "period": "2025",
+    "type": "administrative",
+    "description": "After the first-instance sentence of ineligibility with immediate effect, the prefect of Pas-de-Calais declared Marine Le Pen to have resigned automatically from her seat as departmental councillor (conseillère départementale) by an order of 10 April 2025. She challenged the order, first before the administrative court in Lille and then before the Conseil d'État.",
+    "status": "other",
+    "outcome": "On 10 November 2025 the Conseil d'État declined to refer her constitutional question and confirmed the loss of the seat.",
+    "court": "Tribunal administratif de Lille; Conseil d'État",
+    "presumption_note": "This is an administrative case about the effect of the sentence on a local mandate. It does not decide guilt in the criminal case, which is still before the Cour de cassation.",
+    "key_facts": [
+      "31 March 2025: ineligibility of five years with immediate effect ordered at first instance.",
+      "10 April 2025: the prefect's order ended her departmental mandate.",
+      "10 November 2025: the Conseil d'État rejected her challenge."
+    ],
+    "source_url": [
+      "https://www.conseil-etat.fr/actualites/execution-provisoire-d-une-peine-d-ineligibilite-le-conseil-d-etat-confirme-la-demission-d-office-de-mme-marine-le-pen-de-son-mandat-de-conseille"
+    ]
+  },
+  {
+    "id": "jus-3",
+    "case": "Le Pen v. HATVP: assessment of her 2017 declaration of assets",
+    "period": "2017-2019",
+    "type": "administrative",
+    "description": "After her election as a deputy in 2017, the authority for transparency in public life (HATVP) found that Marine Le Pen's declaration of assets was not exhaustive, accurate and sincere, and published that assessment. She asked the Conseil d'État to annul it.",
+    "status": "other",
+    "outcome": "On 19 July 2019 the Conseil d'État rejected her request, ruling that the authority had not made an incorrect assessment of her assets.",
+    "court": "Conseil d'État",
+    "presumption_note": "This was an administrative ruling on the authority's published assessment, not a criminal conviction.",
+    "key_facts": [
+      "The HATVP published its assessment together with her declaration after an exchange with her.",
+      "The Conseil d'État did not find the assessment unlawful."
+    ],
+    "source_url": [
+      "https://www.conseil-etat.fr/actualites/declaration-de-patrimoine-de-marine-le-pen"
+    ]
+  },
+  {
+    "id": "jus-4",
+    "case": "Le Pen v. European Parliament (T-86/17 and C-525/18 P): repayment of assistance funds",
+    "period": "2016-2019",
+    "type": "administrative (EU courts)",
+    "description": "On 5 December 2016 the Secretary-General of the European Parliament decided to recover 298,497.87 euros from Marine Le Pen, considered to have been wrongly paid for one parliamentary assistant between December 2010 and February 2016. She asked the EU courts to annul the decision.",
+    "status": "other",
+    "outcome": "The General Court dismissed her action on 19 June 2018 and the Court of Justice rejected her appeal on 21 May 2019, ordering her to pay the costs of the appeal.",
+    "court": "General Court of the European Union; Court of Justice of the European Union",
+    "presumption_note": "These rulings concern the recovery of money by the European Parliament. They are not criminal findings.",
+    "key_facts": [
+      "The Parliament held that no proof of the assistant's parliamentary work had been provided.",
+      "Marine Le Pen argued, among other points, that she had not been heard in person and had not received the report of the anti-fraud office OLAF.",
+      "The Court of Justice found her appeal partly manifestly inadmissible and partly manifestly unfounded."
+    ],
+    "source_url": [
+      "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62017TJ0086",
+      "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62018CO0525"
     ]
   },
   {

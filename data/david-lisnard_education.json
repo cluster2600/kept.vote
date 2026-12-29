@@ -1,0 +1,21 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "Sciences Po Bordeaux",
+    "qualification": "Graduate in political science",
+    "years": "1992",
+    "source_url": [
+      "https://www.unenouvelleenergie.fr/david-lisnard/",
+      "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "Université Paris-Panthéon-Assas",
+    "qualification": "Degree in public law",
+    "years": "",
+    "source_url": [
+      "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-cinq-choses-a-savoir-sur-david-lisnard-revelation-de-la-campagne-2478069.html"
+    ]
+  }
+]

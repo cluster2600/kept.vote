@@ -193,5 +193,30 @@
       "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2012",
       "https://www.slate.fr/france/53833/marine-le-pen-score-vote"
     ]
+  },
+  {
+    "id": "prom-12",
+    "title": "Vote to bring down the next government, whoever leads it (October 2025)",
+    "description": "On 8 October 2025, as president of the RN group in the Assemblée nationale, Marine Le Pen said the Rassemblement National would vote to censure the next government, whatever its make-up and even if the pension reform were suspended.",
+    "date_made": "2025-10-08",
+    "category": "parliamentary position (confidence votes)",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The commitment was to vote for censure, not to secure a majority for it. On 16 October 2025 all 123 RN deputies voted for the motion tabled by La France insoumise, and all of them voted for the RN's own motion, which Marine Le Pen defended. Both motions failed, with 271 and 144 votes against the 289 needed, so the government of Sébastien Lecornu stayed in office.",
+    "key_evidence": [
+      "8 October 2025: she said the RN would censure the next government, whatever it was.",
+      "16 October 2025: 123 of 123 RN deputies voted for the LFI motion, which received 271 votes out of the 289 needed.",
+      "16 October 2025: the RN motion, defended by Marine Le Pen, received 144 votes and was rejected."
+    ],
+    "source_url": [
+      "https://lcp.fr/actualites/je-censure-tout-la-plaisanterie-a-assez-dure-lance-marine-le-pen-407193",
+      "https://lcp.fr/actualites/motions-de-censure-lfi-et-rn-rejetees-par-l-assemblee-nationale-qui-a-vote-quoi-409502"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://lcp.fr/actualites/je-censure-tout-la-plaisanterie-a-assez-dure-lance-marine-le-pen-407193",
+      "outcome": "https://lcp.fr/actualites/motions-de-censure-lfi-et-rn-rejetees-par-l-assemblee-nationale-qui-a-vote-quoi-409502"
+    }
   }
 ]

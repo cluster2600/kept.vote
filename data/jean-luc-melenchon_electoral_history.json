@@ -1,0 +1,89 @@
+[
+  {
+    "id": "elec-1",
+    "election": "French presidential election 2022, first round",
+    "date": "2022-04",
+    "role_sought": "President of the Republic",
+    "result": "Not elected (third in the first round, 7,712,520 votes)",
+    "vote_share": "21.95%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+      "https://www.bbc.com/news/world-europe-61737537"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "French legislative election 2017, Bouches-du-Rhône 4th constituency",
+    "date": "2017-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA2150",
+      "http://www.assemblee-nationale.fr/sycomore/fiche.asp?num_dept=19278"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "French presidential election 2017, first round",
+    "date": "2017-04",
+    "role_sought": "President of the Republic",
+    "result": "Not elected (fourth in the first round, 7,059,951 votes)",
+    "vote_share": "19.58%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm",
+      "https://lcp.fr/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "French presidential election 2012, first round",
+    "date": "2012-04",
+    "role_sought": "President of the Republic",
+    "result": "Not elected (fourth in the first round, 3,984,822 votes)",
+    "vote_share": "11.1%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "European Parliament election 2009",
+    "date": "2009",
+    "role_sought": "Member of the European Parliament",
+    "result": "Elected",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-61737537",
+      "https://www.senat.fr/senateur/melenchon_jean_luc86039k.html"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Senate election 2004, Essonne",
+    "date": "2004-09-26",
+    "role_sought": "Senator",
+    "result": "Elected",
+    "source_url": [
+      "https://www.senat.fr/senateur/melenchon_jean_luc86039k.html"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Senate election 1995, Essonne",
+    "date": "1995-09-24",
+    "role_sought": "Senator",
+    "result": "Re-elected",
+    "source_url": [
+      "https://www.senat.fr/senateur/melenchon_jean_luc86039k.html"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "Senate election 1986, Essonne",
+    "date": "1986-09-28",
+    "role_sought": "Senator",
+    "result": "Elected",
+    "source_url": [
+      "https://www.senat.fr/senateur/melenchon_jean_luc86039k.html"
+    ]
+  }
+]

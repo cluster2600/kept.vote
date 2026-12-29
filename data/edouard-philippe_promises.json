@@ -143,5 +143,177 @@
       "https://ep2026.fr/programme/",
       "https://pourquituvotes.fr/municipales-2026/le-havre/candidats/philippe/"
     ]
+  },
+  {
+    "id": "ep-prom-pm-deficit-2017",
+    "title": "Ramener le déficit public sous 3 % du PIB dès 2017",
+    "description": "Dans sa déclaration de politique générale du 4 juillet 2017, le Premier ministre fixe l'objectif de ramener le déficit public sous la barre des 3 % dès l'année 2017.",
+    "date_made": "2017-07-04",
+    "category": "Finances publiques",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "Selon le chiffre publié par l'Insee le 26 mars 2018, le déficit public est passé de 3,4 % du PIB en 2016 à 2,6 % en 2017, soit sous le seuil annoncé. Le jugement repose sur cette première publication ; les révisions statistiques ultérieures n'ont pas été examinées ici. L'objectif portait sur la seule année 2017.",
+    "key_evidence": [
+      "Objectif énoncé devant l'Assemblée nationale le 4 juillet 2017",
+      "Déficit public de 2,6 % du PIB en 2017 selon l'Insee (publication du 26 mars 2018)"
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-extraordinaire-de-2016-2017/seance-du-mardi-04-juillet-2017.pdf",
+      "https://www.franceinfo.fr/economie/deficit/le-deficit-francais-passe-sous-la-barre-des-3-une-premiere-depuis-2007_2674826.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-extraordinaire-de-2016-2017/seance-du-mardi-04-juillet-2017.pdf",
+      "outcome": "https://www.franceinfo.fr/economie/deficit/le-deficit-francais-passe-sous-la-barre-des-3-une-premiere-depuis-2007_2674826.html"
+    }
+  },
+  {
+    "id": "ep-prom-pm-vaccins-2018",
+    "title": "Rendre obligatoires en 2018 les vaccins de la petite enfance recommandés",
+    "description": "Dans sa déclaration de politique générale du 4 juillet 2017, le Premier ministre annonce que les vaccins pour la petite enfance unanimement recommandés par les autorités de santé deviendront obligatoires l'année suivante.",
+    "date_made": "2017-07-04",
+    "category": "Santé",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "Onze vaccins, contre trois auparavant, sont obligatoires pour les enfants nés à compter du 1er janvier 2018. L'échéance annoncée, l'année 2018, a été respectée. La mesure a été contestée par une partie des parents.",
+    "key_evidence": [
+      "Annonce devant l'Assemblée nationale le 4 juillet 2017",
+      "Passage de trois à onze vaccins obligatoires pour les enfants nés à compter du 1er janvier 2018"
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-extraordinaire-de-2016-2017/seance-du-mardi-04-juillet-2017.pdf",
+      "https://www.franceinfo.fr/sante/vaccins/vaccins-obligatoires-cinq-articles-a-lire-pour-comprendre-la-reforme-mise-en-place-le-1er-janvier_2545303.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-extraordinaire-de-2016-2017/seance-du-mardi-04-juillet-2017.pdf",
+      "outcome": "https://www.franceinfo.fr/sante/vaccins/vaccins-obligatoires-cinq-articles-a-lire-pour-comprendre-la-reforme-mise-en-place-le-1er-janvier_2545303.html"
+    }
+  },
+  {
+    "id": "ep-prom-pm-prisons-15000",
+    "title": "Construire 15 000 places de prison supplémentaires",
+    "description": "Dans sa déclaration de politique générale du 4 juillet 2017, le Premier ministre reprend l'engagement du président de la République de construire 15 000 places de prison supplémentaires et affirme qu'il « sera tenu ».",
+    "date_made": "2017-07-04",
+    "category": "Justice",
+    "status": "broken",
+    "confidence_score": 0.7,
+    "reasoning": "En 2025, le ministère de la Justice reconnaissait que 4 500 des 15 000 places prévues avaient été livrées. Fin 2024, le ministre de la Justice Didier Migaud avait déclaré que l'objectif ne serait pas atteint en 2027 et que 6 421 places, soit 42 %, seraient alors réalisées. Édouard Philippe n'avait pas fixé de date dans ce passage de son discours et a quitté Matignon en juillet 2020.",
+    "key_evidence": [
+      "Engagement devant l'Assemblée nationale le 4 juillet 2017 : « Il sera tenu »",
+      "4 500 places livrées sur 15 000 selon le ministère de la Justice en 2025",
+      "6 421 places attendues en 2027, soit 42 % de l'objectif, selon Didier Migaud fin 2024"
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-extraordinaire-de-2016-2017/seance-du-mardi-04-juillet-2017.pdf",
+      "https://www.franceinfo.fr/societe/justice/prisons-avec-86-645-detenus-en-france-au-1er-fevrier-2026-la-surpopulation-carcerale-s-eleve-a-136-en-moyenne-un-nouveau-record_7840730.html",
+      "https://www.franceinfo.fr/societe/prisons/surpopulation-carcerale-sept-questions-sur-les-prisons-en-prefabrique-lancees-par-gerald-darmanin_7189359.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-extraordinaire-de-2016-2017/seance-du-mardi-04-juillet-2017.pdf",
+      "outcome": "https://www.franceinfo.fr/societe/justice/prisons-avec-86-645-detenus-en-france-au-1er-fevrier-2026-la-surpopulation-carcerale-s-eleve-a-136-en-moyenne-un-nouveau-record_7840730.html"
+    }
+  },
+  {
+    "id": "ep-prom-pm-taxe-habitation",
+    "title": "Supprimer la taxe d'habitation sur les résidences principales pour tous",
+    "description": "Dans sa déclaration de politique générale du 12 juin 2019, le Premier ministre confirme que la taxe d'habitation sur les résidences principales sera intégralement supprimée pour l'ensemble des Français : en 2020 pour les 80 % les plus modestes, puis progressivement au cours des trois années suivantes pour les 20 % restants.",
+    "date_made": "2019-06-12",
+    "category": "Fiscalité",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "Le site officiel Service Public indique que la taxe d'habitation sur les résidences principales est supprimée depuis le 1er janvier 2023. L'étape finale est intervenue après le départ d'Édouard Philippe de Matignon, en juillet 2020. La taxe reste due sur les résidences secondaires, que l'engagement ne visait pas.",
+    "key_evidence": [
+      "Engagement confirmé devant l'Assemblée nationale le 12 juin 2019",
+      "Taxe supprimée sur les résidences principales depuis le 1er janvier 2023 selon Service Public"
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-12-juin-2019.pdf",
+      "https://www.service-public.fr/particuliers/vosdroits/F42"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-12-juin-2019.pdf",
+      "outcome": "https://www.service-public.fr/particuliers/vosdroits/F42"
+    }
+  },
+  {
+    "id": "ep-prom-pm-pma-2019",
+    "title": "Ouvrir la procréation médicalement assistée à toutes les femmes",
+    "description": "Dans sa déclaration de politique générale du 12 juin 2019, le Premier ministre annonce un projet de loi de bioéthique autorisant la PMA pour toutes les femmes, présenté en Conseil des ministres fin juillet 2019 et débattu au Parlement à partir de la fin septembre.",
+    "date_made": "2019-06-12",
+    "category": "Société",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "La loi de bioéthique, votée définitivement le 29 juin 2021 et publiée au Journal officiel du 3 août 2021, ouvre la PMA aux couples de femmes et aux femmes célibataires. L'adoption est intervenue après le départ d'Édouard Philippe de Matignon, en juillet 2020, sous le gouvernement suivant.",
+    "key_evidence": [
+      "Annonce devant l'Assemblée nationale le 12 juin 2019",
+      "Vote définitif du Parlement le 29 juin 2021 et publication au Journal officiel du 3 août 2021"
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-12-juin-2019.pdf",
+      "https://www.franceinfo.fr/sante/biologie-genetique/la-loi-bioethique-ouvrant-le-droit-a-la-pma-a-ete-promulguee_4725907.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-12-juin-2019.pdf",
+      "outcome": "https://www.franceinfo.fr/sante/biologie-genetique/la-loi-bioethique-ouvrant-le-droit-a-la-pma-a-ete-promulguee_4725907.html"
+    }
+  },
+  {
+    "id": "ep-prom-pm-charbon-2022",
+    "title": "Fermer les centrales à charbon d'ici à 2022",
+    "description": "Dans sa déclaration de politique générale du 12 juin 2019, le Premier ministre indique que les centrales à charbon de Gardanne, Saint-Avold, Cordemais et du Havre fermeront d'ici à 2022.",
+    "date_made": "2019-06-12",
+    "category": "Énergie",
+    "status": "compromise",
+    "confidence_score": 0.7,
+    "reasoning": "En juin 2022, Cordemais (Loire-Atlantique) était la dernière centrale à charbon encore en activité en France, avec un sursis jusqu'en 2026 au plus tard. Saint-Avold avait cessé son activité le 31 mars 2022, mais le gouvernement envisageait alors sa remise en service pour l'hiver. L'engagement a donc été tenu en partie à l'échéance annoncée, après le départ d'Édouard Philippe de Matignon en juillet 2020. La situation postérieure à 2022 n'a pas été examinée ici.",
+    "key_evidence": [
+      "Annonce devant l'Assemblée nationale le 12 juin 2019",
+      "Arrêt de la centrale de Saint-Avold le 31 mars 2022, avec une remise en service envisagée",
+      "Cordemais encore en activité en juin 2022, avec un sursis jusqu'en 2026 au plus tard"
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-12-juin-2019.pdf",
+      "https://www.franceinfo.fr/environnement/energie/crise-de-l-energie-de-l-abandon-du-charbon-a-la-possible-reouverture-de-la-centrale-de-saint-avold-retour-sur-une-promesse-d-emmanuel-macron_5223562.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-12-juin-2019.pdf",
+      "outcome": "https://www.franceinfo.fr/environnement/energie/crise-de-l-energie-de-l-abandon-du-charbon-a-la-possible-reouverture-de-la-centrale-de-saint-avold-retour-sur-une-promesse-d-emmanuel-macron_5223562.html"
+    }
+  },
+  {
+    "id": "ep-prom-pm-retraite-universelle",
+    "title": "Instaurer un système universel de retraite",
+    "description": "Dans sa déclaration de politique générale du 12 juin 2019, le Premier ministre annonce la mise en place très progressive d'un système universel de retraite remplaçant quarante-deux régimes, avec les mêmes règles pour tous.",
+    "date_made": "2019-06-12",
+    "category": "Retraites",
+    "status": "broken",
+    "confidence_score": 0.8,
+    "reasoning": "Édouard Philippe a engagé la responsabilité de son gouvernement sur le projet de loi le 29 février 2020. La réforme a été suspendue en mars 2020, au début de la pandémie de Covid-19, et n'était pas en place à son départ de Matignon en juillet 2020. En juin 2021, le président Emmanuel Macron a estimé qu'elle ne pouvait pas être reprise en l'état.",
+    "key_evidence": [
+      "Annonce devant l'Assemblée nationale le 12 juin 2019",
+      "Recours à l'article 49, alinéa 3, le 29 février 2020",
+      "Réforme suspendue en mars 2020 et déclarée non reprise en l'état en juin 2021"
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-12-juin-2019.pdf",
+      "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/la-reforme-des-retraites-est-morte-et-enterree-selon-la-cgt-qui-reste-extremement-vigilante_4649627.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-12-juin-2019.pdf",
+      "outcome": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/la-reforme-des-retraites-est-morte-et-enterree-selon-la-cgt-qui-reste-extremement-vigilante_4649627.html"
+    }
   }
 ]

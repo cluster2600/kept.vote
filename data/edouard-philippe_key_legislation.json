@@ -43,5 +43,49 @@
     "role": "Maire porteur du projet",
     "status": "En cours",
     "source_url": "https://ep2026.fr/programme/"
+  },
+  {
+    "id": "ep-leg-pm-80kmh-2018",
+    "law_name": "Décret abaissant à 80 km/h la vitesse maximale sur les routes secondaires",
+    "year": "2018",
+    "area": "Sécurité routière",
+    "description": "Décret signé par Édouard Philippe, Premier ministre, le 15 juin 2018 et publié au Journal officiel dans la nuit du 16 au 17 juin. Il ramène de 90 à 80 km/h la vitesse maximale autorisée sur environ 400 000 kilomètres de routes à double sens sans séparateur central, à compter du 1er juillet 2018.",
+    "source_url": [
+      "https://www.franceinfo.fr/societe/securite-routiere/limitation-de-la-vitesse-a-80-km-h/edouard-philippe-a-signe-le-decret-officialisant-la-limitation-a-80km-h_2803505.html",
+      "https://www.franceinfo.fr/societe/securite-routiere/limitation-de-la-vitesse-a-80-km-h/routes-secondaires-a-80-km-h-le-decret-a-ete-publie-au-journal-officiel_2806167.html"
+    ]
+  },
+  {
+    "id": "ep-leg-pm-pacte-ferroviaire-2018",
+    "law_name": "Loi pour un nouveau pacte ferroviaire (réforme de la SNCF)",
+    "year": "2018",
+    "area": "Transports",
+    "description": "Loi adoptée définitivement par le Parlement en juin 2018, sous le gouvernement d'Édouard Philippe. Elle prévoit la transformation de la SNCF en société nationale à capitaux publics au 1er janvier 2020, un calendrier d'ouverture à la concurrence et la fin des embauches au statut de cheminot à partir du 1er janvier 2020. Le gouvernement s'est engagé en parallèle à reprendre 35 milliards d'euros de dette de l'entreprise.",
+    "source_url": [
+      "https://www.franceinfo.fr/economie/transports/sncf/ce-que-contient-la-reforme-de-la-sncf-definitivement-adoptee-par-le-parlement_2801275.html",
+      "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-12-juin-2019.pdf"
+    ]
+  },
+  {
+    "id": "ep-leg-pm-mesures-urgence-2018",
+    "law_name": "Loi portant mesures d'urgence économiques et sociales",
+    "year": "2018",
+    "area": "Pouvoir d'achat",
+    "description": "Loi adoptée définitivement le 21 décembre 2018 en réponse au mouvement des « gilets jaunes ». Elle comprend une prime exceptionnelle, la défiscalisation des heures supplémentaires et l'annulation de la hausse de CSG pour une partie des retraités. Édouard Philippe, Premier ministre, avait d'abord annoncé, le 4 décembre 2018, un moratoire de six mois sur la hausse des taxes sur les carburants.",
+    "source_url": [
+      "https://www.franceinfo.fr/economie/transports/gilets-jaunes/gilets-jaunes-les-mesures-d-urgence-definitivement-adoptees-au-parlement_3111855.html",
+      "https://www.franceinfo.fr/economie/transports/gilets-jaunes/carburant-gaz-electricite-controle-technique-ce-qu-il-faut-retenir-des-annonces-d-edouard-philippe-pour-les-gilets-jaunes_3084135.html"
+    ]
+  },
+  {
+    "id": "ep-leg-pm-retraites-2020",
+    "law_name": "Projet de loi instituant un système universel de retraite (non abouti)",
+    "year": "2020",
+    "area": "Retraites",
+    "description": "Le 29 février 2020, Édouard Philippe, Premier ministre, engage la responsabilité de son gouvernement sur ce projet de loi devant l'Assemblée nationale (article 49, alinéa 3, de la Constitution), ce qui permet son adoption sans vote. Il fait valoir que le débat démocratique n'est pas respecté. La réforme est suspendue en mars 2020, au début de la pandémie de Covid-19 ; en juin 2021, le président Emmanuel Macron estime qu'elle ne peut pas être reprise en l'état.",
+    "source_url": [
+      "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/retraites-edouard-philippe-annonce-le-recours-a-l-article-49-3-de-la-constitution-pour-faire-adopter-sans-vote-le-projet-de-reforme_3846607.html",
+      "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/la-reforme-des-retraites-est-morte-et-enterree-selon-la-cgt-qui-reste-extremement-vigilante_4649627.html"
+    ]
   }
 ]

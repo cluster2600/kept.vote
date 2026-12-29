@@ -1,0 +1,98 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Create a citizens' initiative referendum in Yerres",
+    "description": "During the 2026 municipal campaign he said Yerres should introduce a citizens' initiative referendum: if 4% of voters, about 800 residents, asked for a question to be put to the town, it would be put and the result respected.",
+    "date_made": "2026-01-24",
+    "category": "Democracy",
+    "status": "compromise",
+    "confidence_score": 0.85,
+    "reasoning": "The council adopted a local citizens' initiative scheme on 5 June 2026, less than three months after he became mayor. The threshold is 5% of registered voters, about 1,100 signatures, instead of the 4% (about 800) he had announced, and the council decides whether to hold the vote. The city notes that such consultations are only advisory in French law but commits to respecting the result.",
+    "key_evidence": [
+      "Announced threshold: 4% of voters, about 800 residents",
+      "Adopted on 5 June 2026 with a threshold of 5%, about 1,100 signatures"
+    ],
+    "source_url": [
+      "https://actu.fr/ile-de-france/yerres_91691/municipales-2026-a-yerres-olivier-clodong-ne-se-represente-pas-et-soutient-son-mentor-nicolas-dupont-aignan_63739432.html",
+      "https://www.yerres.fr/les-actualites/le-referendum-dinitiative-citoyenne-une-nouvelle-etape-pour-la-democratie-locale/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://actu.fr/ile-de-france/yerres_91691/municipales-2026-a-yerres-olivier-clodong-ne-se-represente-pas-et-soutient-son-mentor-nicolas-dupont-aignan_63739432.html",
+      "outcome": "https://www.yerres.fr/les-actualites/le-referendum-dinitiative-citoyenne-une-nouvelle-etape-pour-la-democratie-locale/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Create a home-help service for people over 75 living alone in Yerres",
+    "description": "During the 2026 municipal campaign he backed an 'SOS intervention' service giving technical or digital help to people over 75 living alone, to help them stay at home.",
+    "date_made": "2026-01-24",
+    "category": "Social policy",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "The city announced a free service called SOS Mairie, tested from June 2026 and due to be rolled out from September. It is first open to residents aged 90 and over, not to those over 75 as announced, and may be widened later. The page read dates from July 2026, so the roll-out itself is not confirmed here.",
+    "key_evidence": [
+      "Announced for people over 75 living alone",
+      "Test phase since June 2026, first open to residents aged 90 and over"
+    ],
+    "source_url": [
+      "https://actu.fr/ile-de-france/yerres_91691/municipales-2026-a-yerres-olivier-clodong-ne-se-represente-pas-et-soutient-son-mentor-nicolas-dupont-aignan_63739432.html",
+      "https://www.yerres.fr/les-actualites/sos-mairie-un-coup-de-main-pour-nos-aines/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://actu.fr/ile-de-france/yerres_91691/municipales-2026-a-yerres-olivier-clodong-ne-se-represente-pas-et-soutient-son-mentor-nicolas-dupont-aignan_63739432.html",
+      "outcome": "https://www.yerres.fr/les-actualites/sos-mairie-un-coup-de-main-pour-nos-aines/"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Present a Debout la France list in the 2024 European elections",
+    "description": "As party president and member of parliament, he announced on 18 June 2023 that there would be a Debout la France list in the European elections of June 2024.",
+    "date_made": "2023-06-18",
+    "category": "Party politics",
+    "status": "broken",
+    "confidence_score": 0.9,
+    "reasoning": "On 26 March 2024 he announced that he would not present a list. He said his role was to be in the National Assembly, and had said some weeks earlier that he lacked half a million euros to fund a European campaign.",
+    "key_evidence": [
+      "18 June 2023: announced a Debout la France list",
+      "26 March 2024: announced there would be no list"
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/elections/europeennes/elections-europeennes-nicolas-dupont-aignan-annonce-une-liste-debout-la-france_5896132.html",
+      "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/elections-europeennes-2024-nicolas-dupont-aignan-renonce-a-presenter-une-liste_6448429.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.franceinfo.fr/elections/europeennes/elections-europeennes-nicolas-dupont-aignan-annonce-une-liste-debout-la-france_5896132.html",
+      "outcome": "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/elections-europeennes-2024-nicolas-dupont-aignan-renonce-a-presenter-une-liste_6448429.html"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Vote for a no-confidence motion if the pension reform was passed under Article 49-3",
+    "description": "As a member of parliament, he said on 14 March 2023 that if the government used Article 49-3 of the Constitution to pass its pension reform, he would vote for any no-confidence motion that was filed.",
+    "date_made": "2023-03-14",
+    "category": "Pensions",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "The official record of the vote of 20 March 2023 lists him among the non-attached members who voted for the motion filed under Article 49-3 by Bertrand Pancher and 90 other members. The motion received 278 votes and was not adopted. This check covers that motion only, not any other motion filed at the time.",
+    "key_evidence": [
+      "14 March 2023: said he would vote for any no-confidence motion",
+      "20 March 2023: recorded as voting for the motion in public vote no. 1240"
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/reforme-des-retraites-le-vote-ou-le-rejet-du-texte-a-l-assemblee-nationale-dependra-de-l-honneur-des-deputes-lr-estime-nicolas-dupont-aignan_5711423.html",
+      "https://www.assemblee-nationale.fr/dyn/16/scrutins/1240"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/reforme-des-retraites-le-vote-ou-le-rejet-du-texte-a-l-assemblee-nationale-dependra-de-l-honneur-des-deputes-lr-estime-nicolas-dupont-aignan_5711423.html",
+      "outcome": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1240"
+    }
+  }
+]

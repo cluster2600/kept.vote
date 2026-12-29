@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "id": "leg-1",
+    "law_name": "Export plan 'Osez l'export'",
+    "year": "2023",
+    "area": "Foreign trade",
+    "description": "Thirteen-measure government plan presented by Becht as minister on 31 August 2023 to bring more small and medium-sized firms into exporting. A National Assembly report of June 2026 rated four measures satisfactory, six mixed and three insufficient.",
+    "source_url": [
+      "https://lepetitjournal.com/expat-business/actu-business/osez-export-nouveau-plan-aider-entreprises-exporter-367384",
+      "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B2978.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Information report no. 1574 on the military space sector",
+    "year": "2019",
+    "area": "Defence",
+    "description": "Defence committee report written with Stéphane Trompille and tabled on 15 January 2019. The authors argued for a military space strategy that is both defensive and offensive.",
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/15/rapports/cion_def/l15b1574_rapport-information",
+      "https://www.latribune.fr/entreprises-finance/industrie/aeronautique-defense/la-france-doit-avoir-des-armes-dans-l-espace-olivier-becht-depute-udi-804106.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Information report no. 996 on the digitalisation of the armed forces",
+    "year": "2018",
+    "area": "Defence",
+    "description": "Defence committee report on the stakes of digitalisation for the armed forces, written with Thomas Gassilloud and tabled on 30 May 2018.",
+    "source_url": [
+      "https://www.assemblee-nationale.fr/dyn/15/rapports/cion_def/l15b0996_rapport-information"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Agricultural emergency law (loi d'urgence agricole)",
+    "year": "2026",
+    "area": "Agriculture",
+    "description": "Voted against the joint committee text on 20 July 2026, unlike the majority of his group. The law allows two neonicotinoid pesticides to be reintroduced.",
+    "source_url": [
+      "https://datan.fr/deputes/haut-rhin-68/depute_olivier-becht"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Law creating a right to assisted dying (droit à l'aide à mourir)",
+    "year": "2026",
+    "area": "Health and society",
+    "description": "Voted for the bill at its final reading on 15 July 2026, in line with his group.",
+    "source_url": [
+      "https://datan.fr/deputes/haut-rhin-68/depute_olivier-becht"
+    ]
+  }
+]

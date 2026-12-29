@@ -1,0 +1,86 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Paris municipal election 2001 (19th arrondissement)",
+    "date": "2001-03",
+    "role_sought": "Paris councillor",
+    "result": "Elected",
+    "detail": "Led a list aligned with the outgoing mayor, Jean Tiberi. The list finished fourth and won him a council seat.",
+    "source_url": [
+      "https://www.cnews.fr/france/2017-04-15/tout-savoir-sur-francois-asselineau-candidat-upr-la-presidentielle-750487",
+      "https://www.franceinfo.fr/elections/regionales/antiamericanisme-theorie-du-complot-etspace-mountain-qui-est-francois-asselineau-le-pestifere-des-regionales_1195083.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "French presidential election 2012",
+    "date": "2012",
+    "role_sought": "President of the Republic",
+    "result": "Not qualified (17 sponsorships, 500 required)",
+    "source_url": [
+      "https://www.rfi.fr/fr/france/20170310-france-francois-asselineau-candidat-surprise-presidentielle",
+      "https://www.franceinfo.fr/elections/regionales/antiamericanisme-theorie-du-complot-etspace-mountain-qui-est-francois-asselineau-le-pestifere-des-regionales_1195083.html"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "French presidential election 2017",
+    "date": "2017-04-23",
+    "role_sought": "President of the Republic",
+    "result": "Eliminated in the first round (9th of 11)",
+    "vote_share": "0.92%",
+    "detail": "332,547 votes, according to the Constitutional Council.",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm",
+      "https://www.franceinfo.fr/economie/transports/gilets-jaunes/elections-europeennes-la-machine-asselineau-omnipresente-sur-le-terrain-mais-peu-de-voix-dans-les-urnes_3433187.html",
+      "https://www.franceinfo.fr/politique/francois-asselineau/election-presidentielle-francois-asselineau-recueille-0-8-des-voix-selon-une-estimation-ipsos-sopra-steria_2156391.html"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "European Parliament election 2019",
+    "date": "2019-05-26",
+    "role_sought": "Member of the European Parliament (head of the UPR list)",
+    "result": "Not elected",
+    "vote_share": "1.17%",
+    "detail": "The list was called \"Ensemble pour le Frexit\". The share is the figure Public Sénat published after the vote; 5% was needed to win seats.",
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/resultats-des-elections-europeennes-rn-en-tete-lrem-second-la-surprise-eelv-echec",
+      "https://www.franceinfo.fr/elections/europeennes/europeennes-la-liste-de-francois-asselineau-recueille-1-2-des-voix_3458181.html"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "French presidential election 2022",
+    "date": "2022-03",
+    "role_sought": "President of the Republic",
+    "result": "Not qualified (293 sponsorships, 500 required)",
+    "source_url": [
+      "https://www.maire-info.com/imprimer2.php?param=26198"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "European Parliament election 2024",
+    "date": "2024-06-09",
+    "role_sought": "Member of the European Parliament (head of the UPR list)",
+    "result": "Not elected",
+    "vote_share": "1.02%",
+    "source_url": [
+      "https://results.elections.europa.eu/fr/resultats-nationaux/france/2024-2029/",
+      "https://www.france24.com/fr/france/20240603-elections-europ%C3%A9ennes-dans-incapacit%C3%A9-exister-les-petites-listes-se-rebiffent"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "French legislative election 2024 (11th constituency for French citizens abroad)",
+    "date": "2024-06-30",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected",
+    "detail": "The seat went to Anne Genetet. He challenged the election before the Constitutional Council, which rejected his petition on 31 January 2025.",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2025/20246339_6352AN.htm",
+      "https://upr.fr/communiques-de-presse/communique-de-presse-francois-asselineau-depose-un-recours-devant-la-cedh"
+    ]
+  }
+]

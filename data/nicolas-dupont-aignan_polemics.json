@@ -1,0 +1,53 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Alliance with Marine Le Pen between the two rounds of the 2017 presidential election",
+    "period": "2017",
+    "category": "Political alliances",
+    "description": "On 28 April 2017, after coming sixth in the first round, he announced his support for Marine Le Pen, who said the next day that she would appoint him prime minister if elected. Several party officials resigned, including vice-president Dominique Jamet, politicians including Alain Juppé and François Bayrou criticised the choice, and several hundred people protested in Yerres. He said he was in no way joining the National Front and that his party would continue to exist.",
+    "status": "political",
+    "key_facts": [
+      "Marine Le Pen announced on 29 April 2017 that he would be her prime minister if she won",
+      "Vice-president Dominique Jamet and project head Éric Anceau left the party",
+      "He denied that it was a rallying to the National Front"
+    ],
+    "source_url": [
+      "https://www.france24.com/fr/20170429-france-presidentielle-fn-marine-le-pen-nicolas-dupont-aignan-premier-ministre",
+      "https://www.france24.com/fr/20170429-dupont-aignan-le-pen-defections-critiques-reseaux-sociaux-menard",
+      "https://www.franceinfo.fr/politique/debout-la-republique/defections-en-serie-au-sein-de-debout-la-france-apres-l-alliance-entre-dupont-aignan-et-le-pen_2170640.html"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Statements on Covid-19 vaccines and the health pass",
+    "period": "2021",
+    "category": "Public health",
+    "description": "In 2021 he was one of the leading figures of the protests against the health pass and compulsory vaccination for health workers, which he presented as a defence of individual freedoms. France 24 reported that claims he made about vaccines were contradicted by the facts. In December 2021 he repeated a figure that 63% of people who died of Covid-19 in hospital were vaccinated; the ministry statistics service behind the study told franceinfo that this reading was completely wrong, because unvaccinated people were over-represented among the deaths.",
+    "status": "political",
+    "key_facts": [
+      "He took part in protests against the health pass in July and August 2021",
+      "The statistics service Drees called the reading of its study a completely erroneous interpretation"
+    ],
+    "source_url": [
+      "https://www.france24.com/fr/france/20210726-florian-philippot-et-nicolas-dupont-aignan-les-pyromanes-du-mouvement-antivax-et-anti-passe",
+      "https://www.franceinfo.fr/sante/maladie/coronavirus/vaccin/vrai-ou-fake-y-a-t-il-63-de-vaccines-parmi-les-morts-du-covid-19-a-l-hopital-comme-l-affirme-philippe-de-villiers_4889151.html"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Dispute with the Val d'Yerres Val de Seine agglomeration over social housing",
+    "period": "2026",
+    "category": "Local government",
+    "description": "On 2 April 2026 he and seven other Yerres councillors walked out of the first meeting of the new agglomeration council, chaired by François Durovray. The mayors had been asked to sign a declaration that included a faster catch-up on social housing, starting with the town furthest behind. Yerres has 15% social housing, against the 25% set by law. He refused, saying it went against his election commitments, and accused the other mayors of excluding Yerres from the leadership; Durovray said the two vice-presidencies would be open to Yerres once its councillors accepted the principles of the declaration.",
+    "status": "political",
+    "key_facts": [
+      "Yerres has 15% social housing, against a legal target of 25%",
+      "The city says the text provided for 1,250 more social homes in Yerres",
+      "Yerres was left without a vice-presidency in the agglomeration"
+    ],
+    "source_url": [
+      "https://actu.fr/ile-de-france/yerres_91691/essonne-nicolas-dupont-aignan-et-sept-autres-elus-de-yerres-claquent-la-porte-du-conseil-communautaire_64127277.html",
+      "https://www.yerres.fr/les-actualites/communique-de-presse-deni-de-democratie/"
+    ]
+  }
+]

@@ -60,41 +60,45 @@
   },
   {
     "id": "conviction-2020-mineurs-isoles",
-    "title": "Conviction (2022, upheld on appeal 2024): incitement to racial hatred — unaccompanied foreign minors 'thieves, rapists, murderers'",
-    "period": "2020–2024 (cassation status unconfirmed)",
+    "title": "Conviction (2022, final 2025): incitement to racial hatred — unaccompanied foreign minors 'thieves, rapists, murderers'",
+    "period": "2020–2025",
     "category": "criminal_conviction",
-    "description": "On 29 September 2020 on CNews's 'Face à l'info', Zemmour said unaccompanied foreign minors 'have no business here, they are thieves, they are murderers, they are rapists'. On 17 January 2022 the Tribunal correctionnel de Paris convicted him of provocation à la haine/discrimination raciale and racial insult and fined him €10,000 (CNews's publication director was also convicted). The Cour d'appel de Paris upheld the conviction and the €10,000 fine on 12 September 2024, calling the remarks 'particularly outrageous and degrading'.",
-    "status": "judicial",
+    "description": "On 29 September 2020 on CNews's 'Face à l'info', Zemmour said unaccompanied foreign minors 'have no business here, they are thieves, they are murderers, they are rapists'. On 17 January 2022 the Tribunal correctionnel de Paris convicted him of provocation à la haine/discrimination raciale and racial insult and fined him €10,000 (CNews's publication director was also convicted). The Cour d'appel de Paris upheld the conviction and the €10,000 fine on 12 September 2024, calling the remarks 'particularly outrageous and degrading'. The Cour de cassation rejected his final appeal on 2 December 2025, making the conviction definitive.",
+    "status": "resolved",
     "confidence_score": 0.9,
     "key_facts": [
       "Remarks: 29 September 2020, CNews 'Face à l'info'",
       "Tribunal correctionnel de Paris, 17 January 2022: €10,000 fine",
       "Cour d'appel de Paris, 12 September 2024: conviction and fine UPHELD",
-      "A pourvoi en cassation was announced; a final Cassation ruling was not confirmed as of June 2026 — treat as not-yet-final"
+      "Cour de cassation, 2 December 2025: appeal rejected, conviction FINAL"
     ],
     "source_url": [
       "https://www.france24.com/fr/france/20220117-migrants-mineurs-isol%C3%A9s-%C3%A9ric-zemmour-condamn%C3%A9-pour-provocation-%C3%A0-la-haine",
-      "https://www.leclubdesjuristes.com/en-bref/propos-sur-les-mineurs-isoles-eric-zemmour-condamne-en-appel-6861/"
+      "https://www.leclubdesjuristes.com/en-bref/propos-sur-les-mineurs-isoles-eric-zemmour-condamne-en-appel-6861/",
+      "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-a-ete-definitivement-condamne-pour-complicite-de-provocation-a-la-haine-apres-ses-propos-tenus-sur-des-mineurs-isoles_7653920.html",
+      "https://www.leclubdesjuristes.com/en-bref/la-cour-de-cassation-confirme-deux-condamnations-deric-zemmour-pour-complicite-dinjure-publique-provocation-a-la-haine-et-pour-diffamation-13229/"
     ]
   },
   {
     "id": "conviction-2019-petain-contestation",
-    "title": "Conviction on appeal (2025): contesting a crime against humanity — Pétain 'saved' French Jews",
-    "period": "2019–2025 (cassation likely pending)",
+    "title": "Conviction (final 2026): contesting a crime against humanity — Pétain 'saved' French Jews",
+    "period": "2019–2026",
     "category": "criminal_conviction",
-    "description": "On 21 October 2019 on CNews's 'Face à l'info' (debate with Bernard-Henri Lévy), Zemmour claimed Marshal Pétain 'saved' French Jews during the Occupation — a thesis also central to his 2014 book 'Le Suicide français' and rejected by the historical consensus. He was acquitted (relaxe) at first instance (2021) and on appeal (2022); the Cour de cassation overturned the acquittal in September 2023, ruling the offence can apply even regarding a person not himself convicted of crimes against humanity. The Cour d'appel de Paris reconvicted him on 2 April 2025 for contestation de crime contre l'humanité (€10,000 fine plus symbolic damages). Zemmour announced a further appeal.",
-    "status": "judicial",
+    "description": "On 21 October 2019 on CNews's 'Face à l'info' (debate with Bernard-Henri Lévy), Zemmour claimed Marshal Pétain 'saved' French Jews during the Occupation — a thesis also central to his 2014 book 'Le Suicide français' and rejected by the historical consensus. He was acquitted (relaxe) at first instance (2021) and on appeal (2022); the Cour de cassation overturned the acquittal in September 2023, ruling the offence can apply even regarding a person not himself convicted of crimes against humanity. The Cour d'appel de Paris reconvicted him on 2 April 2025 for contestation de crime contre l'humanité (€10,000 fine plus symbolic damages). The Cour de cassation rejected his final appeal on 24 November 2026, making the conviction definitive.",
+    "status": "resolved",
     "confidence_score": 0.9,
     "key_facts": [
       "Remarks: 21 October 2019, CNews 'Face à l'info' (also in 'Le Suicide français', 2014)",
       "Acquitted 2021 and 2022; acquittal overturned by Cassation Sept 2023",
       "Cour d'appel de Paris, 2 April 2025: convicted, €10,000 fine",
       "Offence: contestation de crime contre l'humanité",
-      "A pourvoi en cassation was announced — likely pending; not yet final"
+      "Cour de cassation, 24 November 2026: appeal rejected, conviction FINAL"
     ],
     "source_url": [
       "https://www.france24.com/fr/france/20250402-zemmour-condamn%C3%A9-10-000-euros-amende-pour-avoir-qualifi%C3%A9-p%C3%A9tain-de-sauveur-des-juifs-fran%C3%A7ais",
-      "https://www.francebleu.fr/infos/faits-divers-justice/petain-sauveur-de-juifs-francais-eric-zemmour-condamne-a-10-000-euros-d-amende-7733430"
+      "https://www.francebleu.fr/infos/faits-divers-justice/petain-sauveur-de-juifs-francais-eric-zemmour-condamne-a-10-000-euros-d-amende-7733430",
+      "https://www.leclubdesjuristes.com/en-bref/condamnation-deric-zemmour-pour-contestation-de-crime-contre-lhumanite-18651/",
+      "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite-apres-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_8297988.html"
     ]
   },
   {
@@ -220,6 +224,59 @@
     "source_url": [
       "https://www.franceinfo.fr/economie/medias/l-arcom-adresse-une-mise-en-garde-a-cnews-au-sujet-du-pluralisme-sur-son-antenne-apres-une-decision-du-conseil-d-etat_6698478.html",
       "https://theconversation.com/pourquoi-larcom-na-jamais-sanctionne-cnews-pour-manquement-au-pluralisme-271139"
+    ]
+  },
+  {
+    "id": "polemic-arcom-referral-october-2026",
+    "title": "Arcom reports his remarks of 18 October 2026 to prosecutors",
+    "period": "2026",
+    "category": "public_statements",
+    "description": "On 18 October 2026, the day after demonstrations marked by violence and looting, Zemmour spoke on LCI, BFMTV and CNews of 'hordes of Maghrebi and African barbarians' entering cities and called for the 'remigration' of looters. On 3 November the broadcasting regulator Arcom said it had reported the remarks to prosecutors, considering that they could breach the law on incitement to discrimination. Zemmour, asked about his court cases on 10 November, said he was the 'victim of judicial harassment' over 'offences of opinion' and that he wants to abolish the law under which he was convicted. The sources consulted do not report any charge.",
+    "status": "ongoing",
+    "key_facts": [
+      "Remarks made on LCI, BFMTV and CNews on 18 October 2026",
+      "Arcom announced the referral to prosecutors on 3 November 2026",
+      "Arcom's president, Martin Ajdari, said such a referral is not unprecedented but relatively rare",
+      "A referral is a report to prosecutors, not a charge"
+    ],
+    "source_url": [
+      "https://www.20minutes.fr/societe/4260104-20261103-violences-17-octobre-arcom-saisit-justice-apres-propos-eric-zemmour",
+      "https://www.sudouest.fr/politique/eric-zemmour/mobilisation-du-17-octobre-l-arcom-saisit-la-justice-apres-des-propos-d-eric-zemmour-31363795.php",
+      "https://www.lagazettefrance.fr/article/eric-zemmour-annonce-sa-candidature-a-la-presidentielle"
+    ]
+  },
+  {
+    "id": "polemic-ajaccio-market-2024",
+    "title": "Incident at the Ajaccio market during the 2024 European campaign",
+    "period": "2024",
+    "category": "campaign_incident",
+    "description": "On 4 May 2024, during a campaign visit to the market in Ajaccio, opponents insulted Zemmour and threw eggs at him. Photographs and a video by Corse-Matin show him striking a woman who had just targeted him. His team said he was the person attacked and acted in a reflex of self-defence. The Ajaccio prosecutor opened an investigation for group violence with a weapon (violences en réunion avec arme) to identify those who had attacked him; at the time no complaint had been filed over the blow attributed to Zemmour.",
+    "status": "political",
+    "key_facts": [
+      "4 May 2024, Ajaccio, during the European election campaign",
+      "The investigation concerned the people who attacked him",
+      "No complaint about the blow had been filed when the incident was reported"
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-frappe-une-femme-apres-avoir-ete-pris-a-partie-lors-d-un-deplacement-en-corse_6524999.html",
+      "https://www.20minutes.fr/politique/4089686-20240504-europeennes-eric-zemmour-vise-jets-ufs-ajaccio"
+    ]
+  },
+  {
+    "id": "polemic-marechal-expulsion-2024",
+    "title": "Expulsion of Marion Maréchal and three other elected MEPs from Reconquête",
+    "period": "2024",
+    "category": "party_dispute",
+    "description": "On 12 June 2024, three days after the European election, Zemmour announced the expulsion of Marion Maréchal, who had led the Reconquête list, along with Guillaume Peltier, Nicolas Bay and Laurence Trochu. He accused her of 'betrayal' for calling on voters to support the candidates backed by the Rassemblement national in the early parliamentary election. Maréchal said that running Reconquête candidates against them risked electing Macron-aligned or far-left MPs, and spoke of a 'triple fault' by Zemmour, who rejected the accusation.",
+    "status": "political",
+    "key_facts": [
+      "Announced on BFMTV on 12 June 2024",
+      "The four people expelled had just been elected MEPs on the Reconquête list",
+      "Zemmour said they should give up their seats"
+    ],
+    "source_url": [
+      "https://www.20minutes.fr/politique/assemblee_nationale/4095992-20240613-elections-legislatives-2024-accusant-trahison-zemmour-met-marion-marechal-porte-reconquete",
+      "https://www.france24.com/fr/vid%C3%A9o/20240613-marion-mar%C3%A9chal-exclue-de-reconqu%C3%AAte-par-eric-zemmour"
     ]
   }
 ]

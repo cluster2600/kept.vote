@@ -1,0 +1,29 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "École nationale d'administration (ENA)",
+    "qualification": "Graduate, Liberté-Égalité-Fraternité class",
+    "years": "1987-1989",
+    "source_url": [
+      "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "Université Paris-Dauphine",
+    "qualification": "Postgraduate diploma (DESS) in business management and financial markets",
+    "years": "1985",
+    "source_url": [
+      "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan"
+    ]
+  },
+  {
+    "id": "edu-3",
+    "institution": "Institut d'études politiques de Paris (Sciences Po)",
+    "qualification": "Diploma, public service section",
+    "years": "1982",
+    "source_url": [
+      "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan"
+    ]
+  }
+]

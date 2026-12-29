@@ -1,0 +1,56 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Bill to write ecological damage into the Civil Code (proposition de loi visant à inscrire la notion de préjudice écologique dans le code civil)",
+    "year": "2013",
+    "area": "Environment",
+    "description": "Private member's bill tabled by Bruno Retailleau and other senators on 23 May 2012. The Senate adopted it on 16 May 2013 and sent it to the National Assembly; the Senate file records no later step for this bill.",
+    "source_url": [
+      "https://www.senat.fr/dossier-legislatif/ppl11-546.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Law no. 2019-290 of 10 April 2019 on maintaining public order at demonstrations (loi visant à renforcer et garantir le maintien de l'ordre public lors des manifestations)",
+    "year": "2019",
+    "area": "Public order",
+    "description": "Began as a bill tabled by Bruno Retailleau and other senators on 14 June 2018. The Constitutional Council struck down article 3 on 4 April 2019 and upheld the other provisions it examined; the rest was enacted on 10 April 2019.",
+    "source_url": [
+      "https://www.senat.fr/dossier-legislatif/ppl17-575.html",
+      "https://www.conseil-constitutionnel.fr/decision/2019/2019780DC.htm"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Law no. 2025-532 of 13 June 2025 against drug trafficking (loi visant à sortir la France du piège du narcotrafic)",
+    "year": "2025",
+    "area": "Security and justice",
+    "description": "Senate bill by Étienne Blanc and Jérôme Durain, defended for the government by Bruno Retailleau as interior minister and Gérald Darmanin as justice minister. It creates a national prosecutor's office for organised crime. The Constitutional Council found it partly in line with the Constitution on 12 June 2025.",
+    "source_url": [
+      "https://www.senat.fr/dossier-legislatif/ppl23-735.html",
+      "https://www.francebleu.fr/infos/politique/la-loi-contre-le-narcotrafic-definitivement-adoptee-par-le-parlement-8444881"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Law no. 2025-796 of 11 August 2025 on the detention of foreigners convicted of particularly serious offences (rétention administrative)",
+    "year": "2025",
+    "area": "Immigration",
+    "description": "Senate bill by Jacqueline Eustache-Brinio, supported by Bruno Retailleau as interior minister. Its main measure raised the maximum time in administrative detention from 90 to 210 days for foreigners judged dangerous. The Constitutional Council struck that measure down on 7 August 2025, and the law was enacted without it.",
+    "source_url": [
+      "https://www.senat.fr/dossier-legislatif/ppl24-298.html",
+      "https://www.conseil-constitutionnel.fr/decision/2025/2025895DC.htm",
+      "https://www.franceinfo.fr/politique/bruno-retailleau/le-conseil-constitutionnel-retoque-l-allongement-de-la-retention-des-etrangers-juges-dangereux-un-camouflet-pour-bruno-retailleau_7424089.html"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Circular on exceptional admission to residence (circulaire Retailleau)",
+    "year": "2025",
+    "area": "Immigration",
+    "description": "Instruction to prefects issued in January 2025 on giving residence permits to foreigners without papers. It raises the expected time spent in France from at least five years to at least seven, and asks for closer attention to command of French and to public order.",
+    "source_url": [
+      "https://www.rfi.fr/fr/france/20250124-france-le-d%C3%A9tail-de-la-circulaire-retailleau-qui-durcit-les-conditions-de-r%C3%A9gularisation-des-sans-papiers"
+    ]
+  }
+]

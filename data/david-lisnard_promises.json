@@ -1,0 +1,100 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Reduce the city's debt without raising municipal taxes",
+    "description": "In the budget guidelines for 2023, the municipality he leads committed to keep municipal taxes restrained and to continue reducing the city's debt.",
+    "date_made": "2023-01",
+    "category": "Public finances",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "The city reports that its debt fell by 84.77 million euros between 2014 and the end of 2026, against a planned reduction of 51.75 million, and that its tax rates have not risen since 2014. The news agency AFP reported in November 2026 that the debt had gone from more than 250 million to 170 million euros and that the municipal rates were cut by 3.6% in 2025. AFP also quoted a Socialist opponent who said that the debt was first of all his own and that prevention work and associations helping people in difficulty had lost a great deal. These figures cover the city's own budget, not the intercommunal authority.",
+    "key_evidence": [
+      "City debt down by 84.77 million euros between 2014 and the end of 2026, according to the city",
+      "Debt reduced from more than 250 million to 170 million euros, according to AFP",
+      "Municipal tax rates lowered by 3.6% in 2025"
+    ],
+    "source_url": [
+      "https://www.cannes.com/fr/index/cannes-soleil/grands-articles/n-233-janvier-2023/orientations-budgetaires-de-la-mairie-de-cannes-une-gestion-solide-et-anticipee-qui-resiste-aux-crises-successives.html",
+      "https://www.lagazettefrance.fr/article/cannes-vitrine-de-la-rigueur-benefique-de-david-lisnard",
+      "https://www.cannes.com/fr/index/actualites/annee-2026/decembre/retour-sur-le-conseil-municipal-du-17-decembre-2026.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.cannes.com/fr/index/cannes-soleil/grands-articles/n-233-janvier-2023/orientations-budgetaires-de-la-mairie-de-cannes-une-gestion-solide-et-anticipee-qui-resiste-aux-crises-successives.html",
+      "outcome": "https://www.lagazettefrance.fr/article/cannes-vitrine-de-la-rigueur-benefique-de-david-lisnard"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Open an international cinema museum in Cannes in 2025",
+    "description": "In October 2020 the city appointed Universcience to prepare the creation of an international cinema museum, scheduled for 2025.",
+    "date_made": "2020-10-19",
+    "category": "Culture",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "The museum did not open in 2025 as scheduled in 2020. In spring 2025 the mayor and the general delegate of the Cannes Film Festival presented a first module devoted to the festival, which the city said should open by 2030. The project continues, but with a later date.",
+    "key_evidence": [
+      "Creation scheduled for 2025 when the project was announced in October 2020",
+      "First module presented in 2025, with opening expected by 2030"
+    ],
+    "source_url": [
+      "https://www.cannes.com/fr/index/actualites/archives/annee-2020/musee-du-cinema-universcience-choisi-comme-assistant-a-maitrise-d-ouvrage.html",
+      "https://www.cannes.com/fr/index/cannes-soleil/grands-articles/n-260-juin-2025/tapis-rouge-pour-le-futur-musee-international-du-festival-et-du-cinema.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.cannes.com/fr/index/actualites/archives/annee-2020/musee-du-cinema-universcience-choisi-comme-assistant-a-maitrise-d-ouvrage.html",
+      "outcome": "https://www.cannes.com/fr/index/cannes-soleil/grands-articles/n-260-juin-2025/tapis-rouge-pour-le-futur-musee-international-du-festival-et-du-cinema.html"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Clean the streets of Cannes with treated wastewater from 2023",
+    "description": "In March 2023 he announced that treated wastewater would be used from June 2023 to clean the streets of Cannes and Mandelieu-La Napoule.",
+    "date_made": "2023-03",
+    "category": "Environment",
+    "status": "kept",
+    "confidence_score": 0.7,
+    "reasoning": "The city states that Cannes began cleaning its streets with treated wastewater in 2023, after several years of trials and administrative procedures. It says the use was later extended to green spaces, sports grounds and vehicle washing, with 415,000 cubic metres reused in total by December 2026. The outcome is reported by the city itself; no independent measurement was found.",
+    "key_evidence": [
+      "Treated wastewater used for street cleaning in Cannes since 2023, according to the city",
+      "415,000 cubic metres of treated wastewater reused by December 2026, according to the city"
+    ],
+    "source_url": [
+      "https://www.cannes.com/fr/index/actualites/annee-2023/mars/david-lisnard-devoile-le-nouveau-programme-pour-preserver-la-ressource-en-eau.html",
+      "https://www.cannes.com/fr/index/actualites/annee-2026/decembre/reutilisation-des-eaux-usees-cannes-recompensee-au-niveau-national.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.cannes.com/fr/index/actualites/annee-2023/mars/david-lisnard-devoile-le-nouveau-programme-pour-preserver-la-ressource-en-eau.html",
+      "outcome": "https://www.cannes.com/fr/index/actualites/annee-2026/decembre/reutilisation-des-eaux-usees-cannes-recompensee-au-niveau-national.html"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Bring a seawater heating and cooling network into service from 2026",
+    "description": "In July 2023 the intercommunal authority he chairs announced a network using seawater to heat and cool buildings on the Croisette and in the centre of Cannes, to enter service from 2026.",
+    "date_made": "2023-07",
+    "category": "Energy",
+    "status": "in_progress",
+    "confidence_score": 0.85,
+    "reasoning": "The network was not in service at the end of 2026. Construction is under way, and in December 2026 the city said that the first tests were planned for autumn 2027. This is later than the date first announced.",
+    "key_evidence": [
+      "Entry into service from 2026 announced in July 2023",
+      "First tests planned for autumn 2027, according to the city in December 2026"
+    ],
+    "source_url": [
+      "https://www.cannes.com/fr/index/actualites/annee-2023/juillet/cannes-donne-vie-a-son-reseau-de-thalassothermie-avec-engie.html",
+      "https://www.cannes.com/fr/index/actualites/annee-2026/decembre/cannes-le-reseau-d-energie-marine-franchit-une-nouvelle-etape.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.cannes.com/fr/index/actualites/annee-2023/juillet/cannes-donne-vie-a-son-reseau-de-thalassothermie-avec-engie.html",
+      "outcome": "https://www.cannes.com/fr/index/actualites/annee-2026/decembre/cannes-le-reseau-d-energie-marine-franchit-une-nouvelle-etape.html"
+    }
+  }
+]

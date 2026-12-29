@@ -61,7 +61,8 @@
         "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
       ],
       "proposals": [],
-      "name": "Marine Tondelier"
+      "name": "Marine Tondelier",
+      "statement_fr": "Marine Tondelier s'est déclarée candidate en octobre 2025 et portait les couleurs des Écologistes. Elle s'est retirée le 13 décembre 2026, après l'approbation par les adhérents, à 67 % des voix, d'un accord de coalition avec La France insoumise ; le parti soutient désormais Jean-Luc Mélenchon."
     },
     "nathalie-arthaud": {
       "status": "declared",
@@ -197,7 +198,1974 @@
           ]
         }
       ],
-      "name": "Nathalie Arthaud"
+      "name": "Nathalie Arthaud",
+      "statement_fr": "Le 8 décembre 2025, Nathalie Arthaud a annoncé que le congrès de Lutte ouvrière l'avait désignée candidate à l'élection présidentielle de 2027. Ce serait sa quatrième candidature, après 2012, 2017 et 2022. Comme pour tout candidat, 500 parrainages d'élus sont nécessaires pour figurer au premier tour."
+    },
+    "marine-le-pen": {
+      "status": "declared",
+      "statement": "Marine Le Pen announced her candidacy for the Rassemblement National on 7 July 2026 on the TF1 evening news, a few hours after the Paris court of appeal ruling in the assistants case, and said she would appeal to the Cour de cassation. Her cassation appeal is due to be heard on 4 March 2027.",
+      "since": "2026-07-07",
+      "party": "Rassemblement National (RN)",
+      "source_url": [
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-marine-le-pen-est-candidate-et-se-pourvoit-en-cassation",
+        "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "work_pensions",
+          "text": "Proposes to bring the legal retirement age back to 62, and to 60 with 160 quarters of contributions for people who started work before the age of 20, and to add a funded pillar to the pension system.",
+          "original": "ramener l'âge légal de départ à 62 ans – voire à 60 ans pour ceux ayant commencé à travailler avant 20 ans",
+          "date": "2026-11-17",
+          "source_url": [
+            "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "economy_tax",
+          "text": "Proposes 140 billion euros of net public savings by 2032 compared with 2026, combined with 30 billion euros of tax cuts, with the aim of a public deficit below 3% from 2030.",
+          "original": "140 milliards d'euros d'économies d'ici 2032",
+          "date": "2026-10-06",
+          "source_url": [
+            "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+            "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "institutions",
+          "text": "Proposes to create a citizens' initiative referendum triggered by two million signatures, and to return to a seven-year presidential term.",
+          "original": "deux millions de signatures paraissent un seuil acceptable pour déclencher un référendum",
+          "date": "2026-12-09",
+          "source_url": [
+            "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "immigration",
+          "text": "Proposes to put to a referendum a bill writing \"national priority\" (priorité nationale) and the end of birthright citizenship (droit du sol) into the Constitution.",
+          "original": "un projet de loi inscrivant notamment dans la Constitution la \"priorité nationale\" et la fin du droit du sol",
+          "date": "2026-12-09",
+          "source_url": [
+            "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "society",
+          "text": "Proposes to put to a referendum a law against Islamist ideologies that would include penalties for wearing the Islamic veil in public spaces.",
+          "original": "la pénalisation du voile islamiste dans l'espace public",
+          "date": "2026-08-31",
+          "source_url": [
+            "https://www.lagazettefrance.fr/article/interdiction-du-voile-et-amendes-le-rn-pousse-un-marqueur-du-lepenisme-et-propose-un-referendum"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "housing",
+          "text": "Proposes to give French citizens priority access to social housing and to repeal the SRU law, which sets a minimum share of social housing for municipalities.",
+          "original": "donner la priorité d'accès au logement social aux Français",
+          "date": "2026-09-13",
+          "source_url": [
+            "https://lcp.fr/actualites/reserver-les-logements-hlm-aux-francais-la-proposition-de-marine-le-pen-provoque-une"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "europe_foreign",
+          "text": "Proposes to maintain France's aid to Ukraine for six months after her election and then to end the financial aid.",
+          "original": "durant six mois, nous maintiendrons les aides (...) Mais après, nous cesserons l'aide financière à l'Ukraine",
+          "date": "2026-10-14",
+          "source_url": [
+            "https://www.france24.com/fr/france/20261015-pr%C3%A9sidentielle-2027-marine-le-pen-coupera-aide-ukraine-six-mois-si-%C3%A9lue"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "defence",
+          "text": "Proposes that France should, in time, leave NATO's integrated military command.",
+          "original": "favorable à quitter le commandement intégré de l'Otan, à terme",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://lcp.fr/actualites/a-euronaval-marine-le-pen-plaide-pour-davantage-de-fregates-dans-la-flotte-francaise"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "health",
+          "text": "Proposes a nurse in every school, trained to deal with psychological difficulties and to detect sexual violence.",
+          "original": "une infirmière dans chaque établissement, formée aux difficultés psychologiques",
+          "date": "2026-11-15",
+          "source_url": [
+            "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "education",
+          "text": "Proposes to install air conditioning in all schools, as well as in care homes for the elderly and hospitals.",
+          "original": "climatiser toutes les écoles, ainsi que les Ehpad et les hôpitaux",
+          "date": "2026-11-15",
+          "source_url": [
+            "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "security_justice",
+          "text": "Proposes to rule out adjusted sentences (aménagements de peine) for prison terms of more than six months for offences against physical integrity.",
+          "original": "empêcher les aménagements de peine au-delà de six mois de condamnation pour des atteintes à l'intégrité physique",
+          "date": "2026-11-15",
+          "source_url": [
+            "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "environment_energy",
+          "text": "Proposes to stop subsidies for intermittent energy sources such as solar and wind power, and sets the aim of carbon neutrality before 2050.",
+          "original": "cesser les subventionnements à perte des énergies intermittentes",
+          "date": "2026-10-06",
+          "source_url": [
+            "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen"
+          ]
+        }
+      ],
+      "name": "Marine Le Pen",
+      "statement_fr": "Marine Le Pen a annoncé sa candidature pour le Rassemblement national le 7 juillet 2026 au journal de 20 heures de TF1, quelques heures après l'arrêt de la cour d'appel de Paris dans l'affaire des assistants parlementaires, et a dit se pourvoir en cassation. Son pourvoi doit être examiné le 4 mars 2027."
+    },
+    "eric-zemmour": {
+      "status": "declared",
+      "statement": "Éric Zemmour, president of Reconquête, formally declared his candidacy on TF1 on 10 November 2026. He had already said on BFMTV on 17 September 2026 that he would stand.",
+      "since": "2026-11-10",
+      "party": "Reconquête",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/eric-zemmour-leader-du-parti-d-extreme-droite-reconquete-officialise-sa-candidature-a-la-presidentielle_8276858.html",
+        "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "immigration",
+          "text": "Proposes 400,000 to 500,000 expulsions a year so that two million foreigners leave France over five years, including those unemployed for more than six months.",
+          "original": "entre 400 000 et 500 000 expulsions par an",
+          "date": "2026-11-29",
+          "source_url": [
+            "https://www.valeursactuelles.com/politique/eric-zemmour-je-veux-400-000-a-500-000-expulsions-par-an",
+            "https://www.france24.com/fr/france/20261110-%C3%A9ric-zemmour-confirme-candidature-pr%C3%A9sidentielle-enrayer-d%C3%A9clin"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "housing",
+          "text": "Proposes to reserve social housing, family allowances and non-contributory social benefits for French nationals.",
+          "original": "Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.ericzemmour.fr/priorites"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "health",
+          "text": "Proposes to abolish the cap on medical school places (numerus clausus) and to exempt retired doctors who return to work from income tax on that income.",
+          "original": "supprimer le numerus clausus dans les facultés de médecine",
+          "date": "2026-11-12",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "security_justice",
+          "text": "Proposes to build 100,000 prison places, recruit 40,000 prison officers and introduce minimum sentences (peines planchers).",
+          "original": "recruter 40 000 gardiens de prison ; 100 000 places de prison ; peines planchers",
+          "date": "2026-11-12",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "https://www.ericzemmour.fr/priorites"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "economy_tax",
+          "text": "Proposes to abolish the CSG social levy on earned income, cut fuel taxes by about 40 cents a litre, and end inheritance tax and the wealth tax on property (IFI).",
+          "original": "suppression de la CSG, 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune",
+          "date": "2026-11-29",
+          "source_url": [
+            "https://www.valeursactuelles.com/politique/eric-zemmour-je-veux-400-000-a-500-000-expulsions-par-an",
+            "https://www.ericzemmour.fr/priorites"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "economy_tax",
+          "text": "Proposes €280 billion in public savings by 2032, half to reduce the deficit and half to fund tax cuts, including 800,000 fewer public-sector posts, mainly by not replacing people who retire.",
+          "original": "280 milliards d’euros d’économies à l’horizon 2032",
+          "date": "2026-11-29",
+          "source_url": [
+            "https://www.valeursactuelles.com/politique/eric-zemmour-je-veux-400-000-a-500-000-expulsions-par-an",
+            "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "education",
+          "text": "Proposes to end the single lower-secondary school (collège unique) and to bring back an examination at the end of primary school and a brevet required to enter the lycée.",
+          "original": "fin du collège unique, examens exigeants à chaque cycle",
+          "date": "2026-11-29",
+          "source_url": [
+            "https://www.valeursactuelles.com/politique/eric-zemmour-je-veux-400-000-a-500-000-expulsions-par-an",
+            "https://www.ericzemmour.fr/priorites"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "environment_energy",
+          "text": "Proposes to restart nuclear construction with six EPR reactors by 2035 and fourteen by 2045.",
+          "original": "la création de six EPR d’ici à 2035 et quatorze d’ici à 2045",
+          "date": "2026-09-13",
+          "source_url": [
+            "https://www.20minutes.fr/politique/4245165-20260914-presidentielle-2027-eric-zemmour-prepare-candidature-appelle-vote-sursaut-remigration"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "institutions",
+          "text": "Proposes a referendum on migration policy as a whole.",
+          "original": "un référendum sur « la politique migratoire globalement »",
+          "date": "2026-11-10",
+          "source_url": [
+            "https://www.lagazettefrance.fr/article/eric-zemmour-annonce-sa-candidature-a-la-presidentielle"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "society",
+          "text": "Proposes to abolish Arcom, the broadcasting regulator.",
+          "original": "supprimer l'Arcom, le régulateur de l'audiovisuel",
+          "date": "2026-11-21",
+          "source_url": [
+            "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-eric-zemmour-s-erige-en-candidat-de-la-liberte-de-parler-pour-son-premier-meeting-de-campagne_AD-202611210407.html",
+            "https://www.lagazettefrance.fr/article/zemmour-se-pose-en-candidat-de-la-liberte-de-parler-face-au-totalitarisme-d-atmosphere"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "europe_foreign",
+          "text": "Proposes to end public spending on development aid (aide publique au développement).",
+          "original": "supprimer l’aide publique au développement",
+          "date": "2026-11-29",
+          "source_url": [
+            "https://www.valeursactuelles.com/politique/eric-zemmour-je-veux-400-000-a-500-000-expulsions-par-an"
+          ]
+        }
+      ],
+      "name": "Éric Zemmour",
+      "statement_fr": "Éric Zemmour, président de Reconquête, a officialisé sa candidature sur TF1 le 10 novembre 2026. Il avait déjà dit sur BFMTV, le 17 septembre 2026, qu'il se présenterait."
+    },
+    "jean-luc-melenchon": {
+      "status": "declared",
+      "statement": "Jean-Luc Mélenchon announced on TF1 on 3 May 2026 that he is a candidate for La France insoumise, whose elected officials had met earlier that day to designate the movement's candidate. On 13 December 2026 members of Les Écologistes approved a coalition agreement backing his candidacy, and their candidate Marine Tondelier withdrew.",
+      "since": "2026-05-03",
+      "party": "La France insoumise (LFI)",
+      "source_url": [
+        "https://lcp.fr/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851",
+        "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "Proposes an income tax with 14 brackets instead of the current five, and the return of the wealth tax (ISF) with a climate component.",
+          "original": "Rendre l'impôt sur le revenu plus progressif avec un barème à 14 tranches contre 5 aujourd'hui ; rétablir et renforcer l'ISF incluant un volet climatique",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to raise the monthly minimum wage (Smic) to 1,700 euros net immediately, and to lower the pension age in steps until a full pension is available at 60 after 40 years of contributions.",
+          "original": "Porter immédiatement le SMIC mensuel à 1 700 euros net ; restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+            "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "health",
+          "text": "Proposes a multi-year recruitment plan for 100,000 more carers and doctors in hospitals and 300,000 more staff in social care and nursing homes.",
+          "original": "Engager un plan de recrutement pluriannuel pour avoir 100 000 soignant·es et médecins supplémentaires à l'hôpital, 300 000 dans le secteur médico-social et les EHPAD",
+          "date": "2026-11",
+          "source_url": [
+            "https://melenchon2027.fr/programme/plans-thematiques/sante/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "education",
+          "text": "Proposes to extend compulsory schooling to the age of 18.",
+          "original": "Étendre la scolarité obligatoire à 18 ans",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "immigration",
+          "text": "Proposes to give legal status to undocumented workers, students and parents of children enrolled in school.",
+          "original": "Régulariser les travailleurs, étudiants, parents d'enfants scolarisés sans papiers",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "security_justice",
+          "text": "Proposes to bring back community policing and to disband the anti-crime brigades (BAC) and the motorised units for violent protests (BRAV-M).",
+          "original": "Rétablir la police de proximité comme pilier du service public et démanteler les brigades anticriminalité (BAC) ainsi que les BRAV-M",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2/"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "environment_energy",
+          "text": "Proposes to reach 100% renewable energy by 2060 at the latest, to close existing nuclear plants gradually without running them beyond 60 years, and to stop the new EPR2 reactor programme.",
+          "original": "Atteindre le 100 % d'énergies renouvelables au plus tard en 2060 ; fermeture progressive des centrales nucléaires, pas au-delà de 60 ans ; arrêter le programme EPR2",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "agriculture",
+          "text": "Proposes to set floor prices for farmers and to create 500,000 agricultural jobs.",
+          "original": "Garantir des prix rémunérateurs aux producteurs en instaurant des prix planchers pour les agriculteurs ; créer 500 000 emplois agricoles",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "europe_foreign",
+          "text": "Proposes to build coalitions in the European Union to suspend the 3% budget deficit rule for all member states and to have the European Central Bank resume buying public debt.",
+          "original": "La suspension pour tous des règles budgétaires des 3 % de déficit ; la reprise par la BCE de ses rachats de dettes publiques",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "Proposes to leave NATO's integrated military command immediately and then, in stages, NATO itself.",
+          "original": "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "institutions",
+          "text": "Proposes a referendum under Article 11 of the Constitution to convene a constituent assembly and move to a Sixth Republic, with the new constitution also put to a referendum.",
+          "original": "Convoquer un référendum (article 11) pour engager le processus constituant et décider des modalités de composition de l'Assemblée constituante",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "housing",
+          "text": "Proposes to build 200,000 public housing units a year and 30,000 homes for young people, over five years.",
+          "original": "Produire 200 000 logements publics par an et 30 000 logements jeunes pendant 5 ans aux normes écologiques les plus ambitieuses",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/"
+          ]
+        }
+      ],
+      "name": "Jean-Luc Mélenchon",
+      "statement_fr": "Jean-Luc Mélenchon a annoncé sur TF1, le 3 mai 2026, qu'il était candidat pour La France insoumise, dont les élus s'étaient réunis plus tôt dans la journée pour désigner le candidat du mouvement. Le 13 décembre 2026, les adhérents des Écologistes ont approuvé un accord de coalition soutenant sa candidature, et leur candidate Marine Tondelier s'est retirée."
+    },
+    "david-lisnard": {
+      "status": "declared",
+      "statement": "David Lisnard announced on the France 2 evening news on 31 March 2026 that he was leaving The Republicans and running in the 2027 presidential election. He is the candidate of Nouvelle Énergie, the party he leads.",
+      "since": "2026-03-31",
+      "party": "Nouvelle Énergie (NE)",
+      "source_url": [
+        "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite",
+        "https://www.lalibre.be/actualite/personne/david-lisnard/"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "Proposes to cut public spending by 80 billion euros in 2028 and to lower the CSG levy on earned income by three points, from 9.2% to 6.2%.",
+          "original": "Un plan de réduction des dépenses de 80 milliards d'euros en 2028 ; une diminution de la CSG des actifs de trois points",
+          "date": "2026-12-13",
+          "source_url": [
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+            "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to add a compulsory, individual funded tier to the pay-as-you-go pension system.",
+          "original": "Un étage de capitalisation obligatoire et individuelle, en complément d'un socle de répartition",
+          "date": "2026-12-13",
+          "source_url": [
+            "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "health",
+          "text": "Proposes to let insured people choose between the public health insurance fund and a private non-profit insurer that would have to accept every patient.",
+          "original": "Choisir l'Assurance maladie comme guichet unique ou recourir à un organisme d'assurance privé à but non lucratif",
+          "date": "2026-12-15",
+          "source_url": [
+            "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "education",
+          "text": "Proposes an education voucher, a public credit that would follow the parents' choice of school and take account of the child's social situation.",
+          "original": "Un chèque éducation, un « crédit public » qui « suivra le choix des parents et tiendra compte des critères sociaux de l'enfant »",
+          "date": "2026-12-13",
+          "source_url": [
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+            "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-le-credit-scolarite/"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "immigration",
+          "text": "Proposes immigration quotas that would divide the number of residence permits issued by eight.",
+          "original": "Une immigration « choisie par quota », qui divisera par huit la délivrance des titres de séjour",
+          "date": "2026-12-13",
+          "source_url": [
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "security_justice",
+          "text": "Proposes to build 20,000 prison places and to double the staff of the criminal courts that try mid-level offences (juridictions correctionnelles).",
+          "original": "La construction de 20.000 places de prison ; un doublement des effectifs des juridictions correctionnelles",
+          "date": "2026-12-13",
+          "source_url": [
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "environment_energy",
+          "text": "Proposes to relaunch nuclear power, extend existing reactors to 60 years under the supervision of the nuclear safety authority and develop hydropower.",
+          "original": "Relancer le nucléaire, prolonger les centrales existantes jusqu'à 60 ans, développer l'hydroélectricité",
+          "date": "2026-10-27",
+          "source_url": [
+            "https://www.unenouvelleenergie.fr/lenergie-doit-reconcilier-lindustrie-et-lecologie/"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "agriculture",
+          "text": "Proposes to create a legal status for farm businesses, reduce administrative requirements and end French rules that go beyond European standards.",
+          "original": "La création d'un statut de l'entreprise agricole, la réduction des contraintes administratives, la fin des surtranspositions des normes européennes",
+          "date": "2026-10-27",
+          "source_url": [
+            "https://www.unenouvelleenergie.fr/lenergie-doit-reconcilier-lindustrie-et-lecologie/"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "europe_foreign",
+          "text": "Proposes to obtain for France an exemption from the European Union's common asylum and immigration rules, as Denmark has, while staying in the Union.",
+          "original": "Suivre la voie du Danemark, dispensé des règles communes d'asile et d'immigration",
+          "date": "2026-06-17",
+          "source_url": [
+            "https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "Proposes to increase the defence budget and to make France able to sustain a military conflict of more than three weeks.",
+          "original": "Être « capable de supporter un conflit militaire long de plus de trois semaines »",
+          "date": "2026-08-29",
+          "source_url": [
+            "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "institutions",
+          "text": "Proposes to restore the seven-year presidential term, renewable once, in place of the current five-year term.",
+          "original": "« Je rétablirai le septennat, renouvelable une fois »",
+          "date": "2026-12-28",
+          "source_url": [
+            "https://actu.orange.fr/politique/lisnard-pour-retablir-le-septennat-renouvelable-une-fois-CNT000002ujtGy.html"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "housing",
+          "text": "Proposes to end the zero net land take rule (ZAN), which limits building on undeveloped land, and to have squatters evicted immediately.",
+          "original": "La fin du Zéro artificialisation nette des sols (ZAN) ; l'expulsion immédiate des squatteurs",
+          "date": "2026-12-13",
+          "source_url": [
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ]
+        }
+      ],
+      "name": "David Lisnard",
+      "statement_fr": "David Lisnard a annoncé au journal de 20 heures de France 2, le 31 mars 2026, qu'il quittait Les Républicains et se présentait à l'élection présidentielle de 2027. Il est le candidat de Nouvelle Énergie, le parti qu'il dirige."
+    },
+    "raphael-glucksmann": {
+      "status": "declared",
+      "statement": "Raphaël Glucksmann announced his candidacy on TF1 on 23 August 2026. On 11 October 2026 he won the social-democratic primary with 66.17% of the vote and became the candidate of the Parti socialiste, Place publique and the Gauche républicaine et socialiste.",
+      "since": "2026-08-23",
+      "party": "Place publique (PP), with the Parti socialiste (PS)",
+      "source_url": [
+        "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la",
+        "https://www.france24.com/fr/france/20261011-rapha%C3%ABl-glucksmann-officiellement-candidat-un-cap-clair-et-des-zones-d-ombre"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "work_pensions",
+          "text": "He proposes to raise net pay by €85 to €150 a month for employees earning less than €4,000 net, and to raise the minimum wage to €1,700 net a month.",
+          "original": "une hausse des salaires de 85 à 150 euros pour les salariés touchant moins de 4 000 euros nets mensuels",
+          "date": "2026-12-06",
+          "source_url": [
+            "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+            "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "economy_tax",
+          "text": "He proposes to tax the largest 1% of inheritances to raise €15 billion, which would finance higher net pay.",
+          "original": "nous le financerons en taxant les méga héritages, les 1% des plus gros héritages",
+          "date": "2026-08-24",
+          "source_url": [
+            "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "work_pensions",
+          "text": "He proposes to repeal the 2023 pension reform and return the legal retirement age to 62.",
+          "original": "un retour de l'âge légal de départ à 62 ans",
+          "date": "2026-10-09",
+          "source_url": [
+            "https://lcp.fr/actualites/glucksmann-faure-royal-maurel-guedj-quelles-differences-entre-les-candidats-a-la"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "education",
+          "text": "He proposes to raise the pay of all teachers by 10%, and by up to 25% in mid-career.",
+          "original": "des hausses de salaire allant jusqu'à 25% \"en milieu de carrière\", et \"10% pour l'ensemble des enseignants\"",
+          "date": "2026-11-12",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/direct-presidentielle-2027-education-sante-transports-suivez-les-interviews-de-huit-candidats-dans-le-cadre-de-l-operation-nos-services-publics_8276135.html",
+            "https://www.franceinfo.fr/elections/presidentielle/le-candidat-a-l-election-presidentielle-raphael-glucksmann-veut-augmenter-de-10-les-salaires-de-tous-les-enseignants_8169542.html"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "environment_energy",
+          "text": "He proposes €200 billion of public investment in the ecological transition over five years, funded in part by a one-off 5% levy on wealth above €100 million.",
+          "original": "Nous investirons, sur la durée du quinquennat, 200 milliards d'euros d'argent public.",
+          "date": "2026-11-09",
+          "source_url": [
+            "https://glucks2027.fr/revolution-ecologique/200-milliards/",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "immigration",
+          "text": "He proposes to regularise up to 300,000 undocumented workers and to hold a citizens' convention on immigration.",
+          "original": "régulariser jusqu'à 300 000 travailleurs sans papiers",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/vous-allez-voir-qu-il-est-de-gauche-un-mois-apres-la-primaire-raphael-glucksmann-veut-donner-des-gages-a-son-camp_8288081.html",
+            "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "housing",
+          "text": "He proposes to house within three weeks the 3,000 children sleeping on the streets and to follow the Finnish \"housing first\" model for homeless people.",
+          "original": "loger \"en trois semaines\" les 3 000 enfants qui dorment dans la rue en France en 2026",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/vous-allez-voir-qu-il-est-de-gauche-un-mois-apres-la-primaire-raphael-glucksmann-veut-donner-des-gages-a-son-camp_8288081.html"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "europe_foreign",
+          "text": "He proposes to seize the €210 billion of Russian public assets frozen in Europe and use them for the defence of Ukraine.",
+          "original": "Nous avons 210 milliards d'avoir publics russes gelés en Europe, saisissons-les et affectons-les à la défense de l'Ukraine.",
+          "date": "2026-09-23",
+          "source_url": [
+            "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "defence",
+          "text": "He proposes a common European loan of €500 billion to invest in the European defence industry.",
+          "original": "un prêt commun européen de 500 milliards d'euros pour investir dans les industries de défense européennes",
+          "date": "2026-11-16",
+          "source_url": [
+            "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "institutions",
+          "text": "He proposes to abolish Article 49.3 of the Constitution and to introduce proportional representation for parliamentary elections before dissolving the National Assembly.",
+          "original": "supprimer le 49.3 et d'établir la proportionnelle aux législatives avant de dissoudre l'Assemblée nationale",
+          "date": "2026-12-06",
+          "source_url": [
+            "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+            "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "society",
+          "text": "He proposes a compulsory civic service of ten months for all young people.",
+          "original": "Tous les jeunes Français et toutes les jeunes Françaises consacreront dix mois de leur vie à la nation.",
+          "date": "2026-08-24",
+          "source_url": [
+            "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+            "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "health",
+          "text": "He proposes a law on equal access to care and health, and to take care homes for the elderly (EHPAD) and nurseries out of the commercial sector; no figure is given.",
+          "original": "loi d'égalité d'accès aux soins et à la santé ; Nous démarchandiserons les EHPAD et les crèches.",
+          "date": "2026-12-06",
+          "source_url": [
+            "https://www.france24.com/fr/france/20261206-france-presidentielle-2027-premier-grand-meeting-raphael-glucksmann-fait-le-plein-et-rassure-son-camp",
+            "https://www.place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais"
+          ]
+        }
+      ],
+      "name": "Raphaël Glucksmann",
+      "statement_fr": "Raphaël Glucksmann a annoncé sa candidature sur TF1 le 23 août 2026. Le 11 octobre 2026, il a remporté la primaire sociale-démocrate avec 66,17 % des voix et est devenu le candidat du Parti socialiste, de Place publique et de la Gauche républicaine et socialiste."
+    },
+    "edouard-philippe": {
+      "status": "declared",
+      "statement": "Édouard Philippe, president of Horizons, announced on 3 September 2024, in an interview with Le Point, that he would be a candidate in the next presidential election. On 3 December 2026 he ruled out withdrawing, after presenting a first volume of 142 proposals on 18 November 2026.",
+      "since": "2024-09-03",
+      "party": "Horizons",
+      "source_url": [
+        "https://www.franceinfo.fr/politique/edouard-philippe/l-ancien-premier-ministre-edouard-philippe-annonce-etre-candidat-a-la-prochaine-election-presidentielle_6761212.html",
+        "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
+        "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "He proposes to cut production taxes by 50 billion euros in exchange for 50 billion euros less in state aid to businesses.",
+          "original": "50 milliards d'euros d'impôts de production en moins contre 50 milliards d'euros d'aides en moins",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/entreprises"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "institutions",
+          "text": "He proposes to write a budgetary \"golden rule\" into the Constitution, adopted by referendum at the start of the term, and to bring the deficit below 2.5% of GDP by its end, which he puts at close to 150 billion euros of savings.",
+          "original": "Inscrire dans la Constitution une « règle d'or » budgétaire adoptée par référendum dès le début du quinquennat",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/comptes-publics"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "work_pensions",
+          "text": "He proposes to raise the retirement age gradually to 65 and the contribution period to 45 years, in less than ten years, with one person in three still able to leave before 65.",
+          "original": "Porter progressivement l'âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/retraites"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "health",
+          "text": "He proposes that every doctor spend at least one week a year on consultations or on-call duty in areas short of health professionals.",
+          "original": "Chaque médecin consacrera au moins une semaine par an à des consultations ou à des gardes dans les zones qui manquent de soignants",
+          "date": "2026-11-30",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/sante"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "education",
+          "text": "He proposes to raise teachers' pay by 20% on average over the five-year term.",
+          "original": "Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/ecole"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "immigration",
+          "text": "He proposes to halve legal immigration, with quotas for labour immigration and a moratorium on family reunification during the five-year term.",
+          "original": "Diviser l'immigration légale par deux, pour la ramener au niveau d'il y a 15 ans",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/immigration"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "security_justice",
+          "text": "He proposes to build 30,000 prison places for short sentences, through a law to speed up prison construction.",
+          "original": "Construire 30 000 places de prison pour les peines courtes, avec une loi d'accélération des prisons",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/justice"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "environment_energy",
+          "text": "He proposes to launch 8 EPR nuclear reactors in addition to the 6 already planned, making 14 new reactors.",
+          "original": "Lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/energie"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "europe_foreign",
+          "text": "He proposes that European Union countries devote at least 1% of their GDP to military equipment made in Europe, through a European preference in arms purchases.",
+          "original": "Au moins 1 % de la richesse nationale des pays de l'Union européenne consacré à des équipements fabriqués en Europe",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/defense"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "He proposes to restore a compulsory, universal national service with a choice between a military option and civilian options, and to raise the number of reservists from 45,000 to 250,000.",
+          "original": "Le rétablissement d'un service national obligatoire et universel, avec le choix entre une option militaire et plusieurs options civiles, et 250 000 réservistes",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/defense"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "housing",
+          "text": "He proposes to build 4 million homes in ten years and to abolish property transfer duties (\"notary fees\") on a first home bought before the age of 35.",
+          "original": "Construire 4 millions de logements en dix ans ; suppression des « frais de notaire » pour le premier achat des moins de 35 ans",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/logement"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "society",
+          "text": "He proposes a single family allowance from the first child, reaching 350 euros a month for the lowest incomes and decreasing as income rises.",
+          "original": "Verser une allocation familiale de 350 € par mois dès le premier enfant",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://www.edouardphilippe.fr/programme/famille"
+          ]
+        }
+      ],
+      "name": "Édouard Philippe",
+      "statement_fr": "Édouard Philippe, président d'Horizons, a annoncé le 3 septembre 2024, dans un entretien au Point, qu'il serait candidat à la prochaine élection présidentielle. Le 3 décembre 2026, il a exclu de renoncer, après avoir présenté le 18 novembre 2026 un premier volume de 142 propositions."
+    },
+    "bruno-retailleau": {
+      "status": "declared",
+      "statement": "Bruno Retailleau announced his candidacy for the 2027 presidential election on 12 February 2026. In a vote announced on 19 April 2026, members of Les Républicains chose him as the party's candidate without holding a primary.",
+      "since": "2026-02-12",
+      "party": "Les Républicains (LR)",
+      "source_url": [
+        "https://www.publicsenat.fr/actualites/politique/https-www-publicsenat-fr-actualites-politique-je-serai-le-president-de-lordre-de-la-justice-et-de-la-fierte-francaise-bruno-retailleau-se-declare-candidat-a-la-presidentielle-de-2027",
+        "https://www.letemps.ch/monde/france-les-adherents-lr-propulsent-bruno-retailleau-comme-candidat-pour-la-presidentielle"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "Proposes to make 197 billion euros of savings over five years, up to 2032, to bring the public deficit below 3% of GDP from 2031 without raising taxes.",
+          "original": "un plan d'économies de 197 milliards d'euros sur cinq ans, jusqu'en 2032",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to set the minimum retirement age at 63, with a full-rate pension guaranteed to everyone at 65, and to link both ages to life expectancy.",
+          "original": "Partir dès 63 ans sera un droit [...] À 65 ans, le taux plein sera garanti à tous",
+          "date": "2026-09-22",
+          "source_url": [
+            "https://www.franceinfo.fr/politique/bruno-retailleau/s-il-est-elu-bruno-retailleau-veut-instaurer-un-age-minimal-de-depart-a-la-retraite-a-63-ans-le-taux-plein-a-65_8205254.html",
+            "https://www.avecretailleau.fr/projet/mesure/d"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "education",
+          "text": "Proposes to create 1,000 autonomous state schools by 2032, free to recruit their teachers and choose their methods under five-year contracts.",
+          "original": "Créer 1 000 établissements publics innovants d'ici 2032",
+          "date": "2026-09-24",
+          "source_url": [
+            "https://www.avecretailleau.fr/projet/mesure/reconstruire-la-formation-et-le-recrutement-des-maitres"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "immigration",
+          "text": "Proposes to abolish birthright citizenship in all its forms and to require ten years of residence in France for naturalisation, which would be granted only by decree.",
+          "original": "Supprimer le droit du sol sous toutes ses formes",
+          "date": "2026-11-30",
+          "source_url": [
+            "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "security_justice",
+          "text": "Proposes to create an 'anti-trafficking state of emergency' that would allow neighbourhoods affected by drug dealing to be sealed off 24 hours a day.",
+          "original": "un état d'urgence anti-trafics",
+          "date": "2026-04-23",
+          "source_url": [
+            "https://www.franceinfo.fr/politique/bruno-retailleau/en-campagne-pour-la-presidentielle-2027-bruno-retailleau-veut-boucler-les-quartiers-du-narcotrafic_7959272.html"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "environment_energy",
+          "text": "Proposes to confirm the order of eight more EPR2 nuclear reactors in the first two years of the term, if work on the first six is progressing satisfactorily.",
+          "original": "confirmer la commande de huit EPR2 supplémentaires dès les deux premières années du mandat",
+          "date": "2026-09-22",
+          "source_url": [
+            "https://www.avecretailleau.fr/projet/mesure/construire-les-epr2-dans-les-couts-et-delais-prevus"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "agriculture",
+          "text": "Proposes to recognise water storage projects for farming as being of major public interest, with strict deadlines after which the absence of a reply counts as approval.",
+          "original": "Reconnaître les projets de stockage d'eau à usage agricole comme relevant de l'intérêt général majeur",
+          "date": "2026-09-11",
+          "source_url": [
+            "https://www.avecretailleau.fr/projet/mesure/permettre-aux-agriculteurs-de-stocker-l-eau"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "europe_foreign",
+          "text": "Proposes to bar Parliament, courts and public bodies from applying European Union rules and rulings in two cases: when they are contrary to the French Constitution or go beyond the powers the treaties give the Union.",
+          "original": "lorsqu'ils sont contraires à la Constitution, et lorsqu'ils sortent du champ de compétences que les traités reconnaissent à l'Union",
+          "date": "2026-09-22",
+          "source_url": [
+            "https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "defence",
+          "text": "Proposes to multiply spending on artificial intelligence for defence by five over the term, from 130 million euros a year in 2024 to 650 million euros a year.",
+          "original": "Multiplier progressivement par cinq, sur le quinquennat, les moyens consacrés à l'IA de défense",
+          "date": "2026-10-15",
+          "source_url": [
+            "https://www.avecretailleau.fr/projet/mesure/multiplier-par-cinq-les-moyens-de-l-ia-de-defense"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "institutions",
+          "text": "Proposes to allow referendums on any legislative subject, with laws adopted that way protected from challenge before any court.",
+          "original": "Ouvrir le référendum législatif à tout sujet, sans exception",
+          "date": "2026-09-22",
+          "source_url": [
+            "https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "housing",
+          "text": "Proposes to pay municipalities 9,000 euros of VAT revenue automatically for each new home built, to finance public facilities.",
+          "original": "Verser automatiquement à la commune une fraction forfaitaire de TVA de 9 000 euros pour chaque logement neuf",
+          "date": "2026-09-11",
+          "source_url": [
+            "https://www.avecretailleau.fr/projet/mesure/verser-9-000-euros-aux-communes-par-logement-neuf-construit"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "society",
+          "text": "Proposes to merge twelve family support schemes into one family income of 240 euros a month per child from the first child, subject to legal residence and at least five years of work.",
+          "original": "Fusionner douze dispositifs en un Revenu familial de 240 euros par enfant",
+          "date": "2026-09-12",
+          "source_url": [
+            "https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur"
+          ]
+        }
+      ],
+      "name": "Bruno Retailleau",
+      "statement_fr": "Bruno Retailleau a annoncé sa candidature à l'élection présidentielle de 2027 le 12 février 2026. Lors d'un vote dont le résultat a été annoncé le 19 avril 2026, les adhérents des Républicains l'ont choisi comme candidat du parti, sans primaire."
+    },
+    "gabriel-attal": {
+      "status": "declared",
+      "statement": "Gabriel Attal declared his candidacy for the 2027 presidential election on 22 May 2026 in the Aveyron, as General Secretary of Renaissance. In December 2026, when no primary with Édouard Philippe took place, he said he was maintaining it.",
+      "since": "2026-05-22",
+      "party": "Renaissance",
+      "source_url": [
+        "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721",
+        "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "Proposes to remove the CSG social levy on earned income for the first 3,000 euros gross of each salary, which he says would add up to 270 euros net a month from summer 2027.",
+          "original": "Supprimer la CSG sur les revenus d'activité, sur les 3 000 premiers euros bruts de chaque salaire",
+          "date": "2026-12-02",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/droit-au-brut"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to abolish the legal retirement age and keep only the required length of contributions.",
+          "original": "supprimer l'âge légal de départ et ne conserver que la durée de cotisation",
+          "date": "2026-08-27",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "health",
+          "text": "Proposes to attach every French person to a primary care team responsible for finding a medical response within 48 hours for non-urgent care.",
+          "original": "une réponse médicale en 48 heures pour les soins non urgents",
+          "date": "2026-11-24",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/reponse-medicale-48-heures"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "education",
+          "text": "Proposes to bring primary school classes below 20 pupils within five years, using the resources freed by falling pupil numbers.",
+          "original": "ramener les classes du primaire à moins de vingt élèves d'ici cinq ans",
+          "date": "2026-08-25",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/vingt-eleves-par-classe"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "immigration",
+          "text": "Proposes limiting quotas for immigration by occupation, geographical area and nationality, voted by Parliament and revised every two years.",
+          "original": "Des quotas limitatifs par métier, zones géographiques et nationalités [...] votés par le Parlement et révisés tous les deux ans",
+          "date": "2026-09-06",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "security_justice",
+          "text": "Proposes to make immediate trial (comparution immédiate) possible for minors.",
+          "original": "que la comparution immédiate soit possible pour les mineurs",
+          "date": "2026-06-10",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "environment_energy",
+          "text": "Proposes to reduce the share of fossil fuels in energy to 40% in 2030 and 30% in 2035, with carbon neutrality in 2050.",
+          "original": "La part des énergies fossiles doit ensuite descendre à 40 % en 2030, puis à 30 % en 2035",
+          "date": "2026-09-23",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/plan-messmer-2"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "agriculture",
+          "text": "Proposes floor prices indexed to production costs in the milk, meat and cereal sectors.",
+          "original": "des prix planchers indexés sur les coûts de production",
+          "date": "2026-06-04",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "europe_foreign",
+          "text": "Proposes to start an economic, technological and ecological merger with a core group of willing European countries.",
+          "original": "Engager une fusion économique, technologique et écologique avec un noyau dur de pays européens volontaires",
+          "date": "2026-09-17",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/etats-unis-d-europe"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "Proposes to raise defence spending to 3% of national wealth by 2032 and 3.5% in 2035.",
+          "original": "porter l'effort de défense à 3 % de la richesse nationale d'ici 2032, puis à 3,5 % en 2035",
+          "date": "2026-12-02",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "institutions",
+          "text": "Proposes to reduce the number of deputies from 577 to 350 and of senators from 348 to 200.",
+          "original": "Réduire le nombre de députés de 577 à 350 et celui des sénateurs de 348 à 200",
+          "date": "2026-08-02",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "housing",
+          "text": "Proposes to suspend for two years the tax on capital gains from the sale of a home.",
+          "original": "supprimer pendant deux ans l'impôt sur la plus-value lors de la vente d'un logement",
+          "date": "2026-12-02",
+          "source_url": [
+            "https://attalpresident.fr/programme/mesures/deux-ans-sans-impot-plus-value-immobiliere"
+          ]
+        }
+      ],
+      "name": "Gabriel Attal",
+      "statement_fr": "Gabriel Attal s'est déclaré candidat à l'élection présidentielle de 2027 le 22 mai 2026 dans l'Aveyron, en tant que secrétaire général de Renaissance. En décembre 2026, aucune primaire n'ayant eu lieu avec Édouard Philippe, il a dit maintenir sa candidature."
+    },
+    "fabien-roussel": {
+      "status": "declared",
+      "statement": "Fabien Roussel announced his candidacy for the French Communist Party on 6 September 2026 on TF1, after party members approved it with 72% of the vote. On 6 December 2026, at his first large campaign rally in Avion, he confirmed that he was maintaining it.",
+      "since": "2026-09-06",
+      "party": "Parti communiste français (PCF)",
+      "source_url": [
+        "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+        "https://www.france24.com/fr/france/20260906-pr%C3%A9sidentielle-2027-fabien-roussel-officialise-sa-candidature-avec-le-pcf",
+        "https://www.franceinfo.fr/elections/j-y-serai-fabien-roussel-confirme-qu-il-maintient-sa-candidature_8317389.html"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "work_pensions",
+          "text": "Proposes to raise the minimum wage (SMIC) to €2,200 gross a month, from €1,867 since 1 June 2026.",
+          "original": "Porter le SMIC à 2 200 € brut par mois",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
+            "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to repeal the 2023 pension reform in full and to return to retirement at 60 on a full pension.",
+          "original": "Retraite à 60 ans à taux plein",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "economy_tax",
+          "text": "Proposes to raise €80 billion a year in additional state revenue, notably by restoring the wealth tax (ISF), ending the flat tax on capital income and increasing tax on large companies.",
+          "original": "Rétablissement de l'ISF, suppression de la flat tax, augmentation de l'impôt sur les grandes sociétés",
+          "date": "2026-11-12",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "economy_tax",
+          "text": "Proposes to nationalise TotalEnergies and to combine it with EDF and Engie in a public energy group.",
+          "original": "Nationalisation de TotalEnergies ; grand pôle public de l'énergie",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/JgoLaLrCL6n086RbfUetD/nationalisation-de-totalenergies"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "environment_energy",
+          "text": "Proposes to double the production of low-carbon electricity by 2050, using both renewables and nuclear power, with 20 EPR2 reactors and 12 small reactors.",
+          "original": "Doubler la production d'électricité décarbonée d'ici 2050 ; 20 EPR2 et 12 petits réacteurs",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "health",
+          "text": "Proposes to reform the social security system so that it covers 100% of prescribed care.",
+          "original": "Prise en charge à 100 % des soins prescrits par la Sécurité sociale",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/3JOQPnRQWyoq8pfnsMmX1h/remboursement-des-soins-a-100"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "education",
+          "text": "Proposes to recruit 90,000 teachers in order to reduce class sizes and cover absences.",
+          "original": "Recruter 90 000 enseignantes et enseignants",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/1zNkJbvz1Oj3QOxqkUzTkJ/recrutement-de-90-000-enseignantes-et-enseignants"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "security_justice",
+          "text": "Proposes to restore neighbourhood policing and to create 60,000 local police, gendarme and customs posts.",
+          "original": "60 000 postes de policiers, gendarmes et douaniers de proximité",
+          "date": "2026-11-12",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+            "https://www.fabienroussel2027.fr/pages/3mvfujJBE0kBlgBlzjyTQ8/retablissement-de-la-police-de-proximite"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "housing",
+          "text": "Proposes to produce two million homes in five years, including 200,000 social homes a year, and to put one million unoccupied homes back on the market.",
+          "original": "2 millions de logements en 5 ans, dont 200 000 logements sociaux par an ; remettre 1 million de logements inoccupés sur le marché",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/3p7Axd7jSoaeJVDVY72OdW/remettre-1-million-de-logements-inoccupes-sur-le-marche-des-residences-principales-et-produire-2-millions-de-logements-en-5-ans"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "europe_foreign",
+          "text": "Proposes that France leave NATO and work for an independent European security system based on cooperation.",
+          "original": "Sortie de l'OTAN ; sécurité européenne indépendante",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/2nTpOs6CpWv9pXJo8U5Wg4/sortie-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "defence",
+          "text": "Proposes to freeze military budgets.",
+          "original": "Gel des budgets militaires",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "society",
+          "text": "Proposes to require companies to pay women as much as men within one year.",
+          "original": "Contraindre les entreprises à payer les femmes autant que les hommes en un an",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.fabienroussel2027.fr/pages/4fJ0O6i62ca35JNkayAoXD/egalite-professionnelle-femmes-hommes"
+          ]
+        }
+      ],
+      "name": "Fabien Roussel",
+      "statement_fr": "Fabien Roussel a annoncé sa candidature pour le Parti communiste français le 6 septembre 2026 sur TF1, après son approbation par 72 % des adhérents ayant voté. Le 6 décembre 2026, lors de son premier grand meeting de campagne à Avion, il a confirmé son maintien."
+    },
+    "dominique-de-villepin": {
+      "status": "declared",
+      "statement": "Dominique de Villepin declared his candidacy at a press conference in Paris on 20 November 2026, for his movement La France humaniste. His team then claimed about 300 of the 500 sponsorships by elected officials that a candidate needs.",
+      "since": "2026-11-20",
+      "party": "La France humaniste (LFH)",
+      "source_url": [
+        "https://lcp.fr/index%2ephp/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+        "https://www.publicsenat.fr/actualites/politique/dominique-de-villepin-annonce-sa-candidature-a-lelection-presidentielle-une-decision-lourde-et-difficile-declare-t-il"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "He proposes to set a multi-year deficit path by organic law and to bring the public deficit to 2.9% of GDP in 2031.",
+          "original": "Une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %)",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "He proposes to negotiate a new pension system through a social conference, a citizens' convention and a parliamentary debate running until April 2028, and then to put it to a referendum.",
+          "original": "Débat parlementaire jusqu’en avril 2028, moment d’organisation d’un référendum",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "health",
+          "text": "He proposes to increase spending on prevention by 50% over the five-year term and to introduce prevention appointments by age and situation.",
+          "original": "Placer la prévention au cœur du système de santé en accroissant de 50 % le montant des dépenses qui y sont consacrées",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "education",
+          "text": "He proposes to raise pay in the teaching professions by at least 10% and to hold a social conference on these professions.",
+          "original": "Revaloriser les métiers pédagogiques d’au moins 10 %",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "immigration",
+          "text": "He proposes to create a compulsory biometric registration status for foreigners present in France without a residence permit.",
+          "original": "Créer un statut d’enregistrement biométrique obligatoire",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "security_justice",
+          "text": "He proposes to create 15,000 places for first-time offenders in closed educational facilities run jointly by the justice and education ministries.",
+          "original": "Pour les primo-délinquants, créer 15 000 places dans des structures éducatives fermées nouvelle génération",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "environment_energy",
+          "text": "He proposes to write into the Constitution the goals of carbon neutrality in 2050 and a carbon footprint limited to 2 tonnes of CO2 equivalent per inhabitant.",
+          "original": "En inscrivant l’objectif de la neutralité carbone en 2050 [...] dans la Constitution",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "agriculture",
+          "text": "He proposes a national strategy for the transformation of French agriculture, drawn up with farmers and funded with an additional 1.5 billion euros a year.",
+          "original": "Une stratégie nationale de transformation de l’agriculture française dotée d’1,5 milliard d’euros supplémentaires annuels",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "europe_foreign",
+          "text": "He proposes a European sovereignty pact creating a European security council with willing member states, in principle Germany, Spain, Italy and Poland alongside France.",
+          "original": "Conclure un Pacte de souveraineté européen pour créer un conseil de sécurité européen",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "He proposes to maintain the effort of the current military programming law and to prepare a 2031-2036 law aiming for 3.5% of GDP for defence, with its pace tied to growth and the state of public accounts.",
+          "original": "Préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "institutions",
+          "text": "He proposes to lower the voting age to 16, with those aged 16 to 18 voting in their schools.",
+          "original": "Abaisser le droit de vote à 16 ans pour créer un temps d’apprentissage civique",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "housing",
+          "text": "He proposes to reach 500,000 homes a year over the five-year term, not all of them newly built, including national programmes for 100,000 social homes a year.",
+          "original": "Une montée en charge sur le quinquennat pour produire 500 000 logements par an",
+          "date": "2026-11-20",
+          "source_url": [
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+          ]
+        }
+      ],
+      "name": "Dominique de Villepin",
+      "statement_fr": "Dominique de Villepin a déclaré sa candidature lors d'une conférence de presse à Paris le 20 novembre 2026, pour son mouvement La France humaniste. Son équipe revendiquait alors environ 300 des 500 parrainages d'élus nécessaires."
+    },
+    "nicolas-dupont-aignan": {
+      "status": "declared",
+      "statement": "Nicolas Dupont-Aignan announced his candidacy on 8 March 2025 at a meeting in Yerres and launched his campaign there on 19 September 2026, for Debout la France. It is his fourth presidential candidacy.",
+      "since": "2025-03-08",
+      "party": "Debout la France (DLF)",
+      "source_url": [
+        "https://www.francetvinfo.fr/politique/nicolas-dupont-aignan/le-souverainiste-nicolas-dupont-aignan-se-lance-pour-la-4e-fois-dans-la-course-a-l-elysee_7118136.html",
+        "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/je-serai-le-seul-candidat-qui-propose-de-sortir-de-l-union-europeenne-dit-nicolas-dupont-aignan-qui-se-lance-dans-sa-quatrieme-campagne-presidentielle_8201024.html"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "Proposes to cut VAT to 0% on a list of 50 essential products.",
+          "original": "TVA à zéro sur une liste de 50 produits de première nécessité",
+          "date": "2026-10-23",
+          "source_url": [
+            "https://www.debout-la-france.fr/projet/economie-travail/",
+            "https://www.dupontaignan.fr/actualite/20-mesures-pour-retablir-lordre-et-defendre-la-justice-sociale/"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to raise the net minimum wage to 1,600 euros a month by lowering employees' social contributions.",
+          "original": "Augmenter le SMIC à 1600 euros net",
+          "date": "2026-11-06",
+          "source_url": [
+            "https://www.franceinfo.fr/politique/il-faut-mettre-le-smic-net-a-1-600-euros-propose-nicolas-dupont-aignan-au-lendemain-de-la-mobilisation-contre-la-vie-chere_8270444.html",
+            "https://www.debout-la-france.fr/projet/economie-travail/"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "health",
+          "text": "Proposes to train 50% more doctors, raising the number of new graduates from about 8,500 to 13,000 a year.",
+          "original": "Former 50 % de médecins supplémentaires",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.debout-la-france.fr/projet/sante/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "education",
+          "text": "Proposes to increase the hours spent on French and mathematics in primary school by 30%.",
+          "original": "Augmenter de 30 % les heures consacrées au français et aux mathématiques",
+          "date": "2026-10",
+          "source_url": [
+            "https://www.debout-la-france.fr/projet/instruction-publique/"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "immigration",
+          "text": "Proposes to restore border controls by leaving the Schengen area and recruiting 10,000 specialised officers.",
+          "original": "Rétablir le contrôle aux frontières en sortant de Schengen, en recrutant 10 000 agents spécialisés",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "security_justice",
+          "text": "Proposes to hold a referendum on restoring the death penalty for people who murder children.",
+          "original": "Un référendum sur le rétablissement de la peine de mort pour les meurtriers d'enfants",
+          "date": "2026-06-11",
+          "source_url": [
+            "https://www.dupontaignan.fr/actualite/pour-un-referendum-sur-la-peine-de-mort-pour-les-meurtriers-d-enfants/",
+            "https://www.debout-la-france.fr/projet/justice/"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "environment_energy",
+          "text": "Proposes to halve the price of electricity by leaving the European electricity market.",
+          "original": "Réduction de 50 % du prix de l'électricité par la sortie du marché européen",
+          "date": "2026-10-23",
+          "source_url": [
+            "https://www.dupontaignan.fr/actualite/20-mesures-pour-retablir-lordre-et-defendre-la-justice-sociale/",
+            "https://www.debout-la-france.fr/projet/economie-travail/"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "agriculture",
+          "text": "Proposes to leave the EU's Common Agricultural Policy and return to a national farm policy.",
+          "original": "Sortir de la Politique Agricole Commune en rétablissant une politique agricole nationale",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.debout-la-france.fr/projet/agriculture/"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "europe_foreign",
+          "text": "Proposes that France leave the European Union, after a referendum on its membership.",
+          "original": "Organiser un référendum sur l'appartenance de la France à l'Union européenne",
+          "date": "2026-09-19",
+          "source_url": [
+            "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/je-serai-le-seul-candidat-qui-propose-de-sortir-de-l-union-europeenne-dit-nicolas-dupont-aignan-qui-se-lance-dans-sa-quatrieme-campagne-presidentielle_8201024.html",
+            "https://www.debout-la-france.fr/projet/affaires-europeennes/"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "Proposes to raise the defence budget to 2.5% of GDP and to leave NATO's integrated command.",
+          "original": "Augmenter notre budget de défense pour atteindre 2,5% du PIB ; sortir du commandement intégré de l'OTAN",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.debout-la-france.fr/projet/defense/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "institutions",
+          "text": "Proposes a citizens' initiative referendum on laws and the Constitution, triggered by the support of one million registered voters.",
+          "original": "Instaurer le référendum d'initiative citoyenne constituant (RIC), dès qu'un million d'inscrits soutiendra la pétition",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "housing",
+          "text": "Proposes to raise housing construction to at least 400,000 homes a year by 2028.",
+          "original": "Construire 400 000 logements par an",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.debout-la-france.fr/projet/logement/"
+          ]
+        }
+      ],
+      "name": "Nicolas Dupont-Aignan",
+      "statement_fr": "Nicolas Dupont-Aignan a annoncé sa candidature le 8 mars 2025 lors d'une réunion à Yerres et y a lancé sa campagne le 19 septembre 2026, pour Debout la France. C'est sa quatrième candidature à l'élection présidentielle."
+    },
+    "francois-asselineau": {
+      "status": "declared",
+      "statement": "François Asselineau formally launched his campaign for the 2027 presidential election as president of the UPR at a party event in Paris on 21 March 2026. In December 2026 the party's website said that its 2027 programme was still being drafted, so the proposals below come from his dated speeches and interviews.",
+      "since": "2026-03-21",
+      "party": "Union populaire républicaine (UPR)",
+      "source_url": [
+        "https://upr.fr/militantisme/19-ans-de-lupr-francois-asselineau-lance-sa-campagne-presidentielle-2027-et-nomme-marc-parigot-directeur-de-campagne/",
+        "https://www.brut.media/fr/articles/france/justice-faits-divers/agression-et-harcelement-sexuels-francois-asselineau-renvoye-en-proces",
+        "https://upr.fr/notre-programme"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "europe_foreign",
+          "text": "Proposes to trigger Article 50 of the Treaty on European Union in the first week of his term, without a prior referendum, so that France leaves the European Union within two years.",
+          "original": "Activation de l'article 50 (Frexit) dès la première semaine de son mandat, sortie sous deux ans",
+          "date": "2026-09-30",
+          "source_url": [
+            "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "defence",
+          "text": "Proposes to notify France's withdrawal from NATO immediately under Article 13 of the treaty, so that the country leaves the alliance within one year.",
+          "original": "Notification immédiate via l'article 13 pour faire sortir la France de l'alliance sous un an",
+          "date": "2026-09-30",
+          "source_url": [
+            "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "europe_foreign",
+          "text": "Proposes to stop all French payments and arms deliveries to Ukraine as soon as he is elected and to seek to resume diplomatic relations with Moscow.",
+          "original": "Cesser tout versement financier et toute livraison d'armes à l'Ukraine dès son élection",
+          "date": "2026-11-30",
+          "source_url": [
+            "https://upr.fr/actualites/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "economy_tax",
+          "text": "Proposes a large national loan reserved for French citizens to buy back the public debt held by foreign funds.",
+          "original": "Un grand emprunt national réservé aux Français pour racheter la dette publique détenue par des fonds étrangers",
+          "date": "2026-09-30",
+          "source_url": [
+            "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "economy_tax",
+          "text": "Proposes to leave the euro and to allow the Banque de France to finance the Treasury directly again.",
+          "original": "Abandon de la monnaie unique ; possibilité pour la Banque de France de financer directement le Trésor public",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "work_pensions",
+          "text": "Proposes to raise the minimum wage in his first hundred days, together with a targeted cut in social contributions for small and medium-sized businesses.",
+          "original": "Une revalorisation du salaire minimum, accompagnée d'une baisse ciblée des cotisations sociales pour les PME",
+          "date": "2026-09-11",
+          "source_url": [
+            "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "work_pensions",
+          "text": "Proposes to write the pay-as-you-go pension system into the Constitution and to ban the privatisation of major public services.",
+          "original": "L'inscription constitutionnelle de la retraite par répartition, l'interdiction de la privatisation des grands services publics",
+          "date": "2026-12-18",
+          "source_url": [
+            "https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "institutions",
+          "text": "Proposes to abolish the regions and their 1,758 regional councillor posts, and to halve the number of departmental councillors.",
+          "original": "Suppression des régions et des conseils régionaux ; réduction de moitié du nombre de conseillers départementaux",
+          "date": "2026-12-09",
+          "source_url": [
+            "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "institutions",
+          "text": "Proposes to introduce a citizens' initiative referendum (RIC) and to protect freedom of expression in the Constitution on the model of the US First Amendment.",
+          "original": "Instauration du Référendum d'Initiative Citoyenne (RIC) ; sanctuarisation de la liberté d'expression dans la Constitution",
+          "date": "2026-09-30",
+          "source_url": [
+            "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "immigration",
+          "text": "Proposes to restore controls at France's borders on the movement of people, goods and capital.",
+          "original": "Rétablissement des contrôles frontaliers pour les flux humains, de marchandises et de capitaux",
+          "date": "2026-09-30",
+          "source_url": [
+            "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "agriculture",
+          "text": "Proposes to pay farm subsidies directly from the French budget after leaving the European Union, in place of the €9.4 billion he says France receives through the common agricultural policy.",
+          "original": "Se libérer de l'UE permettrait de verser directement ces subventions aux agriculteurs",
+          "date": "2026-06-11",
+          "source_url": [
+            "https://upr.fr/drp/reunion-publique-a-linvitation-des-jeunes-agriculteurs-08"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "education",
+          "text": "Proposes school exchanges of about a month and a half between pupils from mainland France and the overseas territories.",
+          "original": "Des échanges scolaires, d'environ un mois et demi, entre élèves de métropole et des territoires ultramarins",
+          "date": "2026-10-09",
+          "source_url": [
+            "https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres"
+          ]
+        }
+      ],
+      "name": "François Asselineau",
+      "statement_fr": "François Asselineau a officiellement lancé sa campagne pour l'élection présidentielle de 2027, en tant que président de l'UPR, lors d'un rassemblement du parti à Paris le 21 mars 2026. En décembre 2026, le site du parti indiquait que son programme pour 2027 était en cours d'élaboration ; les propositions ci-dessous viennent donc de ses discours et entretiens datés."
+    },
+    "florian-philippot": {
+      "status": "declared",
+      "statement": "Florian Philippot announced on France 2 on 9 May 2026 that he was a candidate, as president of Les Patriotes, and said he would stand aside for a candidacy able to unite more sovereigntists, such as that of Philippe de Villiers. In December 2026 his party's site published an appeal for a primary between sovereigntist candidates in early January 2027.",
+      "since": "2026-05-09",
+      "party": "Les Patriotes",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-souverainiste-florian-philippot-annonce-sa-candidature-a-l-elysee_7993346.html",
+        "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-president-des-patriotes-florian-philippot-annonce-etre-candidat-a-l-elysee_AN-202605090155.html",
+        "https://les-patriotes.fr/appel-primaire-souverainiste/"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "europe_foreign",
+          "text": "Proposes to take France out of the European Union, the euro, the Schengen area, the European Court of Human Rights and the World Health Organization.",
+          "original": "En quittant toutes les instances supranationales : UE, Euro, Schengen, CEDH, […] OMS",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "economy_tax",
+          "text": "Proposes to replace the euro with a new franc, at a starting rate of one franc to one euro, and to convert the public debt into francs.",
+          "original": "Sortie de l'euro et retour au franc, sur la base d'1 nouveau franc = 1 €",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "work_pensions",
+          "text": "Proposes to lower the retirement age once France has left the European Union, if voters want it; the programme gives no target age.",
+          "original": "Baisser l'âge de départ à la retraite […] si les Français le désirent",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "health",
+          "text": "Proposes to abolish the regional health agencies (ARS) and to create local health centres that can handle routine care and non-life-threatening emergencies.",
+          "original": "Il faut supprimer les ARS (Agences régionales de santé)",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "education",
+          "text": "Proposes to devote half of teaching time in primary school to French, and to end the single lower-secondary curriculum (collège unique) with separate paths from age 14.",
+          "original": "La moitié du temps scolaire en primaire doit être consacrée à la maîtrise du français",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "immigration",
+          "text": "Proposes to end labour immigration and the application of the EU posted workers directive, and to carry out orders to leave the country (OQTF).",
+          "original": "Mettre fin à l'immigration de travail et à la directive européenne des travailleurs détachés",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "security_justice",
+          "text": "Proposes to restore minimum sentences (peines planchers), build tens of thousands of prison places and expel foreign prisoners.",
+          "original": "Réinstaurer les peines planchers ; construire les dizaines de milliers de places de prison qui manquent",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "environment_energy",
+          "text": "Proposes a full and permanent halt to new wind turbines, a plan to dismantle existing ones, and large-scale investment in nuclear power.",
+          "original": "Un moratoire total et définitif [sur les éoliennes] ; investir massivement dans le nucléaire",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "agriculture",
+          "text": "Proposes to replace the EU's Common Agricultural Policy with a French agricultural policy and to restore floor prices for farm products.",
+          "original": "Remplacer la PAC par la PAF (Politique Agricole Française) ; rétablir les prix planchers",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "Proposes to leave NATO, to reject the creation of a European army and to keep the nuclear deterrent under national control.",
+          "original": "Quitter l'OTAN ; rejeter la création d'une armée européenne ; conserver notre dissuasion nucléaire",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027",
+            "https://www.franceinfo.fr/politique/florian-philippot/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "institutions",
+          "text": "Proposes to write into the Constitution a citizens' initiative referendum (RIC) on any subject, and to allow the Constitution to be amended only by referendum.",
+          "original": "Créer le référendum d'initiative citoyenne (RIC) sur tout sujet et l'inscrire dans la Constitution",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "society",
+          "text": "Proposes to move child protection services (Aide sociale à l'enfance) from the départements to the State, with regular unannounced inspections of homes and foster families.",
+          "original": "Refonder l'Aide sociale à l'enfance […] par le retrait de cette compétence aux départements",
+          "date": "2026-09",
+          "source_url": [
+            "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "https://soutien.les-patriotes.fr/soutien-2027"
+          ]
+        }
+      ],
+      "name": "Florian Philippot",
+      "statement_fr": "Florian Philippot a annoncé sur France 2, le 9 mai 2026, qu'il était candidat en tant que président des Patriotes, et a dit qu'il s'effacerait derrière une candidature capable de rassembler davantage de souverainistes, comme celle de Philippe de Villiers. En décembre 2026, le site de son parti a publié un appel à une primaire entre candidats souverainistes début janvier 2027."
+    },
+    "olivier-becht": {
+      "status": "declared",
+      "statement": "Olivier Becht announced his candidacy in Paris Match on 24 September 2026. He is standing without a party label (sans étiquette) on a platform called 'Le Projet France'.",
+      "since": "2026-09-24",
+      "party": "Independent (sans étiquette), Le Projet France",
+      "source_url": [
+        "https://www.sudradio.fr/politique/qui-est-olivier-becht-cet-ancien-ministre-qui-se-lance-dans-la-course-a-lelysee",
+        "https://becht2027.fr/olivier-becht/son-parcours/",
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "Proposes to cut all public spending by a uniform 3%, which he puts at about €50 billion, while neither raising nor lowering tax rates.",
+          "original": "un abattement égalitaire sur toutes les dépenses. Appliqué à hauteur de 3 %, il représente environ 50 milliards d’économies immédiates",
+          "date": "2026-11",
+          "source_url": [
+            "https://becht2027.fr/chapitre/partie-10/"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes a 'universal permanent contract' (CDI universel), portable between employers and never paid below the minimum wage, which would replace unemployment insurance, income support (RSA) and housing benefits.",
+          "original": "un contrat à durée indéterminée, portable d’une entreprise à l’autre, garantissant un revenu permanent tout au long de la vie active",
+          "date": "2026-10",
+          "source_url": [
+            "https://becht2027.fr/chapitre/partie-5/"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "health",
+          "text": "Proposes that everyone should have a family doctor within 30 minutes of home, available within 48 hours, and a specialist within one hour, available within three months.",
+          "original": "un médecin traitant et une pharmacie se trouvent à moins de trente minutes de chez soi, consultable sous 48 heures",
+          "date": "2026-10",
+          "source_url": [
+            "https://becht2027.fr/projet-france/les-5-refondations/refondation-sante/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "education",
+          "text": "Proposes to abolish and replace the Parcoursup admissions platform, and to manage teachers locally with more autonomy for schools in choosing their staff.",
+          "original": "Parcoursup est une boîte noire qui doit être supprimée et remplacée",
+          "date": "2026-10-11",
+          "source_url": [
+            "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "immigration",
+          "text": "Proposes to rewrite the immigration code, reduce residence permits to five categories and have Parliament set a yearly limit on the number of people eligible for asylum.",
+          "original": "Le code de l’entrée et du séjour sera entièrement remanié, et le nombre de titres ramené à cinq catégories",
+          "date": "2026-10",
+          "source_url": [
+            "https://becht2027.fr/chapitre/partie-7/"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "security_justice",
+          "text": "Proposes to create correction centres (centres de redressement) supervised by military personnel for the most serious delinquents, who would work to repay the damage caused and learn a trade.",
+          "original": "des centres de redressement encadrés par des militaires",
+          "date": "2026-10",
+          "source_url": [
+            "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "environment_energy",
+          "text": "Proposes to mass-produce synthetic fuels to replace oil, with close to €150 billion of investment over 20 years and a large increase in nuclear and renewable electricity.",
+          "original": "C’est un effort colossal, qui mobilisera la Nation pendant 20 ans, près de 150 milliards d’investissement",
+          "date": "2026-10",
+          "source_url": [
+            "https://becht2027.fr/chapitre/partie-4/"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "agriculture",
+          "text": "Proposes a plan drawn up with farmers, 'Ambition Phyto Zéro', to do without pesticides within 10 years, with no product withdrawn unless output, quality, farm incomes and affordable prices are maintained.",
+          "original": "un grand plan « Ambition Phyto Zéro », visant à se passer des pesticides d’ici 10 ans",
+          "date": "2026-10",
+          "source_url": [
+            "https://becht2027.fr/chapitre/partie-8/"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "europe_foreign",
+          "text": "Proposes to found a European Confederation of 6 to 10 volunteer states, responsible for defence, innovation, energy, financing of the economy and diplomacy.",
+          "original": "regrouperait au départ 6 à 10 États volontaires, avant de s’ouvrir aux autres",
+          "date": "2026-11",
+          "source_url": [
+            "https://becht2027.fr/chapitre/partie-9/"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "Proposes that every French citizen devote 10 months of their working life to protecting the nation, in the armed forces or alongside the police, gendarmerie, fire service or civil protection.",
+          "original": "chaque Français consacrera, au cours de sa vie active, 10 mois à la protection de la Nation",
+          "date": "2026-10",
+          "source_url": [
+            "https://becht2027.fr/chapitre/partie-7/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "institutions",
+          "text": "Proposes a citizens' initiative referendum, triggered when 2% of registered voters sign within six months, on any subject covered by Article 34 of the Constitution.",
+          "original": "dès lors qu’il aura recueilli, en six mois, les signatures de 2 % du corps électoral",
+          "date": "2026-10",
+          "source_url": [
+            "https://becht2027.fr/chapitre/partie-8/"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "society",
+          "text": "Proposes to pay family allowances from the first child, with a cap beyond the fifth.",
+          "original": "des allocations familiales dès le premier enfant, mais plafonnées au-delà du cinquième",
+          "date": "2026-10",
+          "source_url": [
+            "https://becht2027.fr/chapitre/partie-5/"
+          ]
+        }
+      ],
+      "name": "Olivier Becht",
+      "statement_fr": "Olivier Becht a annoncé sa candidature dans Paris Match le 24 septembre 2026. Il se présente sans étiquette, avec une plateforme intitulée « Le Projet France »."
+    },
+    "delphine-batho": {
+      "status": "declared",
+      "statement": "Delphine Batho announced her candidacy on 25 November 2025 in an interview with L'Obs, and Génération Écologie nominated her in early June 2026. She is running outside the primary of the left, which she opposed.",
+      "since": "2025-11-25",
+      "party": "Génération Écologie (GE)",
+      "source_url": [
+        "https://www.huffingtonpost.fr/politique/article/delphine-batho-deputee-ecolo-se-porte-candidate-a-la-presidentielle-et-fustige-la-primaire_257544.html",
+        "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/affaire-lyhanna-presidentielle-2027-l-interview-de-delphine-batho_7997384.html",
+        "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-444"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "security_justice",
+          "text": "Proposes an exceptional mechanism to re-examine 70,000 pending complaints concerning child victims of rape.",
+          "original": "mettre en place un dispositif exceptionnel sur les 70 000 plaintes",
+          "date": "2026-06-07",
+          "source_url": [
+            "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/affaire-lyhanna-presidentielle-2027-l-interview-de-delphine-batho_7997384.html"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "security_justice",
+          "text": "Proposes to consider creating a specialised police unit for minors in every department of France.",
+          "original": "Il faut envisager la création dans tous les départements de France d'une brigade des mineurs spécialisée",
+          "date": "2026-06-07",
+          "source_url": [
+            "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/affaire-lyhanna-presidentielle-2027-l-interview-de-delphine-batho_7997384.html"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "agriculture",
+          "text": "Proposes that France phase out pesticides without waiting 24 years, in response to a 2050 horizon she attributes to another candidate; the article gives no target date of her own.",
+          "original": "on ne peut pas attendre 24 ans avant de sortir des pesticides dans notre pays",
+          "date": "2026-06-07",
+          "source_url": [
+            "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/affaire-lyhanna-presidentielle-2027-l-interview-de-delphine-batho_7997384.html"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "institutions",
+          "text": "Proposes a \"terrestrial republic\" (république terrestre) that would return power to local areas and change the system of norms.",
+          "original": "une république terre-à-terre, qui redonne du pouvoir au local, aux territoires, qui change le système de normes",
+          "date": "2026-09-14",
+          "source_url": [
+            "https://www.radiofrance.fr/ici/podcasts/l-invite-de-ici-poitou/delphine-batho-candidate-en-2027-les-francaises-aspirent-a-des-idees-nouvelles-et-a-des-forces-nouvelles-6628651"
+          ]
+        }
+      ],
+      "name": "Delphine Batho",
+      "statement_fr": "Delphine Batho a annoncé sa candidature le 25 novembre 2025 dans un entretien à L'Obs, et Génération Écologie l'a investie début juin 2026. Elle se présente en dehors de la primaire de la gauche, à laquelle elle s'est opposée."
     }
   },
   "others": {
@@ -229,12 +2197,28 @@
         "party": "Solution démocratique"
       },
       {
+        "name": "Anasse Kazib",
+        "party": "Révolution permanente"
+      },
+      {
+        "name": "Selma Labib",
+        "party": "Nouveau Parti anticapitaliste-Révolutionnaires"
+      },
+      {
         "name": "Francis Lalanne",
         "party": ""
       },
       {
+        "name": "Jean Lassalle",
+        "party": "Résistons"
+      },
+      {
         "name": "Jean-François Legendre",
         "party": "À nous maintenant"
+      },
+      {
+        "name": "Mira Markovic",
+        "party": "Parti animaliste"
       },
       {
         "name": "Benoît Mathieu",
@@ -251,6 +2235,18 @@
       {
         "name": "Philippe Petit",
         "party": "Union des démocrates et écologistes de Martinique"
+      },
+      {
+        "name": "Gilles Platret",
+        "party": ""
+      },
+      {
+        "name": "Natacha Polony",
+        "party": ""
+      },
+      {
+        "name": "Teddy Riner",
+        "party": ""
       },
       {
         "name": "Erwan Rohou",

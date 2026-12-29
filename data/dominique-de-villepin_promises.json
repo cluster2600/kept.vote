@@ -1,0 +1,53 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Create a new employment contract for very small firms from September 2005",
+    "description": "In his general policy statement of 8 June 2005, de Villepin proposed a new open-ended contract for very small firms, with a two-year trial period, available from 1 September 2005 and set up by orders published before that date.",
+    "date_made": "2005-06-08",
+    "category": "Employment",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "The commitment was to create the contract by order before 1 September 2005. The government adopted order no. 2005-893 creating it on 2 August 2005, and an MP criticising the contract told the National Assembly in June 2006 that more than 50,000 of the jobs created in 2005 were on such contracts. The verdict covers the creation of the contract, not its later fate: an International Labour Organization committee found in 2007 that it departed from Convention 158.",
+    "key_evidence": [
+      "Policy statement of 8 June 2005: new type of contract from 1 September",
+      "Order no. 2005-893 adopted by the government on 2 August 2005",
+      "National Assembly, 20 June 2006: more than 50,000 such contracts among the jobs created in 2005, according to an MP critical of them"
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/12/cri/2004-2005/20050221.asp",
+      "https://www.assemblee-nationale.fr/12/cri/2005-2006/20060247.asp",
+      "http://www.ilo.org/wcmsp5/groups/public/---ed_norm/---relconf/documents/meetingdocument/wcms_087583.pdf"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/12/cri/2004-2005/20050221.asp",
+      "outcome": "https://www.assemblee-nationale.fr/12/cri/2005-2006/20060247.asp"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Sell the state's motorway shares to finance major transport works",
+    "description": "In his general policy statement of 8 June 2005, de Villepin said he had decided to continue selling the state's holdings in motorway companies in order to finance major infrastructure works, with the proceeds going notably to the transport infrastructure financing agency.",
+    "date_made": "2005-06-08",
+    "category": "Transport",
+    "status": "compromise",
+    "confidence_score": 0.7,
+    "reasoning": "The sale was completed and raised 14.8 billion euros. The stated purpose was only partly met: 11 billion euros went to reducing state debt and 4 billion euros to new infrastructure, including four high-speed rail lines, according to the account of his 2020 Senate hearing.",
+    "key_evidence": [
+      "Policy statement of 8 June 2005: sale intended to finance major works",
+      "14.8 billion euros raised, 11 billion of it used to reduce state debt",
+      "4 billion euros invested in new infrastructure"
+    ],
+    "source_url": [
+      "https://www.assemblee-nationale.fr/12/cri/2004-2005/20050221.asp",
+      "https://www.publicsenat.fr/actualites/non-classe/dominique-de-villepin-nous-n-avons-pas-decide-la-privatisation-des-autoroutes"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.assemblee-nationale.fr/12/cri/2004-2005/20050221.asp",
+      "outcome": "https://www.publicsenat.fr/actualites/non-classe/dominique-de-villepin-nous-n-avons-pas-decide-la-privatisation-des-autoroutes"
+    }
+  }
+]

@@ -2,5 +2,77 @@
   {
     "id": 1,
     "note": "Olivier Becht has no personal campaign promise scorecard: His commitments are collective Renaissance/government programme items from his Rixheim mayoralty (2008-2017), his foreign-trade ministership (2022-2024) and his Assembly terms (2017-2022, since 2024); in late 2019 he co-signed 17 deputies' letter warning over the Latécoère sale to a US fund. No individually attributable measurable pledge with distinct commitment and outcome sources is recorded here."
+  },
+  {
+    "id": "prom-2",
+    "title": "Raise the number of exporting companies to 200,000 by 2030",
+    "description": "Presenting the 'Osez l'export' plan as foreign trade minister, Becht set the aim of having 200,000 French companies exporting in 2030, about 50,000 more than at the time.",
+    "date_made": "2023-08-31",
+    "category": "Foreign trade",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "The deadline is 2030, so the target has not yet been missed. A National Assembly report of June 2026 counted 152,500 exporting companies in the third quarter of 2025, 8,500 more than the plan's starting point of 144,000. It said reaching 200,000 by 2030 appeared compromised. Becht left the government in January 2024.",
+    "key_evidence": [
+      "152,500 exporting companies in the third quarter of 2025, according to customs estimates",
+      "The June 2026 National Assembly report says the 200,000 target 'semble compromise'"
+    ],
+    "source_url": [
+      "https://www.lejournaldesentreprises.com/article/osez-lexport-un-nouveau-plan-pour-aider-les-pme-exporter-2067029",
+      "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B2978.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.lejournaldesentreprises.com/article/osez-lexport-un-nouveau-plan-pour-aider-les-pme-exporter-2067029",
+      "outcome": "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B2978.html"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Raise state support for small firms at trade fairs from 17% to 30% of costs",
+    "description": "In the 'Osez l'export' plan Becht undertook to increase the state's share of companies' costs for taking part in trade fairs from 17% to 30%.",
+    "date_made": "2023-08-31",
+    "category": "Foreign trade",
+    "status": "kept",
+    "confidence_score": 0.75,
+    "reasoning": "The National Assembly report of June 2026 confirms that the public subsidy was raised to 30% of participation costs in 2024. The same report says rising fair costs then led Business France to lower its level of support in 2025, after Becht had left the government.",
+    "key_evidence": [
+      "Public subsidy raised to 30% of participation costs in 2024",
+      "Business France revised its level of support downwards in 2025"
+    ],
+    "source_url": [
+      "https://www.lejournaldesentreprises.com/article/osez-lexport-un-nouveau-plan-pour-aider-les-pme-exporter-2067029",
+      "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B2978.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.lejournaldesentreprises.com/article/osez-lexport-un-nouveau-plan-pour-aider-les-pme-exporter-2067029",
+      "outcome": "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B2978.html"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Create a regional export volunteer scheme (VTE export) for small firms",
+    "description": "The 'Osez l'export' plan presented by Becht announced a new scheme paying small firms up to €12,000 to hire a student or young graduate in charge of exports.",
+    "date_made": "2023-08-31",
+    "category": "Foreign trade",
+    "status": "compromise",
+    "confidence_score": 0.75,
+    "reasoning": "The scheme was created with the announced aid of up to €12,000. The National Assembly report of June 2026 says 171 applications were approved in one year, and that Business France and its supervising ministries ended the scheme early, on 31 December 2024, after unfavourable budget decisions. Becht had left the government in January 2024.",
+    "key_evidence": [
+      "171 applications approved in one year, for €1.409 million",
+      "Scheme ended early on 31 December 2024"
+    ],
+    "source_url": [
+      "https://www.lejournaldesentreprises.com/article/osez-lexport-un-nouveau-plan-pour-aider-les-pme-exporter-2067029",
+      "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B2978.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.lejournaldesentreprises.com/article/osez-lexport-un-nouveau-plan-pour-aider-les-pme-exporter-2067029",
+      "outcome": "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B2978.html"
+    }
   }
 ]

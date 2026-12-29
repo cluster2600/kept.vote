@@ -1,0 +1,43 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Clearstream case (false bank listings)",
+    "period": "2006-2011",
+    "type": "Criminal trial",
+    "description": "De Villepin was tried over false bank listings that included the name of Nicolas Sarkozy. He was accused of complicity in slander, complicity in the use of forgeries, and handling stolen property and the proceeds of breach of trust. The Paris criminal court acquitted him on 28 January 2010, the prosecution appealed, and the Paris Court of Appeal confirmed the acquittal on 14 September 2011.",
+    "status": "acquitted",
+    "outcome": "Acquitted at first instance and on appeal. The acquittal became final in September 2011, when the prosecution announced that it would not take the case to the Court of Cassation.",
+    "court": "Paris criminal court (tribunal correctionnel) and Paris Court of Appeal (cour d'appel de Paris)",
+    "presumption_note": "Acquitted by a final decision. He disputed the accusations.",
+    "key_facts": [
+      "28 January 2010: cleared on all four counts",
+      "14 September 2011: acquittal confirmed on appeal",
+      "19 September 2011: no further appeal by the prosecution"
+    ],
+    "source_url": [
+      "http://news.bbc.co.uk/2/hi/europe/8484728.stm",
+      "https://www.lefigaro.fr/flash-actu/2011/09/14/97001-20110914FILWWW00431-clearstream-relaxe-de-dominique-de-villepin-confirmee.php",
+      "http://www.lefigaro.fr/flash-actu/2011/09/19/97001-20110919FILWWW00631-villepin-quitte-la-presidence-de-son-parti.php"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Statuettes received while foreign minister",
+    "period": "2026",
+    "type": "Preliminary investigation",
+    "description": "In April 2026 the lobbyist Robert Bourgi said on French television that he had acted as intermediary in giving de Villepin two Napoleon statuettes when he was foreign minister (2002-2004), paid for by Blaise Compaoré, then President of Burkina Faso, and an Italian businessman. De Villepin said he had believed they were gifts from Bourgi himself, called accepting them a mistake, and gave them to the foreign ministry. The national financial prosecutor opened a preliminary investigation on 19 May 2026 and closed it in December 2026.",
+    "status": "no_charges",
+    "outcome": "Closed with no further action (classée sans suite), announced on 4 December 2026. The prosecutor said that none of the offences could be established with sufficient evidence and that prosecution was in any event time-barred.",
+    "court": "National financial prosecutor's office (Parquet national financier)",
+    "presumption_note": "No charge was brought; he is presumed innocent.",
+    "key_facts": [
+      "19 May 2026: preliminary investigation opened",
+      "4 December 2026: closure announced by the national financial prosecutor"
+    ],
+    "source_url": [
+      "https://www.ici.fr/ile-de-france/paris-75/paris/statuettes-recues-au-quai-d-orsay-l-enquete-preliminaire-visant-dominique-de-villepin-classee-sans-suite-7348096",
+      "https://www.franceinfo.fr/politique/dominique-de-villepin-a-donne-les-statuettes-qu-il-avait-recues-en-cadeau-au-quai-d-orsay-apres-les-revelations-de-complement-d-enquete_7984574.html",
+      "https://www.lefigaro.fr/politique/affaire-des-statuettes-dominique-de-villepin-admet-une-erreur-et-denonce-une-volonte-de-nuire-d-un-proche-de-nicolas-sarkozy-20260510"
+    ]
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Cantonal election, canton of Cannes-Est",
+    "date": "2008",
+    "role_sought": "Member of the Alpes-Maritimes general council (conseiller général)",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://www.lalibre.be/actualite/personne/david-lisnard/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Municipal election in Cannes",
+    "date": "2014-03",
+    "role_sought": "Mayor of Cannes",
+    "result": "Elected in the second round",
+    "vote_share": "58.97%",
+    "source_url": [
+      "https://dumas.ccsd.cnrs.fr/dumas-01084952v1/file/2014-2S%20ORTEGA%20Ele%20Memoire.pdf",
+      "https://themayor.eu/en/france/cannes/mayor/david-lisnard"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Municipal election in Cannes",
+    "date": "2020-03",
+    "role_sought": "Mayor of Cannes",
+    "result": "Re-elected in the first round",
+    "vote_share": "88.1%",
+    "source_url": [
+      "https://themayor.eu/en/france/cannes/mayor/david-lisnard",
+      "https://www.unenouvelleenergie.fr/david-lisnard/"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Election of the president of the Association of Mayors of France (AMF)",
+    "date": "2021-11",
+    "role_sought": "President of the AMF",
+    "result": "Elected against Philippe Laurent, mayor of Sceaux",
+    "vote_share": "62.3%",
+    "source_url": [
+      "https://acteurspublics.fr/nomination/david-lisnard-nouveau-premier-maire-de-france",
+      "https://www.publicsenat.fr/article/parlementaire/david-lisnard-je-serai-le-garant-scrupuleux-de-l-independance-de-l-amf-191233"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Election of the president of the Association of Mayors of France (AMF)",
+    "date": "2023-11",
+    "role_sought": "President of the AMF",
+    "result": "Re-elected with 8,084 votes",
+    "vote_share": "",
+    "source_url": [
+      "https://www.amf.asso.fr/documents-election-instances-lamfconfiance-renouvelee-au-president-david-lisnard-au-bureau-au-comite-directeur-/41975"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Municipal election in Cannes",
+    "date": "2026-03",
+    "role_sought": "Mayor of Cannes",
+    "result": "Re-elected in the first round",
+    "vote_share": "81.11%",
+    "source_url": [
+      "https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/93/06/06029/index.html"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Election of the president of the Association of Mayors of France (AMF)",
+    "date": "2026-11",
+    "role_sought": "President of the AMF",
+    "result": "Re-elected for a third term",
+    "vote_share": "72.06%",
+    "source_url": [
+      "https://www.amf.asso.fr/documents-david-lisnard-reelu-la-presidence-lamf-avec-7206--voix/43426",
+      "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-tres-largement-reelu-a-la-tete-de-l-association-des"
+    ]
+  }
+]

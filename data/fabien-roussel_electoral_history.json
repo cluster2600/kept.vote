@@ -1,0 +1,58 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2026 municipal election, Saint-Amand-les-Eaux",
+    "date": "2026-03-15",
+    "role_sought": "Mayor (head of the list \"Ensemble Saint-Amand au cœur\")",
+    "result": "Elected in the first round",
+    "vote_share": "51.06%",
+    "source_url": [
+      "https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/32/59/59526/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2024 legislative election, 20th constituency of the Nord",
+    "date": "2024-06-30",
+    "role_sought": "Member of the National Assembly (Nouveau Front populaire)",
+    "result": "Not elected (defeated in the first round)",
+    "vote_share": "31.19%",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/legislatives-2024-le-communiste-fabien-roussel-battu-des-le-premier-tour-par-un-candidat-rn_6638694.html"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2022 legislative election, 20th constituency of the Nord",
+    "date": "2022-06-19",
+    "role_sought": "Member of the National Assembly (NUPES)",
+    "result": "Elected in the second round",
+    "vote_share": "54.5%",
+    "source_url": [
+      "https://www.ledauphine.com/elections/2022/06/19/fabien-roussel-reelu-dans-la-20e-circonscription-du-nord"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2022 presidential election",
+    "date": "2022-04-10",
+    "role_sought": "President of the Republic",
+    "result": "Eliminated in the first round",
+    "vote_share": "2.28%",
+    "source_url": [
+      "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "2017 legislative election, 20th constituency of the Nord",
+    "date": "2017-06-18",
+    "role_sought": "Member of the National Assembly (PCF)",
+    "result": "Elected in the second round",
+    "vote_share": "63.88%",
+    "source_url": [
+      "https://www.ledauphine.com/elections/2022/06/19/fabien-roussel-reelu-dans-la-20e-circonscription-du-nord",
+      "https://www.assemblee-nationale.fr/dyn/deputes/PA720692/fonctions?archive=oui"
+    ]
+  }
+]

@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": "attal-justice-foreign-interference-2026",
+    "case": "Complaint over suspected Russian interference in the presidential campaign",
+    "period": "2026",
+    "type": "Complainant",
+    "description": "Gabriel Attal is the complainant. In August 2026 his lawyers filed a complaint in Paris for foreign interference after fake video reports and fake front pages imitating media outlets circulated online about him. On 18 August 2026 the Paris prosecutor's office said it had taken up, on its own initiative, the suspected Russian interference targeting Attal and Édouard Philippe.",
+    "status": "ongoing",
+    "outcome": "Under examination by the Paris prosecutor's office; no outcome found as of December 2026.",
+    "court": "Paris prosecutor's office (parquet de Paris)",
+    "presumption_note": "Attal is the complainant, not a suspect. The origin of the content is alleged and no court has ruled on it.",
+    "key_facts": [
+      "The complaint was made public by his lawyers on 8 August 2026.",
+      "His lawyers said the state's digital interference service, Viginum, had alerted him to the campaigns."
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/politique/ingerence/le-parquet-de-paris-enquete-sur-des-soupcons-d-ingerence-russe-ciblant-edouard-philippe-et-gabriel-attal_8151992.html",
+      "https://www.france24.com/fr/france/20260808-candidat-%C3%A0-la-pr%C3%A9sidentielle-gabriel-attal-porte-plainte-pour-ing%C3%A9rence-%C3%A9trange-en-provenance-de-la-russie"
+    ]
+  }
+]

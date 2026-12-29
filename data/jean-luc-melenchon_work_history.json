@@ -1,0 +1,75 @@
+[
+  {
+    "id": "work-1",
+    "role": "Founder",
+    "organization": "La France insoumise (LFI)",
+    "start_date": "2016",
+    "end_date": null,
+    "description": "Founded La France insoumise in 2016 and has been its presidential candidate since the 2017 election. News reports describe him as the movement's leader; Manuel Bompard is its national coordinator.",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "https://www.huffingtonpost.fr/politique/article/lfi-accusee-a-tort-pour-les-violences-du-17-octobre-cet-article-de-mediapart-fait-bondir-les-insoumis_342113.html"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of the National Assembly (Député) for Bouches-du-Rhône, 4th constituency",
+    "organization": "Assemblée nationale",
+    "start_date": "2017-06-21",
+    "end_date": "2022-06-21",
+    "description": "Sat in the La France insoumise group during the 15th legislature. He was chairing the group in December 2019.",
+    "source_url": [
+      "http://www.assemblee-nationale.fr/sycomore/fiche.asp?num_dept=19278",
+      "https://de.euronews.com/2019/12/09/linker-melenchon-zu-drei-monaten-auf-bewahrung-verurteilt"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of the European Parliament",
+    "organization": "European Parliament",
+    "start_date": "2009",
+    "end_date": "2017",
+    "description": "Elected in 2009 for a new left-wing party formed after he left the Socialists. He gave up his Senate seat on 7 January 2010 because of this election, and entered the National Assembly in June 2017.",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-61737537",
+      "https://www.senat.fr/senateur/melenchon_jean_luc86039k.html",
+      "http://www.assemblee-nationale.fr/sycomore/fiche.asp?num_dept=19278"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Senator (Sénateur) for Essonne",
+    "organization": "Sénat",
+    "start_date": "2004-10-01",
+    "end_date": "2010-01-07",
+    "description": "Second period in the Senate, after re-election on 26 September 2004. At the end of the mandate he sat in the Communist, Republican, Citizen and Left Party group.",
+    "source_url": [
+      "https://www.senat.fr/senateur/melenchon_jean_luc86039k.html",
+      "http://www.assemblee-nationale.fr/sycomore/fiche.asp?num_dept=19278"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Minister Delegate for Vocational Education (Ministre délégué à l'Enseignement professionnel)",
+    "organization": "Government of Lionel Jospin",
+    "start_date": "2000",
+    "end_date": "2002",
+    "description": "Junior education minister in Lionel Jospin's government. His Senate mandate ended on 27 April 2000 because he had joined the government.",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "https://www.senat.fr/senateur/melenchon_jean_luc86039k.html"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Senator (Sénateur) for Essonne",
+    "organization": "Sénat",
+    "start_date": "1986-10-02",
+    "end_date": "2000-04-27",
+    "description": "First elected on 28 September 1986 and re-elected on 24 September 1995. The mandate ended when he became a member of the government.",
+    "source_url": [
+      "https://www.senat.fr/senateur/melenchon_jean_luc86039k.html",
+      "http://www.assemblee-nationale.fr/sycomore/fiche.asp?num_dept=19278"
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Equal opportunities law (Loi n° 2006-396 du 31 mars 2006 pour l'égalité des chances)",
+    "year": "2006",
+    "area": "Employment",
+    "description": "Government bill that created the First Employment Contract (contrat première embauche, CPE) for people under 26. De Villepin used Article 49-3 of the Constitution on 9 February 2006 to pass it in the National Assembly without a vote. The law was published in April 2006; the replacement of the CPE was announced on 10 April 2006.",
+    "source_url": [
+      "https://www.assemblee-nationale.fr/12/dossiers/egalite_chances.asp",
+      "http://www1.rfi.fr/actufr/articles/074/article_41810.asp",
+      "http://news.bbc.co.uk/2/hi/europe/4895164.stm"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "New employment contract order (Ordonnance n° 2005-893 du 2 août 2005, contrat nouvelles embauches)",
+    "year": "2005",
+    "area": "Employment",
+    "description": "Order adopted by his government under an enabling law, creating an open-ended contract for firms with up to 20 employees that could be ended without a stated reason during the first two years. An International Labour Organization committee concluded in 2007 that it departed significantly from Article 4 of Convention 158. The contract was abandoned three years after its creation.",
+    "source_url": [
+      "http://www.ilo.org/wcmsp5/groups/public/---ed_norm/---relconf/documents/meetingdocument/wcms_087583.pdf",
+      "http://www.la-croix.com/Actualite/France/L-ephemere-contrat-nouvelles-embauches-2014-11-13-1236253"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Decree applying the 1955 state of emergency law during the urban unrest of autumn 2005",
+    "year": "2005",
+    "area": "Public order",
+    "description": "On 8 November 2005 de Villepin told the National Assembly that the Council of Ministers had adopted, that morning, a decree based on the 1955 law that allowed prefects to impose curfews.",
+    "source_url": [
+      "https://www.assemblee-nationale.fr/12/cri/2005-2006/20060053.asp"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Sale of the state's remaining shares in motorway companies",
+    "year": "2006",
+    "area": "Transport and public finances",
+    "description": "His government sold the state's last holdings in the motorway concession companies. According to his 2020 hearing before a Senate inquiry, the sales raised 14.8 billion euros, of which 11 billion went to reducing state debt. The motorways themselves remain public property operated under concession.",
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/non-classe/dominique-de-villepin-nous-n-avons-pas-decide-la-privatisation-des-autoroutes",
+      "https://lafrancehumaniste.fr/questions-frequentes.html"
+    ]
+  }
+]

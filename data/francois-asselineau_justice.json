@@ -1,0 +1,64 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Sexual harassment and sexual assault case brought by two former UPR staff members",
+    "period": "2020-2026",
+    "type": "criminal proceedings",
+    "description": "Two former UPR staff members filed complaints against François Asselineau in May and June 2020. He was placed under formal investigation in February 2021. Investigating judges dismissed the case on 6 December 2024 and the prosecutor appealed. On 7 April 2026 the investigating chamber of the Paris Court of Appeal overturned the dismissal and sent him for trial before the Paris criminal court for sexual harassment, sexual assault and attempted sexual assault by a person abusing the authority of their position. He denies the accusations, which he has called slander.",
+    "status": "ongoing",
+    "outcome": "Sent for trial; the trial dates had not been set when this was reported in May 2026.",
+    "court": "Tribunal correctionnel de Paris",
+    "presumption_note": "No court has ruled on the merits. François Asselineau denies the accusations and is presumed innocent.",
+    "key_facts": [
+      "5 May and 25 June 2020: two complaints filed",
+      "5 February 2021: placed under formal investigation and judicial supervision",
+      "6 December 2024: case dismissed by the investigating judges; the prosecutor appeals",
+      "7 April 2026: the Court of Appeal overturns the dismissal and orders a trial"
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/politique/francois-asselineau/info-franceinfo-francois-asselineau-finalement-renvoye-devant-le-tribunal-correctionnel-notamment-pour-harcelement-sexuel-et-agressions-sexuelles-sur-deux-collaborateurs_8002061.html",
+      "https://www.brut.media/fr/articles/france/justice-faits-divers/agression-et-harcelement-sexuels-francois-asselineau-renvoye-en-proces",
+      "https://www.lefigaro.fr/politique/non-lieu-dans-le-proces-de-francois-asselineau-accuse-d-harcelement-et-d-agressions-sexuelles-20241226",
+      "https://www.franceinfo.fr/politique/francois-asselineau/l-ancien-candidat-a-la-presidentielle-francois-asselineau-mis-en-examen-pour-harcelement-sexuel-et-agressions-sexuelles_4285201.html"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Petition to annul the 2024 legislative election in the 11th constituency for French citizens abroad",
+    "period": "2024-2025",
+    "type": "election petition",
+    "description": "François Asselineau, a candidate in the constituency, asked the Constitutional Council on 16 July 2024 to annul the election. He argued in particular that the online voting system could not guarantee a transparent, reliable and fair ballot. The Council rejected the petition, finding that he made a general criticism of the system without establishing that voters' identities had been usurped. In February 2025 he said he would take the decision to the European Court of Human Rights.",
+    "status": "dismissed",
+    "outcome": "Petition rejected (decision no. 2024-6339/6352 AN of 31 January 2025).",
+    "court": "Conseil constitutionnel",
+    "presumption_note": "He was the applicant in this election dispute; no accusation was made against him.",
+    "key_facts": [
+      "16 July 2024: petition filed",
+      "31 January 2025: petition rejected",
+      "14 February 2025: he announces an application to the European Court of Human Rights"
+    ],
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2025/20246339_6352AN.htm",
+      "https://upr.fr/communiques-de-presse/communique-de-presse-francois-asselineau-depose-un-recours-devant-la-cedh"
+    ]
+  },
+  {
+    "id": "jus-3",
+    "case": "Asselineau, Hamon and Philippot v. France Télévisions (European election debate)",
+    "period": "2019",
+    "type": "administrative urgent proceedings",
+    "description": "François Asselineau, Benoît Hamon and Florian Philippot asked the Paris administrative court to order France Télévisions to invite them to a televised debate on 4 April 2019 before the European elections. The court ruled in their favour on 1 April. On appeal by France Télévisions, the urgent applications judge of the Conseil d'État annulled those orders on 4 April 2019, noting that the election-period rules did not yet apply and that the broadcaster's editorial policy is free under the regulator's supervision.",
+    "status": "other",
+    "outcome": "Orders obtained at first instance annulled on appeal.",
+    "court": "Conseil d'État",
+    "presumption_note": "He was an applicant in this case; no accusation was made against him.",
+    "key_facts": [
+      "1 April 2019: the Paris administrative court orders France Télévisions to invite the three candidates or hold another programme",
+      "4 April 2019: the Conseil d'État annuls the orders"
+    ],
+    "source_url": [
+      "https://www.conseil-etat.fr/actualites/debat-televise-de-france-2-du-4-avril-2019",
+      "https://www.franceinfo.fr/economie/medias/france-televisions/europeennes-france-2-etait-libre-de-ne-pas-inviter-hamon-asselineau-et-philippot-a-son-debat-tranche-le-conseil-d-etat_3265319.html"
+    ]
+  }
+]

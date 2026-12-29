@@ -1,0 +1,32 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Legislative election 2022, 2nd constituency of Deux-Sèvres",
+    "date": "2022-06-19",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www.20minutes.fr/dossier/delphine_batho"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Ecologist primary for the 2022 presidential election (primaire écologiste)",
+    "date": "2021-09",
+    "role_sought": "Ecologist candidate for President of the Republic",
+    "result": "Eliminated in the first round",
+    "source_url": [
+      "https://www.huffingtonpost.fr/delphine-batho/"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Legislative election 2017, 2nd constituency of Deux-Sèvres",
+    "date": "2017-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www.20minutes.fr/dossier/delphine_batho"
+    ]
+  }
+]

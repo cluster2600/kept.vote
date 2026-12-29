@@ -1,0 +1,126 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2012 legislative election, Moselle 6th constituency",
+    "date": "2012-06",
+    "role_sought": "Member of the National Assembly (National Front)",
+    "result": "Not elected (lost the run-off)",
+    "detail": "He reached the second round ahead of the UMP and was beaten by the Socialist candidate.",
+    "source_url": [
+      "https://www.lefigaro.fr/flash-actu/2012/07/12/97001-20120712FILWWW00558-f-philippot-devient-vice-president-du-fn.php"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2014 municipal election, Forbach",
+    "date": "2014",
+    "role_sought": "Municipal councillor (National Front)",
+    "result": "Elected as an opposition councillor",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/grand-est/moselle/regionales-2021-dans-le-grand-est-quel-avenir-politique-pour-florian-philippot-2146513.html",
+      "https://www.republicain-lorrain.fr/edition-de-forbach/2016/01/04/elu-a-la-region-florian-philippot-quitte-la-ville"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2014 European Parliament election, Est constituency",
+    "date": "2014",
+    "role_sought": "Member of the European Parliament (National Front)",
+    "result": "Elected",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/grand-est/moselle/regionales-2021-dans-le-grand-est-quel-avenir-politique-pour-florian-philippot-2146513.html",
+      "https://www.franceinfo.fr/elections/europeennes/europeennes-la-liste-les-patriotes-de-florian-philippot-obtient-0-7-des-voix-selon-notre-estimation-ipsos-sopra-steria_3456961.html"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2015 regional election, Alsace-Champagne-Ardenne-Lorraine (now Grand Est)",
+    "date": "2015-12",
+    "role_sought": "Regional councillor (National Front)",
+    "result": "Elected as a councillor; his list finished behind the right-wing list",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/grand-est/moselle/regionales-2021-dans-le-grand-est-quel-avenir-politique-pour-florian-philippot-2146513.html",
+      "https://www.republicain-lorrain.fr/edition-de-forbach/2016/01/04/elu-a-la-region-florian-philippot-quitte-la-ville"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "2017 legislative election, Moselle 6th constituency",
+    "date": "2017-06",
+    "role_sought": "Member of the National Assembly (National Front)",
+    "result": "Not elected (lost the run-off)",
+    "opponent": "Christophe Arend",
+    "source_url": [
+      "https://www.lefigaro.fr/elections/legislatives/2017/06/19/38001-20170619ARTFIG00007-resultats-legislatives-la-deconfiture-du-clan-philippot.php",
+      "https://www.radiofrance.fr/franceinter/wonner-lalanne-philippot-ces-candidats-antivax-qui-ne-passent-pas-le-premier-tour-des-legislatives-5634043"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "2019 European Parliament election",
+    "date": "2019-05-26",
+    "role_sought": "Member of the European Parliament (head of the Les Patriotes list)",
+    "result": "Not elected",
+    "vote_share": "0.65%",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/europeennes/europeennes-la-liste-les-patriotes-de-florian-philippot-obtient-0-7-des-voix-selon-notre-estimation-ipsos-sopra-steria_3456961.html"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "2020 municipal election, Forbach",
+    "date": "2020",
+    "role_sought": "Municipal councillor (Les Patriotes)",
+    "result": "Not elected (eliminated in the first round)",
+    "vote_share": "9.7%",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/grand-est/moselle/regionales-2021-dans-le-grand-est-quel-avenir-politique-pour-florian-philippot-2146513.html"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "2021 regional election, Grand Est",
+    "date": "2021-06-20",
+    "role_sought": "Regional councillor (head of the list \"Liberté\")",
+    "result": "Not elected (eliminated in the first round)",
+    "vote_share": "6.95%",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/grand-est/moselle/regionales-2021-dans-le-grand-est-quel-avenir-politique-pour-florian-philippot-2146513.html"
+    ]
+  },
+  {
+    "id": "elec-9",
+    "election": "2022 presidential election",
+    "date": "2022-02-18",
+    "role_sought": "President of the Republic (Les Patriotes)",
+    "result": "Withdrew before the vote",
+    "detail": "He had obtained one of the 500 endorsements by elected officials that a candidate needs. In March 2022 he backed Nicolas Dupont-Aignan (Debout la France).",
+    "source_url": [
+      "https://www.dhnet.be/actu/monde/election-presidentielle-en-france-florian-philippot-figure-des-antipass-jette-l-eponge-620fbc1bd8ad586d3071ab20",
+      "https://www.franceinfo.fr/elections/presidentielle/presidentielle-florian-philippot-apporte-son-soutien-a-nicolas-dupont-aignan_5011846.html"
+    ]
+  },
+  {
+    "id": "elec-10",
+    "election": "2022 legislative election, Moselle 6th constituency",
+    "date": "2022-06-12",
+    "role_sought": "Member of the National Assembly (Les Patriotes)",
+    "result": "Not elected (eliminated in the first round)",
+    "vote_share": "4.62%",
+    "source_url": [
+      "https://www.radiofrance.fr/franceinter/wonner-lalanne-philippot-ces-candidats-antivax-qui-ne-passent-pas-le-premier-tour-des-legislatives-5634043"
+    ]
+  },
+  {
+    "id": "elec-11",
+    "election": "2024 European Parliament election",
+    "date": "2024-06-09",
+    "role_sought": "Member of the European Parliament (head of list, allied with Jean-Frédéric Poisson)",
+    "result": "Not elected",
+    "vote_share": "0.93%",
+    "source_url": [
+      "https://www.bfmtv.com/politique/elections/europeennes/europeennes-2024-marechal-asselineau-philippot-le-vote-singulier-des-francais-en-russie_AN-202406100454.html",
+      "https://www.france24.com/fr/france/20240603-elections-europ%C3%A9ennes-dans-incapacit%C3%A9-exister-les-petites-listes-se-rebiffent"
+    ]
+  }
+]

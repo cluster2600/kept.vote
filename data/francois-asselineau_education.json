@@ -1,0 +1,21 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "HEC Paris",
+    "qualification": "Graduate (diplômé d'HEC)",
+    "years": "1980",
+    "source_url": [
+      "https://upr.fr/francois-asselineau"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "École nationale d'administration (ENA)",
+    "qualification": "Graduate, Léonard de Vinci class, ranked second",
+    "years": "1985",
+    "source_url": [
+      "https://upr.fr/francois-asselineau",
+      "https://www.publicsenat.fr/actualites/politique/asselineau-partisan-du-frexit-et-candidat-inattendu-a-l-election-56898"
+    ]
+  }
+]
