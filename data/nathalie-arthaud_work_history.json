@@ -1,0 +1,49 @@
+[
+  {
+    "id": "work-1",
+    "role": "Spokesperson (porte-parole)",
+    "organization": "Lutte ouvrière (LO)",
+    "start_date": "2008-12",
+    "end_date": null,
+    "description": "Succeeded Arlette Laguiller as spokesperson and public representative of the party.",
+    "source_url": [
+      "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo",
+      "https://www.franceinfo.fr/politique/nathalie-arthaud/presidentielle-2027-nathalie-arthaud-porte-parole-de-lutte-ouvriere-annonce-sa-candidature_7665874.html"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Municipal councillor in charge of youth (conseillère municipale)",
+    "organization": "Municipality of Vaulx-en-Velin",
+    "start_date": "2008",
+    "end_date": "2014",
+    "description": "Elected on a list led by the French Communist Party.",
+    "source_url": [
+      "https://www.sudouest.fr/politique/nathalie-arthaud/",
+      "https://www.lutte-ouvriere.org/portail/revue-de-presse/nathalie-arthaud-annonce-quatrieme-candidature-presidentielle-fete-lyonnaise-lutte-ouvriere-197440.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Teacher of economics and management",
+    "organization": "Secondary school (lycée), Aubervilliers",
+    "start_date": "2011",
+    "end_date": null,
+    "description": "Taught in the Lyon area before moving to a secondary school in Aubervilliers (Seine-Saint-Denis).",
+    "source_url": [
+      "https://www.sudouest.fr/politique/nathalie-arthaud/",
+      "https://www.nathalie-arthaud.info/"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Campaign spokesperson",
+    "organization": "Presidential campaign of Arlette Laguiller (Lutte ouvrière)",
+    "start_date": "2007",
+    "end_date": "2007",
+    "description": "Spokesperson for the party's candidate in the 2007 presidential election.",
+    "source_url": [
+      "https://www.sudouest.fr/politique/nathalie-arthaud/"
+    ]
+  }
+]

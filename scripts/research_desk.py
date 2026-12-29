@@ -9,6 +9,7 @@ record whose quote is not on the page. A second reader then rules on each
 record in ``<slug>.review.json``; only records passed by both are installed.
 
     python scripts/research_desk.py fetch URL [--find TEXT | --links A|B] [--offset N]
+    python scripts/research_desk.py sheet SLUG          # a draft beside its quotes, for the reviewer
     python scripts/research_desk.py check SLUG [SLUG ...]
     python scripts/research_desk.py install SLUG [SLUG ...] [--dry-run]
 
@@ -57,6 +58,7 @@ from profile_format import CORE_SECTIONS  # noqa: E402
 DATA = ROOT / "data"
 DESK = ROOT / ".research-local" / "desk"
 PAGES = DESK / "pages"
+CLOSED = DESK / "CLOSED.txt"  # when present: no new pages, and its text is shown on every fetch
 MIN_QUOTE = 20
 # File prefixes whose page has another address (PREFIX_ALIASES in build_d1.py).
 SITE_SLUGS = {"macron": "emmanuel-macron", "lepen": "marine-le-pen", "zemmour": "eric-zemmour"}
@@ -137,6 +139,8 @@ def page(url: str, with_links: bool = False) -> dict:
     cached = load(path)
     if cached and not (with_links and cached["status"] == 200 and "links" not in cached):
         return cached
+    if CLOSED.exists():
+        return {"url": url, "status": "research closed: only pages already fetched are available", "text": ""}
     parts = urllib.parse.urlsplit(url)
     if parts.scheme not in ("http", "https") or not parts.hostname:
         return {"url": url, "status": "not a URL", "text": ""}
@@ -308,6 +312,8 @@ def examine(slug: str) -> tuple[dict, dict[str, list[str]]]:
 
 
 def cmd_fetch(args) -> None:
+    if CLOSED.exists():
+        print(CLOSED.read_text(encoding="utf-8").strip() + "\n")
     result = page(args.url, args.links is not None)
     text = result["text"]
     if args.links is not None:
@@ -328,6 +334,47 @@ def cmd_fetch(args) -> None:
                 last = start
     else:
         print(text[args.offset:args.offset + args.max])
+
+
+def context(url: str, quote: str, around: int) -> str:
+    """The quote as it stands on the page, with the text around it."""
+    text = page(url)["text"]
+    wanted, letters, where = squeeze(quote), [], []
+    # Map each letter kept by squeeze() back to its place in the page.
+    for index, char in enumerate(text):
+        for kept in squeeze(char):
+            letters.append(kept)
+            where.append(index)
+    at = "".join(letters).find(wanted)
+    if at < 0 or not wanted:
+        return "QUOTE NOT ON PAGE"
+    start, end = where[at], where[at + len(wanted) - 1] + 1
+    return f"{text[max(0, start - around):start]}[[{text[start:end]}]]{text[end:end + around]}"
+
+
+def cmd_sheet(args) -> None:
+    """Everything a reviewer needs for one draft, in one read."""
+    draft, problems = examine(args.slug)
+    if not draft:
+        print(f"{args.slug}: no draft")
+        return
+    rows = []
+    if draft.get("bio") or draft.get("bio_changes"):
+        rows.append(("bio", draft.get("bio") or draft["bio_changes"]))
+    for section, records in draft.get("sections", {}).items():
+        rows += [(f"{section}/{r.get('id')}", r) for r in records]
+    if draft.get("campaign"):
+        rows.append(("campaign", {k: v for k, v in draft["campaign"].items() if k != "proposals"}))
+        rows += [(f"campaign/{r.get('id')}", r) for r in draft["campaign"].get("proposals", [])]
+    if problems.get("format"):
+        print("FORMAT ERRORS:", *problems["format"], sep="\n  ")
+    for key, record in rows:
+        delicate = key == "bio" or key == "campaign" or key.split("/")[0] in ("promises", "polemics", "justice")
+        print(f"\n## {key}" + ("  FAILS CHECK: " + "; ".join(problems[key]) if key in problems else ""))
+        shown = {k: v for k, v in record.items() if v not in (None, "", []) and k not in ("id", "source_url", "review")}
+        print(json.dumps(shown, ensure_ascii=False))
+        for item in draft.get("evidence", {}).get(key, []):
+            print(f"  <{item.get('url')}>\n  {context(item.get('url', ''), item.get('quote', ''), 260 if delicate else 90)}")
 
 
 def cmd_check(args) -> int:
@@ -400,6 +447,8 @@ def main() -> int:
     fetch.add_argument("--links", nargs="?", const="", metavar="A|B", help="list links whose text or address contains A or B")
     fetch.add_argument("--offset", type=int, default=0)
     fetch.add_argument("--max", type=int, default=5000)
+    sheet = commands.add_parser("sheet")
+    sheet.add_argument("slug")
     for name in ("check", "install"):
         command = commands.add_parser(name)
         command.add_argument("slugs", nargs="+")
@@ -407,7 +456,7 @@ def main() -> int:
             command.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    return {"fetch": cmd_fetch, "check": cmd_check, "install": cmd_install}[args.command](args) or 0
+    return {"fetch": cmd_fetch, "sheet": cmd_sheet, "check": cmd_check, "install": cmd_install}[args.command](args) or 0
 
 
 if __name__ == "__main__":

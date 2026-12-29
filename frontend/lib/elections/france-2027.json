@@ -1,7 +1,205 @@
 {
   "updated": "2026-12-29",
-  "facts": [],
-  "candidates": {},
+  "facts": [
+    {
+      "key": "first_round",
+      "text": "The first round is set for Sunday 11 April 2027, according to the Élysée statement of 23 December 2026.",
+      "text_fr": "Le premier tour aura lieu le dimanche 11 avril 2027, selon le communiqué de l'Élysée du 23 décembre 2026.",
+      "source_url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+    },
+    {
+      "key": "second_round",
+      "text": "The second round, if one is needed, is set for Sunday 25 April 2027.",
+      "text_fr": "Le second tour, s'il est nécessaire, aura lieu le dimanche 25 avril 2027.",
+      "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1940"
+    },
+    {
+      "key": "sponsorship_deadline",
+      "text": "Sponsorships by elected officials are collected from the day after the decree calling the voters is published, expected in late January 2027, until 5 March 2027.",
+      "text_fr": "Les parrainages des élus sont recueillis du lendemain de la publication du décret convoquant les électeurs, attendue fin janvier 2027, jusqu'au 5 mars 2027.",
+      "source_url": "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html"
+    },
+    {
+      "key": "sponsorships_required",
+      "text": "The Constitutional Council draws up the list of candidates from sponsorships submitted by at least 500 eligible elected officials for each candidate.",
+      "text_fr": "Le Conseil constitutionnel établit la liste des candidats au vu des présentations d'au moins 500 élus habilités pour chaque candidat.",
+      "source_url": "https://presidentielle2022.conseil-constitutionnel.fr/textes-de-references-et-textes-applicables/textes-de-reference/loi-n-62-1292.html"
+    },
+    {
+      "key": "official_list",
+      "text": "The government must publish the official list of candidates no later than the fourth Friday before the first round, which is 19 March 2027 for a first round on 11 April.",
+      "text_fr": "Le Gouvernement publie la liste officielle des candidats au plus tard le quatrième vendredi avant le premier tour, soit le 19 mars 2027.",
+      "source_url": "https://presidentielle2022.conseil-constitutionnel.fr/textes-de-references-et-textes-applicables/textes-de-reference/loi-n-62-1292.html"
+    },
+    {
+      "key": "registration_deadline",
+      "text": "Voters must register on the electoral roll by 5 March 2027, or by 1 April 2027 in certain cases such as turning 18 or a recent move.",
+      "text_fr": "L'inscription sur les listes électorales est possible jusqu'au 5 mars 2027, ou jusqu'au 1er avril 2027 dans certains cas, comme un 18e anniversaire ou un déménagement récent.",
+      "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240"
+    },
+    {
+      "key": "term",
+      "text": "The President is elected for five years and may not serve more than two consecutive terms.",
+      "text_fr": "Le Président est élu pour cinq ans et ne peut exercer plus de deux mandats consécutifs.",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
+    },
+    {
+      "key": "voting_system",
+      "text": "The President is elected by an absolute majority of votes cast, with a second round between the two leading candidates 14 days later if no one reaches it in the first.",
+      "text_fr": "Le Président est élu à la majorité absolue des suffrages exprimés ; à défaut, un second tour oppose les deux candidats arrivés en tête, quatorze jours plus tard.",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
+    }
+  ],
+  "candidates": {
+    "marine-tondelier": {
+      "status": "withdrawn",
+      "statement": "Marine Tondelier declared her candidacy in October 2025 and was the candidate of The Ecologists (Les Écologistes). She withdrew on 13 December 2026, after party members approved a coalition agreement with La France insoumise with 67% of votes cast; the party now supports Jean-Luc Mélenchon.",
+      "since": "2026-12-13",
+      "party": "Les Écologistes",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
+      ],
+      "proposals": [],
+      "name": "Marine Tondelier"
+    },
+    "nathalie-arthaud": {
+      "status": "declared",
+      "statement": "On 8 December 2025 Nathalie Arthaud announced that the congress of Lutte ouvrière had voted for her to be its candidate in the 2027 presidential election. It would be her fourth candidacy, after 2012, 2017 and 2022. As for every candidate, 500 sponsorships (parrainages) from elected officials are required to be on the ballot.",
+      "since": "2025-12-08",
+      "party": "Lutte ouvrière (LO)",
+      "source_url": [
+        "https://www.franceinfo.fr/politique/nathalie-arthaud/presidentielle-2027-nathalie-arthaud-porte-parole-de-lutte-ouvriere-annonce-sa-candidature_7665874.html",
+        "https://www.france24.com/fr/france/20260825-france-presidentielle-2027-melenchon-glucksmann-tondelier-et-les-autres-combien-de-candidats-a-gauche"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "work_pensions",
+          "text": "Proposes to raise the minimum wage (Smic) to €2,200 net a month, increase wages and pensions, and index them to inflation.",
+          "original": "Nous défendrons le SMIC à 2 200 € nets.",
+          "date": "2026-09-26",
+          "source_url": [
+            "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+            "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to return the retirement age to 60.",
+          "original": "le retour de la retraite à 60 ans",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.ici.fr/occitanie/pyrenees-orientales-66/perpignan/candidate-hors-categorie-nathalie-arthaud-lo-en-meeting-a-perpignan-pour-presenter-son-programme-de-lutte-5378726"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "work_pensions",
+          "text": "Proposes to share the available work among all workers by cutting working hours, with no layoffs and no loss of pay.",
+          "original": "il faut répartir le travail entre tous, sans diminution de salaire",
+          "date": "2026-09-26",
+          "source_url": [
+            "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "economy_tax",
+          "text": "Proposes to abolish commercial and banking secrecy so that the full accounts of large companies are made public.",
+          "original": "Il faut supprimer le secret commercial et bancaire !",
+          "date": "2026-11",
+          "source_url": [
+            "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "economy_tax",
+          "text": "Proposes to expropriate the shareholders of large companies without compensation, starting with the oil and arms industries.",
+          "original": "Expropriation sans indemnité ni rachat de leurs actionnaires",
+          "date": "2026-06-26",
+          "source_url": [
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "defence",
+          "text": "Proposes to confiscate the profits of companies her programme calls \"war profiteers\" (profiteurs de guerre) and spend the money on hospitals and schools instead of on war.",
+          "original": "Confiscation des bénéfices de ces profiteurs de guerre",
+          "date": "2026-06-26",
+          "source_url": [
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "work_pensions",
+          "text": "Suggests asking staff in hospitals, care homes, education and public transport to list the hires they need, which her programme says would identify hundreds of thousands of jobs to be created.",
+          "original": "Si nous demandions au personnel des hôpitaux, des Ehpad, de l'éducation, des transports publics, d'établir une liste d'embauches dont ils auraient besoin, on arriverait à des centaines de milliers d'emplois à créer tout de suite !",
+          "date": "2026-06-26",
+          "source_url": [
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "education",
+          "text": "Proposes to requisition the profits and fortunes of large employers and direct the money to education rather than arms manufacturers.",
+          "original": "Réquisition des profits et des fortunes du grand patronat ! L'argent doit aller à l'éducation, pas aux marchands de canon !",
+          "date": "2026-10-04",
+          "source_url": [
+            "https://www.lutte-ouvriere.org/portail/editoriaux/vive-mobilisation-lyceenne-faisons-naitre-travailleurs-mardi-6-octobre-mobilises-197642.html"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "immigration",
+          "text": "Proposes to give legal status to all undocumented migrants and to establish freedom of movement and settlement for everyone.",
+          "original": "Régularisation de tous les sans-papiers, liberté de circulation et d'installation",
+          "date": "2026-06-26",
+          "source_url": [
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "https://www.ici.fr/occitanie/pyrenees-orientales-66/perpignan/candidate-hors-categorie-nathalie-arthaud-lo-en-meeting-a-perpignan-pour-presenter-son-programme-de-lutte-5378726"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "housing",
+          "text": "Proposes that workers, after expropriating large companies, take a census of unoccupied buildings and plan the construction and renovation of the housing needed.",
+          "original": "recenser les immeubles inoccupés [...] et planifier [...] la construction et la rénovation des logements nécessaires",
+          "date": "2026",
+          "source_url": [
+            "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "environment_energy",
+          "text": "Proposes to address global warming by planning energy production, transport and the wider economy internationally, with the main means of production no longer privately owned.",
+          "original": "organiser rationnellement l'économie, la production de l'énergie, les systèmes de transport",
+          "date": "2026-07-20",
+          "source_url": [
+            "https://www.lutte-ouvriere.org/portail/editoriaux/politique-ecologique-consequente-cest-renverser-capitalisme-195906.html"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "economy_tax",
+          "text": "Proposes an economy controlled by workers and planned democratically, without private ownership or industrial secrecy.",
+          "original": "une économie contrôlée par les travailleurs, sans propriété privée ni secret industriel, planifiée démocratiquement",
+          "date": "2026-12-14",
+          "source_url": [
+            "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/lintelligence-artificielle-210673"
+          ]
+        }
+      ],
+      "name": "Nathalie Arthaud"
+    }
+  },
   "others": {
     "date": "2026-12-18",
     "source_url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",

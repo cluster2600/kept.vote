@@ -1,0 +1,163 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2008 municipal election, Vaulx-en-Velin",
+    "date": "2008",
+    "role_sought": "Municipal councillor",
+    "result": "Elected",
+    "source_url": [
+      "https://www.sudouest.fr/politique/nathalie-arthaud/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2009 European Parliament election, Sud-Est constituency (list leader)",
+    "date": "2009-06",
+    "role_sought": "Member of the European Parliament",
+    "result": "Not elected",
+    "vote_share": "0.84%",
+    "source_url": [
+      "https://www.sudouest.fr/politique/nathalie-arthaud/"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2010 regional election, Rhône-Alpes",
+    "date": "2010-03",
+    "role_sought": "Regional councillor",
+    "result": "Not elected",
+    "vote_share": "1.42%",
+    "source_url": [
+      "https://www.sudouest.fr/politique/nathalie-arthaud/"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2012 presidential election, first round",
+    "date": "2012-04",
+    "role_sought": "President of the Republic",
+    "result": "Eliminated in the first round",
+    "vote_share": "0.56%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm",
+      "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "2012 legislative election, 6th constituency of Seine-Saint-Denis",
+    "date": "2012-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected",
+    "vote_share": "2.47%",
+    "source_url": [
+      "https://www.lutte-ouvriere.org/journal/article/2012-06-13-les-resultats-de-lutte-ouvriere_27577.html"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "2014 European Parliament election, Île-de-France constituency (list leader)",
+    "date": "2014-05",
+    "role_sought": "Member of the European Parliament",
+    "result": "Not elected",
+    "vote_share": "0.85%",
+    "source_url": [
+      "https://www.rfi.fr/fr/emission/20140509-nathalie-arthaud-tete-liste-elections-europeennes",
+      "https://www.lutte-ouvriere.org/journal/article/2014-05-28-les-resultats-de-lutte-ouvriere-aux-europeennes-2014_32480.html"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "2017 presidential election, first round",
+    "date": "2017-04",
+    "role_sought": "President of the Republic",
+    "result": "Eliminated in the first round",
+    "vote_share": "0.64%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm",
+      "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "2017 legislative election, 6th constituency of Seine-Saint-Denis",
+    "date": "2017-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected",
+    "vote_share": "2.66%",
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/nathalie-arthaud-et-552-candidats-lo-investis-dans-toute-la-france-60523",
+      "https://www.lutte-ouvriere.org/journal/article/2017-06-14-legislatives-les-resultats-de-lutte-ouvriere_93894.html"
+    ]
+  },
+  {
+    "id": "elec-9",
+    "election": "2019 European Parliament election (national list leader)",
+    "date": "2019-05",
+    "role_sought": "Member of the European Parliament",
+    "result": "Not elected",
+    "vote_share": "0.78%",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/europeennes/nathalie-arthaud-lo-l-union-europeenne-a-unifie-le-sort-des-europeens-dans-la-misere_3266849.html",
+      "https://www.lutte-ouvriere.org/journal/article/2019-05-28-les-resultats-de-lutte-ouvriere_127974.html"
+    ]
+  },
+  {
+    "id": "elec-10",
+    "election": "2022 presidential election, first round",
+    "date": "2022-04",
+    "role_sought": "President of the Republic",
+    "result": "Eliminated in the first round",
+    "vote_share": "0.56%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+      "https://www.franceinfo.fr/elections/presidentielle/resultats-presidentielle-2022-nathalie-arthaud-se-classe-avant-derniere-du-premier-tour-avec-0-8-des-suffrages-selon-notre-estimation-ipsos-sopra-steria_5064859.html"
+    ]
+  },
+  {
+    "id": "elec-11",
+    "election": "2022 legislative election, Pantin-Aubervilliers (Seine-Saint-Denis)",
+    "date": "2022-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected",
+    "source_url": [
+      "https://www.lutte-ouvriere.org/portail/communiques/les-resultats-de-lutte-ouvriere-353727.html"
+    ],
+    "vote_share": "2.43%"
+  },
+  {
+    "id": "elec-12",
+    "election": "2024 European Parliament election (national list leader)",
+    "date": "2024-06",
+    "role_sought": "Member of the European Parliament",
+    "result": "Not elected",
+    "vote_share": "0.49%",
+    "source_url": [
+      "https://www.sudouest.fr/elections/europeennes/elections-europeennes-la-politique-de-lfi-du-ps-ou-du-pcf-n-a-rien-a-voir-avec-nous-affirme-nathalie-arthaud-lo-18789100.php",
+      "https://www.lutte-ouvriere.org/journal/article/resultats-lutte-ouvriere-167547.html"
+    ]
+  },
+  {
+    "id": "elec-13",
+    "election": "2024 legislative election, 6th constituency of Seine-Saint-Denis",
+    "date": "2024-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected",
+    "vote_share": "2.77%",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/legislatives-2024-on-va-se-battre-promet-nathalie-arthaud-candidate-lutte-ouvriere_6620133.html",
+      "https://www.lutte-ouvriere.org/medias/journalnumero/fichiers/2024/07/LO2918.pdf"
+    ]
+  },
+  {
+    "id": "elec-14",
+    "election": "2026 municipal election, Pantin",
+    "date": "2026-03",
+    "role_sought": "Municipal councillor (list leader)",
+    "result": "Not elected",
+    "vote_share": "3.19%",
+    "source_url": [
+      "https://www.lutte-ouvriere.org/medias/communique/fichiers/2026/03/ResultLOMuni2026_2oUwxFe.pdf"
+    ]
+  }
+]
