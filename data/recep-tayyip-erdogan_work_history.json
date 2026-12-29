@@ -1,0 +1,71 @@
+[
+  {
+    "id": "work-1",
+    "role": "President of the Republic (Cumhurbaşkanı)",
+    "organization": "Republic of Türkiye",
+    "start_date": "2014",
+    "end_date": null,
+    "description": "First president chosen by direct popular vote, in August 2014. Since July 2018 he has held the office under the executive presidency, which has no prime minister. He began his current term on 3 June 2023.",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/",
+      "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Chair of the AK Party (Genel Başkan)",
+    "organization": "Adalet ve Kalkınma Partisi (AK Parti)",
+    "start_date": "2017-05-21",
+    "end_date": null,
+    "description": "Co-founded the party on 14 August 2001 and was its founding chair. He was elected chair again at an extraordinary congress on 21 May 2017, after the constitutional changes allowed a president to keep party ties.",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Prime Minister (Başbakan)",
+    "organization": "Government of Türkiye",
+    "start_date": "2003-03-15",
+    "end_date": "2014",
+    "description": "Took office after entering parliament in a by-election in Siirt, and formed further governments after the 2007 and 2011 general elections.",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/",
+      "https://www.bbc.com/news/world-europe-44601383"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Mayor of Istanbul (İstanbul Büyükşehir Belediye Başkanı)",
+    "organization": "Istanbul Metropolitan Municipality",
+    "start_date": "1994",
+    "end_date": "1998",
+    "description": "Elected in the local elections of 27 March 1994. His term ended when he was convicted over a poem he had recited in public.",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/",
+      "https://www.bbc.com/news/world-europe-13746679"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Istanbul provincial chair (İl Başkanı)",
+    "organization": "Refah Partisi (RP)",
+    "start_date": "1985",
+    "end_date": null,
+    "description": "Chaired the Welfare Party in the Beyoğlu district from 1984 and in Istanbul province from 1985, and joined the party's central executive board. The official biography gives no end date.",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Istanbul youth branch chair (Gençlik Kolları Başkanı)",
+    "organization": "Millî Selâmet Partisi (MSP)",
+    "start_date": "1976",
+    "end_date": null,
+    "description": "Elected to lead the party's youth branch in Beyoğlu, then in Istanbul, in the same year. The official biography passage cited gives no end date.",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  }
+]

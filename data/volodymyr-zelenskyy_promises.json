@@ -1,0 +1,199 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Lift the immunity of members of parliament",
+    "description": "In the 2019 campaign he promised to lift parliamentary, presidential and judicial immunity, and later focused on the immunity of members of parliament.",
+    "date_made": "2019-01-30",
+    "category": "Democracy and institutions",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "Parliament amended Article 80 of the Constitution in September 2019 and he signed the bill that removes parliamentary immunity, effective from 2020. The first version of the promise also covered presidential and judicial immunity; the sources used here document only the parliamentary part.",
+    "key_evidence": [
+      "The Kyiv Post listed lifting parliamentary, presidential and judicial immunity among his top promises.",
+      "Bill No. 7203, amending Article 80 of the Constitution, fully abolishes parliamentary immunity from 2020.",
+      "He signed the bill in September 2019."
+    ],
+    "source_url": [
+      "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "https://en.interfax.com.ua/news/general/612574.html",
+      "https://en.interfax.com.ua/news/general/633568.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "outcome": "https://en.interfax.com.ua/news/general/612574.html"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Pass a law on impeachment of the president",
+    "description": "On 21 July 2019, the evening of the parliamentary election, he said the newly elected parliament would adopt a law on impeachment of the president, which he had already submitted.",
+    "date_made": "2019-07-21",
+    "category": "Democracy and institutions",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "Parliament adopted the law and he signed it on 23 September 2019, two months after the statement. The Kyiv Post noted that the procedure needs the signatures of 300 members to start and the votes of 338 to remove a president.",
+    "key_evidence": [
+      "On 21 July 2019 he said the law would appear and that the bill had been filed.",
+      "The parliament's website recorded the president's signature on 23 September 2019."
+    ],
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/602276.html",
+      "https://en.interfax.com.ua/news/general/614673.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://en.interfax.com.ua/news/general/602276.html",
+      "outcome": "https://en.interfax.com.ua/news/general/614673.html"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Create a market for farmland",
+    "description": "In the 2019 campaign he promised to create a fair and transparent land market in Ukraine, where the sale of farmland had long been under a moratorium.",
+    "date_made": "2019-01-30",
+    "category": "Agriculture",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "Parliament adopted the law on 31 March 2020 with 259 votes, opening the land market from 1 July 2021. In May 2024 hromadske listed the opening of the land market among the changes that became a reality during his first five years. The sources used here do not measure how fair or transparent the market is.",
+    "key_evidence": [
+      "The Kyiv Post recorded the promise to create a fair and transparent land market.",
+      "259 members of parliament voted for bill No. 2178-10 on farmland turnover.",
+      "hromadske counted the opening of the land market among the changes that became a reality."
+    ],
+    "source_url": [
+      "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "https://hromadske.ua/en/politics/224368-piat-rokiv-prezydenta-zelenskoho-vid-nayivnykh-obitsianok-do-skladnykh-rishen-krayiny-shcho-voiuye",
+      "https://en.interfax.com.ua/news/general/651148.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "outcome": "https://hromadske.ua/en/politics/224368-piat-rokiv-prezydenta-zelenskoho-vid-nayivnykh-obitsianok-do-skladnykh-rishen-krayiny-shcho-voiuye"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Replace corporate income tax with a tax on withdrawn capital",
+    "description": "In the 2019 campaign he promised to replace the corporate income tax with a tax paid only when profits are taken out of a company, to encourage reinvestment.",
+    "date_made": "2019-01-30",
+    "category": "Economy and taxes",
+    "status": "broken",
+    "confidence_score": 0.75,
+    "reasoning": "The Kyiv Post reported in May 2020 that the idea had been scrapped after he said the International Monetary Fund was against it. In May 2024 hromadske wrote that the replacement had not gone beyond his programme. No later adoption was found in the sources read.",
+    "key_evidence": [
+      "The Kyiv Post recorded the promise and marked it as failed in May 2020.",
+      "hromadske reported in May 2024 that the change had not gone beyond his programme."
+    ],
+    "source_url": [
+      "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "https://hromadske.ua/en/politics/224368-piat-rokiv-prezydenta-zelenskoho-vid-nayivnykh-obitsianok-do-skladnykh-rishen-krayiny-shcho-voiuye"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "outcome": "https://hromadske.ua/en/politics/224368-piat-rokiv-prezydenta-zelenskoho-vid-nayivnykh-obitsianok-do-skladnykh-rishen-krayiny-shcho-voiuye"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Not appoint friends to top government posts",
+    "description": "In the 2019 campaign he promised not to appoint friends, or people without the qualifications, to top government posts.",
+    "date_made": "2019-01-30",
+    "category": "Anti-corruption",
+    "status": "broken",
+    "confidence_score": 0.8,
+    "reasoning": "After taking office he appointed Ivan Bakanov, a childhood friend and former head of his production studio, to the SBU security service, which Bakanov later led, and Serhiy Shefir as his first assistant. He has said these appointments were about personal trust.",
+    "key_evidence": [
+      "Two days after the inauguration Bakanov was named first deputy head of the SBU.",
+      "The Guardian reported that he brought close allies from his television business into government.",
+      "He told the Guardian in 2020 that these friends had no relation to business or to the budget."
+    ],
+    "source_url": [
+      "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "https://www.theguardian.com/news/2021/oct/03/revealed-anti-oligarch-ukrainian-president-offshore-connections-volodymyr-zelenskiy"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "outcome": "https://www.theguardian.com/news/2021/oct/03/revealed-anti-oligarch-ukrainian-president-offshore-connections-volodymyr-zelenskiy"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Bring home the 24 sailors captured near the Kerch Strait",
+    "description": "In the 2019 campaign he pledged to bring back the 24 Ukrainian sailors captured by Russia near the Kerch Strait on 25 November 2018.",
+    "date_made": "2019-01-30",
+    "category": "Defence and security",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The 24 sailors returned to Ukraine in the prisoner exchange with Russia of 7 September 2019. The president met the released prisoners at the airport.",
+    "key_evidence": [
+      "The Kyiv Post recorded the pledge to bring back the 24 sailors.",
+      "The BBC reported that the exchange of September 2019 included the 24 sailors."
+    ],
+    "source_url": [
+      "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "https://www.bbc.com/news/world-europe-49610107"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.kyivpost.com/ukraine-politics/zelenskys-first-year-checking-status-of-presidents-campaign-promises.html",
+      "outcome": "https://www.bbc.com/news/world-europe-49610107"
+    }
+  },
+  {
+    "id": "prom-7",
+    "title": "Plant one billion trees in three years",
+    "description": "In June 2021 he set the goal of enlarging Ukraine's forests by one million hectares in ten years and, for that, of planting one billion trees within three years.",
+    "date_made": "2021-06",
+    "category": "Environment",
+    "status": "compromise",
+    "confidence_score": 0.65,
+    "reasoning": "The state forestry enterprise announced the symbolic one-billionth tree on 18 November 2025, more than a year after the three-year period had ended. The figure comes from the state enterprise that did the planting; no independent count was found.",
+    "key_evidence": [
+      "The Wilson Center reported the goal of one billion trees in the next three years.",
+      "The state enterprise Forests of Ukraine announced the completion of the one-billion-tree part in November 2025."
+    ],
+    "source_url": [
+      "https://wilsoncenter.org/blog-post/president-zelenskys-reforestation-project-doable",
+      "https://e-forest.gov.ua/?p=16480"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://wilsoncenter.org/blog-post/president-zelenskys-reforestation-project-doable",
+      "outcome": "https://e-forest.gov.ua/?p=16480"
+    }
+  },
+  {
+    "id": "prom-8",
+    "title": "Open the last two EU negotiation clusters by the end of 2026",
+    "description": "On 16 October 2026 in Brussels he said Ukraine would do everything to open the two remaining clusters of the EU accession talks by the end of the year.",
+    "date_made": "2026-10-16",
+    "category": "Foreign policy and EU",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "On 18 December 2026 the 27 EU member states agreed to open the final two clusters, so that all six are open. The decision belongs to the EU member states, so the result does not depend on the president alone. Opening a cluster starts the talks on it and does not close them.",
+    "key_evidence": [
+      "On 16 October 2026 he said that Ukraine would work to open the two remaining clusters by the end of the year.",
+      "On 18 December 2026 Ukraine's representative to the EU said that all six clusters had been opened."
+    ],
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/1221232.html",
+      "https://en.interfax.com.ua/news/general/1254557.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://en.interfax.com.ua/news/general/1221232.html",
+      "outcome": "https://en.interfax.com.ua/news/general/1254557.html"
+    }
+  }
+]

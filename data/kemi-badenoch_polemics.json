@@ -1,0 +1,54 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Refusal of a music export grant to the band Kneecap",
+    "period": "2024",
+    "category": "Public funding",
+    "description": "As Business and Trade Secretary, Badenoch blocked a grant of £14,250 to the Belfast rap group Kneecap that an industry panel had approved. The government spokesperson said at the time that public money should not go to people opposed to the United Kingdom. The band brought a case in the High Court in Belfast. In November 2024, under the next government, the department stopped contesting it, accepted that the decision was unlawful and procedurally unfair, and agreed to pay. Badenoch called the settlement a cowardly decision by Labour.",
+    "status": "judicial",
+    "key_facts": [
+      "Grant of £14,250 refused after approval by a British Phonographic Industry panel",
+      "Settled on 29 November 2024 after the department stopped contesting the case",
+      "Badenoch criticised the decision to settle"
+    ],
+    "source_url": [
+      "https://www.rte.ie/news/2024/1129/1483717-kneecap-discrimination-case/",
+      "https://www.theguardian.com/music/2024/nov/29/kneecap-uk-government-acted-illegally-in-withholding-funding-from-irish-rap-trio",
+      "https://www.bbc.co.uk/news/articles/cd7n1gy94evo"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Allegations about the treatment of civil servants",
+    "period": "2024",
+    "category": "Conduct in office",
+    "description": "In July 2024 the Guardian reported claims by unnamed sources that Badenoch had bullied staff while Business and Trade Secretary. She rejected the claims as smears from former staff she said she had dismissed. The department said there had never been any formal complaint or investigation into her conduct there.",
+    "status": "no_charges",
+    "key_facts": [
+      "Claims published on 30 July 2024, based on unnamed sources",
+      "Badenoch denied them",
+      "The department said there had been no formal complaints or investigations"
+    ],
+    "source_url": [
+      "https://www.theguardian.com/politics/article/2024/jul/30/kemi-badenoch-accused-of-bullying-and-traumatising-staff",
+      "https://www.independent.co.uk/news/uk/politics/kemi-badenoch-bullying-civil-service-b2588496.html"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "End of the automatic 2023 deadline for EU laws",
+    "period": "2023",
+    "category": "Brexit",
+    "description": "In spring 2023 Badenoch dropped the plan for EU laws kept after Brexit to lapse automatically at the end of the year unless saved. Some Conservative MPs who supported Brexit objected. Badenoch said the change gave legal clarity and that the list of laws to be revoked was not the limit of the government's ambition.",
+    "status": "resolved",
+    "key_facts": [
+      "Original bill targeted up to 4,000 laws by the end of 2023",
+      "Replaced by a schedule of about 600 laws",
+      "The Act was passed in June 2023"
+    ],
+    "source_url": [
+      "https://www.theguardian.com/politics/2023/apr/28/bonfire-of-eu-laws-watered-down-to-just-800-after-meeting-of-brexit-mps",
+      "https://www.bbc.com/news/uk-politics-65605035"
+    ]
+  }
+]

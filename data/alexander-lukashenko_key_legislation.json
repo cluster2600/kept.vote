@@ -1,0 +1,47 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Constitutional referendum of 24 November 1996",
+    "year": "1996",
+    "area": "Institutions",
+    "description": "Replaced the Supreme Council with a two-chamber National Assembly and amended the 1994 Constitution. The state portal says voters approved it. RFE/RL says it significantly expanded the president's powers and reduced those of parliament. The BBC reported that he disbanded a parliament that had been seeking to impeach him.",
+    "source_url": [
+      "https://president.gov.by/en/president/biography/full",
+      "https://www.rferl.org/a/belarus-lukashenka-referendum-russia/31725421.html",
+      "http://news.bbc.co.uk/2/hi/europe/3882843.stm"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Referendum of 17 October 2004 on presidential terms",
+    "year": "2004",
+    "area": "Institutions",
+    "description": "Removed the constitution's two-term limit, which let him stand for a third consecutive term. The OSCE said the referendum fell significantly short of democratic norms, and protesters in Minsk called it fraudulent.",
+    "source_url": [
+      "https://news.bbc.co.uk/2/hi/europe/3758032.stm",
+      "https://president.gov.by/en/gosudarstvo/constitution"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Constitutional amendments approved by referendum on 27 February 2022",
+    "year": "2022",
+    "area": "Institutions",
+    "description": "Gave constitutional status to the Belarusian People's Congress, dropped the country's nuclear-free status, granted former presidents immunity, and brought back a two-term limit that counts only from the next inauguration. The election commission reported 65.2% in favour. Western governments said they would not recognise the result.",
+    "source_url": [
+      "https://president.gov.by/en/gosudarstvo/constitution",
+      "https://www.euronews.com/2022/02/28/belarus-votes-to-ditch-nuclear-free-status-and-cement-lukashenko-in-power",
+      "https://meduza.io/en/feature/2021/12/29/to-2035-and-beyond"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Decree ending passport renewal at Belarusian consulates",
+    "year": "2023",
+    "area": "Citizenship and documents",
+    "description": "Issued in September 2023. Consulates abroad stopped renewing or extending passports, so citizens must return to Belarus to renew them. The opposition in exile said this left at least 62,000 people in need of a new document.",
+    "source_url": [
+      "https://www.voanews.com/a/belarus-opposition-leader-seeks-alternative-passports-for-exiles/7340617.html"
+    ]
+  }
+]

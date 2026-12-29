@@ -1,0 +1,34 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Retained EU Law (Revocation and Reform) Act 2023",
+    "year": "2023",
+    "area": "Regulation",
+    "description": "Act revoking or allowing the reform of EU law kept after Brexit. As Business and Trade Secretary, Badenoch replaced the original plan for most of it to lapse automatically at the end of 2023 with a list of about 600 laws to be revoked. The government's January 2024 report counted over 2,000 instruments revoked or reformed in total, including changes made outside the Act.",
+    "source_url": [
+      "https://www.legislation.gov.uk/ukpga/2023/28/introduction",
+      "https://www.bbc.com/news/uk-politics-65605035",
+      "https://www.gov.uk/government/publications/retained-eu-law-reul-parliamentary-report/retained-eu-law-reul-parliamentary-report-june-2023-to-december-2023-executive-summary-html-version"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "UK accession to the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP)",
+    "year": "2023",
+    "area": "Trade",
+    "description": "Treaty bringing the United Kingdom into the Indo-Pacific trade agreement, signed by Badenoch as Business and Trade Secretary in July 2023.",
+    "source_url": [
+      "https://www.gov.uk/government/news/uk-signs-treaty-to-join-vast-indo-pacific-trade-group-as-new-data-shows-major-economic-benefits"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "British Industry Supercharger",
+    "year": "2024",
+    "area": "Energy and industry",
+    "description": "Set of measures lowering electricity network charges and other power costs for energy-intensive industries such as steel, metals and chemicals, in force from 1 April 2024 while Badenoch was Business and Trade Secretary.",
+    "source_url": [
+      "https://www.gov.uk/government/news/huge-boost-for-uk-industry-as-government-supercharger-rolls-out"
+    ]
+  }
+]

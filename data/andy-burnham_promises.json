@@ -1,0 +1,153 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Bring Greater Manchester's buses under public control by 2025",
+    "description": "As mayor, he announced in March 2021 that all buses in the city-region would be franchised in three phases, with a fully integrated system by 2025.",
+    "date_made": "2021-03-25",
+    "category": "Transport",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The commitment was to franchise the whole bus network by 2025. The combined authority states that all local bus services have been brought under local control as part of the Bee Network, the first area outside London to do so. The first phase began later than the January 2023 date first announced, but the whole network was transferred within the overall timetable.",
+    "key_evidence": [
+      "Decision announced on 25 March 2021, with phases planned for January 2023, January 2024 and January 2025",
+      "The combined authority reports that all local bus services are under local control",
+      "The Manchester Evening News described the network as back under public control for the first time in 40 years"
+    ],
+    "source_url": [
+      "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-andy-burnham-announces-decision-20254276",
+      "https://www.greatermanchester-ca.gov.uk/what-we-do/transport/the-bee-network/",
+      "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/how-good-mayor-andy-burnham-33940580"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-andy-burnham-announces-decision-20254276",
+      "outcome": "https://www.greatermanchester-ca.gov.uk/what-we-do/transport/the-bee-network/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "End rough sleeping in Greater Manchester by 2020",
+    "description": "Days after his first election as mayor in May 2017, he made ending rough sleeping across the city-region by 2020 one of his main priorities.",
+    "date_made": "2017-05-10",
+    "category": "Housing and homelessness",
+    "status": "broken",
+    "confidence_score": 0.88,
+    "reasoning": "The target was not reached. The official count for autumn 2020 still recorded 68 people sleeping rough on a single night in the city of Manchester alone, and he acknowledged in November 2019 that the pledge might not be met. The number had fallen from its earlier level, and his A Bed Every Night scheme had helped more than 2,600 people by late 2019.",
+    "key_evidence": [
+      "Official snapshot: 68 people sleeping rough in Manchester in autumn 2020, down from 91 a year earlier",
+      "He said in November 2019 that the pledge might not be met",
+      "A Bed Every Night had helped more than 2,600 rough sleepers by November 2019, according to him"
+    ],
+    "source_url": [
+      "https://www.bigissue.com/latest/andy-burnham-ill-end-rough-sleeping-in-manchester-by-2020/",
+      "https://www.gov.uk/government/statistics/rough-sleeping-snapshot-in-england-autumn-2020/rough-sleeping-snapshot-in-england-autumn-2020",
+      "https://www.bbc.com/news/uk-england-manchester-50439777"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bigissue.com/latest/andy-burnham-ill-end-rough-sleeping-in-manchester-by-2020/",
+      "outcome": "https://www.gov.uk/government/statistics/rough-sleeping-snapshot-in-england-autumn-2020/rough-sleeping-snapshot-in-england-autumn-2020"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Remove VAT from household electricity bills from 1 October 2026",
+    "description": "The day after taking office, his government announced that the 5% VAT on household electricity would fall to zero on 1 October 2026.",
+    "date_made": "2026-07-21",
+    "category": "Cost of living",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "Citizens Advice describes the removal of VAT from electricity bills as in place, and says the Budget extended it from 31 March 2027 to July 2027. The measure is temporary and does not apply to gas. A former minister, Darren Jones, disputed how it was funded, which does not affect whether it was delivered.",
+    "key_evidence": [
+      "Announced on 21 July 2026 with a start date of 1 October 2026",
+      "Citizens Advice confirms the VAT removal is current and has been extended to July 2027"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/cjwxll8jyz8o",
+      "https://www.citizensadvice.org.uk/benefits/what-the-autumn-budget-means-for-you/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.co.uk/news/articles/cjwxll8jyz8o",
+      "outcome": "https://www.citizensadvice.org.uk/benefits/what-the-autumn-budget-means-for-you/"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Present a 10-year plan for Britain before the end of 2026",
+    "description": "In his first speech as Prime Minister he said he would bring forward a 10-year plan later in the year.",
+    "date_made": "2026-07-20",
+    "category": "Government programme",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The plan, called Hope for Britain, was presented to Parliament on 17 December 2026, within the year as promised. This verdict covers only the publication of the plan. The measures it contains, such as replacing the House of Lords, are not judged here.",
+    "key_evidence": [
+      "Commitment made in Downing Street on 20 July 2026",
+      "Hope for Britain presented to Parliament on 17 December 2026"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/speeches/andy-burnhams-first-speech-as-prime-minister-20-july-2026",
+      "https://www.gov.uk/government/publications/hope-for-britain",
+      "https://www.bbc.co.uk/news/articles/cry866qv85q1o"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/speeches/andy-burnhams-first-speech-as-prime-minister-20-july-2026",
+      "outcome": "https://www.gov.uk/government/publications/hope-for-britain"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Give every rough sleeper in England a route off the streets by Christmas 2026",
+    "description": "On his first day as Prime Minister he gave an instruction to end rough sleeping. His government's programme set the aim that people sleeping rough would have a route off the streets before Christmas 2026.",
+    "date_made": "2026-07-20",
+    "category": "Housing and homelessness",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "Official figures published just before Christmas showed that 5,800 people, about six in ten rough sleepers, were offered a bed or support in November 2026, short of the target. He said on 24 December that every area was confident of having met the pledge by Christmas. The figures for December are due in January 2027, so the result cannot be judged yet.",
+    "key_evidence": [
+      "5,800 rough sleepers, six in ten, were offered a bed or support in November 2026, up 75% on October",
+      "He said every area in England was confident it would have met the pledge by Christmas",
+      "New figures are due in January 2027"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/speeches/andy-burnhams-first-speech-as-prime-minister-20-july-2026",
+      "https://www.gov.uk/government/publications/rough-sleeping-programme/rough-sleeping-programme-guidance",
+      "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/publications/rough-sleeping-programme/rough-sleeping-programme-guidance",
+      "outcome": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Bring eight commuter rail lines into the Bee Network by 2028",
+    "description": "As mayor, he announced in March 2024 that eight local train lines would join Greater Manchester's integrated transport network by 2028, two years earlier than planned.",
+    "date_made": "2024-03-21",
+    "category": "Transport",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "The deadline has not been reached. In October 2026 the transport authority listed the first 14 stations, on the Glossop and Hadfield line, to join in December 2026, with 15 more in March 2027. He left the mayoralty in June 2026, so completion depends on his successor.",
+    "key_evidence": [
+      "Eight lines announced on 21 March 2024 for inclusion by 2028",
+      "First 14 stations scheduled for December 2026 and another 15 for March 2027"
+    ],
+    "source_url": [
+      "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/andy-burnham-announces-bee-network-28862418",
+      "https://www.placenorthwest.co.uk/tfgm-lists-first-14-rail-stations-to-join-bee-network/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/andy-burnham-announces-bee-network-28862418",
+      "outcome": "https://www.placenorthwest.co.uk/tfgm-lists-first-14-rail-stations-to-join-bee-network/"
+    }
+  }
+]

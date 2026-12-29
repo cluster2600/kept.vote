@@ -1,0 +1,48 @@
+[
+  {
+    "id": "work-1",
+    "role": "President of Belarus",
+    "organization": "Republic of Belarus",
+    "start_date": "1994-07",
+    "end_date": null,
+    "description": "Elected on 10 July 1994 in the second round. In office since, on official results that opponents and Western observers have disputed. The state portal lists him as head of state for the term that began in 2025. On 29 December 2026 Nasha Niva reported that the US president had thanked him for helping to organise a prisoner exchange between Russia and Ukraine.",
+    "source_url": [
+      "https://president.gov.by/en/president/biography",
+      "https://nashaniva.com/en/412694"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Chairman of the parliamentary anti-corruption commission",
+    "organization": "Supreme Council of Belarus",
+    "start_date": "1993-06",
+    "end_date": "1994",
+    "description": "Took charge of the commission in June 1993. The BBC describes this post as the platform for his first presidential campaign.",
+    "source_url": [
+      "https://president.gov.by/en/president/biography",
+      "https://www.bbc.com/news/world-europe-17941131"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of the Supreme Council",
+    "organization": "Supreme Council of the Byelorussian SSR, then of Belarus",
+    "start_date": "1990",
+    "end_date": "1994",
+    "description": "Elected in 1990. Led a commission on commercial entities set up under state administration bodies.",
+    "source_url": [
+      "https://president.gov.by/en/president/biography"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Director",
+    "organization": "Gorodets state farm, Shklov District",
+    "start_date": "1987",
+    "end_date": "1994",
+    "description": "Ran the state farm before becoming president, including while he sat in the Supreme Council.",
+    "source_url": [
+      "https://president.gov.by/en/president/biography"
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Brussels Agreement between Belgrade and Pristina (Briselski sporazum)",
+    "year": "2013",
+    "area": "Foreign policy",
+    "description": "EU-mediated agreement of April 2013 on relations between Belgrade and Pristina. His official biography says he took an active part in the negotiations as First Deputy Prime Minister and contributed to the signing.",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Temporary cuts to public sector salaries and pensions",
+    "year": "2014",
+    "area": "Public finances",
+    "description": "Austerity measures announced by Vučić as Prime Minister in September 2014, with salaries and pensions up to 25,000 dinars exempt. His official biography credits the cuts with keeping the state from bankruptcy.",
+    "source_url": [
+      "http://www.b92.net/eng/news/politics.php?yyyy=2014&mm=09&dd=19&nav_id=91665",
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Regional free movement initiative with Albania and North Macedonia (\"mini-Schengen\")",
+    "year": "2019",
+    "area": "Regional cooperation",
+    "description": "Initiative of the leaders of Serbia, Albania and North Macedonia to ease the movement of people, goods, services and capital between their countries. They met in Ohrid in November 2019 to discuss the first measures.",
+    "source_url": [
+      "https://www.euronews.com/2019/11/11/western-balkan-leaders-plot-their-own-mini-schengen-zone"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Washington documents on economic normalisation with Kosovo",
+    "year": "2020",
+    "area": "Foreign policy",
+    "description": "On 4 September 2020 Vučić and the Prime Minister of Kosovo, Avdullah Hoti, signed separate documents at the White House.",
+    "source_url": [
+      "https://europeanwesternbalkans.com/2020/09/04/documents-signed-at-the-white-house-cover-wider-scope-than-expected/"
+    ]
+  }
+]

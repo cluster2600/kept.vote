@@ -1,0 +1,91 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Offshore companies in the Pandora Papers",
+    "period": "2021",
+    "category": "Transparency",
+    "description": "In October 2021 OCCRP, the Guardian and partner media reported, from leaked documents, that he and his partners in television production had owned a network of offshore companies, and that he passed his stake in one of them to a business partner shortly before his election. A spokesman for the president declined to comment to OCCRP. The Guardian noted that moving money offshore is not in itself illegal.",
+    "status": "no_charges",
+    "key_facts": [
+      "The companies were based in the British Virgin Islands, Cyprus and Belize, according to OCCRP.",
+      "The stake in question was in Maltex Multicapital Corp., registered in the British Virgin Islands.",
+      "The Guardian wrote that he had not commented on the claim despite its attempts to reach him."
+    ],
+    "source_url": [
+      "https://www.occrp.org/en/project/the-pandora-papers/pandora-papers-reveal-offshore-holdings-of-ukrainian-president-and-his-inner-circle",
+      "https://www.theguardian.com/news/2021/oct/03/revealed-anti-oligarch-ukrainian-president-offshore-connections-volodymyr-zelenskiy"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Law limiting the independence of the anti-corruption bodies, then reversed",
+    "period": "2025",
+    "category": "Anti-corruption",
+    "description": "In July 2025 he signed bill No. 12414, which reduced the independence of the anti-corruption bureau (NABU) and the specialised prosecutor's office (SAPO). Protests followed in several cities. He said the anti-corruption system would keep working but had to be cleared of Russian influence. He then submitted bill No. 13533, which the two bodies said restored their powers and guarantees, and signed it on 31 July 2025.",
+    "status": "resolved",
+    "key_facts": [
+      "Protests against the first law took place in Kyiv, Lviv, Dnipro and Rivne.",
+      "NABU and SAPO said the second bill restored all their procedural powers and guarantees of independence.",
+      "The second law was signed on 31 July 2025."
+    ],
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/1089916.html",
+      "https://www.ukrinform.net/rubric-polytics/4017884-zelensky-signs-law-undermining-independence-of-nabu-sapo.html",
+      "https://en.interfax.com.ua/news/general/1089921.html",
+      "https://en.interfax.com.ua/news/general/1090484.html",
+      "https://babel.ua/en/news/120171-zelensky-signed-laws-on-restoring-the-independence-of-nabu-and-sapo-and-changes-to-the-state-budget"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Military unit named after the Heroes of the UPA and dispute with Poland",
+    "period": "2026",
+    "category": "Foreign policy",
+    "description": "In May 2026 he gave a special operations unit the honorary name of the Heroes of the Ukrainian Insurgent Army (UPA). Poland objected because the UPA led massacres of Polish civilians during the Second World War; in Ukraine it is remembered mainly for fighting for independence. Poland's president revoked his Order of the White Eagle in June. He said no one would dictate which heroes Ukraine honours, and in July announced steps including opening archives and issuing permits for exhumations, which Poland cautiously welcomed.",
+    "status": "political",
+    "key_facts": [
+      "The Polish president, Karol Nawrocki, announced the withdrawal of the Order of the White Eagle in June 2026.",
+      "On 28 June 2026 Zelenskyy said that no one would dictate which heroes Ukraine should honour.",
+      "On 17 July 2026 he announced a five-point plan, including the opening of archives on Volyn."
+    ],
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/1178180.html",
+      "https://notesfrompoland.com/2026/06/29/no-one-will-dictate-which-heroes-we-honour-declares-zelensky-amid-dispute-with-poland/",
+      "https://notesfrompoland.com/2026/07/18/poland-welcomes-zelenskys-five-point-plan-for-resolving-dispute-over-wwii-massacres/"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Dismissal of defence minister Mykhailo Fedorov",
+    "period": "2026",
+    "category": "Government",
+    "description": "During the government change of July 2026 he removed defence minister Mykhailo Fedorov, who had asked for the replacement of the commander-in-chief, Oleksandr Syrskyi. The decision led to protests. He defended it, saying he had to choose between two sides that had not found unity and that the problem lay with him as well. He later said he had offered Fedorov the post of deputy prime minister for military innovations.",
+    "status": "political",
+    "key_facts": [
+      "More than 1,000 protesters gathered outside the presidential office in Kyiv, according to the Guardian.",
+      "Euronews reported that thousands protested as parliament approved the new cabinet on 16 July 2026.",
+      "On 23 July 2026 Zelenskyy said he had offered Fedorov several positions."
+    ],
+    "source_url": [
+      "https://www.theguardian.com/world/2026/jul/16/zelenskyy-defends-sacking-ukraine-defence-minister-mykhailo-federov",
+      "https://www.euronews.com/2026/07/16/ukrainian-parliament-appoints-serhii-koretskyi-as-prime-minister",
+      "https://en.interfax.com.ua/news/general/1187486.html"
+    ]
+  },
+  {
+    "id": "pol-5",
+    "title": "Elections not held under martial law",
+    "period": "2024-2026",
+    "category": "Democracy and institutions",
+    "description": "The presidential vote scheduled for 2024 was suspended because of martial law. The BBC reported that the decision was broadly backed by the opposition and the population. Some in the United States have called for elections. In October 2026 he said open and democratic voting was not possible under missile and drone attacks, and that no one was clinging to power.",
+    "status": "political",
+    "key_facts": [
+      "The BBC reported that the vote scheduled for May 2024 was suspended because of martial law.",
+      "In October 2026 he asked American partners to let Ukrainians decide on elections themselves."
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-59667938",
+      "https://en.interfax.com.ua/news/general/1223079.html"
+    ]
+  }
+]

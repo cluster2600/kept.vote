@@ -1,0 +1,93 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Serbian parliamentary election, 1993",
+    "date": "1993",
+    "role_sought": "Member of the National Assembly (narodni poslanik)",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Federal election, Federal Republic of Yugoslavia, 2000",
+    "date": "2000-09-24",
+    "role_sought": "Member of the Federal Assembly",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Belgrade mayoral election, 2008",
+    "date": "2008-05",
+    "role_sought": "Mayor of Belgrade (gradonačelnik Beograda)",
+    "result": "Received 316,357 votes",
+    "vote_share": "34.7%",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Serbian parliamentary election, 2014",
+    "date": "2014-03-16",
+    "role_sought": "Prime Minister (predsednik Vlade), as SNS leader",
+    "result": "SNS won the election; elected Prime Minister",
+    "vote_share": "",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Serbian parliamentary election, 2016",
+    "date": "2016-04-24",
+    "role_sought": "Prime Minister (predsednik Vlade), as head of the list \"Aleksandar Vučić - Srbija pobeđuje\"",
+    "result": "List came first with 1,823,147 votes",
+    "vote_share": "48.25%",
+    "source_url": [
+      "http://www.novosti.rs/vesti/naslovna/politika/aktuelno.289.html:603886-RIK-objavio-konacne-rezultate-izbora-u-Skupstini-predstavnici-12-lista"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Serbian presidential election, 2017",
+    "date": "2017-04-02",
+    "role_sought": "President of the Republic (predsednik Republike)",
+    "result": "Elected",
+    "vote_share": "55.08%",
+    "source_url": [
+      "https://publikacije.stat.gov.rs/G2017/Pdf/G20176003.pdf",
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Serbian presidential election, 2022",
+    "date": "2022-04-03",
+    "role_sought": "President of the Republic (predsednik Republike)",
+    "result": "Re-elected",
+    "vote_share": "58.59%",
+    "source_url": [
+      "https://publikacije.stat.gov.rs/G2022/Pdf/G20226009.pdf",
+      "https://n1info.rs/english/news/vucic-sworn-in-for-second-term-as-president/"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "Serbian parliamentary election, 2026",
+    "date": "2026-10-25",
+    "role_sought": "Member of the National Assembly, as head of the list \"Aleksandar Vučić - Ujedinjena Srbija\"",
+    "result": "List won 103 seats with 1,731,323 votes and went into opposition",
+    "vote_share": "",
+    "source_url": [
+      "https://www.rik.parlament.gov.rs/vest/822434/75-sednica-republicke-izborne-komisije.php",
+      "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
+    ]
+  }
+]

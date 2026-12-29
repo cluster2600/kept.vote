@@ -1,0 +1,53 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Finish the EU Reform Agenda by 11 August 2025",
+    "description": "On 22 July 2025 Krišto called on ministers at all levels to finalise the draft Reform Agenda, required for money from the EU Growth Plan, and said the deadline of 11 August had to be met.",
+    "date_made": "2025-07-22",
+    "category": "EU integration",
+    "status": "compromise",
+    "confidence_score": 0.7,
+    "reasoning": "The Council of Ministers did not adopt the Reform Agenda until 30 September 2025, seven weeks after the date she had set. It was adopted before the end of September, the point after which the European Commission had said the funds would be cut by a further 10 percent. The document was delivered, but the announced deadline was missed.",
+    "key_evidence": [
+      "22 July 2025: she said the 11 August deadline had to be met",
+      "The Commission had warned of a further 10 percent cut if the draft was not sent by the end of September",
+      "30 September 2025: the Council of Ministers adopted the Reform Agenda in a telephone session"
+    ],
+    "source_url": [
+      "https://n1info.ba/vijesti/kristo-pozvala-ministre-svih-nivoa-na-odgovornost-rok-do-11-8-moramo-ispostovati/",
+      "https://n1info.ba/vijesti/vijece-ministara-bih-usvojilo-reformsku-agendu/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://n1info.ba/vijesti/kristo-pozvala-ministre-svih-nivoa-na-odgovornost-rok-do-11-8-moramo-ispostovati/",
+      "outcome": "https://n1info.ba/vijesti/vijece-ministara-bih-usvojilo-reformsku-agendu/"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Continue setting up the office of the chief EU negotiator",
+    "description": "On 14 November 2025 she said the Council of Ministers would continue the process of setting up the Office of the Chief Negotiator with the European Union.",
+    "date_made": "2025-11-14",
+    "category": "EU integration",
+    "status": "in_progress",
+    "confidence_score": 0.6,
+    "reasoning": "A proposal for the office was announced for Council of Ministers sessions in December 2025, but Krišto said she did not have the consent of minister Staša Košarac to put it on the agenda. In December 2026 the Directorate for European Integration said the appointment and the negotiating structure still needed an institutional agreement. The process was pursued but the office had not been set up.",
+    "key_evidence": [
+      "14 November 2025: she said the process would continue",
+      "8 December 2025: she said she lacked consent to put the decision on the agenda",
+      "16 December 2026: no chief negotiator and no working negotiating structure"
+    ],
+    "source_url": [
+      "https://n1info.ba/vijesti/kristo-odlucna-vijece-ministara-bih-ce-nastaviti-proces-osnivanja-ureda-glavnog-pregovaraca/",
+      "https://n1info.ba/vijesti/vise-od-1000-sluzbenika-u-bih-proslo-pripreme-za-pregovore-s-eu-a-drzava-jos-nema-ni-glavnog-pregovaraca/",
+      "https://n1info.ba/vijesti/kristo-politicka-volja-je-izostala-kosarac-i-helez-nisu-dali-saglasnost/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://n1info.ba/vijesti/kristo-odlucna-vijece-ministara-bih-ce-nastaviti-proces-osnivanja-ureda-glavnog-pregovaraca/",
+      "outcome": "https://n1info.ba/vijesti/vise-od-1000-sluzbenika-u-bih-proslo-pripreme-za-pregovore-s-eu-a-drzava-jos-nema-ni-glavnog-pregovaraca/"
+    }
+  }
+]

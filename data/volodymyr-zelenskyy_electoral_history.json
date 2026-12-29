@@ -1,0 +1,26 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Presidential election 2019, first round",
+    "date": "2019-03-31",
+    "role_sought": "President of Ukraine",
+    "result": "Advanced to the run-off (first place)",
+    "vote_share": "30.24%",
+    "source_url": [
+      "https://www.cvk.gov.ua/pls/vp2019/wp300pt001f01=719.html",
+      "https://www.bbc.com/news/world-europe-48007487"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Presidential election 2019, run-off",
+    "date": "2019-04-21",
+    "role_sought": "President of Ukraine",
+    "result": "Elected",
+    "vote_share": "73.22%",
+    "source_url": [
+      "https://www.cvk.gov.ua/pls/vp2019/wp300pt001f01=720.html",
+      "https://www.bbc.com/news/world-europe-48007487"
+    ]
+  }
+]

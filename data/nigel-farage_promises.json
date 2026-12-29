@@ -1,0 +1,52 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Stand down as UKIP leader if not elected in South Thanet",
+    "description": "As UKIP leader, Farage said before the 2015 general election that he would leave the leadership if he did not win a seat in the House of Commons.",
+    "date_made": "2015-03-16",
+    "category": "Party leadership",
+    "status": "broken",
+    "confidence_score": 0.7,
+    "reasoning": "Farage lost in South Thanet on 7 May 2015 and offered his resignation. The party's national executive committee unanimously rejected it, and on 11 May the party said he had withdrawn it and remained leader. The resignation was therefore offered, but the change of leader he had promised did not take place; he announced his departure in July 2016.",
+    "key_evidence": [
+      "Said it would not be credible to lead the party without a seat at Westminster",
+      "Resignation offered after the defeat, then withdrawn",
+      "Remained leader until 2016"
+    ],
+    "source_url": [
+      "https://www.independent.co.uk/news/uk/politics/generalelection/nigel-farage-will-quit-as-ukip-leader-if-he-fails-to-win-a-seat-at-general-election-10109927.html",
+      "https://www.bbc.co.uk/news/uk-politics-32696505"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.independent.co.uk/news/uk/politics/generalelection/nigel-farage-will-quit-as-ukip-leader-if-he-fails-to-win-a-seat-at-general-election-10109927.html",
+      "outcome": "https://www.bbc.co.uk/news/uk-politics-32696505"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Give up his ownership of Reform UK",
+    "description": "In September 2024 Farage, who held most of the shares in the company behind Reform UK, said he would give up all of them so that members would own the party.",
+    "date_made": "2024-09-19",
+    "category": "Party organisation",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "In February 2025 the company was taken over by Reform 2025 Ltd, a non-profit limited by guarantee without shareholders, and Farage no longer held shares. Farage and the then party chairman were its two directors. This record judges the transfer of ownership, not how much influence members have over the leadership.",
+    "key_evidence": [
+      "Announced on 19 September 2024 that he would surrender all his shares",
+      "Transfer reported on 20 February 2025",
+      "Farage and Zia Yusuf listed as the two directors of the new company"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/cd6q0j8pdj4o",
+      "https://www.bbc.co.uk/news/articles/cvgdlv56y2wo"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.co.uk/news/articles/cd6q0j8pdj4o",
+      "outcome": "https://www.bbc.co.uk/news/articles/cvgdlv56y2wo"
+    }
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "work-1",
+    "role": "Minister of Treasury and Finance (Hazine ve Maliye Bakanı)",
+    "organization": "Government of Türkiye",
+    "start_date": "2023-06-03",
+    "end_date": null,
+    "description": "Appointed when President Erdoğan announced his cabinet after the May 2023 presidential election. The presidency's cabinet page still listed him in December 2026.",
+    "source_url": [
+      "https://www.aljazeera.com/news/2023/6/4/simsek",
+      "https://www.tccb.gov.tr/kabine/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Deputy Prime Minister for economic and financial affairs (Başbakan Yardımcısı)",
+    "organization": "Government of Türkiye",
+    "start_date": "2015",
+    "end_date": "2018",
+    "description": "Responsible for economic and financial affairs.",
+    "source_url": [
+      "https://www.weforum.org/people/mehmet-simsek/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Minister of Finance (Maliye Bakanı)",
+    "organization": "Government of Türkiye",
+    "start_date": "2009",
+    "end_date": "2015",
+    "description": "Moved to the finance ministry after two years as minister for the economy.",
+    "source_url": [
+      "https://www.weforum.org/people/mehmet-simsek/",
+      "https://www.mehmetsimsek.org/en-us/detailed-bio"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "State Minister for the Economy (Devlet Bakanı)",
+    "organization": "Government of Türkiye",
+    "start_date": "2007",
+    "end_date": "2009",
+    "description": "Appointed soon after he was first sworn in as a member of parliament.",
+    "source_url": [
+      "https://www.mehmetsimsek.org/en-us/detailed-bio",
+      "https://www.weforum.org/people/mehmet-simsek/"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Economist",
+    "organization": "Merrill Lynch",
+    "start_date": "2000",
+    "end_date": "2007",
+    "description": "Joined the bank in 2000 and worked there until he entered politics in 2007.",
+    "source_url": [
+      "https://www.mehmetsimsek.org/en-us/detailed-bio"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Senior economist and bank analyst",
+    "organization": "Deutsche-Bender Securities, Istanbul",
+    "start_date": "1998",
+    "end_date": "2000",
+    "description": "Followed a period at UBS Securities in New York in 1997 and 1998.",
+    "source_url": [
+      "https://www.weforum.org/people/mehmet-simsek/"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Senior economist",
+    "organization": "Embassy of the United States, Ankara",
+    "start_date": "1993",
+    "end_date": "1997",
+    "description": "Worked for the embassy for four years.",
+    "source_url": [
+      "https://www.weforum.org/people/mehmet-simsek/",
+      "https://www.mehmetsimsek.org/en-us/detailed-bio"
+    ]
+  }
+]

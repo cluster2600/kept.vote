@@ -1,0 +1,125 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Labour Party leadership election 2026",
+    "date": "2026-07-17",
+    "role_sought": "Leader of the Labour Party",
+    "result": "Elected (only nominated candidate)",
+    "vote_share": "",
+    "source_url": [
+      "https://labour.org.uk/updates/members-updates/andy-burnham-elected-leader-of-the-labour-party/",
+      "https://www.bbc.com/news/articles/c05y3rj09qqo"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Makerfield by-election 2026",
+    "date": "2026-06-18",
+    "role_sought": "Member of Parliament for Makerfield",
+    "result": "Elected",
+    "vote_share": "54.8%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/1427"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Greater Manchester mayoral election 2024",
+    "date": "2024-05",
+    "role_sought": "Mayor of Greater Manchester",
+    "result": "Re-elected",
+    "vote_share": "63.4%",
+    "source_url": [
+      "https://www.oldham-chronicle.co.uk/news-features/139/main-news/156119/the-one-suburb-andy-burnham-didn't-win-in-greater-manchester-its-werneth"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Greater Manchester mayoral election 2021",
+    "date": "2021-05",
+    "role_sought": "Mayor of Greater Manchester",
+    "result": "Re-elected",
+    "vote_share": "67.3%",
+    "source_url": [
+      "https://www.bbc.com/news/uk-england-manchester-57037359"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Greater Manchester mayoral election 2017",
+    "date": "2017-05",
+    "role_sought": "Mayor of Greater Manchester",
+    "result": "Elected",
+    "vote_share": "63.4%",
+    "source_url": [
+      "https://www.bbc.com/news/uk-england-manchester-57037359"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Labour Party leadership election 2015",
+    "date": "2015-09",
+    "role_sought": "Leader of the Labour Party",
+    "result": "Not elected (second of four)",
+    "vote_share": "19%",
+    "source_url": [
+      "https://www.bbc.co.uk/news/uk-politics-34223157"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "General election 2015 (Leigh)",
+    "date": "2015-05-07",
+    "role_sought": "Member of Parliament for Leigh",
+    "result": "Re-elected",
+    "vote_share": "53.9%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/1427"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "Labour Party leadership election 2010",
+    "date": "2010-09",
+    "role_sought": "Leader of the Labour Party",
+    "result": "Not elected (fourth of five)",
+    "vote_share": "8.7% in the first round",
+    "source_url": [
+      "https://www.bbc.co.uk/news/uk-politics-11412031",
+      "https://www.theguardian.com/news/datablog/2010/sep/26/labour-leadership-results-election"
+    ]
+  },
+  {
+    "id": "elec-9",
+    "election": "General election 2010 (Leigh)",
+    "date": "2010-05-06",
+    "role_sought": "Member of Parliament for Leigh",
+    "result": "Re-elected",
+    "vote_share": "48.0%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/1427"
+    ]
+  },
+  {
+    "id": "elec-10",
+    "election": "General election 2005 (Leigh)",
+    "date": "2005-05",
+    "role_sought": "Member of Parliament for Leigh",
+    "result": "Re-elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "elec-11",
+    "election": "General election 2001 (Leigh)",
+    "date": "2001-06-07",
+    "role_sought": "Member of Parliament for Leigh",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  }
+]

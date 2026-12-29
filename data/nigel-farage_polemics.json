@@ -1,0 +1,72 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Undeclared £5m gift from Christopher Harborne",
+    "period": "2026",
+    "category": "Financial interests",
+    "description": "In April 2026 the Guardian reported that Farage had received £5m from the businessman and Reform UK donor Christopher Harborne in early 2024, before he was elected. The Conservatives complained that it was not in the register of interests, and the Parliamentary Commissioner for Standards opened an inquiry in May 2026. The inquiry stopped when Farage left Parliament in July and resumed after he was re-elected in August. Farage says it was a personal, unconditional gift and that no rules were broken. No conclusion had been published in the reports consulted, the latest dated November 2026.",
+    "status": "ongoing",
+    "key_facts": [
+      "Inquiry opened in May 2026 under the rule on registering interests",
+      "Resumed on 14 August 2026 after the Clacton by-election",
+      "Farage was interviewed by the commissioner in September 2026",
+      "In January 2026 the same commissioner had found £384,000 of interests registered late and called the breach inadvertent"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c0l26g01703o",
+      "https://www.theguardian.com/politics/2026/aug/14/standards-watchdog-investigation-nigel-farage-financial-gifts",
+      "https://www.itv.com/news/2026-11-08/farage-suggests-he-believes-investigation-into-5m-gift-will-find-against-him"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Resignation as MP to force a by-election in Clacton",
+    "period": "2026",
+    "category": "Elections",
+    "description": "In July 2026, during questions about his finances, Farage resigned as MP for Clacton in order to stand again. He said the people of Clacton should judge his actions and that the standards system was being used as a political tool. The main Westminster parties declined to stand and criticised the by-election as needless. He won on 13 August 2026 with 63% of the vote on a turnout of 44%.",
+    "status": "resolved",
+    "key_facts": [
+      "Resignation announced on 7 July 2026",
+      "Record 34 candidates, without the main Westminster parties",
+      "Farage received 22,239 votes, 1,014 more than in 2024"
+    ],
+    "source_url": [
+      "https://www.theguardian.com/politics/2026/jul/07/nigel-farage-quits-as-mp-amid-scrunity-over-finances-clacton-reform",
+      "https://www.bbc.co.uk/news/articles/c62x1gr62m1o"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Allegations about remarks made at school",
+    "period": "2025-2026",
+    "category": "Conduct",
+    "description": "In November 2025 the Guardian published accounts by former pupils of Dulwich College who alleged that Farage had made racist and antisemitic remarks to them in his school years. More than 20 former pupils and staff signed an open letter in December asking him to apologise. A spokesperson denied the allegations. Farage said he had never directly racially abused anybody, that some remarks could be seen as playground banter, and that he would not apologise.",
+    "status": "political",
+    "key_facts": [
+      "Allegations concern his time as a pupil",
+      "Farage denies having directly racially abused anyone",
+      "Open letter by former pupils and staff published on 17 December 2025"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c87lx0981nro",
+      "https://www.itv.com/news/2025-12-17/dozens-call-for-farage-to-apologise-for-alleged-racist-abuse",
+      "https://www.theguardian.com/politics/2026/jan/08/go-back-home-farage-schoolmate-accounts-bring-total-alleging-racist-behaviour-to-34"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Closure of his accounts at Coutts",
+    "period": "2023",
+    "category": "Banking",
+    "description": "In 2023 the private bank Coutts, owned by NatWest, decided to close Farage's accounts. He obtained a bank report indicating that his political views had also been considered. NatWest's chief executive, Alison Rose, resigned after admitting a mistake in speaking about his relationship with the bank. A law firm's review for NatWest found the closure lawful and due to losses on the account, but found serious failings in the way he was treated. NatWest apologised to him. Farage said the review whitewashed the decision.",
+    "status": "resolved",
+    "key_facts": [
+      "Chief executive of NatWest resigned in July 2023",
+      "Review published on 27 October 2023 found the closure lawful, with serious failings in his treatment"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/business-67377140",
+      "https://www.theguardian.com/business/2023/oct/27/natwest-decision-to-close-nigel-farage-bank-accounts-was-lawful-says-report-coutts"
+    ]
+  }
+]

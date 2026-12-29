@@ -1,0 +1,84 @@
+[
+  {
+    "id": "work-1",
+    "role": "Leader of Reform UK",
+    "organization": "Reform UK",
+    "start_date": "2024-06",
+    "end_date": null,
+    "description": "Returned as leader during the 2024 general election campaign.",
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/cn5pr0gp3gro",
+      "https://www.bbc.co.uk/news/articles/cmy97w517zq5o"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of Parliament for Clacton",
+    "organization": "House of Commons",
+    "start_date": "2026-08-13",
+    "end_date": null,
+    "description": "Returned at the by-election caused by his own resignation.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/5091/Biography"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of Parliament for Clacton",
+    "organization": "House of Commons",
+    "start_date": "2024-07-04",
+    "end_date": "2026-07-08",
+    "description": "First term in the House of Commons, ended by resignation.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/5091/Biography"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Leader of the Brexit Party, renamed Reform UK",
+    "organization": "Brexit Party / Reform UK",
+    "start_date": "2019-03-22",
+    "end_date": "2021-03",
+    "description": "Led the party through the 2019 European and general elections. He announced in March 2021 that he was standing down.",
+    "source_url": [
+      "https://www.bbc.co.uk/news/uk-politics-47668067",
+      "https://www.bbc.co.uk/news/uk-politics-56311599"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Leader of the UK Independence Party",
+    "organization": "UK Independence Party (UKIP)",
+    "start_date": "2010",
+    "end_date": "2016",
+    "description": "Second period as leader, covering the 2014 European election, the 2015 general election and the 2016 referendum on membership of the European Union.",
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c87lx0981nro",
+      "https://www.bbc.co.uk/news/uk-politics-36702468"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Leader of the UK Independence Party",
+    "organization": "UK Independence Party (UKIP)",
+    "start_date": "2006",
+    "end_date": "2009",
+    "description": "First period as leader. He stood down to contest a seat in the House of Commons.",
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c87lx0981nro",
+      "https://news.bbc.co.uk/2/hi/uk_news/politics/8237304.stm"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Member of the European Parliament for South East England",
+    "organization": "European Parliament",
+    "start_date": "1999",
+    "end_date": "2020",
+    "description": "Elected for UKIP in 1999. He sat until the United Kingdom left the European Union.",
+    "source_url": [
+      "https://www.bbc.co.uk/news/uk-politics-36701855",
+      "https://www.bbc.co.uk/news/articles/c87lx0981nro"
+    ]
+  }
+]

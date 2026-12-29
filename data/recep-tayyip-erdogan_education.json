@@ -1,0 +1,20 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "Marmara University, Faculty of Economic and Commercial Sciences (İktisadî ve Ticarî Bilimler Fakültesi)",
+    "qualification": "Degree, according to the presidency's official biography",
+    "years": "1981",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "İstanbul İmam Hatip Lisesi",
+    "qualification": "Secondary school diploma",
+    "years": "1973",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  }
+]

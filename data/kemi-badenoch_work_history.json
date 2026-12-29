@@ -1,0 +1,135 @@
+[
+  {
+    "id": "work-1",
+    "role": "Leader of HM Official Opposition",
+    "organization": "House of Commons",
+    "start_date": "2024-11-02",
+    "end_date": null,
+    "description": "Leads the largest party not in government in the House of Commons.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/4597/Biography",
+      "https://www.instituteforgovernment.org.uk/explainer/official-opposition"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Leader of the Conservative Party",
+    "organization": "Conservative and Unionist Party",
+    "start_date": "2024-11-02",
+    "end_date": null,
+    "description": "Won the members' ballot against Robert Jenrick and succeeded Rishi Sunak.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/4597/Biography"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of Parliament for North West Essex",
+    "organization": "House of Commons",
+    "start_date": "2024-07-04",
+    "end_date": null,
+    "description": "Constituency won at the 2024 general election.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/4597/Biography"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Shadow Secretary of State for Levelling Up, Housing and Communities",
+    "organization": "Official Opposition",
+    "start_date": "2024-07-09",
+    "end_date": "2024-11-02",
+    "description": "Opposition frontbench post held between the 2024 general election and her election as party leader.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/4597/Biography"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Secretary of State for Business and Trade",
+    "organization": "UK Government",
+    "start_date": "2023-02-07",
+    "end_date": "2024-07-05",
+    "description": "Cabinet post in the government of Rishi Sunak.",
+    "source_url": [
+      "https://www.gov.uk/government/people/kemi-badenoch"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Minister for Women and Equalities",
+    "organization": "UK Government",
+    "start_date": "2022-10-25",
+    "end_date": "2024-07-04",
+    "description": "Held alongside her trade and business posts.",
+    "source_url": [
+      "https://www.gov.uk/government/people/kemi-badenoch"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Secretary of State for International Trade and President of the Board of Trade",
+    "organization": "UK Government",
+    "start_date": "2022-09-06",
+    "end_date": "2024-07-04",
+    "description": "First cabinet post. Dates are those given on her GOV.UK page, which overlap with her time as Secretary of State for Business and Trade.",
+    "source_url": [
+      "https://www.gov.uk/government/people/kemi-badenoch"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Minister of State",
+    "organization": "Department for Levelling Up, Housing and Communities",
+    "start_date": "2021-09-16",
+    "end_date": "2022-07-06",
+    "description": "Junior ministerial post in the government of Boris Johnson.",
+    "source_url": [
+      "https://www.gov.uk/government/people/kemi-badenoch"
+    ]
+  },
+  {
+    "id": "work-9",
+    "role": "Exchequer Secretary to the Treasury",
+    "organization": "HM Treasury",
+    "start_date": "2020-02-13",
+    "end_date": "2021-09-15",
+    "description": "Junior ministerial post at the Treasury.",
+    "source_url": [
+      "https://www.gov.uk/government/people/kemi-badenoch"
+    ]
+  },
+  {
+    "id": "work-10",
+    "role": "Parliamentary Under Secretary of State",
+    "organization": "Department for Education",
+    "start_date": "2019-07-27",
+    "end_date": "2020-02-13",
+    "description": "First ministerial post.",
+    "source_url": [
+      "https://www.gov.uk/government/people/kemi-badenoch"
+    ]
+  },
+  {
+    "id": "work-11",
+    "role": "Vice-Chair of the Conservative Party",
+    "organization": "Conservative and Unionist Party",
+    "start_date": "2018-01-08",
+    "end_date": "2019-07-27",
+    "description": "Party post held before joining the government.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/4597/Biography"
+    ]
+  },
+  {
+    "id": "work-12",
+    "role": "Member of Parliament for Saffron Walden",
+    "organization": "House of Commons",
+    "start_date": "2017-06-08",
+    "end_date": "2024-05-30",
+    "description": "Elected in 2017 and re-elected in 2019.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/4597/Biography"
+    ]
+  }
+]

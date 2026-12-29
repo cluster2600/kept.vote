@@ -1,0 +1,33 @@
+[
+  {
+    "id": "elec-1",
+    "election": "General election 2015",
+    "date": "2015",
+    "role_sought": "Member of parliament for the AK Party",
+    "result": "Elected",
+    "source_url": [
+      "https://www.weforum.org/people/mehmet-simsek/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "General election 2011",
+    "date": "2011",
+    "role_sought": "Member of parliament for the AK Party",
+    "result": "Elected",
+    "source_url": [
+      "https://www.weforum.org/people/mehmet-simsek/"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "General election 2007",
+    "date": "2007",
+    "role_sought": "Member of parliament for Gaziantep, for the AK Party",
+    "result": "Elected",
+    "source_url": [
+      "https://www.weforum.org/people/mehmet-simsek/",
+      "https://www.mehmetsimsek.org/en-us/detailed-bio"
+    ]
+  }
+]

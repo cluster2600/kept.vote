@@ -1,0 +1,147 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Who recognises the 2020 election result",
+    "period": "2020",
+    "category": "Elections",
+    "description": "The election commission gave him 80.1% and Sviatlana Tsikhanouskaya 10.12%. She said she had won 60% to 70% where votes were properly counted. Russia and China congratulated him. The EU and the US refused to recognise him as legitimate leader, and Lithuania's parliament voted not to recognise the result. An OSCE report called for it to be annulled. He was sworn in on 23 September 2020 at a ceremony that had not been announced, and said he had no right to abandon Belarusians.",
+    "status": "political",
+    "key_facts": [
+      "Recognised the result: Russia and China, among others",
+      "Did not recognise it: the EU, the US and Lithuania's parliament, among others",
+      "The EU, the UK, the US and Canada later imposed sanctions"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-53780685",
+      "http://kremlin.ru/events/president/news/63872",
+      "https://eng.belta.by/politics/view/xi-jinping-congratulates-lukashenko-on-victory-in-presidential-election-132437-2020/",
+      "https://www.rferl.org/a/belarus-opposition-leader-calls-on-lukashenka-to-resign-by-october-25/30891201.html",
+      "https://www.lrt.lt/en/news-in-english/19/1214304/lithuanian-parliament-declares-lukashenko-not-legitimate-leader-of-belarus",
+      "https://www.bbc.com/news/world-europe-54846049",
+      "https://www.themoscowtimes.com/2020/09/23/secret-lukashenko-inauguration-triggers-fresh-belarus-clashes-a71522",
+      "https://www.bbc.com/news/world-europe-17941131"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Who recognises the 2025 election result",
+    "period": "2025",
+    "category": "Elections",
+    "description": "Official results gave him 86.82%. Vladimir Putin and Xi Jinping congratulated him. The EU's foreign policy chief said the vote was not free and fair and that OSCE monitors had been invited only 10 days before; Hungary blocked a joint statement by the 27 member states. The opposition in exile, whose leaders were in prison or abroad, called it a farce. He said he did not care whether the EU recognised the result. The Belarusian Yearbook records that the US administration opened a dialogue with Minsk during 2025.",
+    "status": "political",
+    "key_facts": [
+      "Congratulated him: Russia and China",
+      "EU foreign policy chief: vote not free and fair",
+      "No joint EU-27 statement, because Hungary refused to sign"
+    ],
+    "source_url": [
+      "https://www.themoscowtimes.com/2025/01/27/putin-xi-hail-lukashenkos-victory-amid-western-condemnation-a87755",
+      "https://www.rferl.org/a/belarus-hungary-kallas-european-union-presidential-election/33289953.html",
+      "https://www.france24.com/en/live-news/20250126-lukashenko-set-to-extend-30-year-rule-in-belarus",
+      "https://nmn.media/yearbook/2026/en/page13.html"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Treatment of protesters after the 2020 election",
+    "period": "2020-2021",
+    "category": "Human rights",
+    "description": "An OSCE report found that abuses after the vote were massive and systematic, and the EU put him on its sanctions list in November 2020. Asked by the BBC in November 2021 about detainees beaten in Minsk's Okrestina detention centre, he said that people had been beaten there and that police officers had been beaten too. At his inauguration he had thanked law enforcement for showing firmness.",
+    "status": "political",
+    "key_facts": [
+      "November 2020: OSCE report and EU sanctions listing",
+      "November 2021: \"People were beaten in the Okrestina detention centre. But there were police beaten up too\""
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-54846049",
+      "https://www.bbc.com/news/world-europe-59343815",
+      "https://www.themoscowtimes.com/2020/09/23/secret-lukashenko-inauguration-triggers-fresh-belarus-clashes-a71522"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Diversion of Ryanair flight 4978 to Minsk",
+    "period": "2021",
+    "category": "Foreign policy",
+    "description": "On 23 May 2021 a flight from Athens to Vilnius was turned back to Minsk over a reported bomb. State agency BelTA said he personally ordered that the plane be received, and presented this as a matter of passenger safety. Journalist Roman Protasevich and Sofia Sapega were arrested after landing. The UN aviation agency's fact-finding report considered the bomb threat deliberately false. The case led to further Western sanctions.",
+    "status": "political",
+    "key_facts": [
+      "BelTA: the order to receive the aircraft came from him personally",
+      "ICAO report, January 2022: the bomb threat was considered deliberately false",
+      "Sofia Sapega was sentenced to six years in prison in May 2022"
+    ],
+    "source_url": [
+      "https://www.belta.by/president/view/komandu-prinjat-v-minske-zaminirovannyj-samolet-ryanair-dal-lichno-lukashenko-442580-2021/",
+      "https://www.politico.eu/wp-content/uploads/2022/01/19/ICAO-Fact-Finding-Investigation-Report_FR497849.pdf",
+      "https://www.bbc.com/news/world-europe-61347236"
+    ]
+  },
+  {
+    "id": "pol-5",
+    "title": "Migrants at the EU border",
+    "period": "2021",
+    "category": "Migration",
+    "description": "The EU accused the Belarusian authorities of organising a flow of migrants towards its member states in retaliation for sanctions. He denied inviting them. He told the BBC it was \"absolutely possible\" that his forces had helped migrants cross into Poland, and said he would not stop them.",
+    "status": "political",
+    "key_facts": [
+      "EU position: migration organised in retaliation for sanctions",
+      "His position: migrants were not invited, and Belarus would not hold them at the border"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-59343815",
+      "https://www.euronews.com/2021/09/28/belarus-hits-back-at-eu-and-announces-vote-on-a-new-constitution-in-2022"
+    ]
+  },
+  {
+    "id": "pol-6",
+    "title": "Use of Belarusian territory for the invasion of Ukraine",
+    "period": "2022-2025",
+    "category": "Foreign policy",
+    "description": "Russian troops deployed in Belarus for drills entered Ukraine from its territory in February 2022, and the EU imposed sanctions on Minsk for facilitating this. In January 2025 he said he had \"no regrets\" about letting Russian troops through. The Kyiv Independent notes that Belarus has not taken a direct part in the fighting.",
+    "status": "political",
+    "key_facts": [
+      "February 2022: Russian forces entered Ukraine from Belarus",
+      "January 2025: he said he had no regrets"
+    ],
+    "source_url": [
+      "https://www.euronews.com/2022/02/28/belarus-votes-to-ditch-nuclear-free-status-and-cement-lukashenko-in-power",
+      "https://www.france24.com/en/live-news/20250126-lukashenko-set-to-extend-30-year-rule-in-belarus",
+      "https://kyivindependent.com/lukashenko-appoints-new-belarus-prime-minister/"
+    ]
+  },
+  {
+    "id": "pol-7",
+    "title": "Prisoner releases in exchange for sanctions relief",
+    "period": "2025-2026",
+    "category": "Human rights",
+    "description": "Belarus released 123 prisoners in December 2025, including Ales Bialiatski, Maria Kalesnikava and Viktar Babaryka, as the US lifted sanctions on potash. A further 25 were freed in September 2026 in return for relief for two companies. His press service linked the December release to the lifting of what it called illegal sanctions. Sviatlana Tsikhanouskaya said such exchanges must not be normalised. The rights group Viasna still counted 1,139 political prisoners in March 2026.",
+    "status": "ongoing",
+    "key_facts": [
+      "13 December 2025: 123 prisoners released",
+      "16 September 2026: 25 prisoners released",
+      "March 2026: 1,139 political prisoners, according to Viasna"
+    ],
+    "source_url": [
+      "https://www.themoscowtimes.com/2025/12/13/belarus-frees-opposition-leader-nobel-laureate-in-deal-with-us-a91435",
+      "https://www.rferl.org/a/belarus-political-prisoners-released-sanctions-deal/33857731.html",
+      "https://nmn.media/yearbook/2026/en/page13.html",
+      "https://www.aljazeera.com/news/2026/3/12/icc-prosecutor-opens-probe-into-belarus-over-deportations-to-lithuania"
+    ]
+  },
+  {
+    "id": "pol-8",
+    "title": "International Criminal Court investigation into deportations",
+    "period": "2024-2026",
+    "category": "Human rights",
+    "description": "On 12 March 2026 the prosecutor of the International Criminal Court opened an investigation into the suspected deportation and persecution of government opponents, following a request made by Lithuania in September 2024. Belarus is not a member of the court; Lithuania is. The investigation concerns events in Belarus, and the report cited here names no suspect.",
+    "status": "ongoing",
+    "key_facts": [
+      "The prosecutor found \"a reasonable basis to believe\" that crimes within the court's jurisdiction were committed",
+      "No suspect is named in the report cited"
+    ],
+    "source_url": [
+      "https://www.aljazeera.com/news/2026/3/12/icc-prosecutor-opens-probe-into-belarus-over-deportations-to-lithuania",
+      "https://www.veridica.ro/en/opinions/whats-behind-sviatlana-tsikhanouskayas-move-to-warsaw"
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Presidential election 2023",
+    "date": "2023-05-28",
+    "role_sought": "President of the Republic",
+    "result": "Elected in the second round",
+    "vote_share": "52.18%",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/",
+      "https://www.bbc.com/news/world-europe-65743031",
+      "https://www.bbc.com/news/world-europe-65700865"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Presidential election 2018, held under a state of emergency",
+    "date": "2018-06-24",
+    "role_sought": "President of the Republic",
+    "result": "Elected in the first round",
+    "vote_share": "52.59%",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/",
+      "https://www.bbc.com/news/world-europe-44601383"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Presidential election 2014, the first by direct popular vote",
+    "date": "2014-08-10",
+    "role_sought": "President of the Republic",
+    "result": "Elected in the first round",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "General election 2011",
+    "date": "2011-06-12",
+    "role_sought": "Prime Minister, as leader of the AK Party",
+    "result": "Party came first; formed the 61st government",
+    "vote_share": "49.8% (party)",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "General election 2007",
+    "date": "2007-07-22",
+    "role_sought": "Prime Minister, as leader of the AK Party",
+    "result": "Party came first; formed the 60th government",
+    "vote_share": "46.6% (party)",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Parliamentary by-election in Siirt 2003",
+    "date": "2003-03-09",
+    "role_sought": "Member of parliament for Siirt",
+    "result": "Elected",
+    "vote_share": "85%",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Local elections 1994",
+    "date": "1994-03-27",
+    "role_sought": "Mayor of Istanbul",
+    "result": "Elected",
+    "source_url": [
+      "https://www.tccb.gov.tr/receptayyiperdogan/biyografi/"
+    ]
+  }
+]

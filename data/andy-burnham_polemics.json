@@ -1,0 +1,114 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Plan to replace the House of Lords",
+    "period": "2026",
+    "category": "Institutions",
+    "description": "His 10-year plan of December 2026 proposes to replace the House of Lords with an elected senate of the nations and regions. The government says the Lords should no longer be part of British democracy. Labour MPs and peers from several parties told the i newspaper that the change could not be completed before the next election.",
+    "status": "political",
+    "key_facts": [
+      "The plan says the senate will be legislated for in this Parliament and be significantly smaller than the Lords",
+      "Critics cited cost and the risk that the Lords would block government legislation"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/cry866qv85q1o",
+      "https://inews.co.uk/news/politics/burnham-scrap-lords-unravel-insiders-4992446"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Approval of the Jackdaw gas field",
+    "period": "2026",
+    "category": "Energy and climate",
+    "description": "In October 2026 his government approved production at the Jackdaw gas field in the North Sea. Environmental campaigners said it would hamper action on climate change and make no meaningful difference to energy security. The Conservative leader, Kemi Badenoch, accused him of dithering and called for an end to the ban on new licences. He said the previous government had messed up the original decision by not taking climate obligations into account, and ministers said the approval was compatible with climate commitments.",
+    "status": "political",
+    "key_facts": [
+      "An earlier approval had been struck down in the Scottish courts",
+      "The energy secretary agreed that the regulator could grant consent for production"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/articles/cy4zdgk081eo",
+      "https://www.gov.uk/government/news/jackdaw-gas-field-gets-green-light"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Labour's refusal to let him stand in the Gorton and Denton by-election",
+    "period": "2026",
+    "category": "Party politics",
+    "description": "In January 2026 Labour's National Executive Committee refused him permission to stand for Parliament while he was mayor. The party said an unnecessary mayoral election would have a disproportionate effect on campaign resources. He criticised the way the decision was made and communicated.",
+    "status": "resolved",
+    "key_facts": [
+      "Party sources told the BBC the vote was 8 to 1 against his candidacy, with Sir Keir Starmer among those voting to block it",
+      "He was later selected for and won the Makerfield by-election in June 2026"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/czr4e7ep468o",
+      "https://www.newstatesman.com/comment/2026/02/andy-burnham-could-have-won-gorton-and-denton"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Greater Manchester Police placed in special measures",
+    "period": "2020-2022",
+    "category": "Policing",
+    "description": "In December 2020 Greater Manchester Police, which he oversaw as mayor, was placed under advanced monitoring after inspectors found it had failed to record 80,000 crimes in a year. A Conservative MP, Chris Green, said he should resign. He declined, saying that the police are operationally independent and that his role was to hold the force to account.",
+    "status": "resolved",
+    "key_facts": [
+      "The chief constable, Ian Hopkins, resigned on 18 December 2020",
+      "The force left special measures in 2022"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/uk-england-manchester-55361452",
+      "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/how-good-mayor-andy-burnham-33940580"
+    ]
+  },
+  {
+    "id": "pol-5",
+    "title": "Greater Manchester Clean Air Zone",
+    "period": "2022-2025",
+    "category": "Environment and transport",
+    "description": "A planned zone would have charged older taxis, vans, lorries and buses up to 60 pounds a day. After opposition from businesses and residents he dropped the charges in favour of investment in cleaner vehicles. The campaign group Walk Ride GM called the non-charging approach a cop-out, while a small business federation representative described the scrapping as arguably one of his greatest decisions.",
+    "status": "resolved",
+    "key_facts": [
+      "The government approved the non-charging plan in 2025",
+      "The plan funds vehicle upgrades and traffic measures instead of daily charges"
+    ],
+    "source_url": [
+      "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/how-good-mayor-andy-burnham-33940580",
+      "https://cleanairgm.com/clean-air-plan"
+    ]
+  },
+  {
+    "id": "pol-6",
+    "title": "Dispute with the government over Covid-19 restrictions",
+    "period": "2020",
+    "category": "Public health",
+    "description": "In October 2020 he opposed placing Greater Manchester under the strictest level of local restrictions without more support for businesses and workers. The city-region asked for 90 million pounds and then 65 million as a minimum. The government said its offer of 60 million was a standard figure based on population and that offering more would be unfair to other areas.",
+    "status": "political",
+    "key_facts": [
+      "The government's offer and the region's final request differed by 5 million pounds",
+      "Conservative MPs in the area also criticised the government's handling of the talks"
+    ],
+    "source_url": [
+      "https://www.theguardian.com/world/2020/oct/15/manchester-united-ministers-tier-3-talks-enrage-both-labour-and-tories",
+      "https://theconversation.com/andy-burnhams-standoff-with-london-was-always-about-more-than-just-lockdown-money-148594"
+    ]
+  },
+  {
+    "id": "pol-7",
+    "title": "Form of the inquiry into Stafford Hospital",
+    "period": "2009-2010",
+    "category": "Health",
+    "description": "As Health Secretary he commissioned an independent inquiry led by Robert Francis QC into failures of care at Mid Staffordshire NHS Foundation Trust. Some families and the Conservative opposition wanted a full public inquiry. He said the inquiry would let patients and families give evidence without distracting the hospital from improving, and denied a U-turn.",
+    "status": "resolved",
+    "key_facts": [
+      "The first inquiry reported in February 2010 with 18 recommendations",
+      "The next government announced a full public inquiry in June 2010"
+    ],
+    "source_url": [
+      "https://news.bbc.co.uk/2/hi/uk_news/england/staffordshire/8160385.stm",
+      "https://www.theguardian.com/society/2010/feb/24/mid-staffordshire-hospital-inquiry"
+    ]
+  }
+]

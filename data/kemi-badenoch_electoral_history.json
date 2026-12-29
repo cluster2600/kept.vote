@@ -1,0 +1,70 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2010 general election, Dulwich and West Norwood",
+    "date": "2010-05-06",
+    "role_sought": "Member of Parliament",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/4597/Biography",
+      "https://www.bbc.co.uk/news/articles/c1d59k513qgo"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2017 general election, Saffron Walden",
+    "date": "2017-06-08",
+    "role_sought": "Member of Parliament",
+    "result": "Elected",
+    "vote_share": "61.8%",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Location/Constituency/3713/ElectionResult/377"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2019 general election, Saffron Walden",
+    "date": "2019-12-12",
+    "role_sought": "Member of Parliament",
+    "result": "Elected",
+    "vote_share": "63.0%",
+    "source_url": [
+      "https://www.bbc.co.uk/news/politics/constituencies/E14000910"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2022 Conservative Party leadership election",
+    "date": "2022-07",
+    "role_sought": "Leader of the Conservative Party",
+    "result": "Eliminated in the ballots of MPs",
+    "vote_share": "",
+    "source_url": [
+      "https://www.itv.com/news/2022-07-19/three-remain-in-tory-leadership-race-after-kemi-badenoch-eliminated"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "2024 general election, North West Essex",
+    "date": "2024-07-04",
+    "role_sought": "Member of Parliament",
+    "result": "Elected",
+    "vote_share": "35.6%",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/4597/LatestElectionResult",
+      "https://members-api.parliament.uk/api/Members/4597/Biography"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "2024 Conservative Party leadership election (members' ballot)",
+    "date": "2024-11-02",
+    "role_sought": "Leader of the Conservative Party",
+    "result": "Elected (53,806 votes to 41,388 for Robert Jenrick)",
+    "vote_share": "56.5%",
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c0qdnewgx19o"
+    ]
+  }
+]

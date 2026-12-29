@@ -1,0 +1,123 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Build more than 500,000 homes after the 2023 earthquakes",
+    "description": "In Adıyaman on 27 February 2023, three weeks after the earthquakes, Erdoğan vowed to build more than 500,000 new homes. Al Jazeera reported that he also pledged 319,000 units within a year.",
+    "date_made": "2023-02-27",
+    "category": "Housing",
+    "status": "compromise",
+    "confidence_score": 0.7,
+    "reasoning": "About 46,000 units had been delivered by January 2024, according to ministry data, far fewer than the 319,000 pledged for the first year. In October 2026 Erdoğan said 455,000 homes and workplaces had been handed over in 11 provinces. Most of the programme was therefore delivered, by his government's own count, but later than pledged and below 500,000 homes.",
+    "key_evidence": [
+      "46,000 units delivered by January 2024 against 319,000 pledged for the first year",
+      "455,000 homes and workplaces delivered by October 2026, according to the president"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-64789135",
+      "https://www.tccb.gov.tr/konusmalar/353/166680/kabine-toplantisi-nin-ardindan-yaptiklari-konusma",
+      "https://www.aljazeera.com/gallery/2024/2/6/photos-turks-left-homeless-by-earthquake-stuck-in-container-cities"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.com/news/world-europe-64789135",
+      "outcome": "https://www.tccb.gov.tr/konusmalar/353/166680/kabine-toplantisi-nin-ardindan-yaptiklari-konusma"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Send Sweden's NATO accession to parliament and work for ratification",
+    "description": "In a joint statement with Sweden and NATO on 10 July 2023, Türkiye undertook to transmit Sweden's accession protocol to parliament and to work closely with it to ensure ratification.",
+    "date_made": "2023-07-10",
+    "category": "Foreign policy",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "Parliament adopted Law No. 7492 approving the ratification of Sweden's accession protocol on 23 January 2024. The law appeared in the Official Gazette on 25 January 2024, a little over six months after the commitment.",
+    "key_evidence": [
+      "Law No. 7492 adopted on 23 January 2024",
+      "Published in the Official Gazette of 25 January 2024"
+    ],
+    "source_url": [
+      "https://www.nato.int/cps/en/natohq/news_217147.htm",
+      "https://www.resmigazete.gov.tr/eskiler/2024/01/20240125M1-1.htm"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.nato.int/cps/en/natohq/news_217147.htm",
+      "outcome": "https://www.resmigazete.gov.tr/eskiler/2024/01/20240125M1-1.htm"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Turn the Hagia Sophia museum back into a mosque",
+    "description": "On 27 March 2019 Erdoğan said the status of the Hagia Sophia in Istanbul would be changed from museum to mosque.",
+    "date_made": "2019-03-27",
+    "category": "Religion and heritage",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "In July 2020 a court annulled the site's museum status and Erdoğan announced its conversion. It opened for Friday prayers on 24 July 2020. Religious and political leaders in several countries criticised the decision.",
+    "key_evidence": [
+      "Court annulled the museum status in July 2020",
+      "First Friday prayers held on 24 July 2020"
+    ],
+    "source_url": [
+      "https://www.hurriyetdailynews.com/hagia-sophias-status-to-be-changed-to-mosque-erdogan-142230",
+      "https://www.bbc.com/news/world-europe-53506445"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.hurriyetdailynews.com/hagia-sophias-status-to-be-changed-to-mosque-erdogan-142230",
+      "outcome": "https://www.bbc.com/news/world-europe-53506445"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Build a mosque in Taksim, Istanbul",
+    "description": "In June 2013, as Prime Minister and during protests over the redevelopment of the area, Erdoğan said a mosque would be built in Taksim.",
+    "date_made": "2013-06-02",
+    "category": "Religion and urban planning",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "Erdoğan inaugurated a mosque in Taksim Square on 28 May 2021, nearly eight years after the statement.",
+    "key_evidence": [
+      "Mosque in Taksim Square inaugurated on 28 May 2021"
+    ],
+    "source_url": [
+      "https://www.hurriyetdailynews.com/turkish-pm-erdogan-retires-mall-project-vows-mosque-in-taksim-48035",
+      "https://www.bbc.com/news/world-europe-57290677"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.hurriyetdailynews.com/turkish-pm-erdogan-retires-mall-project-vows-mosque-in-taksim-48035",
+      "outcome": "https://www.bbc.com/news/world-europe-57290677"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Complete the Istanbul canal by 2023",
+    "description": "On 27 April 2011, as Prime Minister, Erdoğan announced a canal between the Black Sea and the Sea of Marmara and said it would be completed by 2023.",
+    "date_made": "2011-04-27",
+    "category": "Infrastructure",
+    "status": "broken",
+    "confidence_score": 0.9,
+    "reasoning": "The canal was not completed by 2023. A ceremony in June 2021 marked the start of a bridge on the planned route, and Erdoğan then spoke of completion within six years. In June 2025 France 24 still described the canal as a plan that divided government and opposition.",
+    "key_evidence": [
+      "Bridge ceremony on the planned route in June 2021",
+      "Still described as a plan in June 2025"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/world-europe-13207304",
+      "https://www.france24.com/en/video/20250621-turkey-kanal-istanbul-a-controversial-project-divides-the-country",
+      "https://www.aljazeera.com/news/2021/6/26/turkey-erdogan-takes-first-step-in-controversial-istanbul-canal-project"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.co.uk/news/world-europe-13207304",
+      "outcome": "https://www.france24.com/en/video/20250621-turkey-kanal-istanbul-a-controversial-project-divides-the-country"
+    }
+  }
+]

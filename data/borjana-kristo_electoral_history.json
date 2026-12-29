@@ -1,0 +1,68 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2026 general election, House of Representatives of Bosnia and Herzegovina",
+    "date": "2026-10-04",
+    "role_sought": "Member of the House of Representatives",
+    "result": "Elected; declined the seat",
+    "vote_share": "",
+    "source_url": [
+      "https://www.klix.ba/vijesti/bih/ostaje-predsjedavajuca-vijeca-ministara-borjana-kristo-odbila-mandat-u-parlament-bih-ulazi-marina-pendes/261112227"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2022 general election, Presidency of Bosnia and Herzegovina (Croat member)",
+    "date": "2022-10",
+    "role_sought": "Croat member of the Presidency",
+    "result": "Not elected",
+    "vote_share": "180,255 votes",
+    "source_url": [
+      "https://www.klix.ba/vijesti/bih/becirovic-dobio-116-hiljada-glasova-vise-od-izetbegovica-a-cvijanovic-sama-vise-od-svojih-protukandidata-skupa/221023007"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2018 general election, House of Representatives of Bosnia and Herzegovina",
+    "date": "2018-10",
+    "role_sought": "Member of the House of Representatives",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://imovinapoliticara.cin.ba/politicari/borjana-kristo/"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2014 general election, House of Representatives of Bosnia and Herzegovina",
+    "date": "2014-10",
+    "role_sought": "Member of the House of Representatives",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://imovinapoliticara.cin.ba/politicari/borjana-kristo/"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "2006 general election, House of Representatives of Bosnia and Herzegovina",
+    "date": "2006-10",
+    "role_sought": "Member of the House of Representatives",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://imovinapoliticara.cin.ba/politicari/borjana-kristo/"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "2002 general election, House of Representatives of the Federation of Bosnia and Herzegovina",
+    "date": "2002-10",
+    "role_sought": "Member of the Federation House of Representatives",
+    "result": "Elected; did not take the seat because she became a minister",
+    "vote_share": "",
+    "source_url": [
+      "https://imovinapoliticara.cin.ba/politicari/borjana-kristo/"
+    ]
+  }
+]

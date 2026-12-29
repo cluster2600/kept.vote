@@ -1,0 +1,57 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "UK-EU summit agreements on food and drink trade, emissions trading and youth mobility",
+    "year": "2026",
+    "area": "Foreign and European policy",
+    "description": "Three agreements announced at the Brussels summit of 20 November 2026, negotiated from talks begun under Sir Keir Starmer. The government says they will add up to 0.5% to GDP. The EU has said it will not adopt them until student tuition fees are settled, and the UK will align with EU rules in the areas covered without a vote on them.",
+    "source_url": [
+      "https://www.theguardian.com/politics/2026/nov/20/burnham-trade-youth-mobility-deals-biggest-step-towards-eu-since-brexit",
+      "https://www.gov.uk/government/speeches/pm-speech-at-uk-eu-summit-20-november-2026"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "National Media Licence (plan)",
+    "year": "2026",
+    "area": "Media",
+    "description": "Government plan announced in December 2026 to replace the television licence with a charge of 150 pounds a year collected from every household, whether or not it watches the BBC, instead of 180 pounds paid by licence holders. It was an announced plan, not a law in force, at the end of 2026.",
+    "source_url": [
+      "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+      "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "National rough sleeping programme for England",
+    "year": "2026",
+    "area": "Housing and homelessness",
+    "description": "Programme announced on his first day as Prime Minister, led by mayors and local authorities, to offer people sleeping rough support or accommodation and to fund settled homes with intensive support for those longest on the streets.",
+    "source_url": [
+      "https://www.gov.uk/government/publications/rough-sleeping-programme/rough-sleeping-programme-guidance",
+      "https://www.bbc.co.uk/news/articles/c0jl839j6z3o"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Greater Manchester bus franchising scheme",
+    "year": "2021",
+    "area": "Transport",
+    "description": "Decision taken as mayor in March 2021 to bring the city-region's buses, run by private operators since the 1980s, under a franchising system in which the public authority sets routes, fares and timetables.",
+    "source_url": [
+      "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-andy-burnham-announces-decision-20254276"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Personal Care at Home Act 2010",
+    "year": "2010",
+    "area": "Health and social care",
+    "description": "Act passed on 8 April 2010, while he was Health Secretary, to allow free personal care for people living at home beyond a limited period. It was part of his plan for a National Care Service. The Act has since been repealed.",
+    "source_url": [
+      "https://www.legislation.gov.uk/ukpga/2010/18/enacted",
+      "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/238441/7854.pdf",
+      "https://www.legislation.gov.uk/ukpga/2010/18/resources"
+    ]
+  }
+]

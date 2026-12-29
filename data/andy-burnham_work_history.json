@@ -1,0 +1,158 @@
+[
+  {
+    "id": "work-1",
+    "role": "Prime Minister and First Lord of the Treasury",
+    "organization": "Government of the United Kingdom",
+    "start_date": "2026-07-20",
+    "end_date": null,
+    "description": "Appointed on 20 July 2026, succeeding Sir Keir Starmer.",
+    "source_url": [
+      "https://www.gov.uk/government/people/andy-burnham",
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Leader of the Labour Party",
+    "organization": "Labour Party",
+    "start_date": "2026-07-17",
+    "end_date": null,
+    "description": "Became leader after being the only candidate nominated to replace Sir Keir Starmer.",
+    "source_url": [
+      "https://labour.org.uk/updates/members-updates/andy-burnham-elected-leader-of-the-labour-party/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of Parliament for Makerfield",
+    "organization": "House of Commons",
+    "start_date": "2026-06-18",
+    "end_date": null,
+    "description": "Elected at a by-election, returning to the Commons after nine years as mayor.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Mayor of Greater Manchester",
+    "organization": "Greater Manchester Combined Authority",
+    "start_date": "2017-05",
+    "end_date": "2026-06",
+    "description": "First elected in May 2017 and re-elected in 2021 and 2024. He could not hold the post together with a seat in Parliament and left it after the Makerfield by-election.",
+    "source_url": [
+      "https://www.gov.uk/government/people/andy-burnham",
+      "https://www.itv.com/news/granada/2026-06-19/what-happens-next-with-greater-manchester-mayoralty-after-burnhams-win"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Shadow Home Secretary",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2015-09",
+    "end_date": "2016-10",
+    "description": "Opposition spokesperson on home affairs under Jeremy Corbyn.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Shadow Secretary of State for Health",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2011-10",
+    "end_date": "2015-09",
+    "description": "Opposition spokesperson on health.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Shadow Secretary of State for Education and Election Co-ordinator",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2010-10",
+    "end_date": "2011-10",
+    "description": "Opposition spokesperson on education.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Secretary of State for Health",
+    "organization": "Government of the United Kingdom",
+    "start_date": "2009-06",
+    "end_date": "2010-05",
+    "description": "Health Secretary in Gordon Brown's cabinet until the 2010 general election.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-9",
+    "role": "Secretary of State for Culture, Media and Sport",
+    "organization": "Government of the United Kingdom",
+    "start_date": "2008-01",
+    "end_date": "2009-06",
+    "description": "Culture Secretary in Gordon Brown's cabinet.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-10",
+    "role": "Chief Secretary to the Treasury",
+    "organization": "HM Treasury",
+    "start_date": "2007-06",
+    "end_date": "2008-01",
+    "description": "First cabinet-level post.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-11",
+    "role": "Minister of State for Delivery and Quality",
+    "organization": "Department of Health",
+    "start_date": "2006-05",
+    "end_date": "2007-06",
+    "description": "Junior health minister.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-12",
+    "role": "Parliamentary Under-Secretary of State",
+    "organization": "Home Office",
+    "start_date": "2005-05",
+    "end_date": "2006-05",
+    "description": "First ministerial post.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-13",
+    "role": "Member of Parliament for Leigh",
+    "organization": "House of Commons",
+    "start_date": "2001-06",
+    "end_date": "2017-05",
+    "description": "Elected at four general elections; left the Commons in 2017 to stand for Mayor of Greater Manchester.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1427/Biography"
+    ]
+  },
+  {
+    "id": "work-14",
+    "role": "Special adviser to the Culture Secretary, Chris Smith",
+    "organization": "Department for Culture, Media and Sport",
+    "start_date": "1998",
+    "end_date": "2001",
+    "description": "Political adviser until his election to Parliament.",
+    "source_url": [
+      "https://www.bbc.co.uk/news/uk-politics-33520320"
+    ]
+  }
+]

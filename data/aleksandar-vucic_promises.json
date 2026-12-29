@@ -1,0 +1,122 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Make Serbia a full member of the European Union by 2020",
+    "description": "At the rally for the fifth anniversary of the SNS in Belgrade, as First Deputy Prime Minister, Vučić said the goal was for Serbia to become a full EU member by 2020 and that this task would be achieved.",
+    "date_made": "2013",
+    "category": "Foreign policy",
+    "status": "broken",
+    "confidence_score": 0.9,
+    "reasoning": "Serbia was not an EU member in 2020 and is still negotiating: the European Commission's 2026 report counts 22 of 35 chapters opened and two provisionally closed. Accession also depends on the member states. Vučić later said that he had only promised that Serbia would complete its own part of the work, by 2018 and then by 2019.",
+    "key_evidence": [
+      "In 2013 he named 2020 as the target year for full membership and said the task would be achieved.",
+      "The Commission's 2026 report lists 22 of 35 negotiating chapters as opened and two as provisionally closed."
+    ],
+    "source_url": [
+      "https://n1info.rs/vesti/vuciceve-prognoze-srbija-u-eu/",
+      "https://enlargement.ec.europa.eu/document/download/521eb077-2033-495a-895f-2abc9e7593d9_en?filename=serbia-report-2026.pdf"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://n1info.rs/vesti/vuciceve-prognoze-srbija-u-eu/",
+      "outcome": "https://enlargement.ec.europa.eu/document/download/521eb077-2033-495a-895f-2abc9e7593d9_en?filename=serbia-report-2026.pdf"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Move Serbia's embassy in Israel to Jerusalem by 1 July 2021",
+    "description": "The document Vučić signed at the White House on 4 September 2020 committed Serbia to moving its embassy in Israel to Jerusalem on 1 July 2021.",
+    "date_made": "2020-09-04",
+    "category": "Foreign policy",
+    "status": "broken",
+    "confidence_score": 0.85,
+    "reasoning": "The date was 1 July 2021. The embassy's own page on the Serbian foreign ministry site still gives an address in Tel Aviv in December 2026. The sources read do not include an official explanation of why the move did not take place.",
+    "key_evidence": [
+      "The document signed on 4 September 2020 set 1 July 2021 as the date of the move.",
+      "The Serbian foreign ministry lists the embassy in Tel Aviv."
+    ],
+    "source_url": [
+      "https://europeanwesternbalkans.com/2020/09/04/documents-signed-at-the-white-house-cover-wider-scope-than-expected/",
+      "https://telaviv.mfa.gov.rs/ambasada/kontakt"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://europeanwesternbalkans.com/2020/09/04/documents-signed-at-the-white-house-cover-wider-scope-than-expected/",
+      "outcome": "https://telaviv.mfa.gov.rs/ambasada/kontakt"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Average salary of 900 euros in 2025",
+    "description": "Presenting the plan \"Srbija 2025\" as President in December 2019, Vučić said that if it was carried out the average salary would be 900 euros in 2025 and the average pension 430 to 440 euros.",
+    "date_made": "2019-12-28",
+    "category": "Economy",
+    "status": "kept",
+    "confidence_score": 0.75,
+    "reasoning": "The statistical office figure for December 2025 was 124,089 dinars, or 1,057 euros, above the target of 900 euros. This is a nominal amount and says nothing about purchasing power, since prices also rose over the period. The pension part of the statement is not judged here.",
+    "key_evidence": [
+      "In December 2019 he gave 900 euros as the average salary for 2025 if the plan was carried out.",
+      "The average salary in December 2025 was 124,089 dinars, or 1,057 euros, according to the statistical office."
+    ],
+    "source_url": [
+      "https://www.021.rs/story/Info/Srbija/230957/Vucic-Prosecna-plata-2025-bice-900-evra.html",
+      "https://n1info.rs/biznis/prosecna-plata-srbija-2030-manja-nego-2027/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.021.rs/story/Info/Srbija/230957/Vucic-Prosecna-plata-2025-bice-900-evra.html",
+      "outcome": "https://n1info.rs/biznis/prosecna-plata-srbija-2030-manja-nego-2027/"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Serbia will not impose sanctions on Russia",
+    "description": "On a visit to Moscow in December 2017, as President, Vučić said that Serbia had not imposed sanctions on Russia and never would.",
+    "date_made": "2017-12-19",
+    "category": "Foreign policy",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The European Commission's 2026 report, covering the end of his presidency, says Serbia is not aligning with the EU's restrictive measures against Russia. The Commission asks candidate countries to align with these measures. The record judges only whether the statement was followed, not the policy.",
+    "key_evidence": [
+      "In December 2017 he said Serbia had not imposed and would never impose sanctions on Russia.",
+      "The Commission's 2026 report says Serbia does not align with EU restrictive measures against Russia."
+    ],
+    "source_url": [
+      "https://www.b92.net/info/vesti/index.php?yyyy=2017&mm=12&dd=19&nav_category=11&nav_id=1338021",
+      "https://enlargement.ec.europa.eu/document/download/521eb077-2033-495a-895f-2abc9e7593d9_en?filename=serbia-report-2026.pdf"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.b92.net/info/vesti/index.php?yyyy=2017&mm=12&dd=19&nav_category=11&nav_id=1338021",
+      "outcome": "https://enlargement.ec.europa.eu/document/download/521eb077-2033-495a-895f-2abc9e7593d9_en?filename=serbia-report-2026.pdf"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Hold parliamentary elections within a year",
+    "description": "On 1 December 2025, during the protests that followed the Novi Sad station canopy collapse, Vučić said as President that elections would be held within a year at the latest.",
+    "date_made": "2025-12-01",
+    "category": "Institutions",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "Early parliamentary elections were held on 25 October 2026, less than eleven months after the statement. As President he signed the decision that called them.",
+    "key_evidence": [
+      "On 1 December 2025 he said elections would be held within a year at the latest.",
+      "The parliamentary election took place on 25 October 2026."
+    ],
+    "source_url": [
+      "https://n1info.rs/vesti/vucic-izbori-u-roku-od-godinu-dana-uz-parlamentarne-mozemo-imati-i-predsednicke/",
+      "https://enlargement.ec.europa.eu/document/download/521eb077-2033-495a-895f-2abc9e7593d9_en?filename=serbia-report-2026.pdf"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://n1info.rs/vesti/vucic-izbori-u-roku-od-godinu-dana-uz-parlamentarne-mozemo-imati-i-predsednicke/",
+      "outcome": "https://enlargement.ec.europa.eu/document/download/521eb077-2033-495a-895f-2abc9e7593d9_en?filename=serbia-report-2026.pdf"
+    }
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Presidential election, second round",
+    "date": "1994-07-10",
+    "role_sought": "President of Belarus",
+    "result": "Elected, ahead of Vyacheslav Kebich",
+    "vote_share": "80.3%",
+    "source_url": [
+      "https://president.gov.by/en/president/biography"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Presidential election",
+    "date": "2001-09-09",
+    "role_sought": "President of Belarus",
+    "result": "Declared re-elected; European monitors led by the OSCE said the vote failed to meet international standards",
+    "vote_share": "75.6% (official)",
+    "source_url": [
+      "https://president.gov.by/en/president/biography",
+      "http://news.bbc.co.uk/1/hi/world/europe/1534621.stm"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Presidential election",
+    "date": "2006-03-19",
+    "role_sought": "President of Belarus",
+    "result": "Declared re-elected; the OSCE, the European Commission and the Council of Europe called the vote neither free nor fair, the US rejected the result, Russia congratulated him",
+    "vote_share": "83% (official)",
+    "source_url": [
+      "https://president.gov.by/en/president/biography",
+      "https://www.rferl.org/a/1066910.html"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Presidential election",
+    "date": "2010-12-19",
+    "role_sought": "President of Belarus",
+    "result": "Declared re-elected; the OSCE called the election flawed, and at least seven of the nine candidates were among those arrested after protests",
+    "vote_share": "79.6% (official)",
+    "source_url": [
+      "https://president.gov.by/en/president/biography",
+      "https://www.bbc.com/news/world-europe-12037486"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Presidential election",
+    "date": "2015-10-11",
+    "role_sought": "President of Belarus",
+    "result": "Declared re-elected; the opposition and human rights groups say all votes since 1994 were rigged",
+    "vote_share": "83.5% (official)",
+    "source_url": [
+      "https://president.gov.by/en/president/biography",
+      "https://www.themoscowtimes.com/2025/01/27/putin-xi-hail-lukashenkos-victory-amid-western-condemnation-a87755"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Presidential election",
+    "date": "2020-08-09",
+    "role_sought": "President of Belarus",
+    "result": "Declared re-elected; disputed by Sviatlana Tsikhanouskaya and not recognised by the EU and the US; an OSCE report called for the result to be annulled",
+    "vote_share": "80.1% (official)",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-53780685",
+      "https://www.bbc.com/news/world-europe-54846049",
+      "https://www.rferl.org/a/belarus-opposition-leader-calls-on-lukashenka-to-resign-by-october-25/30891201.html"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Presidential election",
+    "date": "2025-01-26",
+    "role_sought": "President of Belarus",
+    "result": "Declared re-elected for a seventh term; the EU's foreign policy chief said the vote was not free and fair",
+    "vote_share": "86.82% (official)",
+    "source_url": [
+      "https://president.gov.by/en/president/biography",
+      "https://www.rferl.org/a/belarus-hungary-kallas-european-union-presidential-election/33289953.html"
+    ]
+  }
+]

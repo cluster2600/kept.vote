@@ -1,0 +1,115 @@
+[
+  {
+    "id": "elec-1",
+    "election": "1994 by-election, Eastleigh",
+    "date": "1994-06-09",
+    "role_sought": "Member of Parliament",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/5091/Biography"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "1997 general election, Salisbury",
+    "date": "1997-05-01",
+    "role_sought": "Member of Parliament",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/5091/Biography"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "1999 European Parliament election, South East England",
+    "date": "1999-06",
+    "role_sought": "Member of the European Parliament",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://www.bbc.co.uk/news/uk-politics-36701855"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2001 general election, Bexhill and Battle",
+    "date": "2001-06-07",
+    "role_sought": "Member of Parliament",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/5091/Biography"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "2005 general election, South Thanet",
+    "date": "2005-05-05",
+    "role_sought": "Member of Parliament",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/5091/Biography"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "2006 by-election, Bromley and Chislehurst",
+    "date": "2006-06-29",
+    "role_sought": "Member of Parliament",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/5091/Biography"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "2010 general election, Buckingham",
+    "date": "2010-05-06",
+    "role_sought": "Member of Parliament",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/5091/Biography"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "2015 general election, South Thanet",
+    "date": "2015-05-07",
+    "role_sought": "Member of Parliament",
+    "result": "Not elected (second)",
+    "vote_share": "32.4%",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Location/Constituency/3753/ElectionResult/369",
+      "https://www.bbc.co.uk/news/uk-politics-32633719"
+    ]
+  },
+  {
+    "id": "elec-9",
+    "election": "2024 general election, Clacton",
+    "date": "2024-07-04",
+    "role_sought": "Member of Parliament",
+    "result": "Elected",
+    "vote_share": "46.2%",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Location/Constituency/3989/ElectionResult/422",
+      "https://www.bbc.com/news/articles/c3gw83w8xg9o"
+    ]
+  },
+  {
+    "id": "elec-10",
+    "election": "2026 by-election, Clacton",
+    "date": "2026-08-13",
+    "role_sought": "Member of Parliament",
+    "result": "Elected (record 34 candidates; the main Westminster parties did not stand)",
+    "vote_share": "63.3%",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/5091/LatestElectionResult",
+      "https://www.bbc.co.uk/news/articles/c62x1gr62m1o"
+    ]
+  }
+]

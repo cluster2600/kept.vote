@@ -1,0 +1,66 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Law on the reintegration of PKK members (\"terror-free Turkey law\")",
+    "year": "2026",
+    "area": "Security and Kurdish issue",
+    "description": "Adopted by parliament on 10 August 2026 by 468 votes to 88, with the backing of the president's AK Party and the pro-Kurdish DEM party. It suspends prosecutions and prison sentences for some offences for five to ten years for PKK members who lay down their arms. The government stressed that it is not a general amnesty, and the text does not settle the case of the jailed PKK founder Abdullah Öcalan.",
+    "source_url": [
+      "https://www.france24.com/en/middle-east/20260810-turkey-parliament-passes-limited-amnesty-law-for-kurdish-pkk-militants"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Mutual defence agreement with Saudi Arabia and Pakistan",
+    "year": "2026",
+    "area": "Defence and foreign policy",
+    "description": "Signed in Mecca on 7 August 2026 by President Erdoğan, the Saudi crown prince and the Pakistani prime minister. It treats an act of aggression against one of the three countries as an attack on all of them.",
+    "source_url": [
+      "https://www.france24.com/en/middle-east/20260807-saudi-arabia-pakistan-and-turkey-sign-mutual-defence-agreement"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Presidential decision withdrawing Türkiye from the Istanbul Convention",
+    "year": "2021",
+    "area": "Women's rights",
+    "description": "Issued on 20 March 2021 to leave the Council of Europe convention on violence against women. Women's rights groups and opposition parties opposed it. Erdoğan said the decision was not one for parliament and that the step was completely legal.",
+    "source_url": [
+      "https://www.bianet.org/english/women/241444-erdogan-insists-it-s-at-his-discretion-to-pull-turkey-out-of-istanbul-convention"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "2017 constitutional amendments creating the executive presidency",
+    "year": "2017",
+    "area": "Institutions",
+    "description": "Approved in a referendum by about 51% of voters. The president became head of the executive as well as head of state and may keep ties to a party, and the post of prime minister was abolished. The changes took full effect after the June 2018 elections. Critics said they removed checks on the president's power.",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-38883556",
+      "https://www.bbc.com/news/world-europe-44601383"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "State of emergency and emergency decrees (olağanüstü hal)",
+    "year": "2016",
+    "area": "Security and civil liberties",
+    "description": "Declared after the failed coup attempt of July 2016 and ended in July 2018. The BBC, citing official statistics and NGOs, reported that more than 107,000 people were removed from public jobs by decree and more than 50,000 were jailed pending trial. Human Rights Watch said a law then before parliament would preserve many of the emergency powers. Erdoğan's supporters said the response was justified by the coup attempt.",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-44881328",
+      "https://www.npr.org/2018/07/26/632307755/turkeys-state-of-emergency-ends-while-erdogans-power-grows-and-purge-continues?t=1534676536454",
+      "https://www.hrw.org/news/2018/07/20/turkey-normalizing-state-emergency"
+    ]
+  },
+  {
+    "id": "leg-6",
+    "law_name": "Abolition of the death penalty in all circumstances (Protocol 13 to the European Convention on Human Rights)",
+    "year": "2004",
+    "area": "Justice and human rights",
+    "description": "Signed in January 2004 under his government, as part of reforms linked to Türkiye's bid to join the EU. In July 2016, after the coup attempt, Erdoğan said he was ready to reinstate the death penalty if the public demanded it and parliament approved it.",
+    "source_url": [
+      "https://news.bbc.co.uk/2/hi/europe/3384667.stm",
+      "https://www.bbc.com/news/world-europe-36832071"
+    ]
+  }
+]

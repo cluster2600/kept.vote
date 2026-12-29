@@ -1,0 +1,92 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Court cases against Ekrem İmamoğlu and the opposition CHP",
+    "period": "2025-2026",
+    "category": "Rule of law",
+    "description": "Istanbul mayor Ekrem İmamoğlu, seen as Erdoğan's main rival, was detained in March 2025 and went on trial for corruption in March 2026. In May 2026 a court removed the leadership of his party, the CHP. The opposition and other critics call the cases politically motivated. Erdoğan and his party deny this and say the judiciary is independent.",
+    "status": "judicial",
+    "key_facts": [
+      "İmamoğlu detained on 19 March 2025, days before he was due to be chosen as presidential candidate",
+      "Trial opened on 9 March 2026",
+      "A court ruling in May 2026 removed CHP leader Özgür Özel, who said he would fight it",
+      "The government says the judiciary is independent and impartial"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/articles/c5yren8mxp8o",
+      "https://www.france24.com/en/asia-pacific/20260309-landmark-trial-begins-for-turkish-opposition-leader-imamoglu",
+      "https://www.bbc.co.uk/news/articles/c62egj12026o"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Presidential term limits",
+    "period": "2023-2026",
+    "category": "Constitution",
+    "description": "In January 2023 six opposition parties said Erdoğan could not legally run again unless parliament called the election. He ran and won. In September 2026 a senior adviser said he intends to stand in an early election in 2028, which would avoid the constitutional limit that applies if he serves his full term. Erdoğan had earlier said the current term would be his last.",
+    "status": "political",
+    "key_facts": [
+      "Six opposition parties contested his 2023 candidacy",
+      "In 2025 he said he had no intention of running for president again",
+      "In September 2026 an adviser said he intends to run in an early 2028 election"
+    ],
+    "source_url": [
+      "https://www.france24.com/en/asia-pacific/20260917-turkey-s-erdogan-to-run-in-early-2028-vote-sidestepping-constitutional-term-limit",
+      "https://bianet.org/english/politics/273383-table-of-six-legally-erdogan-cannot-run-for-a-third-term-on-may-14"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Response to the February 2023 earthquakes",
+    "period": "2023",
+    "category": "Disaster response",
+    "description": "The opposition and residents said the rescue effort was slow and the country unprepared, and engineers criticised building amnesties that Erdoğan had praised in 2019. He rejected the opposition leader's charge that he was responsible, and said it was not possible to be prepared for such a disaster. On 27 February 2023 he apologised for delays in the first days.",
+    "status": "political",
+    "key_facts": [
+      "Opposition leader Kemal Kılıçdaroğlu held Erdoğan responsible; the president rejected this",
+      "Videos from 2019 showed him citing building amnesties as an achievement in provinces later hit",
+      "He apologised in Adıyaman for the first days of the response"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-64566296",
+      "https://www.politico.eu/article/recep-tayyip-erdogan-turkey-says-sorry-for-delays-in-earthquake-rescue-efforts/",
+      "https://www.npr.org/2023/02/13/1156512284/turkey-earthquake-erdogan-building-safety"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Low interest rates, the lira and inflation",
+    "period": "2021-2023",
+    "category": "Economy",
+    "description": "Erdoğan defended low interest rates on the ground that interest causes inflation. The lira fell to a record low in November 2021 and official annual inflation reached 85.51% in October 2022. An economist quoted by the BBC said the policy eroded the central bank's independence. After the 2023 election he appointed Mehmet Şimşek as finance minister.",
+    "status": "political",
+    "key_facts": [
+      "Lira at a record low of 13.44 to the dollar on 23 November 2021",
+      "Official annual inflation of 85.51% in October 2022",
+      "Erdoğan in 2023: \"Interest is the cause, inflation is the effect\""
+    ],
+    "source_url": [
+      "https://www.cnbc.com/2021/11/23/turkish-lira-plummets-to-historic-low-after-erdogan-sparks-selloff-.html",
+      "https://www.euronews.com/2022/11/03/annual-inflation-in-turkey-reaches-record-25-year-high-of-855",
+      "https://www.aljazeera.com/news/2023/6/4/simsek",
+      "https://www.bbc.co.uk/news/world-europe-65483654"
+    ]
+  },
+  {
+    "id": "pol-5",
+    "title": "Gezi Park protests",
+    "period": "2013",
+    "category": "Civil liberties",
+    "description": "Plans to redevelop Gezi Park in Istanbul set off protests that spread to several cities. Protesters accused the government of becoming authoritarian. Erdoğan, then Prime Minister, called demonstrators extremists and looters and said foreign forces encouraged the unrest. He also met members of a protest group. By 14 June 2013 the BBC reported five deaths and thousands of injuries.",
+    "status": "political",
+    "key_facts": [
+      "Protests began on 31 May 2013",
+      "Five people had died by 14 June 2013, according to the BBC",
+      "Erdoğan met protest representatives in Ankara on 13 June 2013"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/world-europe-22898228",
+      "https://www.hurriyetdailynews.com/turkish-pm-erdogan-retires-mall-project-vows-mosque-in-taksim-48035"
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Not to serve as president under the new constitution",
+    "description": "During the protests that followed the 2020 election, he said during a hospital visit in Minsk that he would not work as president once a new constitution was in place. He gave no timetable.",
+    "date_made": "2020-11-27",
+    "category": "Institutions",
+    "status": "broken",
+    "confidence_score": 0.9,
+    "reasoning": "The amended constitution was approved by referendum on 27 February 2022. He stayed in office, stood again in January 2025 and was declared the winner of a new term. Euronews had noted in September 2021 that he no longer mentioned stepping down.",
+    "key_evidence": [
+      "27 November 2020: \"I will not work as president with you under the new constitution\"",
+      "27 February 2022: referendum on the amended constitution",
+      "January 2025: declared re-elected with 86.82% of the official vote"
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/30972348.html",
+      "https://president.gov.by/en/president/biography",
+      "https://www.euronews.com/2021/09/28/belarus-hits-back-at-eu-and-announces-vote-on-a-new-constitution-in-2022"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.rferl.org/a/30972348.html",
+      "outcome": "https://president.gov.by/en/president/biography"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Hold a referendum on a new constitution in February 2022",
+    "description": "In September 2021 he announced that the country would vote on a new constitution the following February.",
+    "date_made": "2021-09-28",
+    "category": "Institutions",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The referendum took place on 27 February 2022, as announced. This verdict covers only the holding of the vote. The opposition called the ballot rigged and Western governments said they would not recognise the result.",
+    "key_evidence": [
+      "September 2021: referendum announced for February",
+      "27 February 2022: vote held; the election commission reported 65.2% in favour"
+    ],
+    "source_url": [
+      "https://www.euronews.com/2021/09/28/belarus-hits-back-at-eu-and-announces-vote-on-a-new-constitution-in-2022",
+      "https://www.euronews.com/2022/02/28/belarus-votes-to-ditch-nuclear-free-status-and-cement-lukashenko-in-power"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.euronews.com/2021/09/28/belarus-hits-back-at-eu-and-announces-vote-on-a-new-constitution-in-2022",
+      "outcome": "https://www.euronews.com/2022/02/28/belarus-votes-to-ditch-nuclear-free-status-and-cement-lukashenko-in-power"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Raise the average wage to 1,000 roubles by the end of 2017",
+    "description": "He told officials that the average monthly wage would reach 1,000 Belarusian roubles, about 500 US dollars, by the end of 2017. The date given here is that of the press report.",
+    "date_made": "2017-08-15",
+    "category": "Wages",
+    "status": "compromise",
+    "confidence_score": 0.8,
+    "reasoning": "The statistics office put the average gross wage at 995.3 roubles in December 2017, just under 5 roubles short, and it fell back to 859 roubles in January 2018. The target was passed a year late, with 1,115.3 roubles in December 2018. The business newspaper Ekonomicheskaya Gazeta linked the December 2017 jump partly to year-end bonuses.",
+    "key_evidence": [
+      "December 2017: 995.3 roubles, or 495 US dollars",
+      "January 2018: 859 roubles",
+      "December 2018: 1,115.3 roubles, or 522.8 US dollars"
+    ],
+    "source_url": [
+      "https://neg.by/novosti/otkrytj/zarplatnyj-gorizont-rasshiryaetsya",
+      "https://neg.by/novosti/otkrytj/a-schaste-bylo-tak-blizko",
+      "https://neg.by/novosti/otkrytj/zadacha-vypolnena",
+      "https://neg.by/novosti/otkrytj/srednyaya-zarplata-v-belarusi-za-yanvar-sostavila-859-rublej"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://neg.by/novosti/otkrytj/zarplatnyj-gorizont-rasshiryaetsya",
+      "outcome": "https://neg.by/novosti/otkrytj/a-schaste-bylo-tak-blizko"
+    }
+  }
+]

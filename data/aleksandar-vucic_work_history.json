@@ -1,0 +1,94 @@
+[
+  {
+    "id": "work-1",
+    "role": "Secretary General (generalni sekretar)",
+    "organization": "Serbian Radical Party (Srpska radikalna stranka)",
+    "start_date": "1994",
+    "end_date": "2008",
+    "description": "Joined the Serbian Radical Party in 1993 and was its secretary general until 2008, the year he co-founded the Serbian Progressive Party. During this period he was also minister of information in the government of national unity formed in March 1998.",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography",
+      "https://www.rts.rs/lat/vesti/Politika/1143856/Biografije+budu%C4%87ih+ministara.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Deputy President (zamenik predsednika)",
+    "organization": "Serbian Progressive Party (Srpska napredna stranka)",
+    "start_date": "2008-10",
+    "end_date": "2012-09",
+    "description": "Co-founded the party with Tomislav Nikolić and was elected its deputy president at the founding convention.",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "First Deputy Prime Minister (prvi potpredsednik Vlade)",
+    "organization": "Government of Serbia",
+    "start_date": "2012-07",
+    "end_date": "2014-04",
+    "description": "First Deputy Prime Minister in charge of the fight against crime and corruption. He was also minister of defence from July 2012 to 2 September 2013.",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "President of the party (predsednik stranke)",
+    "organization": "Serbian Progressive Party (Srpska napredna stranka)",
+    "start_date": "2012-09",
+    "end_date": "2023-05",
+    "description": "Elected party president on 29 September 2012. Miloš Vučević succeeded him in May 2023.",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography",
+      "https://nova.rs/vesti/politika/milos-vucevic-novi-predsednik-sns/"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Prime Minister (predsednik Vlade)",
+    "organization": "Government of Serbia",
+    "start_date": "2014-04",
+    "end_date": "2017-05",
+    "description": "Headed the government formed on 27 April 2014 and began a second term in August 2016 after the election of 24 April 2016. He left the post when he became President of the Republic.",
+    "source_url": [
+      "https://www.predsednik.rs/en/president/biography"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "President of the Republic (predsednik Republike)",
+    "organization": "Republic of Serbia",
+    "start_date": "2017-05-31",
+    "end_date": "2026-09-27",
+    "description": "Took the oath on 31 May 2017 and was sworn in for a second term on 31 May 2022. He resigned on 27 September 2026, before the end of that term.",
+    "source_url": [
+      "https://www.srbija.gov.rs/vest/en/122679/vucic-takes-office-of-president-of-serbia.php",
+      "https://n1info.rs/english/news/vucic-sworn-in-for-second-term-as-president/",
+      "https://www.slobodnaevropa.org/a/vucic-ostavka-predsednik-srbije/33864353.html"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Head of the parliamentary group \"Srbija pobeđuje\" (šef poslaničke grupe)",
+    "organization": "National Assembly of Serbia (Narodna skupština)",
+    "start_date": "2026-11",
+    "end_date": null,
+    "description": "Heads the group elected on the list led by the SNS. During the constitutive session in November 2026 he said he would give up his seat at some point.",
+    "source_url": [
+      "https://www.slobodnaevropa.org/a/srbija-skupstina-konstitutivna-sednica/33899765.html"
+    ]
+  },
+  {
+    "id": "work-9",
+    "role": "President of the party (predsednik stranke)",
+    "organization": "Serbian Progressive Party (Srpska napredna stranka)",
+    "start_date": "2026-12",
+    "end_date": null,
+    "description": "Elected party president again at the party's electoral assembly in December 2026.",
+    "source_url": [
+      "https://www.novosti.rs/vesti/politika/1681727/aleksandar-vucic-izabran-novog-predsednika-sns-obecavam-vam-pobedicemo-zajedno-vodicu-vas-pobede"
+    ]
+  }
+]

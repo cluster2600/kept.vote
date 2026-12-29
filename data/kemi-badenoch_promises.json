@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Publish guidance for employers on ethnicity pay reporting in summer 2022",
+    "description": "The Inclusive Britain action plan, presented in March 2022 by Badenoch as Minister of State for Equalities, said the business department would publish guidance on voluntary ethnicity pay reporting in summer 2022.",
+    "date_made": "2022-03-17",
+    "category": "Equalities",
+    "status": "compromise",
+    "confidence_score": 0.75,
+    "reasoning": "The guidance was published, jointly by the Equality Hub and the Department for Business and Trade, while Badenoch was responsible for both. It appeared on 17 April 2023, not in summer 2022 as the action plan had said. The content was delivered but the date was missed.",
+    "key_evidence": [
+      "Action plan: guidance to be published in summer 2022",
+      "Guidance for employers published on 17 April 2023"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/publications/inclusive-britain-action-plan-government-response-to-the-commission-on-race-and-ethnic-disparities/inclusive-britain-government-response-to-the-commission-on-race-and-ethnic-disparities",
+      "https://www.gov.uk/government/publications/ethnicity-pay-reporting-guidance-for-employers"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/publications/inclusive-britain-action-plan-government-response-to-the-commission-on-race-and-ethnic-disparities/inclusive-britain-government-response-to-the-commission-on-race-and-ethnic-disparities",
+      "outcome": "https://www.gov.uk/government/publications/ethnicity-pay-reporting-guidance-for-employers"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Require separate single-sex toilets in new non-domestic buildings",
+    "description": "In May 2024 the government, with Badenoch as Minister for Women and Equalities, said building regulations would be changed so that new non-domestic buildings in England have to provide separate single-sex toilets.",
+    "date_made": "2024-05-06",
+    "category": "Equalities",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The new requirement T1 of the Building Regulations and its guidance, Approved Document T, took effect in England on 1 October 2024. It requires male and female single-sex toilets, or universal toilets where there is not enough space. The rule came into force after the change of government in July 2024.",
+    "key_evidence": [
+      "Announcement of 6 May 2024 naming Badenoch",
+      "Approved Document T in effect from 1 October 2024"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/news/government-to-lay-new-law-to-halt-the-march-of-gender-neutral-toilets-in-buildings",
+      "https://assets.publishing.service.gov.uk/media/6901feb971b575684c3cf7c4/ADT_2024_rev16Jun25.pdf"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/news/government-to-lay-new-law-to-halt-the-march-of-gender-neutral-toilets-in-buildings",
+      "outcome": "https://assets.publishing.service.gov.uk/media/6901feb971b575684c3cf7c4/ADT_2024_rev16Jun25.pdf"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Party review of the European Convention on Human Rights to report by the autumn 2025 conference",
+    "description": "In June 2025 Badenoch, as party leader, set up a commission chaired by Lord Wolfson of Tredegar on the European Convention on Human Rights (ECHR) and the use of the courts, due to report by the party's annual conference.",
+    "date_made": "2025-06-05",
+    "category": "Justice",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The review was completed by the time of the October 2025 conference. It concluded that the convention placed significant constraints on government, and the party then announced its policy on the convention. This record judges only the delivery of the review, not the policy that followed.",
+    "key_evidence": [
+      "Commission expected to report by autumn 2025",
+      "Conclusions of the review reported in October 2025"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/cgj8p2pv117o",
+      "https://www.bbc.co.uk/news/articles/c1mxy2j2elro"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.co.uk/news/articles/cgj8p2pv117o",
+      "outcome": "https://www.bbc.co.uk/news/articles/c1mxy2j2elro"
+    }
+  }
+]

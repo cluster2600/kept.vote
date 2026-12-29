@@ -1,0 +1,78 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Bring inflation down to 8.5% by the end of 2026",
+    "description": "The Medium-Term Programme 2024-2026, prepared by his ministry with the Presidency of Strategy and Budget, aimed to reduce annual consumer inflation to 8.5% at the end of 2026.",
+    "date_made": "2023-09-06",
+    "category": "Economy",
+    "status": "broken",
+    "confidence_score": 0.9,
+    "reasoning": "Official annual inflation was 30.08% in November 2026, and the central bank forecast 29.5% for the end of the year. The September 2026 programme moved the return to single digits to 2029. The central bank cited war developments and energy costs for its higher forecast.",
+    "key_evidence": [
+      "Annual inflation of 30.08% in November 2026",
+      "Central bank forecast of 29.5% for the end of 2026",
+      "New programme expects single-digit inflation in 2029"
+    ],
+    "source_url": [
+      "https://www.resmigazete.gov.tr/eskiler/2023/09/20230906M1-1.pdf",
+      "https://www.aa.com.tr/en/economy/year-ender-turkiyes-economy-balances-growth-inflation-fight-and-external-shocks-in-2026/4174766",
+      "https://www.aa.com.tr/en/economy/turkiye-targets-22t-economy-single-digit-inflation-by-2029/4052603"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.resmigazete.gov.tr/eskiler/2023/09/20230906M1-1.pdf",
+      "outcome": "https://www.aa.com.tr/en/economy/year-ender-turkiyes-economy-balances-growth-inflation-fight-and-external-shocks-in-2026/4174766"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Reduce the share of exchange-rate-protected deposits (KKM)",
+    "description": "The Medium-Term Programme 2024-2026 said the weight of exchange-rate-protected deposits (kur korumalı mevduat) in total deposits would fall.",
+    "date_made": "2023-09-06",
+    "category": "Economy",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The central bank ended the opening and renewal of these accounts in August 2025. In December 2025 Şimşek said the deposits had fallen by 140 billion dollars.",
+    "key_evidence": [
+      "Openings and renewals ended in August 2025",
+      "Decline of 140 billion dollars reported by the minister in December 2025"
+    ],
+    "source_url": [
+      "https://www.resmigazete.gov.tr/eskiler/2023/09/20230906M1-1.pdf",
+      "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2025/ANO2025-45",
+      "https://www.hurriyetdailynews.com/structural-transformation-key-to-sustaining-gains-simsek-216533"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.resmigazete.gov.tr/eskiler/2023/09/20230906M1-1.pdf",
+      "outcome": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2025/ANO2025-45"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Cut the central government deficit to 2.9% of GDP by 2026",
+    "description": "The Medium-Term Programme 2024-2026 foresaw a central government deficit of 6.4% of GDP in 2024 and 2.9% at the end of the programme period.",
+    "date_made": "2023-09-06",
+    "category": "Public finances",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "The ministry reports a deficit of 2.9% of GDP in 2025, so the level was reached a year early. Its April 2026 presentation shows a programme target of 3.5% for 2026, above the original goal. The final 2026 figure is not yet known.",
+    "key_evidence": [
+      "Deficit of 5.1% of GDP in 2023, 4.7% in 2024 and 2.9% in 2025, according to the ministry",
+      "Programme target of 3.5% for 2026"
+    ],
+    "source_url": [
+      "https://www.resmigazete.gov.tr/eskiler/2023/09/20230906M1-1.pdf",
+      "https://ms.hmb.gov.tr/uploads/2026/04/SN-BAKAN_ABD-YATIRIMCI-SUNUMU-b9f6c5b80cdfc66b.pdf",
+      "https://www.hurriyetdailynews.com/structural-transformation-key-to-sustaining-gains-simsek-216533"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.resmigazete.gov.tr/eskiler/2023/09/20230906M1-1.pdf",
+      "outcome": "https://ms.hmb.gov.tr/uploads/2026/04/SN-BAKAN_ABD-YATIRIMCI-SUNUMU-b9f6c5b80cdfc66b.pdf"
+    }
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Law on People's Rule through the All-Ukrainian Referendum (bill No. 3612)",
+    "year": "2021",
+    "area": "Democracy and institutions",
+    "description": "Law setting the rules for holding a national referendum, signed by the president in April 2021.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/736245.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Law No. 1780-IX on preventing threats to national security linked to the excessive influence of oligarchs",
+    "year": "2021",
+    "area": "Democracy and institutions",
+    "description": "Law on people with significant economic or political weight in public life (oligarchs), signed in November 2021. In June 2023 Ukraine was advised to postpone its implementation because of the war.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/777867.html",
+      "https://en.interfax.com.ua/news/general/915741.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Decree No. 64/2022 on the imposition of martial law, and its extensions",
+    "year": "2022",
+    "area": "Defence and security",
+    "description": "Martial law was imposed by presidential decree on 24 February 2022 and approved by parliament the same day. It has been extended repeatedly; the laws signed in October 2026 extended martial law and general mobilisation for 90 days from 31 October 2026.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/1226342.html"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Law lowering the age of the military call-up from 27 to 25 (bill No. 9281)",
+    "year": "2024",
+    "area": "Defence and security",
+    "description": "Amendment to the law on military duty and military service. Parliament adopted it on 30 May 2023 and the president signed it on 2 April 2024.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/977727.html"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Law banning the activities of religious organisations connected to Russia",
+    "year": "2024",
+    "area": "Religion and security",
+    "description": "Signed on 24 August 2024, four days after its adoption by parliament. The Kyiv Independent reported that it could effectively prohibit the activities of the Ukrainian Orthodox Church of the Moscow Patriarchate.",
+    "source_url": [
+      "https://kyivindependent.com/zelensky-signs-law-potentially-banning-moscow-linked-church/"
+    ]
+  }
+]
