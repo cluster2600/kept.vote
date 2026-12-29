@@ -274,5 +274,43 @@
       "arithmetically_impossible": "Pēc skaitļiem neiespējams",
       "unassessed": "Nav novērtēts"
     }
+  },
+  "election": {
+    "title": "Francijas prezidenta vēlēšanas 2027. gadā",
+    "intro": "Kas kandidē un ko piedāvā – ar avotu katram priekšlikumam. Kandidāti sakārtoti alfabēta secībā.",
+    "noVerdict": "Tie ir priekšlikumi, nevis izpildīti vai lauzti solījumi: programmu var vērtēt tikai tad, kad tās autors ir stājies amatā. Agrāko solījumu vērtējumi ir pieejami katra kandidāta profilā.",
+    "evidenceNote": "Citāti ņemti no publicētām lapām. Nekas šeit nebalstās uz mākslīgā intelekta veiktu lasīšanu no lūpām vai mākslīgā intelekta ģenerētiem audio vai video ierakstiem.",
+    "asOf": "Dati atjaunināti: {date}",
+    "keyDates": "Svarīgākie datumi un noteikumi",
+    "themeFilter": "Filtrēt pēc tēmas",
+    "allThemes": "Visas tēmas",
+    "declared": "Paziņojuši par kandidēšanu",
+    "potential": "Nav paziņojuši par kandidēšanu",
+    "withdrawn": "Atsaukuši kandidatūru",
+    "others": "Citi, kas paziņojuši par kandidēšanu",
+    "othersNote": "Minēti tālāk norādītajā avotā; kept.vote tos vēl nav izpētījis.",
+    "proposals": {
+      "zero": "{count} priekšlikumu",
+      "one": "{count} priekšlikums",
+      "other": "{count} priekšlikumi"
+    },
+    "noneOnTheme": "Par šo tēmu vēl nav priekšlikumu ar norādītu avotu.",
+    "profile": "Profils un līdzšinējais darbs",
+    "homeCta": "Skatīt kandidātus un viņu priekšlikumus",
+    "themes": {
+      "economy_tax": "Ekonomika un nodokļi",
+      "work_pensions": "Darbs un pensijas",
+      "health": "Veselība",
+      "education": "Izglītība",
+      "immigration": "Imigrācija",
+      "security_justice": "Drošība un tieslietas",
+      "environment_energy": "Vide un enerģētika",
+      "agriculture": "Lauksaimniecība",
+      "europe_foreign": "Eiropa un ārpolitika",
+      "defence": "Aizsardzība",
+      "institutions": "Institūcijas",
+      "housing": "Mājokļi",
+      "society": "Sabiedrība"
+    }
   }
 }

@@ -268,5 +268,42 @@
       "arithmetically_impossible": "A számok szerint lehetetlen",
       "unassessed": "Nem értékelt"
     }
+  },
+  "election": {
+    "title": "2027-es francia elnökválasztás",
+    "intro": "Kik indulnak, és mit javasolnak – minden javaslatnál forrásmegjelöléssel. A jelöltek ábécésorrendben szerepelnek.",
+    "noVerdict": "Ezek javaslatok, nem betartott vagy megszegett ígéretek: egy programot csak akkor lehet megítélni, ha a szerzője már hivatalban van. A korábbi vállalások értékelése az egyes jelöltek profilján olvasható.",
+    "evidenceNote": "Az idézetek közzétett oldalakról származnak. Itt semmi sem alapul mesterséges intelligenciával végzett szájról olvasáson, sem mesterséges intelligenciával előállított hang- vagy videofelvételen.",
+    "asOf": "{date} szerinti állapot",
+    "keyDates": "A legfontosabb dátumok és szabályok",
+    "themeFilter": "Szűrés téma szerint",
+    "allThemes": "Minden téma",
+    "declared": "Bejelentett jelöltek",
+    "potential": "Nem jelentették be indulásukat",
+    "withdrawn": "Visszaléptek",
+    "others": "További bejelentett jelöltek",
+    "othersNote": "Az alábbi forrásban szerepelnek; a kept.vote még nem vizsgálta őket.",
+    "proposals": {
+      "one": "{count} javaslat",
+      "other": "{count} javaslat"
+    },
+    "noneOnTheme": "Ebben a témában még nincs forrással alátámasztott javaslat.",
+    "profile": "Profil és eddigi tevékenység",
+    "homeCta": "A jelöltek és javaslataik megtekintése",
+    "themes": {
+      "economy_tax": "Gazdaság és adózás",
+      "work_pensions": "Munka és nyugdíj",
+      "health": "Egészségügy",
+      "education": "Oktatás",
+      "immigration": "Bevándorlás",
+      "security_justice": "Biztonság és igazságszolgáltatás",
+      "environment_energy": "Környezet és energia",
+      "agriculture": "Mezőgazdaság",
+      "europe_foreign": "Európa és külpolitika",
+      "defence": "Védelem",
+      "institutions": "Intézmények",
+      "housing": "Lakhatás",
+      "society": "Társadalom"
+    }
   }
 }

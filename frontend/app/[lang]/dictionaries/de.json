@@ -268,5 +268,42 @@
       "arithmetically_impossible": "Rechnerisch unmöglich",
       "unassessed": "Nicht bewertet"
     }
+  },
+  "election": {
+    "title": "Präsidentschaftswahl in Frankreich 2027",
+    "intro": "Wer kandidiert und mit welchen Vorschlägen – jeweils mit Quelle. Die Kandidaten sind alphabetisch geordnet.",
+    "noVerdict": "Dies sind Vorschläge, keine gehaltenen oder gebrochenen Versprechen: Ein Programm lässt sich erst beurteilen, wenn sein Urheber das Amt innehat. Bewertungen früherer Zusagen stehen im Profil des jeweiligen Kandidaten.",
+    "evidenceNote": "Die Zitate stammen von veröffentlichten Seiten. Nichts hier beruht auf KI-gestütztem Lippenlesen oder auf KI-generierten Ton- oder Videoaufnahmen.",
+    "asOf": "Stand: {date}",
+    "keyDates": "Wichtige Termine und Regeln",
+    "themeFilter": "Nach Thema filtern",
+    "allThemes": "Alle Themen",
+    "declared": "Erklärte Kandidaten",
+    "potential": "Ohne erklärte Kandidatur",
+    "withdrawn": "Zurückgezogen",
+    "others": "Weitere erklärte Kandidaten",
+    "othersNote": "In der unten genannten Quelle aufgeführt; von kept.vote noch nicht recherchiert.",
+    "proposals": {
+      "one": "{count} Vorschlag",
+      "other": "{count} Vorschläge"
+    },
+    "noneOnTheme": "Noch kein Vorschlag mit Quelle zu diesem Thema.",
+    "profile": "Profil und bisherige Bilanz",
+    "homeCta": "Kandidaten und ihre Vorschläge ansehen",
+    "themes": {
+      "economy_tax": "Wirtschaft und Steuern",
+      "work_pensions": "Arbeit und Rente",
+      "health": "Gesundheit",
+      "education": "Bildung",
+      "immigration": "Einwanderung",
+      "security_justice": "Sicherheit und Justiz",
+      "environment_energy": "Umwelt und Energie",
+      "agriculture": "Landwirtschaft",
+      "europe_foreign": "Europa und Außenpolitik",
+      "defence": "Verteidigung",
+      "institutions": "Institutionen",
+      "housing": "Wohnen",
+      "society": "Gesellschaft"
+    }
   }
 }

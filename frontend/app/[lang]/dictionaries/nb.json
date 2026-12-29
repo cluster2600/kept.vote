@@ -268,5 +268,42 @@
       "arithmetically_impossible": "Umulig ut fra tallene",
       "unassessed": "Ikke vurdert"
     }
+  },
+  "election": {
+    "title": "Presidentvalget i Frankrike 2027",
+    "intro": "Hvem som stiller til valg, og hva de foreslår, med kilde til hvert forslag. Kandidatene står i alfabetisk rekkefølge.",
+    "noVerdict": "Dette er forslag, ikke løfter som er holdt eller brutt: Et program kan først vurderes når den som står bak det, sitter i embetet. Vurderinger av tidligere løfter finnes i profilen til hver kandidat.",
+    "evidenceNote": "Sitatene kommer fra publiserte sider. Ingenting her bygger på KI-basert munnavlesning eller på KI-generert lyd eller video.",
+    "asOf": "Per {date}",
+    "keyDates": "Viktige datoer og regler",
+    "themeFilter": "Filtrer etter tema",
+    "allThemes": "Alle temaer",
+    "declared": "Erklærte kandidater",
+    "potential": "Ikke erklært",
+    "withdrawn": "Har trukket seg",
+    "others": "Andre erklærte kandidater",
+    "othersNote": "Nevnt i kilden nedenfor; ennå ikke undersøkt av kept.vote.",
+    "proposals": {
+      "one": "{count} forslag",
+      "other": "{count} forslag"
+    },
+    "noneOnTheme": "Ingen forslag med kilde om dette temaet ennå.",
+    "profile": "Profil og historikk",
+    "homeCta": "Se kandidatene og forslagene deres",
+    "themes": {
+      "economy_tax": "Økonomi og skatt",
+      "work_pensions": "Arbeid og pensjon",
+      "health": "Helse",
+      "education": "Utdanning",
+      "immigration": "Innvandring",
+      "security_justice": "Sikkerhet og rettsvesen",
+      "environment_energy": "Miljø og energi",
+      "agriculture": "Landbruk",
+      "europe_foreign": "Europa og utenrikspolitikk",
+      "defence": "Forsvar",
+      "institutions": "Institusjoner",
+      "housing": "Bolig",
+      "society": "Samfunn"
+    }
   }
 }

@@ -274,5 +274,43 @@
       "arithmetically_impossible": "Prema brojkama nemoguće",
       "unassessed": "Nije ocijenjeno"
     }
+  },
+  "election": {
+    "title": "Francuski predsjednički izbori 2027.",
+    "intro": "Tko se kandidira i što predlaže, uz izvor za svaki prijedlog. Kandidati su poredani abecednim redom.",
+    "noVerdict": "Ovo su prijedlozi, a ne ispunjena ili prekršena obećanja: program se može ocijeniti tek kada njegov autor preuzme dužnost. Ocjene ranijih obećanja nalaze se na profilu svakog kandidata.",
+    "evidenceNote": "Citati potječu s objavljenih stranica. Ništa se ovdje ne temelji na čitanju s usana pomoću umjetne inteligencije ni na zvučnim zapisima ili videozapisima koje je ona generirala.",
+    "asOf": "Stanje na dan {date} godine",
+    "keyDates": "Ključni datumi i pravila",
+    "themeFilter": "Filtriranje po temi",
+    "allThemes": "Sve teme",
+    "declared": "Najavljene kandidature",
+    "potential": "Bez najavljene kandidature",
+    "withdrawn": "Povučene kandidature",
+    "others": "Ostale najavljene kandidature",
+    "othersNote": "Kandidati navedeni u izvoru u nastavku; kept.vote ih još nije istražio.",
+    "proposals": {
+      "one": "{count} prijedlog",
+      "few": "{count} prijedloga",
+      "other": "{count} prijedloga"
+    },
+    "noneOnTheme": "Još nema prijedloga s navedenim izvorom o ovoj temi.",
+    "profile": "Profil i dosadašnji rad",
+    "homeCta": "Pogledajte kandidate i njihove prijedloge",
+    "themes": {
+      "economy_tax": "Gospodarstvo i porezi",
+      "work_pensions": "Rad i mirovine",
+      "health": "Zdravstvo",
+      "education": "Obrazovanje",
+      "immigration": "Useljavanje",
+      "security_justice": "Sigurnost i pravosuđe",
+      "environment_energy": "Okoliš i energetika",
+      "agriculture": "Poljoprivreda",
+      "europe_foreign": "Europa i vanjska politika",
+      "defence": "Obrana",
+      "institutions": "Institucije",
+      "housing": "Stanovanje",
+      "society": "Društvo"
+    }
   }
 }

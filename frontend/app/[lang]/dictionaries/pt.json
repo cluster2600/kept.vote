@@ -274,5 +274,43 @@
       "arithmetically_impossible": "Impossível face aos números",
       "unassessed": "Não avaliado"
     }
+  },
+  "election": {
+    "title": "Eleições presidenciais francesas de 2027",
+    "intro": "Quem se candidata e o que propõe, com uma fonte para cada proposta. Os candidatos estão por ordem alfabética.",
+    "noVerdict": "Trata-se de propostas, não de promessas cumpridas ou não cumpridas: um programa só pode ser avaliado quando o seu autor estiver em funções. Os veredictos sobre compromissos anteriores encontram-se no perfil de cada candidato.",
+    "evidenceNote": "As citações provêm de páginas publicadas. Nada aqui se baseia em leitura labial por IA nem em áudio ou vídeo gerados por IA.",
+    "asOf": "Situação em {date}",
+    "keyDates": "Datas e regras principais",
+    "themeFilter": "Filtrar por tema",
+    "allThemes": "Todos os temas",
+    "declared": "Candidatos declarados",
+    "potential": "Não declarados",
+    "withdrawn": "Candidaturas retiradas",
+    "others": "Outros candidatos declarados",
+    "othersNote": "Mencionados na fonte abaixo; ainda não analisados pelo kept.vote.",
+    "proposals": {
+      "one": "{count} proposta",
+      "many": "{count} de propostas",
+      "other": "{count} propostas"
+    },
+    "noneOnTheme": "Ainda não há propostas com fonte sobre este tema.",
+    "profile": "Perfil e historial",
+    "homeCta": "Ver os candidatos e as suas propostas",
+    "themes": {
+      "economy_tax": "Economia e fiscalidade",
+      "work_pensions": "Trabalho e pensões",
+      "health": "Saúde",
+      "education": "Educação",
+      "immigration": "Imigração",
+      "security_justice": "Segurança e justiça",
+      "environment_energy": "Ambiente e energia",
+      "agriculture": "Agricultura",
+      "europe_foreign": "Europa e política externa",
+      "defence": "Defesa",
+      "institutions": "Instituições",
+      "housing": "Habitação",
+      "society": "Sociedade"
+    }
   }
 }

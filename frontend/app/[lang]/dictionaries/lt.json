@@ -280,5 +280,44 @@
       "arithmetically_impossible": "Pagal skaičius neįmanoma",
       "unassessed": "Neįvertinta"
     }
+  },
+  "election": {
+    "title": "2027 m. Prancūzijos prezidento rinkimai",
+    "intro": "Kas kandidatuoja ir ką siūlo – kiekvienas pasiūlymas pateikiamas su šaltiniu. Kandidatai išvardyti abėcėlės tvarka.",
+    "noVerdict": "Tai pasiūlymai, o ne ištesėti ar sulaužyti pažadai: programą galima vertinti tik tada, kai jos autorius pradeda eiti pareigas. Ankstesnių įsipareigojimų vertinimai pateikiami kiekvieno kandidato profilyje.",
+    "evidenceNote": "Citatos paimtos iš paskelbtų puslapių. Čia niekas negrindžiama dirbtinio intelekto atliekamu skaitymu iš lūpų ar jo sugeneruotais garso ar vaizdo įrašais.",
+    "asOf": "{date} duomenys",
+    "keyDates": "Svarbiausios datos ir taisyklės",
+    "themeFilter": "Filtruoti pagal temą",
+    "allThemes": "Visos temos",
+    "declared": "Paskelbę kandidatūrą",
+    "potential": "Nepaskelbę kandidatūros",
+    "withdrawn": "Atsiėmę kandidatūrą",
+    "others": "Kiti paskelbę kandidatūrą",
+    "othersNote": "Paminėti toliau nurodytame šaltinyje; kept.vote jų dar neanalizavo.",
+    "proposals": {
+      "one": "{count} pasiūlymas",
+      "few": "{count} pasiūlymai",
+      "many": "{count} pasiūlymo",
+      "other": "{count} pasiūlymų"
+    },
+    "noneOnTheme": "Pasiūlymų šia tema su nurodytu šaltiniu dar nėra.",
+    "profile": "Profilis ir ankstesnė veikla",
+    "homeCta": "Peržiūrėti kandidatus ir jų pasiūlymus",
+    "themes": {
+      "economy_tax": "Ekonomika ir mokesčiai",
+      "work_pensions": "Darbas ir pensijos",
+      "health": "Sveikata",
+      "education": "Švietimas",
+      "immigration": "Imigracija",
+      "security_justice": "Saugumas ir teisingumas",
+      "environment_energy": "Aplinka ir energetika",
+      "agriculture": "Žemės ūkis",
+      "europe_foreign": "Europa ir užsienio politika",
+      "defence": "Gynyba",
+      "institutions": "Institucijos",
+      "housing": "Būstas",
+      "society": "Visuomenė"
+    }
   }
 }

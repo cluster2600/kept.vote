@@ -268,5 +268,42 @@
       "arithmetically_impossible": "Arvude järgi võimatu",
       "unassessed": "Hindamata"
     }
+  },
+  "election": {
+    "title": "Prantsusmaa 2027. aasta presidendivalimised",
+    "intro": "Kes kandideerivad ja mida nad välja pakuvad – iga ettepaneku juures on allikas. Kandidaadid on tähestikulises järjekorras.",
+    "noVerdict": "Need on ettepanekud, mitte täidetud või murtud lubadused: programmi saab hinnata alles siis, kui selle autor on ametis. Hinnangud varasematele lubadustele leiate iga kandidaadi profiilist.",
+    "evidenceNote": "Tsitaadid pärinevad avaldatud veebilehtedelt. Miski siin ei põhine tehisintellekti abil huultelt lugemisel ega tehisintellekti loodud helil või videol.",
+    "asOf": "Seisuga {date}",
+    "keyDates": "Olulised kuupäevad ja reeglid",
+    "themeFilter": "Filtreeri teema järgi",
+    "allThemes": "Kõik teemad",
+    "declared": "Kandidatuurist teatanud",
+    "potential": "Pole kandidatuurist teatanud",
+    "withdrawn": "Loobunud",
+    "others": "Teised kandidatuurist teatanud",
+    "othersNote": "Nimetatud allpool toodud allikas; kept.vote pole neid veel käsitlenud.",
+    "proposals": {
+      "one": "{count} ettepanek",
+      "other": "{count} ettepanekut"
+    },
+    "noneOnTheme": "Sel teemal pole veel ühtegi allikaviitega ettepanekut.",
+    "profile": "Profiil ja senine tegevus",
+    "homeCta": "Vaata kandidaate ja nende ettepanekuid",
+    "themes": {
+      "economy_tax": "Majandus ja maksud",
+      "work_pensions": "Töö ja pensionid",
+      "health": "Tervishoid",
+      "education": "Haridus",
+      "immigration": "Sisseränne",
+      "security_justice": "Turvalisus ja õigusemõistmine",
+      "environment_energy": "Keskkond ja energeetika",
+      "agriculture": "Põllumajandus",
+      "europe_foreign": "Euroopa ja välispoliitika",
+      "defence": "Riigikaitse",
+      "institutions": "Riigiinstitutsioonid",
+      "housing": "Eluase",
+      "society": "Ühiskond"
+    }
   }
 }

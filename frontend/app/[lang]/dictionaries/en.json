@@ -268,5 +268,42 @@
       "arithmetically_impossible": "Impossible on the numbers",
       "unassessed": "Not assessed"
     }
+  },
+  "election": {
+    "title": "French presidential election 2027",
+    "intro": "Who is standing and what they propose, with a source for every proposal. Candidates are in alphabetical order.",
+    "noVerdict": "These are proposals, not promises kept or broken: a programme can only be judged once its author holds the office. Verdicts on past commitments are on each candidate's profile.",
+    "evidenceNote": "Quotes come from published pages. Nothing here relies on AI lip reading or on AI-generated audio or video.",
+    "asOf": "As of {date}",
+    "keyDates": "Key dates and rules",
+    "themeFilter": "Filter by theme",
+    "allThemes": "All themes",
+    "declared": "Declared candidates",
+    "potential": "Not declared",
+    "withdrawn": "Withdrawn",
+    "others": "Other declared candidates",
+    "othersNote": "Named in the source below; not yet researched by kept.vote.",
+    "proposals": {
+      "one": "{count} proposal",
+      "other": "{count} proposals"
+    },
+    "noneOnTheme": "No sourced proposal on this theme yet.",
+    "profile": "Profile and track record",
+    "homeCta": "See the candidates and their proposals",
+    "themes": {
+      "economy_tax": "Economy and tax",
+      "work_pensions": "Work and pensions",
+      "health": "Health",
+      "education": "Education",
+      "immigration": "Immigration",
+      "security_justice": "Security and justice",
+      "environment_energy": "Environment and energy",
+      "agriculture": "Agriculture",
+      "europe_foreign": "Europe and foreign policy",
+      "defence": "Defence",
+      "institutions": "Institutions",
+      "housing": "Housing",
+      "society": "Society"
+    }
   }
 }

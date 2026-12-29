@@ -268,5 +268,42 @@
       "arithmetically_impossible": "Omöjligt enligt siffrorna",
       "unassessed": "Inte bedömt"
     }
+  },
+  "election": {
+    "title": "Presidentvalet i Frankrike 2027",
+    "intro": "Vilka som ställer upp och vad de föreslår, med källa till varje förslag. Kandidaterna står i bokstavsordning.",
+    "noVerdict": "Det här är förslag, inte hållna eller brutna löften: ett program kan bedömas först när den som står bakom det har tillträtt ämbetet. Bedömningar av tidigare åtaganden finns i varje kandidats profil.",
+    "evidenceNote": "Citaten kommer från publicerade sidor. Inget här bygger på läppavläsning med AI eller på ljud eller video som genererats av AI.",
+    "asOf": "Läget den {date}",
+    "keyDates": "Viktiga datum och regler",
+    "themeFilter": "Filtrera efter ämne",
+    "allThemes": "Alla ämnen",
+    "declared": "Tillkännagivna kandidater",
+    "potential": "Ej tillkännagivna",
+    "withdrawn": "Har dragit sig ur",
+    "others": "Övriga tillkännagivna kandidater",
+    "othersNote": "Nämns i källan nedan; ännu inte granskade av kept.vote.",
+    "proposals": {
+      "one": "{count} förslag",
+      "other": "{count} förslag"
+    },
+    "noneOnTheme": "Inga förslag med källa i det här ämnet ännu.",
+    "profile": "Profil och historik",
+    "homeCta": "Se kandidaterna och deras förslag",
+    "themes": {
+      "economy_tax": "Ekonomi och skatter",
+      "work_pensions": "Arbete och pensioner",
+      "health": "Hälsa och vård",
+      "education": "Utbildning",
+      "immigration": "Invandring",
+      "security_justice": "Säkerhet och rättsväsende",
+      "environment_energy": "Miljö och energi",
+      "agriculture": "Jordbruk",
+      "europe_foreign": "Europa och utrikespolitik",
+      "defence": "Försvar",
+      "institutions": "Institutioner",
+      "housing": "Bostäder",
+      "society": "Samhälle"
+    }
   }
 }

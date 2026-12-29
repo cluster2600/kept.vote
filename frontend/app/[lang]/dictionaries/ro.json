@@ -274,5 +274,43 @@
       "arithmetically_impossible": "Imposibil după cifre",
       "unassessed": "Neevaluat"
     }
+  },
+  "election": {
+    "title": "Alegerile prezidențiale franceze din 2027",
+    "intro": "Cine candidează și ce propune, cu o sursă pentru fiecare propunere. Candidații apar în ordine alfabetică.",
+    "noVerdict": "Acestea sunt propuneri, nu promisiuni respectate sau încălcate: un program poate fi judecat abia după ce autorul său ajunge în funcție. Verdictele privind angajamentele anterioare se găsesc în profilul fiecărui candidat.",
+    "evidenceNote": "Citatele provin din pagini publicate. Nimic de aici nu se bazează pe citirea buzelor cu ajutorul IA și nici pe materiale audio sau video generate de IA.",
+    "asOf": "Situația la {date}",
+    "keyDates": "Date-cheie și reguli",
+    "themeFilter": "Filtrare după temă",
+    "allThemes": "Toate temele",
+    "declared": "Candidați declarați",
+    "potential": "Nedeclarați",
+    "withdrawn": "Retrași",
+    "others": "Alți candidați declarați",
+    "othersNote": "Menționați în sursa de mai jos; nu au fost încă analizați de kept.vote.",
+    "proposals": {
+      "one": "{count} propunere",
+      "few": "{count} propuneri",
+      "other": "{count} de propuneri"
+    },
+    "noneOnTheme": "Nicio propunere cu sursă pe această temă deocamdată.",
+    "profile": "Profil și bilanț",
+    "homeCta": "Vedeți candidații și propunerile lor",
+    "themes": {
+      "economy_tax": "Economie și fiscalitate",
+      "work_pensions": "Muncă și pensii",
+      "health": "Sănătate",
+      "education": "Educație",
+      "immigration": "Imigrație",
+      "security_justice": "Securitate și justiție",
+      "environment_energy": "Mediu și energie",
+      "agriculture": "Agricultură",
+      "europe_foreign": "Europa și politica externă",
+      "defence": "Apărare",
+      "institutions": "Instituții",
+      "housing": "Locuințe",
+      "society": "Societate"
+    }
   }
 }

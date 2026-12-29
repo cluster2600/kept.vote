@@ -121,6 +121,16 @@ export default async function HomePage({ params, searchParams }: Props) {
             <Stat label={t.stats.countries} value={groups.filter(g => g.code).length} lang={lang} />
           </dl>
         )}
+
+        <Link
+          href={localePath(lang, "/elections/france-2027")}
+          className="mt-8 block max-w-2xl rounded-xl border border-blue-200 bg-blue-50 px-5 py-4 transition hover:border-blue-300"
+        >
+          <span className="block font-semibold text-slate-900">{dict.election.title}</span>
+          <span className="mt-0.5 block text-sm font-medium text-blue-700">
+            {dict.election.homeCta} →
+          </span>
+        </Link>
       </section>
 
       {/* Politicians */}

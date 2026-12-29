@@ -286,5 +286,45 @@
       "arithmetically_impossible": "Dodhéanta de réir na bhfigiúirí",
       "unassessed": "Gan mheasúnú"
     }
+  },
+  "election": {
+    "title": "Toghchán uachtaránachta na Fraince 2027",
+    "intro": "Cé atá ag seasamh agus cad atá á mholadh acu, mar aon le foinse do gach moladh. Tá na hiarrthóirí in ord aibítre.",
+    "noVerdict": "Moltaí atá iontu seo, ní gealltanais chomhlíonta ná bhriste: ní féidir breithiúnas a thabhairt ar chlár go dtí go mbeidh a údar i mbun na hoifige. Tá na breithiúnais ar ghealltanais roimhe seo le fáil ar phróifíl gach iarrthóra.",
+    "evidenceNote": "As leathanaigh fhoilsithe a baineadh na sleachta. Níl aon rud anseo bunaithe ar liopaléitheoireacht le hintleacht shaorga ná ar fhuaim nó ar fhíseán a ghin intleacht shaorga.",
+    "asOf": "Amhail an {date}",
+    "keyDates": "Dátaí agus rialacha tábhachtacha",
+    "themeFilter": "Scag de réir téama",
+    "allThemes": "Gach téama",
+    "declared": "Iarrthóirí fógartha",
+    "potential": "Gan iarrthóireacht fhógartha",
+    "withdrawn": "Tarraingthe siar",
+    "others": "Iarrthóirí fógartha eile",
+    "othersNote": "Luaite san fhoinse thíos; níl taighde déanta ag kept.vote orthu fós.",
+    "proposals": {
+      "one": "{count} mholadh",
+      "two": "{count} mholadh",
+      "few": "{count} mholadh",
+      "many": "{count} moladh",
+      "other": "{count} moladh"
+    },
+    "noneOnTheme": "Níl aon mholadh le foinse faoin téama seo fós.",
+    "profile": "Próifíl agus cuntas teiste",
+    "homeCta": "Féach ar na hiarrthóirí agus ar a gcuid moltaí",
+    "themes": {
+      "economy_tax": "Geilleagar agus cánachas",
+      "work_pensions": "Obair agus pinsin",
+      "health": "Sláinte",
+      "education": "Oideachas",
+      "immigration": "Inimirce",
+      "security_justice": "Slándáil agus ceartas",
+      "environment_energy": "Comhshaol agus fuinneamh",
+      "agriculture": "Talmhaíocht",
+      "europe_foreign": "An Eoraip agus beartas eachtrach",
+      "defence": "Cosaint",
+      "institutions": "Institiúidí",
+      "housing": "Tithíocht",
+      "society": "Sochaí"
+    }
   }
 }

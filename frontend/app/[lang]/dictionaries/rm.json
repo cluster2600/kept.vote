@@ -268,5 +268,42 @@
       "arithmetically_impossible": "Impussibel tenor las cifras",
       "unassessed": "Betg valità"
     }
+  },
+  "election": {
+    "title": "Elecziuns presidialas en Frantscha 2027",
+    "intro": "Tgi che candidescha e cun tge propostas, mintgina cun sia funtauna. Ils candidats èn enumerads en urden alfabetic.",
+    "noVerdict": "Quai èn propostas, betg empermischuns mantegnidas u ruttas: in program po pir vegnir giuditgà cur che ses autur è en uffizi. Ils verdicts davart engaschaments passads sa chattan en il profil da mintga candidat.",
+    "evidenceNote": "Las citaziuns derivan da paginas publitgadas. Nagut qua na sa basa sin la lectura dals lefs cun IA u sin registraziuns audio u video generadas cun IA.",
+    "asOf": "Situaziun dals {date}",
+    "keyDates": "Datas e reglas impurtantas",
+    "themeFilter": "Filtrar tenor tema",
+    "allThemes": "Tut ils temas",
+    "declared": "Candidats declerads",
+    "potential": "Betg declerads",
+    "withdrawn": "Candidaturas retratgas",
+    "others": "Auters candidats declerads",
+    "othersNote": "Numnads en la funtauna sutvart; anc betg examinads da kept.vote.",
+    "proposals": {
+      "one": "{count} proposta",
+      "other": "{count} propostas"
+    },
+    "noneOnTheme": "Anc nagina proposta cun funtauna davart quest tema.",
+    "profile": "Profil e bilantscha",
+    "homeCta": "Mussar ils candidats e lur propostas",
+    "themes": {
+      "economy_tax": "Economia e taglias",
+      "work_pensions": "Lavur e rentas",
+      "health": "Sanadad",
+      "education": "Furmaziun",
+      "immigration": "Immigraziun",
+      "security_justice": "Segirezza e giustia",
+      "environment_energy": "Ambient ed energia",
+      "agriculture": "Agricultura",
+      "europe_foreign": "Europa e politica exteriura",
+      "defence": "Defensiun",
+      "institutions": "Instituziuns",
+      "housing": "Abitar",
+      "society": "Societad"
+    }
   }
 }

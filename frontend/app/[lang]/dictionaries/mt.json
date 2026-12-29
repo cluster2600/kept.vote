@@ -286,5 +286,45 @@
       "arithmetically_impossible": "Impossibbli skont iċ-ċifri",
       "unassessed": "Mhux evalwat"
     }
+  },
+  "election": {
+    "title": "L-elezzjoni presidenzjali Franċiża tal-2027",
+    "intro": "Min qed jikkontesta u x’qed jipproponi, b’sors għal kull proposta. Il-kandidati huma mniżżla f’ordni alfabetiku.",
+    "noVerdict": "Dawn huma proposti, mhux wegħdiet miżmuma jew miksura: programm jista’ jiġi ġġudikat biss ladarba l-awtur tiegħu jkun fil-kariga. Il-verdetti dwar l-impenji tal-passat jinsabu fil-profil ta’ kull kandidat.",
+    "evidenceNote": "Iċ-ċitazzjonijiet ġejjin minn paġni ppubblikati. Xejn hawnhekk mhu bbażat fuq qari tax-xufftejn bl-intelliġenza artifiċjali jew fuq awdjo jew vidjo ġġenerati biha.",
+    "asOf": "Data ta’ referenza: {date}",
+    "keyDates": "Dati u regoli ewlenin",
+    "themeFilter": "Iffiltra skont it-tema",
+    "allThemes": "It-temi kollha",
+    "declared": "Kandidati ddikjarati",
+    "potential": "Mhux iddikjarati",
+    "withdrawn": "Irtiraw",
+    "others": "Kandidati ddikjarati oħra",
+    "othersNote": "Imsemmija fis-sors ta’ hawn taħt; għadhom ma ġewx riċerkati minn kept.vote.",
+    "proposals": {
+      "one": "{count} proposta",
+      "two": "{count} proposti",
+      "few": "{count} proposti",
+      "many": "{count}-il proposta",
+      "other": "{count} proposta"
+    },
+    "noneOnTheme": "Għad m’hemm l-ebda proposta b’sors dwar din it-tema.",
+    "profile": "Profil u ħidma s’issa",
+    "homeCta": "Ara l-kandidati u l-proposti tagħhom",
+    "themes": {
+      "economy_tax": "Ekonomija u taxxi",
+      "work_pensions": "Xogħol u pensjonijiet",
+      "health": "Saħħa",
+      "education": "Edukazzjoni",
+      "immigration": "Immigrazzjoni",
+      "security_justice": "Sigurtà u ġustizzja",
+      "environment_energy": "Ambjent u enerġija",
+      "agriculture": "Agrikoltura",
+      "europe_foreign": "Ewropa u politika barranija",
+      "defence": "Difiża",
+      "institutions": "Istituzzjonijiet",
+      "housing": "Akkomodazzjoni",
+      "society": "Soċjetà"
+    }
   }
 }

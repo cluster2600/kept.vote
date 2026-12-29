@@ -280,5 +280,44 @@
       "arithmetically_impossible": "Po številkah nemogoče",
       "unassessed": "Neocenjeno"
     }
+  },
+  "election": {
+    "title": "Francoske predsedniške volitve 2027",
+    "intro": "Kdo kandidira in kaj predlaga – z navedbo vira pri vsakem predlogu. Kandidati so razvrščeni po abecednem redu.",
+    "noVerdict": "To so predlogi, ne izpolnjene ali prelomljene obljube: program je mogoče presojati šele, ko njegov avtor nastopi funkcijo. Ocene preteklih zavez so v profilu vsakega kandidata.",
+    "evidenceNote": "Navedki so z objavljenih strani. Nič tukaj ne temelji na branju z ustnic s pomočjo umetne inteligence niti na zvočnih posnetkih ali videoposnetkih, ki jih je ustvarila umetna inteligenca.",
+    "asOf": "Stanje na dan {date}",
+    "keyDates": "Ključni datumi in pravila",
+    "themeFilter": "Filtriranje po temi",
+    "allThemes": "Vse teme",
+    "declared": "Kandidati z napovedano kandidaturo",
+    "potential": "Brez napovedane kandidature",
+    "withdrawn": "Umaknjene kandidature",
+    "others": "Drugi kandidati z napovedano kandidaturo",
+    "othersNote": "Navedeni so v spodnjem viru; kept.vote jih še ni preučil.",
+    "proposals": {
+      "one": "{count} predlog",
+      "two": "{count} predloga",
+      "few": "{count} predlogi",
+      "other": "{count} predlogov"
+    },
+    "noneOnTheme": "Za to temo še ni predlogov z navedenim virom.",
+    "profile": "Profil in dosedanje delo",
+    "homeCta": "Oglejte si kandidate in njihove predloge",
+    "themes": {
+      "economy_tax": "Gospodarstvo in davki",
+      "work_pensions": "Delo in pokojnine",
+      "health": "Zdravstvo",
+      "education": "Izobraževanje",
+      "immigration": "Priseljevanje",
+      "security_justice": "Varnost in pravosodje",
+      "environment_energy": "Okolje in energija",
+      "agriculture": "Kmetijstvo",
+      "europe_foreign": "Evropa in zunanja politika",
+      "defence": "Obramba",
+      "institutions": "Institucije",
+      "housing": "Stanovanja",
+      "society": "Družba"
+    }
   }
 }

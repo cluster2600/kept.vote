@@ -274,5 +274,43 @@
       "arithmetically_impossible": "Impossible au vu des chiffres",
       "unassessed": "Non évalué"
     }
+  },
+  "election": {
+    "title": "Élection présidentielle française de 2027",
+    "intro": "Qui se présente et avec quelles propositions, chacune avec sa source. Les candidats sont classés par ordre alphabétique.",
+    "noVerdict": "Ce sont des propositions, pas des promesses tenues ou rompues : un programme ne se juge qu'une fois son auteur en fonction. Les verdicts sur les engagements passés figurent sur le profil de chaque candidat.",
+    "evidenceNote": "Les citations viennent de pages publiées. Rien ici ne repose sur la lecture labiale par IA ni sur des sons ou vidéos générés par IA.",
+    "asOf": "Situation au {date}",
+    "keyDates": "Dates et règles clés",
+    "themeFilter": "Filtrer par thème",
+    "allThemes": "Tous les thèmes",
+    "declared": "Candidats déclarés",
+    "potential": "Non déclarés",
+    "withdrawn": "Retirés",
+    "others": "Autres candidats déclarés",
+    "othersNote": "Cités par la source ci-dessous ; pas encore étudiés par kept.vote.",
+    "proposals": {
+      "one": "{count} proposition",
+      "many": "{count} de propositions",
+      "other": "{count} propositions"
+    },
+    "noneOnTheme": "Pas encore de proposition sourcée sur ce thème.",
+    "profile": "Profil et bilan",
+    "homeCta": "Voir les candidats et leurs propositions",
+    "themes": {
+      "economy_tax": "Économie et fiscalité",
+      "work_pensions": "Travail et retraites",
+      "health": "Santé",
+      "education": "Éducation",
+      "immigration": "Immigration",
+      "security_justice": "Sécurité et justice",
+      "environment_energy": "Environnement et énergie",
+      "agriculture": "Agriculture",
+      "europe_foreign": "Europe et international",
+      "defence": "Défense",
+      "institutions": "Institutions",
+      "housing": "Logement",
+      "society": "Société"
+    }
   }
 }

@@ -268,5 +268,42 @@
       "arithmetically_impossible": "Lukujen valossa mahdoton",
       "unassessed": "Ei arvioitu"
     }
+  },
+  "election": {
+    "title": "Ranskan presidentinvaalit 2027",
+    "intro": "Ketkä ovat ehdolla ja mitä he ehdottavat – jokaisella ehdotuksella on lähde. Ehdokkaat ovat aakkosjärjestyksessä.",
+    "noVerdict": "Nämä ovat ehdotuksia, eivät pidettyjä tai rikottuja lupauksia: ohjelmaa voi arvioida vasta, kun sen laatija on virassa. Arviot aiemmista sitoumuksista löytyvät kunkin ehdokkaan profiilista.",
+    "evidenceNote": "Sitaatit ovat peräisin julkaistuilta sivuilta. Mikään täällä ei perustu tekoälyn tekemään huuliltalukuun eikä tekoälyllä tuotettuun ääneen tai videoon.",
+    "asOf": "Tilanne {date}",
+    "keyDates": "Tärkeät päivämäärät ja säännöt",
+    "themeFilter": "Suodata aiheen mukaan",
+    "allThemes": "Kaikki aiheet",
+    "declared": "Ehdokkuutensa ilmoittaneet",
+    "potential": "Ei ilmoitettua ehdokkuutta",
+    "withdrawn": "Ehdokkuudestaan luopuneet",
+    "others": "Muut ehdokkuutensa ilmoittaneet",
+    "othersNote": "Mainittu alla olevassa lähteessä; kept.vote ei ole vielä perehtynyt heihin.",
+    "proposals": {
+      "one": "{count} ehdotus",
+      "other": "{count} ehdotusta"
+    },
+    "noneOnTheme": "Tästä aiheesta ei ole vielä lähteistettyjä ehdotuksia.",
+    "profile": "Profiili ja aiempi toiminta",
+    "homeCta": "Katso ehdokkaat ja heidän ehdotuksensa",
+    "themes": {
+      "economy_tax": "Talous ja verotus",
+      "work_pensions": "Työ ja eläkkeet",
+      "health": "Terveys",
+      "education": "Koulutus",
+      "immigration": "Maahanmuutto",
+      "security_justice": "Turvallisuus ja oikeus",
+      "environment_energy": "Ympäristö ja energia",
+      "agriculture": "Maatalous",
+      "europe_foreign": "Eurooppa ja ulkopolitiikka",
+      "defence": "Puolustus",
+      "institutions": "Instituutiot",
+      "housing": "Asuminen",
+      "society": "Yhteiskunta"
+    }
   }
 }

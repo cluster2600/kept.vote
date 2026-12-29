@@ -268,5 +268,42 @@
       "arithmetically_impossible": "Rekenkundig onmogelijk",
       "unassessed": "Niet beoordeeld"
     }
+  },
+  "election": {
+    "title": "Franse presidentsverkiezingen 2027",
+    "intro": "Wie er meedoen en wat ze voorstellen, met een bron bij elk voorstel. De kandidaten staan in alfabetische volgorde.",
+    "noVerdict": "Dit zijn voorstellen, geen nagekomen of gebroken beloften: een programma is pas te beoordelen als de opsteller ervan het ambt bekleedt. Oordelen over eerdere toezeggingen staan in het profiel van elke kandidaat.",
+    "evidenceNote": "Citaten komen van gepubliceerde pagina’s. Niets hier berust op liplezen door AI of op door AI gegenereerde audio of video.",
+    "asOf": "Stand op {date}",
+    "keyDates": "Belangrijke data en regels",
+    "themeFilter": "Filteren op thema",
+    "allThemes": "Alle thema’s",
+    "declared": "Aangekondigde kandidaten",
+    "potential": "Kandidatuur niet aangekondigd",
+    "withdrawn": "Teruggetrokken",
+    "others": "Andere aangekondigde kandidaten",
+    "othersNote": "Genoemd in de bron hieronder; nog niet onderzocht door kept.vote.",
+    "proposals": {
+      "one": "{count} voorstel",
+      "other": "{count} voorstellen"
+    },
+    "noneOnTheme": "Nog geen voorstel met bron over dit thema.",
+    "profile": "Profiel en staat van dienst",
+    "homeCta": "Kandidaten en hun voorstellen bekijken",
+    "themes": {
+      "economy_tax": "Economie en belastingen",
+      "work_pensions": "Werk en pensioenen",
+      "health": "Gezondheidszorg",
+      "education": "Onderwijs",
+      "immigration": "Immigratie",
+      "security_justice": "Veiligheid en justitie",
+      "environment_energy": "Milieu en energie",
+      "agriculture": "Landbouw",
+      "europe_foreign": "Europa en buitenlands beleid",
+      "defence": "Defensie",
+      "institutions": "Instellingen",
+      "housing": "Wonen",
+      "society": "Samenleving"
+    }
   }
 }

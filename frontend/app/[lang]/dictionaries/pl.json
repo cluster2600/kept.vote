@@ -280,5 +280,44 @@
       "arithmetically_impossible": "Niemożliwe według liczb",
       "unassessed": "Nieocenione"
     }
+  },
+  "election": {
+    "title": "Wybory prezydenckie we Francji w 2027 roku",
+    "intro": "Kto kandyduje i co proponuje – wraz ze źródłem każdej propozycji. Kandydaci są wymienieni w kolejności alfabetycznej.",
+    "noVerdict": "To propozycje, a nie obietnice dotrzymane lub złamane: program można ocenić dopiero wtedy, gdy jego autor obejmie urząd. Oceny wcześniejszych zobowiązań znajdują się w profilu każdego kandydata.",
+    "evidenceNote": "Cytaty pochodzą z opublikowanych stron. Nic tutaj nie opiera się na odczytywaniu mowy z ruchu warg przez AI ani na nagraniach audio lub wideo wygenerowanych przez AI.",
+    "asOf": "Stan na {date}",
+    "keyDates": "Najważniejsze daty i zasady",
+    "themeFilter": "Filtrowanie według tematu",
+    "allThemes": "Wszystkie tematy",
+    "declared": "Zadeklarowani kandydaci",
+    "potential": "Bez deklaracji startu",
+    "withdrawn": "Wycofali się",
+    "others": "Pozostali zadeklarowani kandydaci",
+    "othersNote": "Wymienieni w poniższym źródle; jeszcze nieprzeanalizowani przez kept.vote.",
+    "proposals": {
+      "one": "{count} propozycja",
+      "few": "{count} propozycje",
+      "many": "{count} propozycji",
+      "other": "{count} propozycji"
+    },
+    "noneOnTheme": "Na razie brak propozycji ze źródłem na ten temat.",
+    "profile": "Profil i dotychczasowa działalność",
+    "homeCta": "Zobacz kandydatów i ich propozycje",
+    "themes": {
+      "economy_tax": "Gospodarka i podatki",
+      "work_pensions": "Praca i emerytury",
+      "health": "Zdrowie",
+      "education": "Edukacja",
+      "immigration": "Imigracja",
+      "security_justice": "Bezpieczeństwo i wymiar sprawiedliwości",
+      "environment_energy": "Środowisko i energia",
+      "agriculture": "Rolnictwo",
+      "europe_foreign": "Europa i polityka zagraniczna",
+      "defence": "Obronność",
+      "institutions": "Instytucje",
+      "housing": "Mieszkalnictwo",
+      "society": "Społeczeństwo"
+    }
   }
 }

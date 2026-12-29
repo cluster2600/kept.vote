@@ -280,5 +280,44 @@
       "arithmetically_impossible": "Podľa čísel nemožné",
       "unassessed": "Neposúdené"
     }
+  },
+  "election": {
+    "title": "Francúzske prezidentské voľby 2027",
+    "intro": "Kto kandiduje a čo navrhuje – pri každom návrhu s uvedením zdroja. Kandidáti sú zoradení podľa abecedy.",
+    "noVerdict": "Ide o návrhy, nie o splnené či porušené sľuby: program možno hodnotiť až vtedy, keď jeho autor zastáva úrad. Verdikty k minulým záväzkom nájdete v profile každého kandidáta.",
+    "evidenceNote": "Citáty pochádzajú zo zverejnených stránok. Nič z uvedeného sa nezakladá na odzeraní z pier pomocou AI ani na zvukových nahrávkach či videách vygenerovaných AI.",
+    "asOf": "Stav ku dňu {date}",
+    "keyDates": "Kľúčové dátumy a pravidlá",
+    "themeFilter": "Filtrovanie podľa témy",
+    "allThemes": "Všetky témy",
+    "declared": "Ohlásení kandidáti",
+    "potential": "Bez ohlásenej kandidatúry",
+    "withdrawn": "Vzdali sa kandidatúry",
+    "others": "Ďalší ohlásení kandidáti",
+    "othersNote": "Uvádza ich zdroj nižšie; kept.vote ich zatiaľ nepreskúmal.",
+    "proposals": {
+      "one": "{count} návrh",
+      "few": "{count} návrhy",
+      "many": "{count} návrhu",
+      "other": "{count} návrhov"
+    },
+    "noneOnTheme": "K tejto téme zatiaľ nie je žiadny návrh doložený zdrojom.",
+    "profile": "Profil a doterajšie pôsobenie",
+    "homeCta": "Zobraziť kandidátov a ich návrhy",
+    "themes": {
+      "economy_tax": "Ekonomika a dane",
+      "work_pensions": "Práca a dôchodky",
+      "health": "Zdravotníctvo",
+      "education": "Vzdelávanie",
+      "immigration": "Imigrácia",
+      "security_justice": "Bezpečnosť a justícia",
+      "environment_energy": "Životné prostredie a energetika",
+      "agriculture": "Poľnohospodárstvo",
+      "europe_foreign": "Európa a zahraničná politika",
+      "defence": "Obrana",
+      "institutions": "Inštitúcie",
+      "housing": "Bývanie",
+      "society": "Spoločnosť"
+    }
   }
 }
