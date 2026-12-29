@@ -1,0 +1,75 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Approve the government programme within a month",
+    "description": "On 18 July 2026, two days after taking office, he said the government's programme would be approved within a month, submitted to parliament and presented to the public.",
+    "date_made": "2026-07-18",
+    "category": "Government",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The Cabinet approved the Action Programme on 17 August 2026 and said it had been submitted to the Verkhovna Rada within the legal deadline. The promise covered approval and submission by the government, not a vote by parliament.",
+    "key_evidence": [
+      "On 18 July 2026 the government said the programme would be approved within a month.",
+      "On 17 August 2026 the Cabinet approved the programme and submitted it to parliament."
+    ],
+    "source_url": [
+      "https://www.kmu.gov.ua/en/news/serhii-koretskyi-uprodovzh-tyzhnia-ministerstva-nadadut-propozytsii-do-prohramy-diialnosti-ta-planu-priorytetnykh-dii-uriadu",
+      "https://www.kmu.gov.ua/en/news/serhii-koretskyi-uriad-skhvalyv-prohramu-diialnosti-ta-peredav-na-rozghliad-parlamentu"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.kmu.gov.ua/en/news/serhii-koretskyi-uprodovzh-tyzhnia-ministerstva-nadadut-propozytsii-do-prohramy-diialnosti-ta-planu-priorytetnykh-dii-uriadu",
+      "outcome": "https://www.kmu.gov.ua/en/news/serhii-koretskyi-uriad-skhvalyv-prohramu-diialnosti-ta-peredav-na-rozghliad-parlamentu"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Approve the Anti-Corruption Strategy within a week and send it to parliament",
+    "description": "In an interview published on 6 December 2026 he said the government would approve the Anti-Corruption Strategy and submit it to parliament in the coming week.",
+    "date_made": "2026-12-06",
+    "category": "Anti-corruption",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "The government approved the draft law on the Anti-Corruption Strategy for 2026-2030 on 8 December 2026 and said it would submit it to parliament shortly. The sources read confirm the approval but not the date of submission or a vote in parliament.",
+    "key_evidence": [
+      "He said the strategy would be approved and submitted in the coming week.",
+      "On 8 December 2026 the government approved the draft law."
+    ],
+    "source_url": [
+      "https://www.kmu.gov.ua/en/news/na-piatomu-rotsi-viiny-ne-rozghliadaty-naikrytychnishyi-stsenarii-bulo-b-nerozumno-interviu-premier-ministra-serhii-koretskoho-dlia-deutsche-welle",
+      "https://en.interfax.com.ua/news/general/1248852.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.kmu.gov.ua/en/news/na-piatomu-rotsi-viiny-ne-rozghliadaty-naikrytychnishyi-stsenarii-bulo-b-nerozumno-interviu-premier-ministra-serhii-koretskoho-dlia-deutsche-welle",
+      "outcome": "https://en.interfax.com.ua/news/general/1248852.html"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Raise minimum military pay to UAH 40,000 from 1 January 2027",
+    "description": "In December 2026, after a decision announced by the president, he said the minimum pay of service personnel was expected to double to UAH 40,000 from 1 January, and that the task of securing the resources would be accomplished.",
+    "date_made": "2026-12-06",
+    "category": "Defence and security",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "On 29 December 2026 he said the government was still preparing the decisions needed for the minimum payment of UAH 40,000 from 1 January 2027. The start date had not been reached when this record was written.",
+    "key_evidence": [
+      "He wrote that the government was working to secure the resources and that the task would be accomplished.",
+      "On 29 December 2026 he said the necessary decisions were being prepared."
+    ],
+    "source_url": [
+      "https://www.kmu.gov.ua/en/news/na-piatomu-rotsi-viiny-ne-rozghliadaty-naikrytychnishyi-stsenarii-bulo-b-nerozumno-interviu-premier-ministra-serhii-koretskoho-dlia-deutsche-welle",
+      "https://en.interfax.com.ua/news/general/1259102.html",
+      "https://kyivindependent.com/zelensky-announces-new-year-pay-raise-for-soldiers-if-government-can-secure-over-2-billion/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.kmu.gov.ua/en/news/na-piatomu-rotsi-viiny-ne-rozghliadaty-naikrytychnishyi-stsenarii-bulo-b-nerozumno-interviu-premier-ministra-serhii-koretskoho-dlia-deutsche-welle",
+      "outcome": "https://en.interfax.com.ua/news/general/1259102.html"
+    }
+  }
+]

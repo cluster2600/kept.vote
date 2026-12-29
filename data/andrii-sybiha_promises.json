@@ -1,0 +1,28 @@
+[
+  {
+    "id": "prom-2",
+    "title": "Allow Polish search and exhumation work in Ukraine",
+    "description": "In a joint declaration with his Polish counterpart in Warsaw in November 2024, Ukraine confirmed there were no obstacles to Polish search and exhumation work on its territory and declared its readiness to consider applications positively.",
+    "date_made": "2024-11-26",
+    "category": "Foreign policy",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "Exhumations resumed in 2025, and a joint team completed work at two former villages in Volyn region in August 2026. Notes from Poland reported in July 2026 that Ukraine had so far approved only a small number of requests, and that further permits had been announced.",
+    "key_evidence": [
+      "The commitment was read out by the Polish minister at a joint press conference with Sybiha.",
+      "Joint exhumation work was completed in Ostrivky and Volia Ostrovetska in August 2026.",
+      "Notes from Poland reported complaints in Poland about the small number of approvals."
+    ],
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/1030329.html",
+      "https://notesfrompoland.com/2026/07/18/poland-welcomes-zelenskys-five-point-plan-for-resolving-dispute-over-wwii-massacres/",
+      "https://en.interfax.com.ua/news/general/1191624.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://en.interfax.com.ua/news/general/1030329.html",
+      "outcome": "https://notesfrompoland.com/2026/07/18/poland-welcomes-zelenskys-five-point-plan-for-resolving-dispute-over-wwii-massacres/"
+    }
+  }
+]

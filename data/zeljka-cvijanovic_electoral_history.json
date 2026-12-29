@@ -1,0 +1,47 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2026 general election, Presidency of Bosnia and Herzegovina (Serb member)",
+    "date": "2026-10-04",
+    "role_sought": "Serb member of the Presidency",
+    "result": "Elected",
+    "vote_share": "319,705 votes",
+    "source_url": [
+      "https://n1info.rs/region/clanovi-predsednistva-bih-zvanicno-preuzeli-duznost/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2022 general election, Presidency of Bosnia and Herzegovina (Serb member)",
+    "date": "2022-10",
+    "role_sought": "Serb member of the Presidency",
+    "result": "Elected",
+    "vote_share": "327,720 votes",
+    "source_url": [
+      "https://www.klix.ba/vijesti/bih/becirovic-dobio-116-hiljada-glasova-vise-od-izetbegovica-a-cvijanovic-sama-vise-od-svojih-protukandidata-skupa/221023007"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2018 general election, President of Republika Srpska",
+    "date": "2018-10",
+    "role_sought": "President of Republika Srpska",
+    "result": "Elected",
+    "vote_share": "47.58% (308,877 votes, count reported on 16 October 2018)",
+    "source_url": [
+      "https://www.klix.ba/vijesti/bih/okoncano-brojanje-u-rs-cvijanovic-osvojila-29-999-glasova-vise-od-govedarice/181016065",
+      "https://dohaforum.org/speakers/h.e.-%C5%BEeljka-cvijanovi%C4%87"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2014 general election, Presidency of Bosnia and Herzegovina (Serb member)",
+    "date": "2014-10",
+    "role_sought": "Serb member of the Presidency",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://imovinapoliticara.cin.ba/politicari/zeljka-cvijanovic/"
+    ]
+  }
+]

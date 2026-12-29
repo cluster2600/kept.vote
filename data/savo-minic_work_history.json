@@ -1,0 +1,72 @@
+[
+  {
+    "id": "work-1",
+    "role": "President of Republika Srpska (predsjednik Republike Srpske)",
+    "organization": "Republika Srpska",
+    "start_date": "2026-11",
+    "end_date": null,
+    "description": "Took over from Siniša Karan in Banja Luka on 16 November 2026.",
+    "source_url": [
+      "https://srpskanational.com/republika-srpska/minic-assumes-srpska-presidents-duty/13861",
+      "https://n1info.ba/vijesti/minic-preuzeo-duznost-predsjednika-rs-nastavit-cu-putem-dodika-i-karana-od-buduceg-premijera-trazit-ce-modernu-vladu/",
+      "https://www.predsjednikrs.rs/sr/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Prime Minister of Republika Srpska (predsjednik Vlade Republike Srpske)",
+    "organization": "Government of Republika Srpska",
+    "start_date": "2025-09",
+    "end_date": "2026-11",
+    "description": "Elected by the National Assembly on 2 September 2025. He was elected again in January 2026 and, after resigning on 16 March 2026, a third time the next day.",
+    "source_url": [
+      "https://www.klix.ba/vijesti/bih/nsrs-potvrdila-nelegalnu-vladu-rs-a-na-celu-s-dodikovim-kumom-savom-minicem/250902135",
+      "https://n1info.ba/vijesti/minic-opet-premijer-rs-a-vlada-ostaje-u-istom-sastavu/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Minister of Agriculture, Forestry and Water Management of Republika Srpska",
+    "organization": "Government of Republika Srpska",
+    "start_date": "2022",
+    "end_date": "2025-09",
+    "description": "Entity minister until he became Prime Minister.",
+    "source_url": [
+      "https://rtvbn.com/4081537/ministar-minic-kakav-je-bio-kakvi-su-rezultati",
+      "https://www.vijesti.ba/clanak/712188/ko-je-savo-minic-dodikov-kandidat-za-novog-premijera-rs"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Director of the Agency for Agricultural Payments (Agencija za agrarna plaćanja)",
+    "organization": "Ministry of Agriculture, Forestry and Water Management of Republika Srpska",
+    "start_date": "2017",
+    "end_date": "2020",
+    "description": "Headed the agency that pays agricultural support in the entity.",
+    "source_url": [
+      "https://www.vijesti.ba/clanak/712188/ko-je-savo-minic-dodikov-kandidat-za-novog-premijera-rs"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Mayor of Šamac (načelnik opštine)",
+    "organization": "Municipality of Šamac",
+    "start_date": "2008",
+    "end_date": "2016",
+    "description": "Two terms as head of the municipality.",
+    "source_url": [
+      "https://www.vijesti.ba/clanak/712188/ko-je-savo-minic-dodikov-kandidat-za-novog-premijera-rs"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Lawyer (advokat)",
+    "organization": "Own law practice, Šamac",
+    "start_date": "2004",
+    "end_date": "2008",
+    "description": "Worked in legal practice from 1999 and ran his own office from 2004.",
+    "source_url": [
+      "https://www.vijesti.ba/clanak/712188/ko-je-savo-minic-dodikov-kandidat-za-novog-premijera-rs"
+    ]
+  }
+]

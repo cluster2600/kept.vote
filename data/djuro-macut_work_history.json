@@ -1,0 +1,37 @@
+[
+  {
+    "id": "work-1",
+    "role": "Full professor of internal medicine (redovni profesor)",
+    "organization": "Faculty of Medicine, University of Belgrade",
+    "start_date": "2019",
+    "end_date": null,
+    "description": "Has held all academic titles, with that of full professor of internal medicine since 2019, according to his official biography. The government site also lists him as head of the Department of Endocrine Tumours and Hereditary Cancer Syndromes at the University Clinical Centre of Serbia.",
+    "source_url": [
+      "https://www.srbija.gov.rs/biografija/en/17/djuro-macut.php"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Elected member of the Executive Committee",
+    "organization": "European Society of Endocrinology (ESE)",
+    "start_date": "2020",
+    "end_date": "2024",
+    "description": "Elected member of the society's Executive Committee, after representing its affiliated societies from 2016 to 2020.",
+    "source_url": [
+      "https://www.srbija.gov.rs/biografija/en/17/djuro-macut.php",
+      "https://www.ese-hormones.org/about-us/committees-and-boards/executive-committee/djuro-macut"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Prime Minister (predsednik Vlade)",
+    "organization": "Government of Serbia",
+    "start_date": "2025-04-16",
+    "end_date": null,
+    "description": "Elected by the National Assembly on 16 April 2025. He has served in a caretaker capacity since the parliamentary election of October 2026.",
+    "source_url": [
+      "https://www.srbija.gov.rs/vest/en/247381/new-serbian-government-voted-in.php",
+      "https://www.srbija.gov.rs/vest/en/291936/government-adopts-decision-on-declaring-disaster.php"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Return to the CHP leadership by court ruling",
+    "period": "2026",
+    "category": "Party leadership",
+    "description": "A regional court annulled the 2023 congress that Özgür Özel had won and returned the leadership to Kılıçdaroğlu. On 24 May 2026, after an application by his lawyer, police used tear gas and plastic bullets to clear Özel and his supporters from the party headquarters. CHP metropolitan mayors said they stood with Özel and asked for a congress within 45 days. Kılıçdaroğlu accepted the ruling and said he hoped it would benefit the party. In December 2026 the Court of Cassation rejected an appeal on procedural grounds, without examining the merits, because the application had been withdrawn.",
+    "status": "judicial",
+    "key_facts": [
+      "The ruling of 21 May 2026 reinstated him on a temporary basis",
+      "Police cleared the party headquarters on 24 May 2026",
+      "The Court of Cassation decision was taken by five votes to four"
+    ],
+    "source_url": [
+      "https://bianet.org/haber/chp-genel-merkezine-polis-mudahalesi-ozel-ve-partililer-binadan-ayrildi-319901",
+      "https://bianet.org/haber/chpli-buyuksehir-belediye-baskanlari-kurultay-45-gun-icinde-toplanmali-319899",
+      "https://www.hurriyetdailynews.com/court-rejects-appeal-over-chp-leadership-election-230363"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "\"Purification\" of the party and the delayed congress",
+    "period": "2026",
+    "category": "Party leadership",
+    "description": "In June 2026 Kılıçdaroğlu said he would \"purify\" the party of people involved in corruption, relying on statements made in the Istanbul municipality case, and would not hold a congress with the delegates of 2023 before that was done. Özel's supporters had already announced that they had enough delegate signatures for an extraordinary congress. In December 2026 he summoned the party's mayors to Ankara and warned that absence without a valid reason could lead to expulsion; several did not attend.",
+    "status": "political",
+    "key_facts": [
+      "Özel's side said on 1 June 2026 that the signature threshold for an extraordinary congress had been reached",
+      "Kılıçdaroğlu called the period the greatest purification in the party's history"
+    ],
+    "source_url": [
+      "https://bianet.org/haber/kilicdaroglu-chp-yi-mutlak-butlan-itirafcilarinin-beyanlarina-dayanarak-arindirma-iddiasinda-320732",
+      "https://bianet.org/haber/ozgur-ozel-olaganustu-kurultay-icin-yeterli-imzayi-topladi-320080",
+      "https://www.hurriyetdailynews.com/chp-summons-mayors-as-attendance-exposes-divisions-230967"
+    ]
+  }
+]

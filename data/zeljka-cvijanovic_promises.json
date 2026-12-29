@@ -1,0 +1,28 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Take the Presidency's decision on the monuments commission to the National Assembly of Republika Srpska",
+    "description": "After being outvoted on 29 June 2026 on the appointment of the Commission to Preserve National Monuments, she declared the decision destructive to the vital interest of Republika Srpska and said she would seek the protection of the entity's National Assembly.",
+    "date_made": "2026-06-29",
+    "category": "Institutions",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "She announced on 29 June 2026 that she would refer the decision to the National Assembly. The Assembly confirmed her declaration on 7 July 2026 by 59 votes to 2, so the step she announced was taken. The effect did not last: the Constitutional Court of Bosnia and Herzegovina set aside both her declaration and the Assembly's decision in November 2026, and the Presidency's decision remained in force.",
+    "key_evidence": [
+      "29 June 2026: she said she would seek the protection of the National Assembly",
+      "7 July 2026: the Assembly confirmed her declaration, 59 for and 2 against",
+      "November 2026: the Constitutional Court of Bosnia and Herzegovina set aside the declaration and the Assembly's decision"
+    ],
+    "source_url": [
+      "https://n1info.ba/vijesti/burno-u-predsjednistvu-bih-cvijanovic-napustila-sjednicu-i-najavila-potez-pred-nsrs/",
+      "https://n1info.ba/vijesti/nsrs-izglasala-veto-odluka-predsjednistva-bih-stavljena-van-snage/",
+      "https://n1info.ba/vijesti/ustavni-sud-bih-neustavna-zabrana-simbola-armije-rbih-oboren-veto-zeljke-cvijanovic/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://n1info.ba/vijesti/burno-u-predsjednistvu-bih-cvijanovic-napustila-sjednicu-i-najavila-potez-pred-nsrs/",
+      "outcome": "https://n1info.ba/vijesti/nsrs-izglasala-veto-odluka-predsjednistva-bih-stavljena-van-snage/"
+    }
+  }
+]

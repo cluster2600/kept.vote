@@ -1,0 +1,23 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Parliamentary election 2006",
+    "date": "2006",
+    "role_sought": "Member of the Verkhovna Rada (Lytvyn People's Bloc, No. 214 on the list)",
+    "result": "Not elected",
+    "source_url": [
+      "https://lb.ua/file/person/5516_koretskiy_sergiy_fedorovich.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Volyn regional council election 2006",
+    "date": "2006",
+    "role_sought": "Member of the Volyn Regional Council (Lytvyn People's Bloc)",
+    "result": "Not elected",
+    "source_url": [
+      "https://lb.ua/file/person/5516_koretskiy_sergiy_fedorovich.html",
+      "https://en.interfax.com.ua/news/general/1185443.html"
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "work-1",
+    "role": "Prime Minister of Ukraine (Прем'єр-міністр України)",
+    "organization": "Cabinet of Ministers of Ukraine",
+    "start_date": "2026-07-16",
+    "end_date": null,
+    "description": "Appointed by the Verkhovna Rada on 16 July 2026 with 289 votes.",
+    "source_url": [
+      "https://www.kmu.gov.ua/en/news/verkhovna-rada-pryznachyla-serhiia-koretskoho-premier-ministrom-ukrainy"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Chairman of the Management Board",
+    "organization": "Naftogaz Group",
+    "start_date": "2025-05-14",
+    "end_date": "2026-07",
+    "description": "Head of the state oil and gas group until he became prime minister.",
+    "source_url": [
+      "https://www.kmu.gov.ua/en/profile/sergii-koretskyi",
+      "https://en.interfax.com.ua/news/general/1185443.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Director",
+    "organization": "Ukrnafta and Ukrtatnafta",
+    "start_date": "2022-11-09",
+    "end_date": "2025-05",
+    "description": "Head of the oil companies Ukrnafta and Ukrtatnafta.",
+    "source_url": [
+      "https://www.kmu.gov.ua/en/profile/sergii-koretskyi",
+      "https://en.interfax.com.ua/news/general/1185443.html"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Chief Executive Officer",
+    "organization": "WOG filling station network",
+    "start_date": "2013",
+    "end_date": "2018",
+    "description": "Head of the WOG filling station network.",
+    "source_url": [
+      "https://www.kmu.gov.ua/en/profile/sergii-koretskyi",
+      "https://en.interfax.com.ua/news/general/1185443.html"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Volunteer assistant to members of parliament",
+    "organization": "Verkhovna Rada of Ukraine",
+    "start_date": "2002",
+    "end_date": "2014",
+    "description": "Unpaid assistant to Ihor Yeremeyev in 2002-2006 and 2012-2014, and to Kateryna Vashchuk in 2007-2012.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/general/1185443.html",
+      "https://lb.ua/file/person/5516_koretskiy_sergiy_fedorovich.html"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Engineer, later director",
+    "organization": "Continuum Group (Lutsk)",
+    "start_date": "1998",
+    "end_date": "2012",
+    "description": "Worked for the Lutsk business group, rising from engineer to director.",
+    "source_url": [
+      "https://www.kmu.gov.ua/en/profile/sergii-koretskyi"
+    ]
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "prom-1",
+    "title": "New government of Republika Srpska by 15 December 2026",
+    "description": "On accepting his mandate as President on 9 November 2026, Minić said a new entity government would be formed by 15 December at the latest.",
+    "date_made": "2026-11-09",
+    "category": "Government formation",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The National Assembly elected the government led by Igor Dodik on the evening of 15 December 2026, and the ministers were sworn in the same day. That is the last day of the period Minić had given.",
+    "key_evidence": [
+      "9 November 2026: he gave 15 December as the latest date",
+      "15 December 2026: the National Assembly elected the government and it was sworn in"
+    ],
+    "source_url": [
+      "https://n1info.rs/region/savo-minic-prihvatio-mandat-predsednika-republike-srpske/",
+      "https://www.novosti.rs/republika-srpska/vesti/1681151/vlada-republike-srpske-igor-dodik"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://n1info.rs/region/savo-minic-prihvatio-mandat-predsednika-republike-srpske/",
+      "outcome": "https://www.novosti.rs/republika-srpska/vesti/1681151/vlada-republike-srpske-igor-dodik"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Refund 0.10 KM per litre of fuel",
+    "description": "On 27 March 2026 Minić said the entity government would refund citizens 0.10 KM per litre of fuel, the full amount of the excise duty in question, for one month.",
+    "date_made": "2026-03-27",
+    "category": "Cost of living",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "The government introduced a reduction of 0.10 KM per litre for citizens, companies and entrepreneurs. A total of 1.83 million KM was paid from the budget for April and May 2026. The measure was extended several months beyond the month first announced, to 14 September 2026.",
+    "key_evidence": [
+      "27 March 2026: refund of 0.10 KM per litre announced for one month",
+      "1.83 million KM paid for April and May 2026",
+      "August 2026: measure extended to 14 September 2026"
+    ],
+    "source_url": [
+      "https://fena.ba/article/1672514/rs-government-to-refund-fuel-excise-to-citizens-for-one-month",
+      "https://www.paragraf.ba/dnevne-vijesti/18082026/18082026-vijest1.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://fena.ba/article/1672514/rs-government-to-refund-fuel-excise-to-citizens-for-one-month",
+      "outcome": "https://www.paragraf.ba/dnevne-vijesti/18082026/18082026-vijest1.html"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Child maintenance fund for Republika Srpska",
+    "description": "As Prime Minister-designate in August 2025, Minić said his government's measures would include a child maintenance fund (fond za alimentaciju), which pays support when a parent does not.",
+    "date_made": "2025-08-26",
+    "category": "Family policy",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "His government ordered a bill on the fund to be prepared under an urgent procedure on 2 October 2025. In September 2026 the director of the entity's child protection fund said the maintenance fund had received 104 applications in its first two months of work. The fund was therefore operating about a year after the pledge; the sources do not say how many payments had been made.",
+    "key_evidence": [
+      "August 2025: he said a maintenance fund would be added to the measures",
+      "2 October 2025: government conclusion ordering a bill under an urgent procedure",
+      "September 2026: 104 applications in the first two months of operation"
+    ],
+    "source_url": [
+      "https://n1info.ba/vijesti/dodikov-mandatar-optimisticno-najavljuje-ocekujem-znacajne-promjene-u-godinu-dana-naredne-srijede-nova-vlada-rs/",
+      "https://www.paragraf.ba/dnevne-vijesti/09092026/09092026-vijest2.html",
+      "https://www.paragraf.ba/dnevne-vijesti/07102025/07102025-vijest3.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://n1info.ba/vijesti/dodikov-mandatar-optimisticno-najavljuje-ocekujem-znacajne-promjene-u-godinu-dana-naredne-srijede-nova-vlada-rs/",
+      "outcome": "https://www.paragraf.ba/dnevne-vijesti/09092026/09092026-vijest2.html"
+    }
+  }
+]

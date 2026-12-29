@@ -1,0 +1,52 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Hold a party congress once the court injunction is lifted",
+    "description": "Days after a court returned him to the CHP leadership, Kılıçdaroğlu said the party would hold a congress, on a legal footing, once the injunction was lifted.",
+    "date_made": "2026-05-27",
+    "category": "Party governance",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "No congress had been held by late December 2026. In November the deadline for provincial congresses was moved to 2 May 2027, which a critic inside the party described as putting the congress off. On 16 December the party spokesperson said the congress would be completed in April or, at the latest, May 2027.",
+    "key_evidence": [
+      "Kılıçdaroğlu said on 27 May 2026 that a congress would be held after the injunction was lifted",
+      "Provincial congresses were postponed to 2 May 2027",
+      "The party spokesperson announced a congress by May 2027 at the latest"
+    ],
+    "source_url": [
+      "https://bianet.org/haber/kemal-kilicdaroglu-tedbir-karari-kalktiktan-sonra-kurultay-yapilir-319980",
+      "https://www.memurlar.net/haber/1187455/chp-den-kurultay-mesaji-en-gec-mayista-yapilacak.html",
+      "https://bianet.org/haber/chpli-oguz-kaan-salici-kurultay-orgutumuzden-kaciriliyor-325586"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://bianet.org/haber/kemal-kilicdaroglu-tedbir-karari-kalktiktan-sonra-kurultay-yapilir-319980",
+      "outcome": "https://www.memurlar.net/haber/1187455/chp-den-kurultay-mesaji-en-gec-mayista-yapilacak.html"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Call a leadership congress in 2014",
+    "description": "When members of parliament from his party called for a congress with a leadership election, Kılıçdaroğlu said they might struggle to collect the signatures but that he would call the congress himself.",
+    "date_made": "2014-08-15",
+    "category": "Party governance",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The extraordinary congress took place three weeks later, on 5 September 2014, with a contested vote for the chair. Kılıçdaroğlu received 740 votes and his challenger Muharrem İnce 415.",
+    "key_evidence": [
+      "Pledge to convene the congress reported on 15 August 2014",
+      "The 18th extraordinary congress voted on 5 September 2014 with two candidates"
+    ],
+    "source_url": [
+      "https://bianet.org/haber/kilicdaroglu-kurultayi-toplayacagim-157838",
+      "https://bianet.org/haber/kilicdaroglu-tekrar-secildi-158338"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://bianet.org/haber/kilicdaroglu-kurultayi-toplayacagim-157838",
+      "outcome": "https://bianet.org/haber/kilicdaroglu-tekrar-secildi-158338"
+    }
+  }
+]

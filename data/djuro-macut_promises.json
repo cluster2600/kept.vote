@@ -1,0 +1,50 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Move higher education from the education ministry to the science portfolio",
+    "description": "In his keynote address as Prime Minister-designate, Macut said he would initiate amendments to the Law on Ministries to take higher education out of the Ministry of Education and merge it with the science portfolio.",
+    "date_made": "2025-04-15",
+    "category": "Education",
+    "status": "no_action",
+    "confidence_score": 0.85,
+    "reasoning": "In December 2026 the daily Danas reported that former governments had spoken of the merger several times without taking it further, and that Macut's keynote address was the last such occasion before the new majority raised it again. No amendment to the Law on Ministries for this purpose was found in the sources read. His government has been a caretaker one since the October 2026 election.",
+    "key_evidence": [
+      "In April 2025 he announced amendments to the Law on Ministries to merge higher education with science.",
+      "Danas reported on 26 December 2026 that the idea had not been taken further."
+    ],
+    "source_url": [
+      "https://www.srbija.gov.rs/tekst/en/130345/keynote-address-.php",
+      "https://www.danas.rs/vesti/drustvo/visoko-obrazovanje-nauka-spajanje-ministarstvo/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.srbija.gov.rs/tekst/en/130345/keynote-address-.php",
+      "outcome": "https://www.danas.rs/vesti/drustvo/visoko-obrazovanje-nauka-spajanje-ministarstvo/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "No sanctions on Russia while he is Prime Minister",
+    "description": "In an interview with the Russian agency TASS in 2025, Macut said that Serbia would not impose sanctions on Russia as long as he was Prime Minister. He also said Serbia would not sell weapons to Ukraine.",
+    "date_made": "2025",
+    "category": "Foreign policy",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The European Commission's 2026 report says Serbia is not aligning with the EU's restrictive measures against Russia. The Commission asks candidate countries to align with these measures. Only the sanctions part of the statement is judged here, not the part on weapons.",
+    "key_evidence": [
+      "In 2025 he said Serbia would not impose sanctions on Russia while he was Prime Minister.",
+      "The Commission's 2026 report says Serbia does not align with EU restrictive measures against Russia."
+    ],
+    "source_url": [
+      "https://n1info.rs/vesti/sta-radi-po-ustavu-najmocniji-covek-dok-zemlja-gori-premijer-polaze-vence-prima-i-ispraca-zvanicnike-pise-saopstenja/",
+      "https://enlargement.ec.europa.eu/document/download/521eb077-2033-495a-895f-2abc9e7593d9_en?filename=serbia-report-2026.pdf"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://n1info.rs/vesti/sta-radi-po-ustavu-najmocniji-covek-dok-zemlja-gori-premijer-polaze-vence-prima-i-ispraca-zvanicnike-pise-saopstenja/",
+      "outcome": "https://enlargement.ec.europa.eu/document/download/521eb077-2033-495a-895f-2abc9e7593d9_en?filename=serbia-report-2026.pdf"
+    }
+  }
+]

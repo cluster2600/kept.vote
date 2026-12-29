@@ -1,0 +1,54 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Amendments to the Law on Textbooks (Zakon o izmenama i dopunama Zakona o udžbenicima)",
+    "year": "2025",
+    "area": "Education",
+    "description": "Government bill adopted in July 2025 and passed by parliament in December 2025. It introduces textbooks of national importance and gives the public publisher the history and geography textbooks. Macut called the bill a historic decision for the state, while the opposition said it was poorly drafted and created a monopoly.",
+    "source_url": [
+      "https://www.danas.rs/vesti/drustvo/vlada-usvojila-predlog-izmena-zakona-o-udzbenicima-macut-kaze-istorijska-odluka-za-drzavu/",
+      "https://n1info.rs/vesti/profesor-istorije-o-izmenama-zakona-o-udzbenicima-uvodjenje-monopola-i-politicka-zloupotreba/",
+      "https://www.danas.rs/vesti/drustvo/drzava-odustala-od-najavljenih-nacionalnih-udzbenika-pisace-samo-istoriju-i-geografiju/"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Decision establishing the Council for Family and Demography (Savet za porodicu i demografiju)",
+    "year": "2025",
+    "area": "Family policy",
+    "description": "Government decision of December 2025 creating a council, chaired by Macut, to coordinate demographic policy between ministries.",
+    "source_url": [
+      "https://n1info.rs/vesti/vlada-srbije-donela-odluku-o-formiranju-saveta-za-porodicu-i-demografiju/"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Protocol with Republika Srpska on the Višegrad-Vardište-Mokra Gora railway",
+    "year": "2026",
+    "area": "Transport",
+    "description": "On 24 January 2026 Macut and Savo Minić, head of the government of Republika Srpska, signed a document adopting a protocol that sets up a joint working group on the railway project.",
+    "source_url": [
+      "https://www.danas.rs/vesti/ekonomija/macut-i-minic-potpisali-sporazum-za-prugu/"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Government proposal to dissolve the National Assembly",
+    "year": "2026",
+    "area": "Institutions",
+    "description": "In September 2026 the government adopted Macut's proposal that the President dissolve parliament and call an election. The election took place on 25 October 2026.",
+    "source_url": [
+      "https://n1info.rs/vesti/najnovija-vest-macut-skupstina-raspustanje/"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Decision declaring a disaster after the Barič explosion",
+    "year": "2026",
+    "area": "Civil protection",
+    "description": "Government decision announced by Macut in December 2026 after the explosion in Barič, to allow recovery and reconstruction procedures to start.",
+    "source_url": [
+      "https://www.srbija.gov.rs/vest/en/291936/government-adopts-decision-on-declaring-disaster.php"
+    ]
+  }
+]

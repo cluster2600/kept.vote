@@ -1,0 +1,33 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Austerity rules for budget spending outside defence",
+    "year": "2026",
+    "area": "Budget",
+    "description": "On 1 September 2026 he told parliament that the government was introducing strict austerity for budget funds not allocated to defence, and that UAH 70 billion of savings had been identified and would go to defence.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/economic/1197678.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Preferential gas prices kept until 31 March 2027",
+    "year": "2026",
+    "area": "Energy",
+    "description": "In September 2026 the government kept the preferential gas prices for households and heat producers until 31 March, effectively through the end of the heating season.",
+    "source_url": [
+      "https://www.kmu.gov.ua/en/news/government-keeps-preferential-gas-prices-in-place-for-households-and-heat-producers-through-the-end-of-the-heating-season"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "State Budget of Ukraine for 2027",
+    "year": "2026",
+    "area": "Budget",
+    "description": "Parliament adopted the budget on 10 December 2026 with 254 votes. It plans spending of UAH 7.224 trillion, of which UAH 4.864 trillion for security and defence, and a deficit of 14.9% of GDP. The European Solidarity and Batkivshchyna factions did not support it.",
+    "source_url": [
+      "https://en.interfax.com.ua/news/economic/1250264.html",
+      "https://www.kmu.gov.ua/en/news/uriad-i-verkhovna-rada-uzghodyly-spilni-kroky-dlia-vykonannia-ievrointehratsiinykh-zavdan-u-2027-rotsi"
+    ]
+  }
+]

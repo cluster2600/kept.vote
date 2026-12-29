@@ -1,0 +1,84 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2002 general election",
+    "date": "2002-11",
+    "role_sought": "Member of parliament for Istanbul",
+    "result": "Elected",
+    "source_url": [
+      "https://chp.org.tr/genel-baskan"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2007 general election",
+    "date": "2007-07",
+    "role_sought": "Member of parliament for Istanbul",
+    "result": "Elected",
+    "source_url": [
+      "https://chp.org.tr/genel-baskan"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2009 local elections, Istanbul Metropolitan Municipality",
+    "date": "2009-03",
+    "role_sought": "Mayor of Istanbul",
+    "result": "Not elected (Kadir Topbaş, AKP, won with 44.2%)",
+    "vote_share": "37%",
+    "source_url": [
+      "https://bianet.org/haber/chp-adayi-ekrem-imamoglu-istanbul-icin-5-hedefini-acikladi-203948"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "18th extraordinary congress of the CHP",
+    "date": "2014-09",
+    "role_sought": "Chair of the CHP",
+    "result": "Re-elected with 740 votes to 415 for Muharrem İnce",
+    "source_url": [
+      "https://bianet.org/haber/kilicdaroglu-tekrar-secildi-158338"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "37th ordinary congress of the CHP",
+    "date": "2020-07",
+    "role_sought": "Chair of the CHP",
+    "result": "Re-elected as sole candidate with 1,251 of 1,318 votes cast",
+    "source_url": [
+      "https://bianet.org/haber/tek-aday-kilicdaroglu-yeniden-genel-baskan-228049"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "2018 general election",
+    "date": "2018-06",
+    "role_sought": "Member of parliament for İzmir (second district)",
+    "result": "Elected",
+    "source_url": [
+      "https://bianet.org/haber/kemal-kilicdaroglu-kimdir-275286"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "2023 presidential election, second round",
+    "date": "2023-05",
+    "role_sought": "President of the Republic",
+    "result": "Not elected (Recep Tayyip Erdoğan 52.14%; provisional count with 99.43% of ballot boxes opened)",
+    "vote_share": "47.86%",
+    "source_url": [
+      "https://bianet.org/haber/ysk-gecici-sonuclara-gore-erdogan-i-cumhurbaskani-ilan-etti-279490"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "38th ordinary congress of the CHP",
+    "date": "2023-11",
+    "role_sought": "Chair of the CHP",
+    "result": "Lost in the second round, 536 votes to 812 for Özgür Özel (congress annulled by a court in May 2026)",
+    "source_url": [
+      "https://bianet.org/haber/chp-nin-yeni-genel-baskani-ozgur-ozel-oldu-287448"
+    ]
+  }
+]
