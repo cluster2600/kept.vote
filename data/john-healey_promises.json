@@ -1,0 +1,122 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Complete the Defence Investment Plan in autumn 2025",
+    "description": "In his foreword to the Strategic Defence Review of June 2025, he wrote that the Defence Investment Plan would be completed in autumn 2025.",
+    "date_made": "2025-06-02",
+    "category": "Defence",
+    "status": "broken",
+    "confidence_score": 0.88,
+    "reasoning": "The plan was not completed in autumn 2025. It was still unpublished on 11 June 2026, when he resigned as Defence Secretary because he considered the proposed funding insufficient. The delay followed a dispute over money with the Treasury and the Prime Minister's office. As Chancellor he announced full funding for the plan in October 2026, about a year after the date given.",
+    "key_evidence": [
+      "Foreword of 2 June 2025 gives autumn 2025 as the completion date",
+      "The BBC reported in June 2026 that the plan had been delayed several times and was originally due in autumn 2025"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad",
+      "https://www.bbc.co.uk/news/articles/c9w2lkd29l8o"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad",
+      "outcome": "https://www.bbc.co.uk/news/articles/c9w2lkd29l8o"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Deliver the Strategic Defence Review in the first half of 2025",
+    "description": "When the review was launched in July 2024, his department said it would report in the first half of 2025.",
+    "date_made": "2024-07-16",
+    "category": "Defence",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The review was published on 2 June 2025, inside the announced period. The verdict covers the delivery of the review only, not the implementation of its recommendations.",
+    "key_evidence": [
+      "Launch announcement of 16 July 2024 set the first half of 2025 as the deadline",
+      "Published by the Ministry of Defence on 2 June 2025"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/news/government-launches-root-and-branch-review-of-uk-armed-forces",
+      "https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/news/government-launches-root-and-branch-review-of-uk-armed-forces",
+      "outcome": "https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Suspend import tariffs on more than 100 supermarket products",
+    "description": "In his Budget speech of 28 October 2026 he announced the suspension of tariffs on over 100 supermarket products to hold prices down.",
+    "date_made": "2026-10-28",
+    "category": "Cost of living",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The government announced on 26 November 2026 that the tariff removal came into force that day. The verdict covers the suspension itself. Its effect on shop prices has not been measured in the sources used.",
+    "key_evidence": [
+      "Announced in the Budget speech of 28 October 2026",
+      "In force from 26 November 2026 according to the government"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/speeches/budget-2026-speech",
+      "https://www.gov.uk/government/news/tariffs-cut-to-give-breathing-space-to-families-with-the-food-shop"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/speeches/budget-2026-speech",
+      "outcome": "https://www.gov.uk/government/news/tariffs-cut-to-give-breathing-space-to-families-with-the-food-shop"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Transfer the Guarantor's Fund to the Mineworkers' Pension Scheme",
+    "description": "In his Budget speech he said he would go on to ensure the full transfer of the Guarantor's Fund to former mineworkers.",
+    "date_made": "2026-10-28",
+    "category": "Pensions",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "On 4 December 2026 the government announced that it was transferring the 1.2 billion pound fund to the scheme immediately. The higher pensions this is meant to pay for can be awarded from April 2027. The sources used announce the transfer but do not yet confirm its completion or any payment.",
+    "key_evidence": [
+      "Transfer of 1.2 billion pounds announced on 4 December 2026",
+      "Higher pensions possible from April 2027"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/speeches/budget-2026-speech",
+      "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/speeches/budget-2026-speech",
+      "outcome": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Pay 100 pounds towards energy bills to 20 million households",
+    "description": "In his Budget speech he announced a 100 pound energy payment for 20 million households in council tax bands A to D.",
+    "date_made": "2026-10-28",
+    "category": "Cost of living",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "On 16 December 2026 the government said he would write to eligible households so that they take the steps needed to receive the payment. The sources used do not show how many households have been paid, so delivery cannot be confirmed yet.",
+    "key_evidence": [
+      "Announced on 28 October 2026 for council tax bands A to D",
+      "Households were being told in mid-December 2026 how to receive the payment"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/speeches/budget-2026-speech",
+      "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/speeches/budget-2026-speech",
+      "outcome": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+    }
+  }
+]

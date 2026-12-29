@@ -1,0 +1,55 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Budget 2026",
+    "year": "2026",
+    "area": "Economy and taxation",
+    "description": "First Budget of the Burnham government, presented on 28 October 2026. Measures include a one-off 100 pound energy payment for up to 20 million households, an extension of the VAT cut on electricity, an extra 2% tax on income from savings and property rental, a higher surcharge on bank profits and full funding of the Defence Investment Plan through cuts to other departments' capital budgets.",
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c6x2zrjl7kjno",
+      "https://www.gov.uk/government/speeches/budget-2026-speech"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Armed Forces Commissioner Act 2025",
+    "year": "2025",
+    "area": "Defence",
+    "description": "Act of 3 September 2025, passed while he was Defence Secretary, creating an Armed Forces Commissioner to deal with service complaints and general service welfare and abolishing the Service Complaints Ombudsman. He chose the preferred candidate for the post.",
+    "source_url": [
+      "https://www.legislation.gov.uk/ukpga/2025/23/enacted",
+      "https://www.forcesnews.com/services/tri-service/polly-miller-perkins-who-defence-secretarys-pick-armed-forces-commissioner"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Strategic Defence Review 2025",
+    "year": "2025",
+    "area": "Defence",
+    "description": "Review of United Kingdom defence launched in July 2024 and published on 2 June 2025, with a foreword by him as Defence Secretary.",
+    "source_url": [
+      "https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad",
+      "https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Buy-back of the Married Quarters Estate",
+    "year": "2024",
+    "area": "Defence and housing",
+    "description": "Agreement of December 2024 for the Ministry of Defence to take back 36,347 military homes from Annington for 5.99 billion pounds, ending court proceedings between the company and the government.",
+    "source_url": [
+      "https://www.theguardian.com/media/2024/dec/17/guy-hands-property-military-homes-mod-terra-firma"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Trinity House Agreement with Germany",
+    "year": "2024",
+    "area": "Defence",
+    "description": "Defence cooperation agreement between the United Kingdom and Germany, signed in London in October 2024 with the German defence minister, Boris Pistorius.",
+    "source_url": [
+      "https://www.gov.uk/government/news/landmark-uk-germany-defence-agreement-to-strengthen-our-security-and-prosperity"
+    ]
+  }
+]

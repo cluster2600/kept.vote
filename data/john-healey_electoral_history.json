@@ -1,0 +1,79 @@
+[
+  {
+    "id": "elec-1",
+    "election": "General election 2024 (Rawmarsh and Conisbrough)",
+    "date": "2024-07-04",
+    "role_sought": "Member of Parliament",
+    "result": "Elected",
+    "vote_share": "49.0%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/400"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "General election 2019 (Wentworth and Dearne)",
+    "date": "2019-12-12",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected",
+    "vote_share": "40.3%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/400"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "General election 2017 (Wentworth and Dearne)",
+    "date": "2017-06-08",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected",
+    "vote_share": "65.0%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/400"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "General election 2015 (Wentworth and Dearne)",
+    "date": "2015-05-07",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected",
+    "vote_share": "56.9%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/400"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "General election 2010 (Wentworth and Dearne)",
+    "date": "2010-05-06",
+    "role_sought": "Member of Parliament",
+    "result": "Elected",
+    "vote_share": "50.6%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/400"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "General election 1997 (Wentworth)",
+    "date": "1997-05-01",
+    "role_sought": "Member of Parliament",
+    "result": "Elected; re-elected in 2001 and 2005",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "General election 1992 (Ryedale)",
+    "date": "1992-04-09",
+    "role_sought": "Member of Parliament",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  }
+]

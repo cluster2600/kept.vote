@@ -1,0 +1,100 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Raise the 2050 emissions reduction target from 60% to 80%",
+    "description": "In October 2008, within two weeks of becoming Energy and Climate Change Secretary, he said the planned 60% target for 2050 would be replaced by a higher goal of 80%.",
+    "date_made": "2008-10-16",
+    "category": "Climate",
+    "status": "kept",
+    "confidence_score": 0.92,
+    "reasoning": "The Climate Change Act 2008, passed on 26 November 2008, made it a legal duty to ensure that net emissions in 2050 are at least 80% below the 1990 level. The commitment concerned the legal target, and that was enacted within six weeks. Whether emissions reach the target is a separate matter.",
+    "key_evidence": [
+      "Announcement of 16 October 2008 replacing the 60% target",
+      "Section 1 of the Climate Change Act 2008 as enacted sets at least 80%"
+    ],
+    "source_url": [
+      "https://news.bbc.co.uk/2/hi/uk_news/politics/7673748.stm",
+      "https://www.legislation.gov.uk/ukpga/2008/27/section/1/enacted"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://news.bbc.co.uk/2/hi/uk_news/politics/7673748.stm",
+      "outcome": "https://www.legislation.gov.uk/ukpga/2008/27/section/1/enacted"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Set up Great British Energy as a publicly owned company",
+    "description": "On taking office as Energy Secretary in July 2024 he listed the creation of Great British Energy among his priorities.",
+    "date_made": "2024-07",
+    "category": "Energy",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "The company was incorporated on 10 October 2024, and the Great British Energy Act received Royal Assent on 15 May 2025. It is publicly owned and has published its first annual report. In June 2025 the Treasury assigned 2.5 billion pounds of its planned 8.3 billion budget to a separate nuclear body, so it has less money than first announced.",
+    "key_evidence": [
+      "Incorporated on 10 October 2024 and wholly owned by the Secretary of State",
+      "Great British Energy Act 2025 received Royal Assent on 15 May 2025",
+      "The Guardian reported in June 2025 that the company effectively lost 2.5 billion pounds to nuclear projects"
+    ],
+    "source_url": [
+      "https://www.gov.uk/government/news/energy-secretary-ed-miliband-sets-out-his-priorities-for-the-department",
+      "https://www.gbe.gov.uk/structure-and-governance",
+      "https://www.theguardian.com/business/2025/jun/11/gb-energy-83bn-of-funding-raided-to-pay-for-small-nuclear-reactors"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.gov.uk/government/news/energy-secretary-ed-miliband-sets-out-his-priorities-for-the-department",
+      "outcome": "https://www.gbe.gov.uk/structure-and-governance"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "End the de facto ban on onshore wind in England",
+    "description": "Labour's 2024 manifesto promised to end the restriction in place since 2015, and he had announced the policy as shadow energy secretary.",
+    "date_made": "2024-06",
+    "category": "Energy",
+    "status": "kept",
+    "confidence_score": 0.88,
+    "reasoning": "On 8 July 2024, three days after he took office, the government published a policy statement removing the planning tests that had amounted to a ban. The change took effect immediately. The verdict covers the rule change, not the number of wind farms built since.",
+    "key_evidence": [
+      "Policy statement of 8 July 2024 removed the de facto ban",
+      "The Guardian reported that the promise was in the manifesto and had been trailed by him in opposition"
+    ],
+    "source_url": [
+      "https://www.theguardian.com/environment/article/2024/jul/08/labour-lifts-ban-onshore-windfarms-planning-policy",
+      "https://www.gov.uk/government/publications/policy-statement-on-onshore-wind/policy-statement-on-onshore-wind"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.theguardian.com/environment/article/2024/jul/08/labour-lifts-ban-onshore-windfarms-planning-policy",
+      "outcome": "https://www.gov.uk/government/publications/policy-statement-on-onshore-wind/policy-statement-on-onshore-wind"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Lower average household energy bills by 300 pounds by 2030",
+    "description": "As Energy Secretary he pledged that average energy bills would be 300 pounds lower by 2030.",
+    "date_made": "2025-10",
+    "category": "Energy",
+    "status": "in_progress",
+    "confidence_score": 0.6,
+    "reasoning": "The 2030 deadline has not been reached, so the pledge cannot be judged kept or broken. Bills have moved the other way so far: the regulator Ofgem announced a 26% rise in the price cap for January to March 2027. He argued that clean power is the way to bring bills down, while the Conservatives and Reform UK said the pledge would not be met. He left the energy post in July 2026.",
+    "key_evidence": [
+      "The BBC reported the pledge in October 2025, when bills had just risen by 2%",
+      "Ofgem: energy prices rise by 26% for a typical household from 1 January 2027"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/ckgzn1vx701o",
+      "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.co.uk/news/articles/ckgzn1vx701o",
+      "outcome": "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027"
+    }
+  }
+]

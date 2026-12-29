@@ -1,0 +1,170 @@
+[
+  {
+    "id": "work-1",
+    "role": "Chancellor of the Exchequer",
+    "organization": "HM Treasury",
+    "start_date": "2026-07-20",
+    "end_date": null,
+    "description": "Appointed in Andy Burnham's first cabinet; presented his first Budget on 28 October 2026.",
+    "source_url": [
+      "https://www.gov.uk/government/people/john-healey",
+      "https://www.gov.uk/government/news/ministerial-appointments-july-2026"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Secretary of State for Defence",
+    "organization": "Ministry of Defence",
+    "start_date": "2024-07-05",
+    "end_date": "2026-06-11",
+    "description": "Defence Secretary in Sir Keir Starmer's government until his resignation over military spending.",
+    "source_url": [
+      "https://www.gov.uk/government/people/john-healey",
+      "https://www.bbc.co.uk/news/articles/c9w2lkd29l8o"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of Parliament for Rawmarsh and Conisbrough",
+    "organization": "House of Commons",
+    "start_date": "2024-07-04",
+    "end_date": null,
+    "description": "Represents the seat created when the Wentworth and Dearne constituency was redrawn.",
+    "source_url": [
+      "https://www.gov.uk/government/people/john-healey"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Shadow Secretary of State for Defence",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2020-04",
+    "end_date": "2024-05",
+    "description": "Opposition spokesperson on defence under Sir Keir Starmer.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Shadow Secretary of State for Health",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2010-10",
+    "end_date": "2011-10",
+    "description": "Opposition spokesperson on health.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Minister of State for Housing",
+    "organization": "Department for Communities and Local Government",
+    "start_date": "2009-06",
+    "end_date": "2010-05",
+    "description": "Housing minister until the 2010 general election.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Minister of State for Local Government",
+    "organization": "Department for Communities and Local Government",
+    "start_date": "2007-06",
+    "end_date": "2009-06",
+    "description": "Local government minister in Gordon Brown's government.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Financial Secretary to the Treasury",
+    "organization": "HM Treasury",
+    "start_date": "2005-05",
+    "end_date": "2007-06",
+    "description": "Treasury minister.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "work-9",
+    "role": "Economic Secretary to the Treasury",
+    "organization": "HM Treasury",
+    "start_date": "2002-05",
+    "end_date": "2005-05",
+    "description": "Treasury minister.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "work-10",
+    "role": "Parliamentary Under-Secretary of State for Adult Skills",
+    "organization": "Department for Education and Skills",
+    "start_date": "2001-06",
+    "end_date": "2002-05",
+    "description": "First ministerial post.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography",
+      "https://www.gov.uk/government/people/john-healey"
+    ]
+  },
+  {
+    "id": "work-11",
+    "role": "Parliamentary Private Secretary to the Chancellor of the Exchequer",
+    "organization": "HM Treasury",
+    "start_date": "1999",
+    "end_date": "2001",
+    "description": "Parliamentary aide to the Chancellor.",
+    "source_url": [
+      "https://www.gov.uk/government/people/john-healey"
+    ]
+  },
+  {
+    "id": "work-12",
+    "role": "Member of Parliament for Wentworth and Dearne",
+    "organization": "House of Commons",
+    "start_date": "2010-05",
+    "end_date": "2024-05",
+    "description": "Elected at four general elections.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "work-13",
+    "role": "Member of Parliament for Wentworth",
+    "organization": "House of Commons",
+    "start_date": "1997-05",
+    "end_date": "2010-05",
+    "description": "Elected at three general elections.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "work-14",
+    "role": "Shadow Secretary of State for Housing",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2016-10",
+    "end_date": "2020-04",
+    "description": "Opposition spokesperson on housing under Jeremy Corbyn.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  },
+  {
+    "id": "work-15",
+    "role": "Shadow Minister for Housing and Planning",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2015-09",
+    "end_date": "2016-06",
+    "description": "Opposition spokesperson on housing and planning.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/400/Biography"
+    ]
+  }
+]

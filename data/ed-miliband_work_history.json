@@ -1,0 +1,138 @@
+[
+  {
+    "id": "work-1",
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "organization": "Foreign, Commonwealth and Development Office",
+    "start_date": "2026-07-20",
+    "end_date": null,
+    "description": "Appointed Foreign Secretary in Andy Burnham's first cabinet.",
+    "source_url": [
+      "https://www.gov.uk/government/people/ed-miliband",
+      "https://www.gov.uk/government/news/ministerial-appointments-july-2026"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Secretary of State for Energy Security and Net Zero",
+    "organization": "Department for Energy Security and Net Zero",
+    "start_date": "2024-07-05",
+    "end_date": "2026-07-20",
+    "description": "Energy Secretary throughout Sir Keir Starmer's government.",
+    "source_url": [
+      "https://www.gov.uk/government/people/ed-miliband"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Shadow Secretary of State for Energy Security and Net Zero",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2023-09",
+    "end_date": "2024-05",
+    "description": "Opposition spokesperson on energy.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1510/Biography"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Leader of the Labour Party and Leader of the Opposition",
+    "organization": "Labour Party",
+    "start_date": "2010-09-25",
+    "end_date": "2015-05-08",
+    "description": "Elected leader in September 2010; resigned the day after the 2015 general election.",
+    "source_url": [
+      "https://www.gov.uk/government/people/ed-miliband",
+      "https://members-api.parliament.uk/api/Members/1510/Biography"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Secretary of State for Energy and Climate Change",
+    "organization": "Department of Energy and Climate Change",
+    "start_date": "2008-10",
+    "end_date": "2010-05",
+    "description": "Held the post until the 2010 general election.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1510/Biography"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Minister for the Cabinet Office and Chancellor of the Duchy of Lancaster",
+    "organization": "Cabinet Office",
+    "start_date": "2007-06",
+    "end_date": "2008-10",
+    "description": "First cabinet post.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1510/Biography"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Parliamentary Secretary",
+    "organization": "Cabinet Office",
+    "start_date": "2006-05",
+    "end_date": "2007-06",
+    "description": "First ministerial post.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1510/Biography"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Member of Parliament for Doncaster North",
+    "organization": "House of Commons",
+    "start_date": "2005-05",
+    "end_date": null,
+    "description": "Elected in 2005 and re-elected at every general election since.",
+    "source_url": [
+      "https://www.gov.uk/government/people/ed-miliband",
+      "https://electionresults.parliament.uk/members/1510"
+    ]
+  },
+  {
+    "id": "work-9",
+    "role": "Visiting lecturer in government",
+    "organization": "Harvard University",
+    "start_date": "2003",
+    "end_date": "2004",
+    "description": "Sabbatical year from his work as an adviser to Gordon Brown.",
+    "source_url": [
+      "https://www.gov.uk/government/people/ed-miliband",
+      "https://theweek.com/ed-miliband/61625/ed-miliband-the-labour-leader-who-beat-his-brother-to-the-top"
+    ]
+  },
+  {
+    "id": "work-10",
+    "role": "Speechwriter and researcher for Harriet Harman, then for Gordon Brown",
+    "organization": "Labour Party",
+    "start_date": "1993",
+    "end_date": "2003",
+    "description": "Political adviser, after a short period in television journalism, until a sabbatical year that began in 2003.",
+    "source_url": [
+      "https://theweek.com/ed-miliband/61625/ed-miliband-the-labour-leader-who-beat-his-brother-to-the-top"
+    ]
+  },
+  {
+    "id": "work-11",
+    "role": "Shadow Secretary of State for Climate Change and Net Zero",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2021-11",
+    "end_date": "2023-09",
+    "description": "Opposition spokesperson on climate policy.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1510/Biography"
+    ]
+  },
+  {
+    "id": "work-12",
+    "role": "Shadow Secretary of State for Business, Energy and Industrial Strategy",
+    "organization": "Official Opposition (Labour Party)",
+    "start_date": "2020-04",
+    "end_date": "2021-11",
+    "description": "Return to the opposition front bench under Sir Keir Starmer.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/1510/Biography"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Two votes of no confidence in the Scottish Parliament",
+    "period": "2020-2021",
+    "category": "Conduct in office",
+    "description": "Swinney survived two votes of no confidence as Deputy First Minister. The first, in August 2020, followed the downgrading of 125,000 teacher estimates after exams were cancelled in the pandemic; he apologised and had the grades reissued. The second, in March 2021, concerned the release of legal advice to the inquiry into the government's handling of complaints against Alex Salmond; he called the motion entirely baseless. The Scottish Greens voted with the SNP both times.",
+    "status": "resolved",
+    "key_facts": [
+      "August 2020: motion defeated by 67 votes to 58",
+      "March 2021: motion defeated by 65 votes to 57"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/uk-scotland-scotland-politics-53760012",
+      "https://www.heraldscotland.com/news/18649644.swinney-survives-no-confidence-vote-branded-serial-failure/",
+      "https://www.bbc.co.uk/news/uk-scotland-scotland-politics-56347694"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Remark that Scots would lose their pensions",
+    "period": "2026",
+    "category": "Public statements",
+    "description": "In October 2026 Swinney told MSPs that people in Scotland were going to lose their pensions, in reply to the UK government's plan to change the triple lock on the state pension. Opposition parties said he had misled Parliament and asked him to correct the record. Swinney said his meaning was a loss compared with keeping the triple lock and that he had nothing to explain. He referred himself to the independent advisers on the ministerial code and reported their decision that no investigation was required.",
+    "status": "resolved",
+    "key_facts": [
+      "Remark made at First Minister's Questions in October 2026",
+      "Independent advisers decided that no investigation was required"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c9kgjym2me44o",
+      "https://www.holyrood.com/news/view,john-swinney-ive-nothing-to-explain-to-parliament-over-pension-comments"
+    ]
+  }
+]

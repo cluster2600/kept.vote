@@ -1,0 +1,90 @@
+[
+  {
+    "id": "elec-1",
+    "election": "General election 2024 (Doncaster North)",
+    "date": "2024-07-04",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected",
+    "vote_share": "52.4%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/1510"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "General election 2019 (Doncaster North)",
+    "date": "2019-12-12",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected",
+    "vote_share": "38.7%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/1510"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "General election 2017 (Doncaster North)",
+    "date": "2017-06-08",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected",
+    "vote_share": "60.8%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/1510"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "General election 2015 (as Labour leader)",
+    "date": "2015-05-07",
+    "role_sought": "Prime Minister",
+    "result": "Not elected; Labour was defeated and he resigned as leader",
+    "vote_share": "",
+    "source_url": [
+      "https://www.theguardian.com/politics/2015/may/08/ed-miliband-to-resign-as-labour-leader"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "General election 2015 (Doncaster North)",
+    "date": "2015-05-07",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected",
+    "vote_share": "52.4%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/1510"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Labour Party leadership election 2010",
+    "date": "2010-09-25",
+    "role_sought": "Leader of the Labour Party",
+    "result": "Elected in the final round against David Miliband",
+    "vote_share": "50.7%",
+    "source_url": [
+      "https://www.theguardian.com/politics/2010/sep/25/ed-miliband-labour-leader"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "General election 2010 (Doncaster North)",
+    "date": "2010-05-06",
+    "role_sought": "Member of Parliament",
+    "result": "Re-elected",
+    "vote_share": "47.3%",
+    "source_url": [
+      "https://electionresults.parliament.uk/members/1510"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "General election 2005 (Doncaster North)",
+    "date": "2005-05-05",
+    "role_sought": "Member of Parliament",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://www.gov.uk/government/people/ed-miliband"
+    ]
+  }
+]

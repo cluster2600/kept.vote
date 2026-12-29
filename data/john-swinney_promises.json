@@ -1,0 +1,101 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Scrap peak rail fares from 1 September 2025",
+    "description": "In his programme for government of May 2025, Swinney said peak fares on ScotRail trains would be scrapped for good from 1 September 2025. An earlier trial had been ended by his government in September 2024.",
+    "date_made": "2025-05-06",
+    "category": "Transport",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "ScotRail stopped charging higher fares at peak times on 1 September 2025. In March 2026 the BBC's review of the SNP's record listed peak rail fares as abolished.",
+    "key_evidence": [
+      "Announced to MSPs on 6 May 2025",
+      "Peak and off-peak fares aligned from September 2025"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c8x8xe2140jo",
+      "https://www.bbc.co.uk/news/articles/c98lzygd5vjo",
+      "https://www.bbc.co.uk/news/articles/c0rxnp11y7yo"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.co.uk/news/articles/c8x8xe2140jo",
+      "outcome": "https://www.bbc.co.uk/news/articles/c98lzygd5vjo"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "End NHS waits of more than a year by March 2026",
+    "description": "Swinney's government set out extra funding to cut hospital waiting times in Scotland, with the aim of ending waits of more than a year by March 2026. The date used here is that of the BBC report citing the target.",
+    "date_made": "2025-11-03",
+    "category": "Health",
+    "status": "broken",
+    "confidence_score": 0.8,
+    "reasoning": "The target date passed with waits of more than a year still on the lists, and the BBC noted in its analysis of the SNP's 2026 manifesto that the target had not been met. At 31 October 2026 Public Health Scotland still counted 11,779 outpatient waits and 14,828 inpatient or day-case waits of over 52 weeks. The agency also noted a general reduction in outpatient waits of over 52 weeks during the past year.",
+    "key_evidence": [
+      "Aim: no waits of more than a year by March 2026",
+      "11,779 outpatient waits over 52 weeks at 31 October 2026",
+      "14,828 inpatient or day-case waits over 52 weeks at 31 October 2026"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c3dn0mg7k1yo",
+      "https://www.publichealthscotland.scot/media/41614/2026-11-24-wt-ipdcop-summary.pdf",
+      "https://www.bbc.co.uk/news/articles/c0q998dzwz2o"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.co.uk/news/articles/c3dn0mg7k1yo",
+      "outcome": "https://www.publichealthscotland.scot/media/41614/2026-11-24-wt-ipdcop-summary.pdf"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Open walk-in GP clinics at 15 sites, then across Scotland",
+    "description": "At the SNP conference of October 2025 Swinney said a walk-in GP service would begin at 15 sites and then expand across the country.",
+    "date_made": "2025-10-13",
+    "category": "Health",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "By August 2026 Swinney had opened the 11th centre and announced further locations, so the first 15 sites were not yet all reported open. No later count was found in the sources consulted.",
+    "key_evidence": [
+      "15 initial sites announced in October 2025",
+      "11th centre opened in August 2026"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/ceq052d1ypeo",
+      "https://www.bbc.co.uk/news/articles/ckgw7x4k3jzo"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.co.uk/news/articles/ceq052d1ypeo",
+      "outcome": "https://www.bbc.co.uk/news/articles/ckgw7x4k3jzo"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Cap single bus fares at £2 across Scotland by the end of the parliamentary term",
+    "description": "The SNP's 2026 manifesto, under Swinney as First Minister, pledged a £2 cap on every single bus journey in the country by the end of the parliamentary term.",
+    "date_made": "2026-04-16",
+    "category": "Transport",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "The cap applied first in the Highlands and islands and was extended in September 2026 to 12 council areas in the west of Scotland. No date has been given for the rest of the country, and the term still has several years to run.",
+    "key_evidence": [
+      "Manifesto pledge covering every journey in the country",
+      "In force in the Highlands and islands and in the west of Scotland by September 2026"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/ce8ey84nzr6o",
+      "https://www.bbc.co.uk/news/articles/cy0zydnl8x7o"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-29",
+      "commitment": "https://www.bbc.co.uk/news/articles/ce8ey84nzr6o",
+      "outcome": "https://www.bbc.co.uk/news/articles/cy0zydnl8x7o"
+    }
+  }
+]

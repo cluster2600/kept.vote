@@ -1,0 +1,138 @@
+[
+  {
+    "id": "work-1",
+    "role": "First Minister of Scotland",
+    "organization": "Scottish Government",
+    "start_date": "2024-05-07",
+    "end_date": null,
+    "description": "Heads the Scottish Government. Reappointed in May 2026 after the Scottish Parliament election.",
+    "source_url": [
+      "https://www.gov.scot/about/who-runs-government/first-minister/",
+      "https://www.gov.scot/about/who-runs-government/cabinet-and-ministers/people/john-swinney-msp/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Leader of the Scottish National Party",
+    "organization": "Scottish National Party (SNP)",
+    "start_date": "2024-05-06",
+    "end_date": null,
+    "description": "Second period as party leader.",
+    "source_url": [
+      "https://www.parliament.scot/msps/current-and-previous-msps/john-swinney",
+      "https://www.bbc.com/news/articles/c72pk2qpqevo"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of the Scottish Parliament for Perthshire North",
+    "organization": "Scottish Parliament",
+    "start_date": "2011-05-05",
+    "end_date": null,
+    "description": "Constituency member.",
+    "source_url": [
+      "https://www.parliament.scot/msps/current-and-previous-msps/john-swinney"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Deputy First Minister and Cabinet Secretary for Covid Recovery",
+    "organization": "Scottish Government",
+    "start_date": "2021-05-19",
+    "end_date": "2023-03-28",
+    "description": "Coordinated the recovery from the Covid pandemic. He left the government when Nicola Sturgeon stood down.",
+    "source_url": [
+      "https://www.parliament.scot/msps/current-and-previous-msps/john-swinney"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Deputy First Minister and Cabinet Secretary for Education and Skills",
+    "organization": "Scottish Government",
+    "start_date": "2016-05-18",
+    "end_date": "2021-05-18",
+    "description": "In charge of schools and education policy.",
+    "source_url": [
+      "https://www.parliament.scot/msps/current-and-previous-msps/john-swinney"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Deputy First Minister and Cabinet Secretary for Finance, Constitution and Economy",
+    "organization": "Scottish Government",
+    "start_date": "2014-11-21",
+    "end_date": "2016-05-18",
+    "description": "Appointed deputy by Nicola Sturgeon while keeping the finance brief.",
+    "source_url": [
+      "https://www.parliament.scot/msps/current-and-previous-msps/john-swinney",
+      "https://www.theguardian.com/politics/2014/nov/21/nicola-sturgeon-scottish-cabinet-equal-gender-balance"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Cabinet Secretary for Finance, Employment and Sustainable Growth",
+    "organization": "Scottish Government",
+    "start_date": "2011-05-25",
+    "end_date": "2014-11-21",
+    "description": "Finance post in the second government of Alex Salmond.",
+    "source_url": [
+      "https://www.parliament.scot/msps/current-and-previous-msps/john-swinney"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Cabinet Secretary for Finance and Sustainable Growth",
+    "organization": "Scottish Government",
+    "start_date": "2007-05-17",
+    "end_date": "2011-05-25",
+    "description": "First ministerial post, in the first SNP government.",
+    "source_url": [
+      "https://www.parliament.scot/msps/current-and-previous-msps/john-swinney"
+    ]
+  },
+  {
+    "id": "work-9",
+    "role": "Leader of the Scottish National Party",
+    "organization": "Scottish National Party (SNP)",
+    "start_date": "2000-09-26",
+    "end_date": "2004-09-03",
+    "description": "First period as party leader. He announced his resignation in June 2004 after the European election.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/628/Biography",
+      "https://news.bbc.co.uk/2/hi/uk_news/scotland/3828657.stm"
+    ]
+  },
+  {
+    "id": "work-10",
+    "role": "Member of the Scottish Parliament for North Tayside",
+    "organization": "Scottish Parliament",
+    "start_date": "1999-05-06",
+    "end_date": "2011-03-22",
+    "description": "Member since the first election to the Scottish Parliament.",
+    "source_url": [
+      "https://www.parliament.scot/msps/current-and-previous-msps/john-swinney"
+    ]
+  },
+  {
+    "id": "work-11",
+    "role": "Deputy Leader of the Scottish National Party",
+    "organization": "Scottish National Party (SNP)",
+    "start_date": "1998",
+    "end_date": "2000",
+    "description": "Deputy leader of the party until he became leader.",
+    "source_url": [
+      "https://www.gov.scot/about/who-runs-government/cabinet-and-ministers/people/john-swinney-msp/"
+    ]
+  },
+  {
+    "id": "work-12",
+    "role": "Member of Parliament for North Tayside",
+    "organization": "House of Commons",
+    "start_date": "1997-05-01",
+    "end_date": "2001-06-07",
+    "description": "Sat at Westminster for one term, from 1999 alongside his seat in the Scottish Parliament.",
+    "source_url": [
+      "https://members-api.parliament.uk/api/Members/628/Biography"
+    ]
+  }
+]

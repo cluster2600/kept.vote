@@ -1,0 +1,55 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Great British Energy Act 2025",
+    "year": "2025",
+    "area": "Energy",
+    "description": "Act of 15 May 2025 establishing Great British Energy as a publicly owned and operationally independent energy company, a policy he led as Energy Secretary. In April 2025, before it was passed, he announced an amendment intended to keep forced labour out of the company's supply chains.",
+    "source_url": [
+      "https://www.gbe.gov.uk/structure-and-governance",
+      "https://www.bbc.co.uk/news/articles/c5yrg7pkzpxo"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Clean Power 2030 Action Plan",
+    "year": "2024",
+    "area": "Energy",
+    "description": "Government plan of December 2024, with a foreword by him, for clean sources to produce at least 95% of Great Britain's electricity generation by 2030, against 60% in 2023.",
+    "source_url": [
+      "https://www.gov.uk/government/publications/clean-power-2030-action-plan/clean-power-2030-action-plan-a-new-era-of-clean-electricity-main-report"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Climate Change Act 2008",
+    "year": "2008",
+    "area": "Climate",
+    "description": "Act of 26 November 2008 setting a legal duty to cut the United Kingdom's greenhouse gas emissions by at least 80% by 2050 compared with 1990. He was Energy and Climate Change Secretary when it was passed and had announced the increase of its target from 60% in October 2008.",
+    "source_url": [
+      "https://www.legislation.gov.uk/ukpga/2008/27/section/1/enacted",
+      "https://www.gov.uk/government/people/ed-miliband",
+      "https://news.bbc.co.uk/2/hi/uk_news/politics/7673748.stm"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Labour Party reform of trade union links and leadership elections",
+    "year": "2014",
+    "area": "Party organisation",
+    "description": "Party rule changes he proposed in 2013 and a special conference approved on 1 March 2014. They introduced one member, one vote for leadership elections and ended the automatic affiliation of union members.",
+    "source_url": [
+      "https://www.bbc.co.uk/news/uk-politics-26381922"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Carbon capture requirement for new coal power stations (announcement)",
+    "year": "2009",
+    "area": "Energy",
+    "description": "Policy announced in April 2009 as Energy and Climate Change Secretary under which new coal-fired power stations would have to be fitted with carbon capture technology.",
+    "source_url": [
+      "https://www.theguardian.com/environment/2009/apr/24/energy-coal-carbon-capture-environment"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Resignation over defence spending",
+    "period": "2026",
+    "category": "Defence",
+    "description": "He resigned as Defence Secretary on 11 June 2026, saying the proposed settlement for the Defence Investment Plan fell well short of what defence and the country required. The Prime Minister, Sir Keir Starmer, replied that the plan would deliver an unprecedented increase in defence spending in a sustainable and fair way, without irresponsible borrowing. He became Chancellor under Andy Burnham in July 2026.",
+    "status": "political",
+    "key_facts": [
+      "The armed forces minister, Al Carns, resigned the same day",
+      "Reports put the planned increase at 13.5 billion pounds over four years against 28 billion requested by the department",
+      "In October 2026 he announced as Chancellor that the plan would be fully funded, partly by cuts to other departments' capital budgets"
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/articles/c9w2lkd29l8o",
+      "https://www.independent.co.uk/news/uk/politics/john-healey-resigns-starmer-defence-plan-labour-leadership-b2993955.html"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Royal Air Force surveillance flights over Gaza",
+    "period": "2025",
+    "category": "Defence and foreign policy",
+    "description": "As Defence Secretary he was questioned about hundreds of British surveillance flights over Gaza and the sharing of intelligence with Israel. He said the flights served only to help find hostages, that only information on hostage rescue was passed on, and that this was consistent with legal obligations. The investigative outlet Declassified UK said there was no evidence that the flights had located any hostages.",
+    "status": "political",
+    "key_facts": [
+      "He set out the limits of the mandate in a letter to the chair of the Commons Defence Committee, reported in August 2025",
+      "Declassified UK counted more than 500 flights by June 2025"
+    ],
+    "source_url": [
+      "https://ukdefencejournal.org.uk/britain-insists-gaza-flights-solely-for-hostage-rescue/",
+      "https://www.declassifieduk.org/uk-defence-secretary-walks-away-from-gaza-spy-flight-questions/"
+    ]
+  }
+]
