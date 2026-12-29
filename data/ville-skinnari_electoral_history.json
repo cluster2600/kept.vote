@@ -18,5 +18,25 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Ville_Skinnari"
     ]
+  },
+  {
+    "id": 3,
+    "election": "2012 Lahti municipal election",
+    "date": "2012-10-28",
+    "result": "1,005 votes received",
+    "detail": "Constituency: Lahti.",
+    "source_url": [
+      "http://vaalit.yle.fi/tulospalvelu/2012/kuntavaalit/kunnat/lahti_ehdokkaat_vertauslukujarjestyksessa_6_398.html"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "2017 Lahti municipal election",
+    "date": "2017-04-09",
+    "result": "1,882 votes received",
+    "detail": "Constituency: Lahti.",
+    "source_url": [
+      "https://vaalit.yle.fi/tulospalvelu/kv2017/vaalipiiri/6/kunta/398"
+    ]
   }
 ]

@@ -8,5 +8,15 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Niels_Paarup-Petersen"
     ]
+  },
+  {
+    "id": 2,
+    "election": "2026 Swedish general election",
+    "date": "2026-09-13",
+    "role_sought": "Member of the Swedish Riksdag",
+    "result": "Elected",
+    "source_url": [
+      "https://data.riksdagen.se/personlista/?iid=1512b21b-9312-41bc-80ed-f4f0e58f1de4&utformat=json"
+    ]
   }
 ]

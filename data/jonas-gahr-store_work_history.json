@@ -39,5 +39,52 @@
     "source_url": [
       "https://www.regjeringen.no/en/dep/smk/organization-map/prime-minister-jonas-gahr-store/id2877186/"
     ]
+  },
+  {
+    "id": 5,
+    "role": "Member of the Parliament of Norway",
+    "organization": "2017–2021 term of the Storting",
+    "start_date": "2017-10-01",
+    "end_date": "2021-09-30",
+    "description": "Parliamentary group: Norwegian Labour Party. Constituency: Oslo.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=JGS&tab=Biography"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Member of the Parliament of Norway",
+    "organization": "2013–2017 term of the Storting",
+    "start_date": "2013-10-01",
+    "end_date": "2017-09-30",
+    "description": "Parliamentary group: Norwegian Labour Party. Constituency: Oslo.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=JGS&tab=Biography"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Member of the Parliament of Norway",
+    "organization": "2009–2013 term of the Storting",
+    "start_date": "2009-10-01",
+    "end_date": "2013-09-30",
+    "description": "Parliamentary group: Norwegian Labour Party. Constituency: Oslo.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=JGS&tab=Biography"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "State Secretary",
+    "organization": "Stoltenberg's First Cabinet",
+    "start_date": "2000-03-17",
+    "end_date": "2001-10-19",
+    "category": "government",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=JGS&tab=Biography"
+    ]
   }
 ]

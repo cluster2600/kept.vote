@@ -18,5 +18,27 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Dara_Calleary"
     ]
+  },
+  {
+    "id": 3,
+    "election": "2011 Irish general election",
+    "date": "2011-02-25",
+    "role_sought": "Teachta Dála",
+    "result": "Elected",
+    "detail": "Constituency: Mayo.",
+    "source_url": [
+      "https://www.oireachtas.ie/en/members/member/Dara-Calleary.D.2007-06-14"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "2020 Irish general election",
+    "date": "2020-02-08",
+    "role_sought": "Teachta Dála",
+    "result": "Elected",
+    "detail": "Constituency: Mayo.",
+    "source_url": [
+      "https://www.oireachtas.ie/en/members/member/Dara-Calleary.D.2007-06-14"
+    ]
   }
 ]

@@ -8,5 +8,38 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Patrick_O%27Donovan"
     ]
+  },
+  {
+    "id": 2,
+    "election": "2011 Irish general election",
+    "date": "2011-02-25",
+    "role_sought": "Teachta Dála",
+    "result": "Elected",
+    "detail": "Constituency: Limerick.",
+    "source_url": [
+      "https://www.oireachtas.ie/en/members/member/Patrick-O'Donovan.D.2011-03-09"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "2020 Irish general election",
+    "date": "2020-02-08",
+    "role_sought": "Teachta Dála",
+    "result": "Elected",
+    "detail": "Constituency: Limerick County.",
+    "source_url": [
+      "https://www.oireachtas.ie/en/members/member/Patrick-O'Donovan.D.2011-03-09"
+    ]
+  },
+  {
+    "id": 4,
+    "election": "2024 Irish general election",
+    "date": "2024-11-29",
+    "role_sought": "Teachta Dála",
+    "result": "Elected",
+    "detail": "Constituency: Limerick County.",
+    "source_url": [
+      "https://www.oireachtas.ie/en/members/member/Patrick-O'Donovan.D.2011-03-09"
+    ]
   }
 ]

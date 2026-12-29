@@ -28,5 +28,25 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Anders_Adlercreutz"
     ]
+  },
+  {
+    "id": 4,
+    "election": "2012 Kirkkonummi municipal election",
+    "date": "2012-10-28",
+    "result": "289 votes received",
+    "detail": "Constituency: Kirkkonummi.",
+    "source_url": [
+      "http://vaalit.yle.fi/tulospalvelu/2012/kuntavaalit/kunnat/kirkkonummi_ehdokkaat_vertauslukujarjestyksessa_2_257.html"
+    ]
+  },
+  {
+    "id": 5,
+    "election": "2017 Kirkkonummi municipal election",
+    "date": "2017-04-09",
+    "result": "1,775 votes received",
+    "detail": "Constituency: Kirkkonummi.",
+    "source_url": [
+      "https://vaalit.yle.fi/tulospalvelu/kv2017/vaalipiiri/2/kunta/257"
+    ]
   }
 ]

@@ -8,5 +8,26 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Nina_Warken"
     ]
+  },
+  {
+    "id": 2,
+    "election": "2017 German federal election",
+    "date": "2017-09-24",
+    "role_sought": "Member of the German Bundestag",
+    "result": "Elected",
+    "source_url": [
+      "https://www.bundestag.de/abgeordnete/biografien/W/warken_nina/583208"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "2021 German federal election",
+    "date": "2021-09-26",
+    "role_sought": "Member of the German Bundestag",
+    "result": "Elected",
+    "detail": "Constituency: Odenwald – Tauber.",
+    "source_url": [
+      "https://www.bundestag.de/abgeordnete/biografien/W/warken_nina-858188"
+    ]
   }
 ]

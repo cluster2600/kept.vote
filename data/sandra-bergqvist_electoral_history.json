@@ -8,5 +8,15 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Sandra_Bergqvist"
     ]
+  },
+  {
+    "id": 2,
+    "election": "2012 Pargas municipal election",
+    "date": "2012-10-28",
+    "result": "292 votes received",
+    "detail": "Constituency: Pargas.",
+    "source_url": [
+      "http://vaalit.yle.fi/tulospalvelu/2012/kuntavaalit/kunnat/parainen_ehdokkaat_vertauslukujarjestyksessa_3_445.html"
+    ]
   }
 ]

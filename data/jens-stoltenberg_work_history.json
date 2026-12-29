@@ -50,5 +50,53 @@
     "source_url": [
       "https://www.regjeringen.no/en/dep/fin/about-the-ministry/minister-of-finance-jens-stoltenberg/id3086196/"
     ]
+  },
+  {
+    "id": 6,
+    "role": "Member of the Parliament of Norway",
+    "organization": "1993–1997 term of the Storting",
+    "start_date": "1993-10-01",
+    "end_date": "1997-09-30",
+    "description": "Parliamentary group: Norwegian Labour Party. Constituency: Oslo.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=JES&tab=Biography"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Deputy member of the Parliament of Norway",
+    "organization": "1989–1993 term of the Storting",
+    "start_date": "1989",
+    "end_date": "1993",
+    "description": "Parliamentary group: Norwegian Labour Party. Constituency: Oslo.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=JES&tab=Biography"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Member of the Parliament of Norway",
+    "organization": "2001–2005 term of the Storting",
+    "start_date": "2001-10-01",
+    "end_date": "2005-09-30",
+    "description": "Parliamentary group: Norwegian Labour Party. Constituency: Oslo.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=JES&tab=Biography"
+    ]
+  },
+  {
+    "id": 9,
+    "role": "Member of the Parliament of Norway",
+    "organization": "2009–2013 term of the Storting",
+    "start_date": "2009-10-01",
+    "end_date": "2013-09-30",
+    "description": "Parliamentary group: Norwegian Labour Party. Constituency: Oslo.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=JES&tab=Biography"
+    ]
   }
 ]

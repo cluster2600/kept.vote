@@ -6,5 +6,23 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Claude_Wiseler"
     ]
+  },
+  {
+    "id": 2,
+    "institution": "Sorbonne Nouvelle-Paris 3",
+    "qualification": "Licence",
+    "years": "1983",
+    "source_url": [
+      "https://wdocs-pub.chd.lu/biographies/151_biography_fr.pdf"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "Paris-Sorbonne University - Paris IV",
+    "qualification": "Doctorate in France",
+    "years": "1989",
+    "source_url": [
+      "https://wdocs-pub.chd.lu/biographies/151_biography_fr.pdf"
+    ]
   }
 ]

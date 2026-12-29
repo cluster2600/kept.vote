@@ -7,5 +7,22 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Niki_Kerameus"
     ]
+  },
+  {
+    "id": 2,
+    "institution": "Panthéon-Assas University Paris",
+    "qualification": "Bachelor's degree",
+    "field": "Jurisprudence",
+    "source_url": [
+      "https://metiniki.gr/poia-eimai"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "Harvard Law School",
+    "qualification": "Master of Laws",
+    "source_url": [
+      "https://metiniki.gr/poia-eimai"
+    ]
   }
 ]

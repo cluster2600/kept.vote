@@ -40,5 +40,54 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/List_of_foreign_recipients_of_the_L%C3%A9gion_d%27Honneur_by_country"
     ]
+  },
+  {
+    "id": 1,
+    "honor": "Knight of the Order of the Elephant",
+    "year": 2018,
+    "source_url": [
+      "https://www.legiondhonneur.fr/fr/actualites/les-insignes-de-lordre-de-lelephant-demmanuel-macron-deposes-au-musee/1774/2"
+    ]
+  },
+  {
+    "id": 2,
+    "honor": "Knight of the Seraphim",
+    "year": 2024,
+    "source_url": [
+      "https://www.kungahuset.se/arkiv/nyheter/2024-01-31-statsbesok-fran-frankrike"
+    ]
+  },
+  {
+    "id": 3,
+    "honor": "Knight Grand Cross of the Order of St. Olav‎",
+    "awarded_by": "Harald V of Norway",
+    "year": 2025,
+    "source_url": [
+      "https://www.vg.no/rampelys/i/4Bad6a/det-franske-presidentparet-faar-kongelige-utmerkelser"
+    ]
+  },
+  {
+    "id": 4,
+    "honor": "Gold Olympic Order",
+    "year": 2024,
+    "source_url": [
+      "https://www.olympics.com/cio/news/l-ordre-olympique-decerne-au-president-de-la-republique-francaise-emmanuel-macron"
+    ]
+  },
+  {
+    "id": 5,
+    "honor": "Grand Cross of the Order of Saint-Charles",
+    "year": 2025,
+    "source_url": [
+      "https://journaldemonaco.gouv.mc/fr/Journaux/2025/Journal-8751/Ordonnance-Souveraine-n-11.265-du-7-juin-2025-portant-elevation-dans-l-Ordre-de-Saint-Charles"
+    ]
+  },
+  {
+    "id": 6,
+    "honor": "Award of the Peace of Westphalia",
+    "year": 2024,
+    "source_url": [
+      "https://www.wirtschaftliche-gesellschaft.de/internationaler-preis-des-westfaelischen-friedens/preistraeger/2024"
+    ]
   }
 ]

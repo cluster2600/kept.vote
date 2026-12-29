@@ -64,5 +64,29 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Darragh_O%27Brien"
     ]
+  },
+  {
+    "id": 7,
+    "role": "Teachta Dála",
+    "organization": "30th Dáil",
+    "start_date": "2007-06-14",
+    "end_date": "2011-02-01",
+    "description": "Parliamentary group: Fianna Fáil. Constituency: Dublin North.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.oireachtas.ie/en/members/member/Darragh-O'Brien.D.2007-06-14"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Teachta Dála",
+    "organization": "33rd Dáil",
+    "start_date": "2020-02-08",
+    "end_date": "2024-11-08",
+    "description": "Parliamentary group: Fianna Fáil. Constituency: Dublin Fingal.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.oireachtas.ie/en/members/member/Darragh-O'Brien.D.2007-06-14"
+    ]
   }
 ]

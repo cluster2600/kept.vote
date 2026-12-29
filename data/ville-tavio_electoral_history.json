@@ -18,5 +18,15 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Ville_Tavio"
     ]
+  },
+  {
+    "id": 3,
+    "election": "2017 Turku municipal election",
+    "date": "2017-04-09",
+    "result": "2,102 votes received",
+    "detail": "Constituency: Turku.",
+    "source_url": [
+      "https://vaalit.yle.fi/tulospalvelu/kv2017/vaalipiiri/3/kunta/853"
+    ]
   }
 ]

@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": 1,
+    "election": "2023 Luxembourg general election",
+    "date": "2023-10-08",
+    "role_sought": "Member of parliament",
+    "result": "Elected",
+    "detail": "Constituency: Est.",
+    "source_url": [
+      "https://elections.public.lu/fr/elections-legislatives/2023/resultats/circonscriptions/est.html"
+    ]
+  }
+]

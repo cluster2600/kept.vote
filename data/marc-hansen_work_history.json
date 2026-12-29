@@ -9,5 +9,28 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Marc_Hansen_(politician)"
     ]
+  },
+  {
+    "id": 2,
+    "role": "Deputy of the Chamber of Deputies of Luxembourg",
+    "organization": "Chamber of Deputies of Luxembourg",
+    "start_date": "2013-12-05",
+    "end_date": "2014-03-27",
+    "category": "legislature",
+    "source_url": [
+      "https://www.chd.lu/fr/deputy/861"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Deputy of the Chamber of Deputies of Luxembourg",
+    "organization": "2023–2028 Chamber of Deputies",
+    "start_date": "2026-01-20",
+    "end_date": null,
+    "description": "Constituency: Nord.",
+    "category": "legislature",
+    "source_url": [
+      "https://www.chd.lu/fr/deputy/861"
+    ]
   }
 ]

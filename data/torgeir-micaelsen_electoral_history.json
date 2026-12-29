@@ -8,5 +8,27 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Torgeir_Micaelsen"
     ]
+  },
+  {
+    "id": 2,
+    "election": "2009 Norwegian parliamentary election",
+    "date": "2009-09-13",
+    "role_sought": "Member of the Parliament of Norway",
+    "result": "Elected",
+    "detail": "Constituency: Buskerud.",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=TMI&tab=Biography"
+    ]
+  },
+  {
+    "id": 3,
+    "election": "2013 Norwegian parliamentary election",
+    "date": "2013-09-09",
+    "role_sought": "Member of the Parliament of Norway",
+    "result": "Elected",
+    "detail": "Constituency: Buskerud.",
+    "source_url": [
+      "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representantfordeling/Representant/?perid=TMI&tab=Biography"
+    ]
   }
 ]

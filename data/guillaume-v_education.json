@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": 1,
+    "institution": "Institut Le Rosey",
+    "source_url": [
+      "https://monarchie.lu/en/grand-ducal-family/hrh-grand-duke-0"
+    ]
+  },
+  {
+    "id": 2,
+    "institution": "Royal Military Academy Sandhurst",
+    "years": "2001–2002",
+    "source_url": [
+      "https://monarchie.lu/en/grand-ducal-family/hrh-grand-duke-0"
+    ]
+  },
+  {
+    "id": 3,
+    "institution": "Robert Schuman Lyceum",
+    "source_url": [
+      "https://monarchie.lu/en/grand-ducal-family/hrh-grand-duke-0"
+    ]
+  },
+  {
+    "id": 4,
+    "institution": "Royal College of Defence Studies",
+    "years": "2018–2019",
+    "source_url": [
+      "https://monarchie.lu/en/grand-ducal-family/hrh-grand-duke-0"
+    ]
+  }
+]

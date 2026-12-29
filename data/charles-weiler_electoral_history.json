@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": 1,
+    "election": "2023 Luxembourg general election",
+    "date": "2023-10-08",
+    "role_sought": "Deputy of the Chamber of Deputies of Luxembourg",
+    "result": "Elected",
+    "detail": "Constituency: Nord.",
+    "source_url": [
+      "https://elections.public.lu/fr/elections-legislatives/2023/resultats/circonscriptions/nord.html"
+    ]
+  }
+]
