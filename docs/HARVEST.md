@@ -175,3 +175,19 @@ As of October 2026, Kitesurf is in beta and free, within per-account
 When the beta ends, check
 [Browser Run pricing](https://developers.cloudflare.com/browser-run/pricing/):
 Workers Paid includes 10 browser hours a month, then $0.09 an hour.
+
+## Without Cloudflare
+
+Two scripts add data from this machine only, with no Worker, D1 or Workers AI:
+
+```bash
+python scripts/enrich_wikidata.py collect          # match profiles by birth date
+python scripts/enrich_wikidata.py check            # fetch the cited pages (robots.txt honoured)
+python scripts/enrich_wikidata.py write --dry-run --show
+python scripts/enrich_wikidata.py write
+python scripts/portraits_commons.py                # portraits from the Commons API
+```
+
+Wikidata is only the index: a record is added when the page it cites answers,
+names the person and contains the year. Read the dry run before writing, and
+look at new portraits for photos that show other people.
