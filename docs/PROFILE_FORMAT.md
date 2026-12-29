@@ -88,8 +88,8 @@ parliamentary registers of interests) where those are public.
 ```
 
 - `country`: English short name. `country_code`: ISO 3166-1 alpha-2 (`GR` for
-  Greece, not `EL`). Covered: the 27 EU member states, `CH`, `NO`, and `LB`,
-  `SY`, `IL`, `PS` (the Palestinian territories).
+  Greece, not `EL`). Covered: every country on the home page
+  map, microstates included (`COUNTRY_CODES` in `validate_profile.py`).
 - `office`: one of `head_of_state`, `head_of_government`, `minister`,
   `legislator`, `mayor`, `regional_executive`, `party_leader`, `judge`,
   `other`. The UI translates this; `role` carries the exact title. Judges have
@@ -228,6 +228,10 @@ These apply to every section, and strictly to polemics and justice:
   parliament, courts, official registers, election commissions), then
   established news organisations, then Wikipedia as a pointer only. A claim
   that only one partisan outlet reports doesn't go in.
+- **No machine-guessed words.** AI lip reading of silent footage is not evidence
+  of what someone said, and neither is AI-generated audio or video. Independent
+  tests of the 2026 viral clips found most words wrong. A court or news report
+  may be cited for the fact that such a clip circulated, never for its words.
 - **Neutral wording.** Report what happened and who said what; no adjectives
   that judge. Allegations are attributed ("prosecutors allege", "according to
   Le Monde") and never stated as fact.

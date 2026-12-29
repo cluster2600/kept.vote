@@ -31,12 +31,15 @@ from profile_format import CORE_SECTIONS, OFFICES, parse_confidence
 
 DATA_DIR = os.getenv("DATA_DIR", "data")
 
-# Countries the site covers: the 27 EU member states, Switzerland and Norway,
-# and Lebanon, Syria, Israel and the Palestinian territories.
+# Countries the site covers: every country on the home page map
+# (frontend/lib/map/europe.ts): Europe with its microstates, Turkey, the South
+# Caucasus, and Lebanon, Syria, Israel and the Palestinian territories.
 COUNTRY_CODES = {
     "AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR",
     "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO",
     "SE", "SI", "SK", "CH", "NO", "LB", "SY", "IL", "PS",
+    "AD", "AL", "AM", "AZ", "BA", "BY", "GB", "GE", "IS", "LI", "MC", "MD",
+    "ME", "MK", "RS", "RU", "SM", "TR", "UA", "VA", "XK",
 }
 
 # Languages a profile may be written in: the UI locales.
