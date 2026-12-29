@@ -8,7 +8,7 @@ this machine, honouring robots.txt; no Cloudflare service) and refuses any
 record whose quote is not on the page. A second reader then rules on each
 record in ``<slug>.review.json``; only records passed by both are installed.
 
-    python scripts/research_desk.py fetch URL [--find TEXT] [--offset N]
+    python scripts/research_desk.py fetch URL [--find TEXT | --links A|B] [--offset N]
     python scripts/research_desk.py check SLUG [SLUG ...]
     python scripts/research_desk.py install SLUG [SLUG ...] [--dry-run]
 
@@ -35,6 +35,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import html
 import json
 import os
 from pathlib import Path
@@ -130,11 +131,11 @@ def _allowed(origin: str, url: str) -> tuple[bool, float]:
     return rules.can_fetch(AGENT, url), min(float(rules.crawl_delay(AGENT) or 0), 15)
 
 
-def page(url: str) -> dict:
+def page(url: str, with_links: bool = False) -> dict:
     """The page as this script saw it; cached so draft and check agree."""
     path = PAGES / f"{_key(url)}.json"
     cached = load(path)
-    if cached:
+    if cached and not (with_links and cached["status"] == 200 and "links" not in cached):
         return cached
     parts = urllib.parse.urlsplit(url)
     if parts.scheme not in ("http", "https") or not parts.hostname:
@@ -148,13 +149,25 @@ def page(url: str) -> dict:
             else:
                 time.sleep(delay)
                 status, final, raw, kind = _get(url)
-                result.update(status=status, final=final, text=page_text(raw, kind)[:1_500_000])
+                result.update(status=status, final=final, text=page_text(raw, kind)[:1_500_000], links=links(raw, final))
     except urllib.error.HTTPError as exc:
         result["status"] = exc.code
     except Exception as exc:
         return {**result, "status": type(exc).__name__}  # temporary: not cached
     save(path, result)
     return result
+
+
+def links(raw: bytes, base: str) -> list[list[str]]:
+    """Text and address of the page's links, to find sources by following them."""
+    if raw[:5] == b"%PDF-":
+        return []
+    found, text = {}, raw.decode("utf-8", "replace")
+    for quote_, href, label in re.findall(r"(?is)<a\b[^>]*?\bhref=([\"'])(.*?)\1[^>]*>(.*?)</a>", text):
+        url = urllib.parse.urljoin(base, html.unescape(href)).split("#")[0]
+        if url.startswith("http") and url not in found:
+            found[url] = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", label)).split())[:140]
+    return [[label, url] for url, label in found.items()][:4000]
 
 
 def norm(text: str) -> str:
@@ -295,8 +308,15 @@ def examine(slug: str) -> tuple[dict, dict[str, list[str]]]:
 
 
 def cmd_fetch(args) -> None:
-    result = page(args.url)
+    result = page(args.url, args.links is not None)
     text = result["text"]
+    if args.links is not None:
+        wanted = [fold(w) for w in args.links.split("|") if w]
+        hits = [(a, u) for a, u in result.get("links", []) if not wanted or any(w in fold(a + " " + u) for w in wanted)]
+        print(f"status {result['status']} · {len(hits)} of {len(result.get('links', []))} links")
+        for label, url in hits[args.offset:args.offset + 60]:
+            print(f"{label or '-'}  {url}")
+        return
     print(f"status {result['status']} · {len(text)} characters · {result.get('final', args.url)}")
     if args.find:
         hits = [m.start() for m in re.finditer(re.escape(fold(args.find)), fold(text))]
@@ -377,6 +397,7 @@ def main() -> int:
     fetch = commands.add_parser("fetch")
     fetch.add_argument("url")
     fetch.add_argument("--find")
+    fetch.add_argument("--links", nargs="?", const="", metavar="A|B", help="list links whose text or address contains A or B")
     fetch.add_argument("--offset", type=int, default=0)
     fetch.add_argument("--max", type=int, default=5000)
     for name in ("check", "install"):
