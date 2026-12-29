@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Unity (New Unity)",
   "birth_date": "1970-02-21",
-  "bio": "Andrejs Judins is a Latvian lawyer-academic who has served in the Saeima since 2011, re-elected three times for Unity within the New Unity alliance. A University of Latvia law graduate (1993) with a 1997 Police Academy PhD in criminal law, he taught at Jūrmala Secondary School and researched criminal justice at Providus."
+  "bio": "Andrejs Judins is a Latvian lawyer-academic who has served in the Saeima since 2011, re-elected three times for Unity within the New Unity alliance. A University of Latvia law graduate (1993) with a 1997 Police Academy PhD in criminal law, he taught at Jūrmala Secondary School and researched criminal justice at Providus.",
+  "portrait": {
+    "file": "andrejs-judins.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:11.Saeimas_deput%C4%81ts_Andrejs_Judins.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-29"
+  }
 }

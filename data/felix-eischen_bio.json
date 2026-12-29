@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Christian Social People's Party (CSV)",
   "birth_date": "1966-02-05",
-  "bio": "Félix Eischen is a Luxembourgish CSV politician and former journalist born in Luxembourg City who has served as a Chamber deputy for South since 8 July 2009."
+  "bio": "Félix Eischen is a Luxembourgish CSV politician and former journalist born in Luxembourg City who has served as a Chamber deputy for South since 8 July 2009.",
+  "portrait": {
+    "file": "felix-eischen.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Eischen%2C_faute_de_mieux.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-29"
+  }
 }

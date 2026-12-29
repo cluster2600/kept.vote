@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Independent",
   "birth_date": "1973-07-20",
-  "bio": "Haakon VIII (Haakon Magnus) is King of Norway, reigning since 28 August 2026, when he succeeded his father Harald V upon his death. Crown prince from 1991, he is a trained naval officer who graduated from the Norwegian Naval Academy in 1995, earned a BA in political science from the University of California, Berkeley in 1999 and an MSc in development studies from the London School of Economics in 2003, and served as a UNDP goodwill ambassador from 2003."
+  "bio": "Haakon VIII (Haakon Magnus) is King of Norway, reigning since 28 August 2026, when he succeeded his father Harald V upon his death. Crown prince from 1991, he is a trained naval officer who graduated from the Norwegian Naval Academy in 1995, earned a BA in political science from the University of California, Berkeley in 1999 and an MSc in development studies from the London School of Economics in 2003, and served as a UNDP goodwill ambassador from 2003.",
+  "portrait": {
+    "file": "haakon-viii.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:King_Haakon_VIII_arrives_Stortinget_03_%281x3_cropped%29.jpg",
+    "author": "Birgit Fostervold",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-29"
+  }
 }

@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Arbeiderpartiet (Ap)",
   "birth_date": "1959-03-16",
-  "bio": "Jens Stoltenberg returned to the Ministry of Finance on 4 February 2025. He previously led two Norwegian governments and served as NATO secretary general from 2014 to 2024. His finance portfolio includes coordinating the national budget."
+  "bio": "Jens Stoltenberg returned to the Ministry of Finance on 4 February 2025. He previously led two Norwegian governments and served as NATO secretary general from 2014 to 2024. His finance portfolio includes coordinating the national budget.",
+  "portrait": {
+    "file": "jens-stoltenberg.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:JensStoltenberg_%28cropped%29.jpg",
+    "author": "Chairman of the Joint Chiefs of Staff from Washington D.C, United States",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "retrieved": "2026-12-29"
+  }
 }

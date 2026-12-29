@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "New Slovenia (NSi)",
   "birth_date": "1985-05-24",
-  "bio": "Jernej Vrtovec is a Slovenian theologian and politician. He has been a member of the National Assembly since 13 May 2022, representing New Slovenia. He has served as Minister of Infrastructure and Energy since 4 June 2026. Previously he was Minister of Infrastructure from 13 March 2020 to 1 June 2022. In September 2025 he was elected president of New Slovenia."
+  "bio": "Jernej Vrtovec is a Slovenian theologian and politician. He has been a member of the National Assembly since 13 May 2022, representing New Slovenia. He has served as Minister of Infrastructure and Energy since 4 June 2026. Previously he was Minister of Infrastructure from 13 March 2020 to 1 June 2022. In September 2025 he was elected president of New Slovenia.",
+  "portrait": {
+    "file": "jernej-vrtovec.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jernej_Vrtovec_ministrski_portret_%28cropped%29.jpg",
+    "author": "gov.si",
+    "license": "Public domain",
+    "license_url": null,
+    "retrieved": "2026-12-29"
+  }
 }

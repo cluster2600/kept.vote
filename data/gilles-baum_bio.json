@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Democratic Party (DP)",
   "birth_date": "1973-01-16",
-  "bio": "Gilles Baum is a Luxembourgish Democratic Party politician who has served as a member of the Chamber of Deputies for the East constituency since 2023."
+  "bio": "Gilles Baum is a Luxembourgish Democratic Party politician who has served as a member of the Chamber of Deputies for the East constituency since 2023.",
+  "portrait": {
+    "file": "gilles-baum.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gilles_Baum_%28chd.lu%29_%28cropped%29.jpg",
+    "author": "Chambre des Députés Luxembourg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "retrieved": "2026-12-29"
+  }
 }

@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Liepāja Party (since 2014); formerly People's Party",
   "birth_date": "1961-11-28",
-  "bio": "Māris Kučinskis is a Latvian politician who served as Prime Minister from February 2016 to January 2019, succeeding Laimdota Straujuma. An economist who founded Apgāds Ltd in 1991, he was mayor of Valmiera (1996-2002), Minister of Regional Development (2004-2006), and Finance Minister in 2026."
+  "bio": "Māris Kučinskis is a Latvian politician who served as Prime Minister from February 2016 to January 2019, succeeding Laimdota Straujuma. An economist who founded Apgāds Ltd in 1991, he was mayor of Valmiera (1996-2002), Minister of Regional Development (2004-2006), and Finance Minister in 2026.",
+  "portrait": {
+    "file": "maris-kucinskis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Saeima_-_10.Saeimas_deput%C4%81ts_M%C4%81ris_Ku%C4%8Dinskis.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-29"
+  }
 }

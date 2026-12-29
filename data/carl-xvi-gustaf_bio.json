@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Independent",
   "birth_date": "1946-04-30",
-  "bio": "Carl XVI Gustaf is the constitutional monarch of Sweden. He has been King since 15 September 1973, following the death of his grandfather Gustaf VI Adolf. He succeeded as head of state without a political party affiliation. Prior to his accession he served as Crown Prince, undertaking military training and studies in history, sociology, political science, tax law and economics. His reign has included ceremonial duties, representation of Sweden abroad, and occasional involvement in diplomatic matters."
+  "bio": "Carl XVI Gustaf is the constitutional monarch of Sweden. He has been King since 15 September 1973, following the death of his grandfather Gustaf VI Adolf. He succeeded as head of state without a political party affiliation. Prior to his accession he served as Crown Prince, undertaking military training and studies in history, sociology, political science, tax law and economics. His reign has included ceremonial duties, representation of Sweden abroad, and occasional involvement in diplomatic matters.",
+  "portrait": {
+    "file": "carl-xvi-gustaf.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:06.11.2025_%E2%80%93_Recep%C3%A7%C3%A3o_Oficial_dos_Chefes_de_Delega%C3%A7%C3%A3o_da_C%C3%BApula_do_Clima_%2854906269035%29_%28Carlos_XVI_Gustavo%29.jpg",
+    "author": "Lula Oficial",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved": "2026-12-29"
+  }
 }

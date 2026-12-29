@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "National Alliance",
   "birth_date": "1988-06-29",
-  "bio": "Jānis Dombrava is a Latvian historian-politician who became Minister of the Interior in May 2026. Elected to the Saeima for Vidzeme in 2010 aged 22 — the youngest post-restoration deputy — he chaired the National Security Committee (2022-2023) and won four terms before turning 30."
+  "bio": "Jānis Dombrava is a Latvian historian-politician who became Minister of the Interior in May 2026. Elected to the Saeima for Vidzeme in 2010 aged 22 — the youngest post-restoration deputy — he chaired the National Security Committee (2022-2023) and won four terms before turning 30.",
+  "portrait": {
+    "file": "janis-dombrava.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:13.Saeimas_deput%C4%81tu_svin%C4%ABgais_sol%C4%ABjums_%2845781372451%29.jpg",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "retrieved": "2026-12-29"
+  }
 }
