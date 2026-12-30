@@ -48,20 +48,22 @@
   },
   {
     "id": "jus-3",
-    "case": "Le Pen v. HATVP: assessment of her 2017 declaration of assets",
+    "case": "Le Pen v. HATVP: assessment of her 2017 declaration of assets as a deputy",
     "period": "2017-2019",
     "type": "administrative",
-    "description": "After her election as a deputy in 2017, the authority for transparency in public life (HATVP) found that Marine Le Pen's declaration of assets was not exhaustive, accurate and sincere, and published that assessment. She asked the Conseil d'État to annul it.",
+    "description": "After her election as a deputy in 2017, the authority for transparency in public life (HATVP) found that Marine Le Pen's declaration of assets was not exhaustive, accurate and sincere, considering that she had undervalued her property, and published that assessment with the declaration. She asked the Conseil d'État to annul it.",
     "status": "other",
     "outcome": "On 19 July 2019 the Conseil d'État rejected her request, ruling that the authority had not made an incorrect assessment of her assets.",
     "court": "Conseil d'État",
     "presumption_note": "This was an administrative ruling on the authority's published assessment, not a criminal conviction.",
     "key_facts": [
       "The HATVP published its assessment together with her declaration after an exchange with her.",
-      "The Conseil d'État did not find the assessment unlawful."
+      "The Conseil d'État said that such an assessment is not a sanction, but can be challenged because it affects a deputy's reputation and may influence voters.",
+      "This is a different case from the 2015 referral to the financial prosecutor, which concerned her 2014 declaration as a member of the European Parliament."
     ],
     "source_url": [
-      "https://www.conseil-etat.fr/actualites/declaration-de-patrimoine-de-marine-le-pen"
+      "https://www.conseil-etat.fr/actualites/declaration-de-patrimoine-de-marine-le-pen",
+      "https://www.hatvp.fr/presse/decisions-de-la-haute-autorite-relatives-aux-declarations-de-situation-patrimoniales-de-m-jean-marie-le-pen-et-mme-marine-le-pen/"
     ]
   },
   {
@@ -108,24 +110,29 @@
   },
   {
     "id": "patrimoine-undervaluation-investigation",
-    "case": "Soupçons de sous-évaluation de patrimoine (déclarations à la HATVP)",
-    "period": "Saisine du parquet financier décembre 2015 ; décision du Conseil d'État 19 juillet 2019",
+    "case": "Preliminary inquiry into her 2014 declaration of assets as a member of the European Parliament",
+    "period": "2015-2016 (referral and opening of the inquiry); no outcome found",
     "type": "investigation",
-    "description": "La Haute Autorité pour la transparence de la vie publique (HATVP) a estimé que les déclarations de patrimoine 2014 de Marine Le Pen et de son père Jean-Marie Le Pen — portant notamment sur des biens immobiliers détenus en commun (manoir de Montretout à Saint-Cloud) — étaient manifestement sous-évaluées (de l'ordre de 60 %) et a transmis les faits au parquet national financier (PNF) le 21 décembre 2015. Un recours de Marine Le Pen contre l'appréciation de la HATVP a été rejeté par le Conseil d'État.",
-    "status": "ongoing",
-    "outcome": "Le Conseil d'État a, le 19 juillet 2019, rejeté le recours de Marine Le Pen, jugeant que la HATVP n'avait pas commis d'erreur d'appréciation et que sa déclaration n'était pas exhaustive, exacte et sincère (décision administrative définitive). L'enquête préliminaire du PNF pour déclaration de patrimoine inexacte n'a pas, à la connaissance des sources publiques au 16 juin 2026, donné lieu à un renvoi ou une condamnation de Marine Le Pen ; aucune issue pénale définitive n'est documentée.",
-    "court": "Parquet national financier (PNF, enquête) ; Conseil d'État (volet administratif)",
-    "presumption_note": "Le volet pénal reste au stade de l'enquête : aucune condamnation pénale. L'appréciation de la HATVP et la décision du Conseil d'État sont de nature administrative et ne valent pas culpabilité pénale ; Marine Le Pen demeure présumée innocente sur le plan pénal.",
+    "description": "On 21 December 2015 the authority for transparency in public life (HATVP) announced that it had sent the financial prosecutor the declarations of assets made in 2014 by Marine Le Pen and her father Jean-Marie Le Pen, then members of the European Parliament. It spoke of « un doute sérieux » (\"a serious doubt\") about their completeness, accuracy and sincerity, because of what it called the manifest undervaluation of certain real estate they owned together. According to a source close to the case cited in the press, the undervaluation was about 60% in her case. On 7 January 2016 the financial prosecutor's office (PNF) announced that it was extending to her, for inaccurate declaration of assets, a preliminary inquiry that had first targeted her father. Marine Le Pen denounced « une volonté de nuire désormais systématique et outrancière » (\"a wish to harm that is now systematic and excessive\") and said that the authority's valuation of her minority shares contradicted the one the tax administration had used for years.",
+    "status": "other",
+    "outcome": "The inquiry was reported as still under way in March 2017. No later decision, charge or closure was found in the pages consulted up to 30 December 2026. On 4 May 2016 it was announced that the Conseil d'État had rejected her challenge to the referral because it had no jurisdiction over it, not on the substance.",
+    "court": "Parquet national financier (PNF)",
+    "presumption_note": "A preliminary inquiry is not a charge. No conviction was found in this matter, and Marine Le Pen is presumed innocent.",
     "key_facts": [
-      "Saisine du PNF par la HATVP le 21 décembre 2015 pour sous-évaluation alléguée (~60 %).",
-      "Biens concernés détenus en partie en indivision avec Jean-Marie Le Pen, dont le manoir de Montretout.",
-      "Le Conseil d'État (Assemblée) a rejeté le recours de Mme Le Pen le 19 juillet 2019 (décision n° 426389).",
-      "Aucune issue pénale définitive de l'enquête PNF documentée publiquement à ce jour."
+      "HATVP referral to the financial prosecutor: 21 December 2015, under article 40 of the code of criminal procedure",
+      "The property concerned included the family estate of Montretout in Saint-Cloud, held through a property company",
+      "Preliminary inquiry extended to Marine Le Pen: 7 January 2016",
+      "The Conseil d'État held that the requests of father and daughter had been brought before a court without jurisdiction (reported on 4 May 2016)",
+      "In her declaration for the 2017 presidential election she put her real estate at 611,832 euros, against about 500,000 euros in 2014; a source close to the case said the HATVP and the tax administration had estimated it at about 1.35 million euros",
+      "This is a different case from the assessment of her 2017 declaration as a deputy, on which the Conseil d'État ruled in July 2019"
     ],
     "source_url": [
-      "https://www.conseil-etat.fr/actualites/declaration-de-patrimoine-de-marine-le-pen",
-      "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000038801243/",
-      "https://www.europe1.fr/politique/patrimoine-de-marine-le-pen-une-enquete-ouverte-par-le-parquet-financier-2646587"
+      "https://www.hatvp.fr/presse/decisions-de-la-haute-autorite-relatives-aux-declarations-de-situation-patrimoniales-de-m-jean-marie-le-pen-et-mme-marine-le-pen/",
+      "https://www.franceinfo.fr/societe/justice/le-parquet-financier-ouvre-une-enquete-sur-le-patrimoine-de-marine-le-pen_1257731.html",
+      "https://www.publicsenat.fr/actualites/politique/marine-le-pen-reevalue-legerement-son-patrimoine-57658",
+      "https://www.tendanceouest.com/actualite-125662-paris-afp-declaration-de-patrimoine-marine-le-pen-fait-un-recours-devant-le-conseil-d-etat",
+      "https://www.tendanceouest.com/actualite-137296-paris-afp-patrimoine-sous-evalue-le-conseil-d-etat-rejette-les-recours-des-le-pen",
+      "https://www.conseil-etat.fr/actualites/declaration-de-patrimoine-de-marine-le-pen"
     ]
   },
   {

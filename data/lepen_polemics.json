@@ -73,22 +73,23 @@
   },
   {
     "id": "pol-4",
-    "title": "HATVP undervaluation of patrimony — Conseil d'État 2019 ruling",
-    "period": "2014 declaration; Conseil d'État ruling 19 July 2019",
+    "title": "Declarations of assets of 2014 and 2017 criticised by the transparency authority",
+    "period": "2015-2019",
     "category": "judicial",
-    "description": "The Haute Autorité pour la transparence de la vie publique (HATVP) found that Le Pen's patrimony declaration (filed as an MEP/elected official) was 'not exhaustive, exact and sincere', notably undervaluing her real estate by an estimated ~60%, and referred it to the financial prosecutor. She challenged the HATVP assessment; the Conseil d'État rejected her appeal on 19 July 2019, upholding the 'insincere' finding. This is an administrative finding, not a criminal conviction.",
-    "status": "resolved",
+    "description": "The authority for transparency in public life (HATVP) criticised two of Marine Le Pen's declarations of assets. In December 2015 it sent her 2014 declaration as a member of the European Parliament, and that of her father, to the financial prosecutor, citing a serious doubt about their accuracy because of what it called the manifest undervaluation of shared real estate; in January 2016 a preliminary inquiry was extended to her, and no outcome was found. After her election as a deputy in 2017 it published its assessment that her new declaration was not exhaustive, accurate and sincere. She denounced a wish to harm her in 2015 and challenged both decisions before the Conseil d'État, which declined jurisdiction over the first in 2016 and rejected her challenge to the second on 19 July 2019, ruling that the assessment was not mistaken. The 2019 ruling is an administrative decision, not a criminal conviction, and she is presumed innocent in the inquiry.",
+    "status": "political",
     "confidence_score": 0.9,
     "key_facts": [
-      "HATVP found her declaration 'insincère' (undervalued real estate)",
-      "Referred to the financial prosecutor (PNF)",
-      "Conseil d'État rejected her challenge on 19 July 2019",
-      "Administrative finding, not a criminal conviction"
+      "2014 declaration: referred to the financial prosecutor on 21 December 2015; preliminary inquiry extended to her on 7 January 2016, no outcome found",
+      "2017 declaration: critical assessment published; her request to annul it rejected on 19 July 2019",
+      "The Conseil d'État said that such an assessment is not a sanction"
     ],
     "source_url": [
+      "https://www.hatvp.fr/presse/decisions-de-la-haute-autorite-relatives-aux-declarations-de-situation-patrimoniales-de-m-jean-marie-le-pen-et-mme-marine-le-pen/",
+      "https://www.franceinfo.fr/societe/justice/le-parquet-financier-ouvre-une-enquete-sur-le-patrimoine-de-marine-le-pen_1257731.html",
       "https://www.conseil-etat.fr/actualites/declaration-de-patrimoine-de-marine-le-pen",
-      "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000038801243/",
-      "https://www.hatvp.fr/presse/decisions-de-la-haute-autorite-relatives-aux-declarations-de-situation-patrimoniales-de-m-jean-marie-le-pen-et-mme-marine-le-pen/"
+      "https://www.tendanceouest.com/actualite-125662-paris-afp-declaration-de-patrimoine-marine-le-pen-fait-un-recours-devant-le-conseil-d-etat",
+      "https://www.tendanceouest.com/actualite-137296-paris-afp-patrimoine-sous-evalue-le-conseil-d-etat-rejette-les-recours-des-le-pen"
     ]
   },
   {
