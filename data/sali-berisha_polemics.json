@@ -133,5 +133,28 @@
       "https://www.cidob.org/lider-politico/sali-berisha",
       "https://www.reporter.al/2024/11/27/gjykata-heq-masen-e-sigurise-per-ish-kryeministrin-sali-berisha/"
     ]
+  },
+  {
+    "id": "pol-9",
+    "title": "European Court of Human Rights ruling on the deaths of 21 January 2011",
+    "period": "2011-2025",
+    "category": "Rule of law",
+    "description": "On 14 November 2023 the European Court of Human Rights ruled unanimously, in Nika v. Albania, that the state had breached the right to life of a man fatally shot during the opposition protest of 21 January 2011, which had turned violent, through both the use of lethal force and an ineffective investigation. The case was against Albania, not against Berisha, who was prime minister in 2011. The Court said hasty public statements by senior officials raised doubts about whether the executive was committed to shedding full light on the events. It said the then prime minister's harsh criticism of the prosecutor's line of inquiry and personal attacks on the General Prosecutor did not dispel those doubts. In its view these actions, with a parliamentary inquiry into the prosecutors, harmed the effectiveness of the investigation. In 2011 Berisha accused the Socialist opposition of attempting a coup and the General Prosecutor of supporting one, and defended the guards' conduct. In November 2025 he said he had given no order to shoot, and that a new investigation had been blocked only because of Edi Rama, who led the Socialist opposition in 2011.",
+    "status": "judicial",
+    "key_facts": [
+      "Hours after the protest Berisha said preliminary reports indicated that the victims had been shot at close range with weapons of a different kind from those of the police and the guard. He invited prosecutors to investigate.",
+      "Arrest warrants for six officers of the National Guard were not executed. The Court said 18 days were lost before the main suspects could be questioned.",
+      "The Court said the erasure of a large part of the prime minister's office's video recordings raised serious concerns that it may have been deliberate. Domestic proceedings did not establish who ordered it.",
+      "The Court also faulted the investigation for not examining the possible responsibility of the guard's commanders.",
+      "In the proceedings, after Berisha had left office, Albania's government accepted that the use of force had been disproportionate but argued that prosecutors had taken all reasonable investigative steps."
+    ],
+    "source_url": [
+      "https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-228850",
+      "https://www.reporter.al/2024/03/12/gjykata-e-larte-urdheron-spak-te-hetoje-vrasjet-e-protestuesve-me-21-janar-2011/",
+      "https://www.hrw.org/news/2011/01/26/albania-independent-inquiry-needed-protester-deaths",
+      "https://www.reporter.al/2025/11/19/sali-berisha-shmang-veten-nga-pergjegjesia-per-21-janarin/",
+      "https://euronews.al/u-thirr-per-21-janarin-a-do-te-paraqitet-neser-ne-spak-pergjigjet-sali-berisha/",
+      "https://www.bbc.co.uk/news/world-europe-12260659"
+    ]
   }
 ]
