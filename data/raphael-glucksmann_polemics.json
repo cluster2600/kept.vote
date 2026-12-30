@@ -102,5 +102,40 @@
       "https://www.franceinfo.fr/politique/raphael-glucksmann/raphael-glucksmann-annonce-avoir-porte-plainte-apres-des-ingerences-etrangeres_8144420.html",
       "https://www.france24.com/fr/france/20260803-traduite-en-plusieurs-langues-une-intox-visant-l%C3%A9a-salam%C3%A9-et-rapha%C3%ABl-glucksmann-manque-sa-cible"
     ]
+  },
+  {
+    "id": "pol-7",
+    "title": "Criticism of his work for Mikheil Saakashvili in Georgia",
+    "period": "2008-2012, raised again in 2019, 2024 and 2026",
+    "category": "Political past",
+    "description": "Opponents, among them Jean-Luc Mélenchon and Jordan Bardella, criticise him for having advised the Georgian president Mikheil Saakashvili and, according to Sud Radio, have called him an \"adviser to dictators\". La Croix wrote in March 2024 that his career had fed rumours still spread by some members of La France insoumise, against which he regularly defended himself. In 2019 he told AFP that he had coordinated reforms linked to European integration, protested at claims that he had worked for the CIA and said he stood fully by what he had done.",
+    "status": "political",
+    "key_facts": [
+      "He advised Mikheil Saakashvili from 2008 to 2012, according to Public Sénat and La Croix.",
+      "Jean-Luc Mélenchon called Saakashvili a dictator in a post on X in July 2026.",
+      "He described the movements he supported as popular revolutions of nations facing Russian imperialism."
+    ],
+    "source_url": [
+      "https://www.sudradio.fr/sud-radio/presidentielle-2027-raphael-glucksmann-un-candidat-aux-mille-parcours",
+      "https://www.la-croix.com/raphael-glucksmann-un-pro-europeen-devenu-espoir-de-la-social-democratie-20240322",
+      "https://www.publicsenat.fr/actualites/politique/raphael-glucksmann-un-intellectuel-jete-dans-le-grand-bain-de-la-politique-139254"
+    ]
+  },
+  {
+    "id": "pol-8",
+    "title": "Sanctioned by China over his statements on the Uyghurs",
+    "period": "2021-03 to 2025-04",
+    "category": "Foreign relations",
+    "description": "In March 2021 China banned him and nine other Europeans from entering its territory, in response to European Union sanctions over the treatment of the Uyghurs. The Chinese foreign ministry accused those targeted of spreading lies and disinformation and of harming China's sovereignty and interests. He answered that the sanctions were his \"medal of honour\", and the French foreign minister said he would summon the Chinese ambassador. The European Parliament announced on 30 April 2025 that China had lifted the sanctions on the five lawmakers concerned.",
+    "status": "resolved",
+    "key_facts": [
+      "Five members of the European Parliament were among the ten people sanctioned.",
+      "The European Parliament halted official dialogue with China after the sanctions.",
+      "The sanctions were lifted in 2025, according to the European Parliament."
+    ],
+    "source_url": [
+      "https://www.lefigaro.fr/politique/ouigours-raphael-glucksmann-prend-comme-une-medaille-d-honneur-son-interdiction-d-entrer-en-chine-20210323",
+      "https://www.euronews.com/2025/05/01/china-lifts-sanctions-imposed-on-five-lawmakers-in-2021-eu-parliament-says"
+    ]
   }
 ]

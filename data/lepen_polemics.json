@@ -194,5 +194,25 @@
       "https://fr.euronews.com/2026/11/20/france-enquete-sur-des-fuites-presumees-dinformations-judiciaires-vers-le-rassemblement-na",
       "https://www.france24.com/fr/france/20261127-marine-le-pen-soutient-bardella-et-veut-obliger-les-journalistes-%C3%A0-respecter-le-secret-des-enqu%C3%AAtes"
     ]
+  },
+  {
+    "id": "pol-11",
+    "title": "Front National's 2014 loan from a Czech-Russian bank and accusations of dependence on Russia",
+    "period": "2014-2023",
+    "category": "political",
+    "description": "In 2014 the Front National, then led by Marine Le Pen, borrowed 9.4 million euros from a Czech-Russian bank. Opponents said the loan showed ties to the Kremlin; in the televised debate of 20 April 2022 Emmanuel Macron told her she was 'dependent on the Russian government'. In June 2023 the report of an Assemblée nationale committee of inquiry on foreign interference, set up at the request of her own group and written by a deputy of Macron's party Renaissance, stressed the party's 'alignment' with Russian discourse at the time of the 2014 annexation of Crimea; the party's members of the committee voted against it. Le Pen denies that anything was given in return: she says French banks had refused to lend and that the loan never influenced her positions, and she called the report 'dishonest' and politicised. In September 2023 the party, renamed Rassemblement National, said it had repaid the loan in full.",
+    "status": "political",
+    "key_facts": [
+      "24 May 2023: questioned by the committee of inquiry, she said the party had approached 200 banks and that she had signed a loan 'with a bank, not with Vladimir Putin'.",
+      "She told the committee she had never discussed the loan with Vladimir Putin, whom she met in 2017, or with any other Russian political leader.",
+      "The lending bank went bankrupt and the debt passed to other Russian companies, the last being the aircraft parts firm Aviazapchast.",
+      "September 2023: the party said it had paid the remaining 6.1 million euros ahead of the 2028 deadline."
+    ],
+    "source_url": [
+      "https://lcp.fr/actualites/pret-bancaire-russe-au-rn-marine-le-pen-dement-toute-contrepartie-et-denonce-une",
+      "https://www.france24.com/en/france/20220420-live-macron-and-le-pen-face-off-in-debate-ahead-of-french-presidential-run-off",
+      "https://www.bfmtv.com/politique/front-national/le-rn-taxe-de-courroie-de-transmission-du-pouvoir-russe-le-pen-denonce-un-rapport-malhonnete_AN-202306010645.html",
+      "https://www.thelocal.fr/20230921/french-far-right-party-says-russian-loan-repaid"
+    ]
   }
 ]

@@ -34,5 +34,23 @@
       "https://www.publicsenat.fr/actualites/politique/asselineau-se-pose-en-defenseur-de-l-independance-nationale-57159",
       "https://www.franceinfo.fr/elections/regionales/antiamericanisme-theorie-du-complot-etspace-mountain-qui-est-francois-asselineau-le-pestifere-des-regionales_1195083.html"
     ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Statements about Covid-19 vaccines (2021)",
+    "period": "2021",
+    "category": "disputed statement",
+    "description": "In 2021 fact-checkers at two broadcasters disputed statements by François Asselineau about Covid-19 vaccines. In January, TF1 Info wrote that he had suggested a link between the death of a former US baseball player and his recent vaccination, and that nothing established such a link. In June, after he wrote on Twitter that RNA vaccines could perhaps speed up the spread of the virus in the body, franceinfo reported that he had misread a German study, quoting the study's director. The two fact-checks give no reply from him. In July 2021 he said that everyone should decide according to their conscience because there was still \"a lot of uncertainty about all these vaccines\", and he called the health pass \"absurd, unfair and totally destructive of freedoms\".",
+    "status": "political",
+    "key_facts": [
+      "25 January 2021: TF1 Info publishes a fact-check of his comments on the baseball player's death",
+      "15 June 2021: he posts on Twitter about a German autopsy study of a vaccinated patient; franceinfo publishes a fact-check on 18 June",
+      "30 July 2021: Le Figaro with AFP reports his position on the vaccines and the health pass"
+    ],
+    "source_url": [
+      "https://www.tf1info.fr/sante/la-mort-de-hank-aaron-star-du-baseball-causee-par-le-vaccin-covid-un-rapprochement-hatif-de-francois-asselineau-2176503.html",
+      "https://www.franceinfo.fr/sante/maladie/coronavirus/vaccin/vrai-ou-fake-le-vaccin-pfizer-pourrait-il-accelerer-la-propagation-du-virus-du-covid-19-dans-l-organisme-comme-lavance-francois-asselineau_4667141.html",
+      "https://www.lefigaro.fr/politique/francois-asselineau-positif-au-covid-19-ne-participera-pas-aux-manifestations-anti-passe-sanitaire-de-samedi-20210730"
+    ]
   }
 ]

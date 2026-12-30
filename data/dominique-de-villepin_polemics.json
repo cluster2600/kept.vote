@@ -15,5 +15,27 @@
       "http://www1.rfi.fr/actufr/articles/074/article_41810.asp",
       "http://news.bbc.co.uk/2/hi/europe/4895164.stm"
     ]
+  },
+  {
+    "id": "pol-2",
+    "title": "\"Financial domination\" remark during the Gaza war and accusations of antisemitism",
+    "period": "2023-2025",
+    "category": "Public statements",
+    "description": "On 23 November 2023, on the TMC programme Quotidien, de Villepin commented on American artists who had taken positions on the war in Gaza and spoke of the weight of \"financial domination over the media and over the world of art and music\". Yonathan Arfi, president of the Jewish umbrella organisation Crif, said the words revealed \"insidiously antisemitic rhetoric\", and Éric Ciotti, leader of The Republicans, spoke of conspiracy theory remarks. De Villepin rejected the accusation and said that his criticism of the Israeli government did not come from hatred of or prejudice against Jewish people. On 26 November 2023 the news channel BFMTV attributed to him the phrase \"domination of Jewish finance\", which he had not used. The channel apologised, the press ethics council (CDJM) found the quotation inaccurate, and the broadcasting regulator Arcom gave the channel formal notice. In July 2025, at the annual Crif dinner, Arfi called him a \"Mélenchon des beaux quartiers\" (Mélenchon of the wealthy districts); de Villepin called those words extremely serious and said they risked confusing the policy of the Netanyahu government, the State of Israel and the Jewish community.",
+    "status": "political",
+    "key_facts": [
+      "23 November 2023: remark on the programme Quotidien (TMC)",
+      "28 November 2023: BFMTV apologised for an \"inaccurate and unfortunate wording\" about his remarks",
+      "12 March 2024: the CDJM found that BFMTV's quotation of him was inaccurate",
+      "30 April 2024: Arcom published its formal notice to BFMTV",
+      "3-4 July 2025: new exchange between the president of Crif and de Villepin"
+    ],
+    "source_url": [
+      "https://www.arabnews.com/media/anger-at-former-french-pm-over-financial-domination-comment-many-consider-antisemitic-2418171",
+      "https://cdjm.org/avis-23-136/",
+      "https://www.bfmtv.com/bfmtv-et-vous/making-of/communique-apres-la-diffusion-de-l-emission-120-minutes_AN-202311280285.html",
+      "https://www.ozap.com/actu/-la-domination-de-la-finance-juive-bfmtv-mise-en-demeure-par-l-arcom-apres-avoir-deforme-des-propos-de-dominique-de-villepin/643719",
+      "https://rmc.bfmtv.com/actualites/politique/des-propos-gravissimes-sur-rmc-dominique-de-villepin-repond-au-president-du-crif-yonathan-arfi_AV-202507040356.html"
+    ]
   }
 ]

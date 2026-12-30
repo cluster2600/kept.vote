@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "jus-1",
+    "case": "Prosecution over a January 2017 tweet about a 'migratory invasion'",
+    "period": "2017-2018",
+    "type": "Criminal trial (incitement to hatred or discrimination)",
+    "description": "On 17 January 2017, while a presidential candidate, he wrote on Twitter that the Socialists were making up for the fall in the birth rate with a 'migratory invasion' ('invasion migratoire') and that 'the change of population is now'. After a report by the anti-racism association Licra, the Paris prosecutor's office brought him to trial for incitement to hatred or discrimination and asked for a suspended fine of 5,000 euros. The Paris criminal court acquitted him on 6 June 2018. It did not accept his lawyers' argument of parliamentary immunity, but acquitted him on the merits.",
+    "status": "acquitted",
+    "outcome": "Acquitted on the merits by the Paris court on 6 June 2018.",
+    "court": "Paris criminal court, 17th chamber (17e chambre du tribunal correctionnel de Paris)",
+    "presumption_note": "Acquitted at first instance. The two reports of the judgment cited were published the same day and do not mention an appeal. He said that it was not hateful to say there was a migration problem in France, and accused the prosecutor's office of being politicised.",
+    "key_facts": [
+      "4 April 2018: the prosecutor, who said the tweet took up the 'great replacement' theory, asked for a suspended fine of 5,000 euros; the defence said the tweet was aimed at the Socialist Party and parodied François Hollande's slogan",
+      "Licra, a civil party in the case, asked for 5,000 euros in damages",
+      "6 June 2018: acquitted; his lawyer said the decision proved that the court was independent"
+    ],
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/dupont-aignan-relaxe-pour-ses-propos-sur-l-invasion-migratoire-en-france-86680",
+      "https://www.huffingtonpost.fr/justice/article/nicolas-dupont-aignan-relaxe-pour-ses-propos-sur-l-invasion-migratoire-en-france_124826.html",
+      "https://www.publicsenat.fr/actualites/politique/invasion-migratoire-amende-avec-sursis-requise-contre-dupont-aignan-84375"
+    ]
+  }
+]

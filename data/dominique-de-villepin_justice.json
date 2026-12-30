@@ -39,5 +39,28 @@
       "https://www.franceinfo.fr/politique/dominique-de-villepin-a-donne-les-statuettes-qu-il-avait-recues-en-cadeau-au-quai-d-orsay-apres-les-revelations-de-complement-d-enquete_7984574.html",
       "https://www.lefigaro.fr/politique/affaire-des-statuettes-dominique-de-villepin-admet-une-erreur-et-denonce-une-volonte-de-nuire-d-un-proche-de-nicolas-sarkozy-20260510"
     ]
+  },
+  {
+    "id": "jus-3",
+    "case": "Bouaké bombing: request to refer three former ministers to the Court of Justice of the Republic",
+    "period": "2019",
+    "type": "Request for referral of former ministers",
+    "description": "On 6 November 2004 the bombing of a French military camp in Bouaké, Ivory Coast, killed nine French soldiers. Suspects were later intercepted in Togo and released. The Paris investigating judge in charge of the case considered that three ministers of the time, Michèle Alliot-Marie (defence), Dominique de Villepin (interior) and Michel Barnier (foreign affairs), had organised their escape, and sought to have the Court of Justice of the Republic, which alone can try ministers for acts in office, examine their role. In May 2019 the court's petitions committee (commission des requêtes) decided that there was no ground to open an investigation. Heard as a witness at the trial over the bombing in Paris on 13 April 2021, de Villepin said that there had \"no doubt been dysfunctions of the State\" and that he regretted that the investigation had not been carried through to the end.",
+    "status": "no_charges",
+    "outcome": "No investigation and no prosecution of the three former ministers. The petitions committee held that none of the three former ministers could be suspected of harbouring criminals, failure to report a crime or obstructing the investigation. A lawyer for victims' families criticised the decision.",
+    "court": "Court of Justice of the Republic (Cour de justice de la République), petitions committee",
+    "presumption_note": "He was never charged in this case and is presumed innocent.",
+    "key_facts": [
+      "6 November 2004: bombing of the French camp in Bouaké",
+      "17 May 2019: the petitions committee decided not to refer the case for investigation, as reported on 23 May 2019",
+      "13 April 2021: de Villepin was heard as a witness by the Paris assize court at the trial over the bombing"
+    ],
+    "source_url": [
+      "https://www.rfi.fr/en/africa/20191108-victims-bouake-airstrikes-still-wait-justice-15-years-after",
+      "https://www.koaci.com/index.php/article/2019/05/23/cote-divoire/politique/cote-divoire-bombardement-de-bouake-en-2004-pas-de-poursuites-pour-trois-ex-ministres-francais-cites-dans-laffaire_131201.html",
+      "https://connectionivoirienne.net/2019/05/23/bombardements-de-bouake-en-cote-divoire-les-3-ministres-francais-echappent-aux-poursuites/",
+      "https://www.politis.fr/articles/2021/04/cote-divoire-bouake-la-loi-du-silence-ministeriel/",
+      "https://www.koaci.com/article/2021/04/13/cote-divoire/politique/cote-divoire-proces-du-bombardement-de-bouake-ce-qualliot-marie-de-villepin-et-raffarin-ont-confie-ce-mardi-a-laudience_150251.html"
+    ]
   }
 ]

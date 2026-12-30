@@ -51,5 +51,24 @@
       "https://www.franceinfo.fr/elections/europeennes/infographies-quels-elus-ont-ete-les-plus-assidus-les-plus-productifs-et-les-plus-flemmards-au-parlement-europeen_3402283.html",
       "https://www.france24.com/fr/20190523-france-elections-europeennes-bilan-eurodeputes-hamon-jadot-philippot"
     ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Statements on the war in Ukraine and sanctions against Russia",
+    "period": "2023-2026",
+    "category": "Foreign policy",
+    "description": "TF1 Info and 20 Minutes disputed statements by Philippot about sanctions against Russia. TF1 Info said he had read a correct figure on German exports to Russia in a misleading way, and 20 Minutes that his claim about goods Russians could no longer bring into the EU was partly false. In February 2024 L'Express reported that a network of Russian sites had presented his words against President Zelensky as a position of France. The sources consulted give no reply from him to these articles. His party's 2026 programme says that the European Union feeds the war by paying for weapons, that the sanctions have turned against France, and that France should work for peace through dialogue and diplomacy.",
+    "status": "political",
+    "key_facts": [
+      "4 March 2023: TF1 Info checks his statement that Germany was getting around the sanctions because its exports to Russia rose 12.3% in January; it notes that they were down 57.5% on January 2022.",
+      "September 2023: he wrote on X that Russians were forbidden to bring a car, a mobile phone or toilet paper into the EU; 20 Minutes found that travellers could not bring in cars but could bring personal belongings.",
+      "13 February 2024: L'Express reports on the network of Russian sites, which the French agency Viginum had made public the day before."
+    ],
+    "source_url": [
+      "https://www.tf1info.fr/international/guerre-en-ukraine-est-il-vrai-que-l-allemagne-contourne-les-sanctions-avec-des-exportations-vers-la-russie-en-hausse-de-12-1-en-janvier-2249956.html",
+      "https://www.20minutes.fr/monde/ukraine/4052883-20230915-guerre-ukraine-russes-peuvent-entrer-ue-papier-toilette-faux",
+      "https://www.lexpress.fr/monde/europe/portal-kombat-ce-que-lon-sait-du-contenu-de-ces-sites-de-propagande-pro-russe-UGUEORX6FNBMBM5FVDBIDJNI4Q/",
+      "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+    ]
   }
 ]

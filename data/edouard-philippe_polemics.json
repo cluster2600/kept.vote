@@ -91,5 +91,41 @@
       "https://www.franceinfo.fr/politique/edouard-philippe/une-enquete-ouverte-apres-un-signalement-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe_8297676.html",
       "https://www.sudradio.fr/societe/affaire-du-havre-ce-quont-dit-aux-juges-edouard-philippe-et-la-plaignante"
     ]
+  },
+  {
+    "id": "ep-pol-vol-tokyo-2017",
+    "title": "Vol privé Tokyo-Paris à 350 000 euros au retour de Nouvelle-Calédonie",
+    "period": "2017",
+    "category": "Dépenses publiques",
+    "description": "Dans la nuit du 5 au 6 décembre 2017, au retour d'un déplacement officiel en Nouvelle-Calédonie, le Premier ministre Édouard Philippe et une large partie de sa délégation quittent à Tokyo un A340 de l'armée de l'air pour un avion loué par Matignon à une entreprise privée, au prix de 350 000 euros. L'avion militaire se pose à Paris deux heures plus tard, presque vide. Après la révélation de l'AFP, des élus d'opposition, dont Louis Aliot (Front national) et Damien Abad (Les Républicains), critiquent la dépense, et l'association Anticor la juge contraire aux engagements d'exemplarité du gouvernement. Le 20 décembre 2017, sur RTL, Édouard Philippe déclare assumer « complètement » cette décision et comprendre les interrogations des Français. Il explique qu'il n'y avait pas de vol commercial à l'heure prévue du retour et qu'il fallait rentrer parce que le président partait pour l'Algérie ce matin-là.",
+    "status": "political",
+    "key_facts": [
+      "Avion loué 350 000 euros par Matignon pour le trajet Tokyo-Paris",
+      "L'A340 de l'armée de l'air est arrivé deux heures après l'avion loué, presque vide",
+      "Édouard Philippe dit assumer la décision et invoque la nécessité que le Premier ministre ou le président soit sur le territoire national"
+    ],
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/philippe-assume-le-cout-de-son-tokyo-paris-malgre-la-polemique-81014",
+      "https://www.letemps.ch/monde/premier-ministre-francais-assume-un-vol-prive-tokyoparis-350-000-euros",
+      "https://www.irishtimes.com/news/world/europe/french-pm-under-fire-for-private-jet-flight-costing-350-000-1.3333969"
+    ]
+  },
+  {
+    "id": "ep-pol-colonisation-2025",
+    "title": "Propos sur la colonisation",
+    "period": "2025-2026",
+    "category": "Déclarations publiques",
+    "description": "Le 8 décembre 2025, sur LCI, le journaliste Jean-Michel Aphatie demande à Édouard Philippe si la colonisation est un crime ; il répond « non ». Les députées Sabrina Sebaihi (Les Écologistes) et Andrée Taurinya (La France insoumise) critiquent cette réponse ; selon Algérie360, L'Humanité parle d'un « propos négationniste ». Sabrina Sebaihi l'oppose à la position d'Emmanuel Macron, qui avait qualifié la colonisation de crime contre l'humanité en 2017. Selon un article d'Algérie360 du 24 décembre 2026, Édouard Philippe a ensuite nuancé son propos : il dit qu'il aurait dû répondre qu'il y avait eu « des crimes terribles commis pendant la colonisation », tout en refusant une condamnation globale, car parler de crime reviendrait selon lui à traiter de criminels tous ceux qui y ont pris part. Il précise ne pas être favorable à la colonisation.",
+    "status": "political",
+    "key_facts": [
+      "Réponse « non » donnée sur LCI le 8 décembre 2025",
+      "Critiques de députées écologiste et insoumise et de L'Humanité",
+      "Édouard Philippe reconnaît ensuite des « crimes terribles », notamment en Algérie et à Madagascar"
+    ],
+    "source_url": [
+      "https://www.anews.com.tr/europe/2025/12/11/former-french-premier-draws-public-criticism-for-saying-colonization-not-crime/amp",
+      "https://www.tsa-algerie.com/france-la-colonisation-de-lalgerie-hantise-de-toutes-les-droites/",
+      "https://www.algerie360.com/edouard-philippe-propos-colonisation-algerie/"
+    ]
   }
 ]

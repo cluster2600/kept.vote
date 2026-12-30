@@ -18,5 +18,27 @@
       "https://www.francebleu.fr/infos/faits-divers-justice/perquisition-au-siege-de-lfi-jean-luc-melenchon-condamne-a-trois-mois-de-prison-avec-sursis-1575882805",
       "https://de.euronews.com/2019/12/09/linker-melenchon-zu-drei-monaten-auf-bewahrung-verurteilt"
     ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Investigations into the 2017 campaign accounts and European Parliament assistants",
+    "period": "2018-2026",
+    "type": "Criminal investigations: campaign spending and use of public funds",
+    "description": "In November 2018 two Paris investigations were handed to investigating judges: one into the accounts of Jean-Luc Mélenchon's 2017 presidential campaign, the other into the employment of assistants to La France insoumise (LFI) members of the European Parliament. In March 2025 Libération revealed a 2021 report by the EU anti-fraud office OLAF that found failings in the management of his assistants when he was an MEP; the complaint was that they had been used for his political activity in France. AFP reported on 1 June 2026 that both investigations had been closed. The assistants case ended with nobody charged. In the campaign accounts case, which concerns suspected overbilling by a communications company, four people or organisations were placed under formal investigation (mise en examen); he was not one of them. LFI said he had been neither heard by the judges nor charged in that case and that there would be no trial.",
+    "status": "no_charges",
+    "outcome": "Investigations closed without charges against him, as reported on 1 June 2026. In the campaign accounts case, the prosecutor's submissions and the judge's decision on whether to hold a trial were still to come.",
+    "court": "Investigating judges, Paris",
+    "presumption_note": "Jean-Luc Mélenchon was not charged in either case. No court has ruled on the facts, and everyone involved is presumed innocent.",
+    "key_facts": [
+      "Both investigations were entrusted to investigating judges in November 2018",
+      "OLAF questioned the cases of two of about twenty assistants and put the loss at 500,000 euros; he told OLAF it was \"materially impossible\" for him to account for their daily work",
+      "The assistants case was closed with nobody charged",
+      "The campaign accounts investigation ended in early May 2026 with four people or organisations under formal investigation; he was not one of them"
+    ],
+    "source_url": [
+      "https://www.lagazettefrance.fr/article/comptes-de-campagne-2017-de-lfi-fin-des-investigations-a-paris",
+      "https://www.publicsenat.fr/actualites/politique/les-enquetes-visant-melenchon-et-la-france-insoumise-confiees-a-des-juges-d",
+      "https://www.publicsenat.fr/actualites/politique/condamnation-de-marine-le-pen-ces-autres-affaires-de-justice-similaires"
+    ]
   }
 ]

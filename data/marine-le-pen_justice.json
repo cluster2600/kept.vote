@@ -171,5 +171,26 @@
       "https://www.francebleu.fr/infos/faits-divers-justice/financement-de-campagne-electorale-le-fn-condamne-a-une-amende-pour-complicite-d-escroquerie-de-l-1592301589",
       "https://fr.wikipedia.org/wiki/Jeanne_(micro-parti)"
     ]
+  },
+  {
+    "id": "jus-5",
+    "case": "La Cimade v. Marine Le Pen: defamation over remarks on migration to Mayotte",
+    "period": "2022-2025",
+    "type": "criminal (defamation)",
+    "description": "In a BFMTV interview in January 2022, while a candidate for President, Marine Le Pen said the migrant aid association La Cimade 'organises the illegal immigration network coming from the Comoros' in Mayotte. She was prosecuted for defamation, convicted at first instance on 13 October 2023 and again by the Paris court of appeal on 11 September 2024. She appealed to the Cour de cassation, arguing that the conviction infringed her freedom of expression.",
+    "status": "convicted",
+    "outcome": "On 16 December 2025 the Cour de cassation rejected her appeal, making final her conviction and the suspended fine of 500 euros.",
+    "court": "Paris court of appeal (Cour d'appel de Paris); Cour de cassation, criminal chamber",
+    "presumption_note": "The conviction is final since 16 December 2025.",
+    "key_facts": [
+      "The first-instance court found that her remarks 'exceeded the dose of exaggeration possible in the context in which they were uttered'.",
+      "The Cour de cassation held that the remarks lacked a sufficient factual basis and that the conviction was not a disproportionate interference with freedom of expression."
+    ],
+    "source_url": [
+      "https://www.lagazettefrance.fr/article/marine-le-pen-definitivement-condamnee-pour-diffamation-envers-la-cimade",
+      "https://www.leclubdesjuristes.com/en-bref/marine-le-pen-definitivement-condamnee-pour-diffamation-envers-la-cimade-13397/",
+      "https://www.euronews.com/2023/10/13/marine-le-pen-found-guilty-of-defamation-after-accusing-french-ngo-of-smuggling-migrants-i",
+      "https://www.mediaterranee.com/1732025-marine-le-pen-definitivement-condamnee-pour-diffamation-envers-la-cimade.html"
+    ]
   }
 ]

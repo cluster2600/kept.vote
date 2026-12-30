@@ -431,5 +431,26 @@
       "https://fr.news.yahoo.com/quelles-sont-condamnations-zemmour-154742449.html",
       "https://www.nbcnews.com/news/world/zemmour-french-presidential-candidate-faces-hate-trial-rcna5835"
     ]
+  },
+  {
+    "id": "jus-2021-ined-defamation",
+    "case": "Defamation of the national demographic institute Ined (CNews, April 2021)",
+    "period": "2021-2026",
+    "type": "conviction",
+    "description": "On CNews on 2 April 2021, Zemmour said that the public research institute Ined (Institut national d'études démographiques) 'fiddles the figures' (trafique les chiffres) on immigration. Ined filed a complaint in June 2021. On 29 January 2024 the Paris criminal court found him guilty of complicity in public defamation of a public administration and gave him a suspended fine of €1,500. His defence argued that he had spoken in good faith; the court rejected this for lack of an established factual basis. The Paris court of appeal upheld the conviction on 11 December 2024, and the Cour de cassation rejected his appeal on 27 January 2026.",
+    "status": "convicted",
+    "outcome": "Final conviction: suspended fine of €1,500 and, jointly with CNews's publication director, €1 in damages plus legal costs.",
+    "court": "Cour de cassation (27 January 2026), after the Tribunal correctionnel de Paris (17th chamber) and the Cour d'appel de Paris",
+    "presumption_note": "The conviction is final since the Cour de cassation rejected the appeals on 27 January 2026.",
+    "key_facts": [
+      "First instance: 29 January 2024, suspended fine of €1,500",
+      "Upheld by the Paris court of appeal on 11 December 2024",
+      "Appeal rejected by the Cour de cassation on 27 January 2026",
+      "CNews's publication director was convicted in the same case"
+    ],
+    "source_url": [
+      "https://actualitte.com/article/129048/droit-justice/cour-de-cassation-zemmour-et-cnews-definitivement-condamnes-dans-l-affaire-ined",
+      "https://www.mediaterranee.com/0322026-diffamation-envers-lined-eric-zemmour-et-cnews-definitivement-condamnes.html"
+    ]
   }
 ]
