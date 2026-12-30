@@ -87,5 +87,50 @@
       "https://www.france24.com/en/20181126-albin-kurti-kosovo-rebel-who-dreams-being-pm",
       "https://www.euronews.com/2021/02/16/i-would-vote-to-unify-albania-and-kosovo-election-winner-albin-kurti-tells-euronews"
     ]
+  },
+  {
+    "id": "pol-6",
+    "title": "Deadlock over the Assembly speaker and dispute with the Constitutional Court",
+    "period": "2025",
+    "category": "Institutions",
+    "description": "After the February 2025 election, in which Vetëvendosje won 48 of 120 seats, the Assembly failed more than 50 times to elect a speaker. Opposition parties repeatedly rejected the party's candidate, Albulena Haxhiu, and the PDK and the AAK urged Kurti to propose a more widely acceptable name; RFE/RL reported in May that he had refused to compromise. His party later put forward other candidates. The LDK said it would support no candidate from his party. The Constitutional Court set a 30-day deadline in June, then in August ordered an open vote with no more than three attempts per candidate. Dimal Basha, also of Vetëvendosje, was elected speaker on 26 August. In September the Court suspended steps to form a government while it examined a complaint by the Serb party Srpska Lista about the failure to elect a deputy speaker from the Serb community. Kurti accused the Court of acting as a shadow of the opposition against his party. He had called party leaders to a meeting in June, in what he described as another effort to reach consensus. Members of his party said a 2014 ruling gave the election winner the sole right to propose the speaker, and that the opposition wanted to derail another Kurti government. No new government was formed, and an early election was held in December 2025.",
+    "status": "political",
+    "key_facts": [
+      "BIRN counted 57 interrupted sessions between 15 April and the election of the speaker on 26 August 2025.",
+      "Basha was the fifth candidate proposed by Vetëvendosje and received 73 votes.",
+      "On 5 September 2025 the Constitutional Court suspended any further procedure to form a government until 30 September."
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/kurti-kosovo-speaker-parliament-bajrami-haxhiu/33423764.html",
+      "https://prishtinainsight.com/kosovo-pm-seeks-consensus-as-court-orders-end-to-parliament-deadlock/",
+      "https://www.euronews.com/2025/08/01/kosovo-court-faces-deadline-to-end-six-month-parliamentary-deadlock",
+      "https://prishtinainsight.com/kosovo-elects-parliament-speaker-but-deadlock-continues/",
+      "https://prishtinainsight.com/kosovo-court-imposes-new-ban-on-parliament-over-deputy-speaker-logjam/",
+      "https://prishtinainsight.com/us-blames-kosovos-kurti-after-suspending-strategic-dialogue/",
+      "https://www.rferl.org/a/us-suspends-strategic-dialogue-kosovo-serbia/33531871.html",
+      "https://www.srf.ch/news/international/neue-regierung-im-kosovo-kurti-bleibt-premier-opposition-boykottiert-abstimmung"
+    ]
+  },
+  {
+    "id": "pol-7",
+    "title": "Euro-only cash rule and closure of Serbia-run institutions",
+    "period": "2024-2025",
+    "category": "Foreign policy",
+    "description": "On 1 February 2024 a Central Bank regulation made the euro the only currency for cash payments, which excluded the Serbian dinar used by many Kosovo Serbs. Police then closed six offices of Serbia's Post Savings Bank in May 2024, and at least nine Serbian post offices and five Serbia-run administrative offices in the north in August. In January 2025, during the election campaign, the authorities closed Serbia-backed offices in 10 municipalities. The United States and the EU said the May 2024 closures cast doubt on Kosovo's commitment to the EU-mediated dialogue with Serbia, and called the closure of the post offices in August uncoordinated. The EU said the January 2025 closures went against Kosovo's obligations under the normalisation process. After the post offices were closed, the head of the Serbian government's office for Kosovo, Petar Petkovic, accused Kurti of directly provoking a conflict. Kurti said that people could still hold dinars but that the euro was the only means of payment, that the rule was not directed against Serbs, and that nobody would be punished during a transition period. His ministers said the closed institutions were illegal and violated Kosovo's constitution.",
+    "status": "political",
+    "key_facts": [
+      "Kosovo Serbs protested in North Mitrovica against the currency rule in February 2024 and against the closure of the offices in September 2024.",
+      "In May 2024 the US State Department said the bank closures undermined perceptions of Kosovo's good faith in the dialogue.",
+      "In 2013 Kosovo and Serbia had agreed in Brussels to dissolve the so-called parallel institutions, an agreement that was not fully implemented."
+    ],
+    "source_url": [
+      "https://prishtinainsight.com/kosovo-serbs-protest-euro-only-policy-as-bank-offers-transition-period/",
+      "https://www.rfi.fr/en/international-news/20240207-kosovo-says-serbian-dinar-not-banned-but-only-euros-legal",
+      "https://prishtinainsight.com/us-eu-and-serbia-condemn-kosovos-closure-of-serb-banks/",
+      "https://www.rferl.org/a/kosovo-serb-post-raid-mitrovica-leposavic-zvecan/33066625.html",
+      "https://www.euronews.com/2024/08/31/kosovo-shuts-down-five-serbian-institutions-in-the-north-of-the-country-fuelling-tensions",
+      "https://prishtinainsight.com/kosovo-serbs-protest-closure-of-serbia-run-parallel-institutions/",
+      "https://www.yahoo.com/news/kosovo-authorities-close-parallel-institutions-154906144.html"
+    ]
   }
 ]
