@@ -1,0 +1,89 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Legislative election 2024, Pyrénées-Atlantiques 4th constituency (second round)",
+    "date": "2024-07-07",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected (3rd of 3)",
+    "vote_share": "23%",
+    "source_url": [
+      "https://www.ici.fr/infos/politique/legislatives-2024-le-depute-sortant-inaki-echaniz-nfp-reelu-dans-la-4e-circonscription-des-pyrenees-atlantiques-8820484"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "European Parliament election 2024 (Alliance rurale list)",
+    "date": "2024-06-09",
+    "role_sought": "Member of the European Parliament (head of list)",
+    "result": "Not elected",
+    "vote_share": "2.35%",
+    "source_url": [
+      "https://www.larepubliquedespyrenees.fr/elections/presidentielle/malgre-la-dette-des-europeennes-en-2024-jean-lassalle-se-dit-confiant-pour-la-presidentielle-de-2027-31916552.php"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Presidential election 2022 (first round)",
+    "date": "2022-04-10",
+    "role_sought": "President of the Republic",
+    "result": "Not elected (7th of 12)",
+    "vote_share": "3.13%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+      "https://www.publicsenat.fr/actualites/politique/annulation-des-votes-lassalle-demande-pardon-aux-habitants-de-sa-commune-204718"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Legislative election 2017, Pyrénées-Atlantiques 4th constituency (second round)",
+    "date": "2017-06-18",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www.ici.fr/infos/politique/elections-legislatives-2nd-tour-tous-les-resultats-en-bearn-1497546155"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Presidential election 2017 (first round)",
+    "date": "2017-04-23",
+    "role_sought": "President of the Republic",
+    "result": "Not elected (7th of 11)",
+    "vote_share": "1.21%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm",
+      "https://www.publicsenat.fr/actualites/politique/legislatives-lassalle-de-nouveau-candidat-dans-les-pyrenees-atlantiques-60706"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Legislative election 2012, Pyrénées-Atlantiques 4th constituency (second round)",
+    "date": "2012-06-17",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "vote_share": "50.98%",
+    "source_url": [
+      "https://www.larepubliquedespyrenees.fr/elections/legislatives/4e-circonscription-jean-lassalle-conserve-son-siege-de-depute-4809979.php"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Legislative election 2007, Pyrénées-Atlantiques 4th constituency",
+    "date": "2007-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www.larepubliquedespyrenees.fr/politique/jean-lassalle-l-imprevisible-45-ans-d-une-vie-politique-atypique-10795604.php"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "Legislative election 2002, Pyrénées-Atlantiques 4th constituency",
+    "date": "2002-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://lcp.fr/actualites/legislatives-depute-pendant-20-ans-jean-lassalle-ne-se-representera-pas-111299"
+    ]
+  }
+]

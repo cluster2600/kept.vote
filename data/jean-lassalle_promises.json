@@ -1,0 +1,27 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Vote against the extension of the health pass",
+    "description": "While the National Assembly was examining the bill extending the COVID-19 health pass, the member for Pyrénées-Atlantiques said publicly that he would not vote for it, adding that he had always voted against the pass and would go on doing so.",
+    "date_made": "2021-07-21",
+    "category": "Public health and civil liberties",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "He made the commitment on 21 July 2021, as a sitting member, about a bill then before the Assembly. The record of his votes shows him against the whole bill at first reading on 22 July and against the final text on 25 July 2021. The verdict covers this bill only. On two later COVID-19 bills (health vigilance, autumn 2021, and the bill strengthening the crisis management tools, January 2022) he voted against at first reading and is recorded as not voting on the final texts.",
+    "key_evidence": [
+      "22 July 2021: voted against the bill at first reading",
+      "25 July 2021: voted against the final text",
+      "5 November 2021 and 16 January 2022: recorded as not voting on the final texts of two later COVID-19 bills"
+    ],
+    "source_url": [
+      "https://www.larepubliquedespyrenees.fr/sante/coronavirus/jean-lassalle-ne-votera-pas-le-texte-sur-le-pass-sanitaire-4225823.php",
+      "https://2017-2022.nosdeputes.fr/jean-lassalle/votes"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.larepubliquedespyrenees.fr/sante/coronavirus/jean-lassalle-ne-votera-pas-le-texte-sur-le-pass-sanitaire-4225823.php",
+      "outcome": "https://2017-2022.nosdeputes.fr/jean-lassalle/votes"
+    }
+  }
+]

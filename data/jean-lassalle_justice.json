@@ -1,0 +1,63 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Insult and threat towards a court-appointed insolvency administrator",
+    "period": "2024-2025",
+    "type": "Criminal",
+    "description": "Jean Lassalle was prosecuted over text messages sent in spring 2024, in which he called the administrator handling a farming family's insolvency case an 'unhealthy character' (type malsain) and wrote that his case would have to be dealt with. He told the court that he had acted out of humanity for farmers in distress, said he regretted and withdrew the words 'type malsain', and announced that he would not appeal.",
+    "status": "convicted",
+    "outcome": "Found guilty on 10 July 2025: fine of 5,000 euros, of which 2,500 suspended, and one symbolic euro in damages",
+    "court": "Pau court (tribunal de Pau)",
+    "presumption_note": "Conviction at first instance. He acknowledged the facts in court and said that he would not appeal.",
+    "key_facts": [
+      "Facts dated between 8 April and 7 June 2024",
+      "His criminal record was clean until then, according to ICI",
+      "The administrator's lawyer said her client had only done his work"
+    ],
+    "source_url": [
+      "https://www.ici.fr/infos/faits-divers-justice/jean-lassalle-devant-le-tribunal-de-pau-pour-outrage-et-menace-a-un-huissier-de-justice-1133854",
+      "https://www.larepubliquedespyrenees.fr/faits-divers/justice/justice-2500-euros-d-amende-pour-jean-lassalle-apres-des-sms-outrageant-un-mandataire-judiciaire-25203950.php"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Commercial claim over unpaid 2024 European election campaign costs",
+    "period": "2026-",
+    "type": "Civil",
+    "description": "Two companies that printed and posted the campaign material of the Alliance rurale list, which he led in the 2024 European election, claim about 1.5 million euros. The claim, brought in early 2026, targets Alliance rurale as an organisation and, personally, Jean Lassalle and the hunters' federation president Willy Schraen. Jean Lassalle says that he only headed the list, that every order was signed by Willy Schraen or his director, and that he disputes the amount. Willy Schraen says he has done his share.",
+    "status": "ongoing",
+    "outcome": "No judgment yet; hearing expected in 2027",
+    "court": "Paris court, civil chamber (tribunal judiciaire de Paris)",
+    "presumption_note": "This is a civil dispute, not a criminal case. No court has ruled on who has to pay.",
+    "key_facts": [
+      "The list obtained 2.35%, below the 3% needed for the State to reimburse campaign costs",
+      "Amount claimed according to Sud Ouest: 1,525,723.44 euros",
+      "The electoral code makes the head of the list responsible for the campaign account"
+    ],
+    "source_url": [
+      "https://www.sudouest.fr/politique/jean-lassalle/info-sud-ouest-jean-lassalle-doit-toujours-1-5-million-d-euros-depuis-sa-campagne-des-europeennes-2024-avec-le-patron-des-chasseurs-la-justice-saisie-31469891.php",
+      "https://www.larepubliquedespyrenees.fr/elections/presidentielle/malgre-la-dette-des-europeennes-en-2024-jean-lassalle-se-dit-confiant-pour-la-presidentielle-de-2027-31916552.php"
+    ]
+  },
+  {
+    "id": "jus-3",
+    "case": "Preliminary inquiry for rape and sexual assault, closed without charges",
+    "period": "2023-2024",
+    "type": "Criminal inquiry",
+    "description": "A woman filed a complaint accusing Jean Lassalle of raping and sexually assaulting her in a Bordeaux hotel in 2010, during a regional election campaign. The Bordeaux prosecutor opened a preliminary inquiry on 3 May 2023, and he was questioned as a free witness (audition libre) in November 2023. He said that he did not recognise the woman and had never raped anyone. On 29 March 2024 the prosecutor closed the case.",
+    "status": "no_charges",
+    "outcome": "Closed without further action (classement sans suite) on 29 March 2024: the investigation did not establish that an offence had been committed",
+    "court": "Bordeaux public prosecutor (parquet de Bordeaux)",
+    "presumption_note": "He was never charged. The prosecutor said the investigation did not make it possible to establish the existence of a criminal offence.",
+    "key_facts": [
+      "Inquiry opened on 3 May 2023 and made public in the summer of 2023",
+      "He was questioned for four hours by the judicial police in Bordeaux in November 2023",
+      "He said he was relieved by the prosecutor's decision"
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/politique/jean-lassalle/l-enquete-pour-viol-et-agression-sexuelle-visant-jean-lassalle-classee-sans-suite_6454889.html",
+      "https://www.ici.fr/infos/faits-divers-justice/je-n-ai-jamais-viole-quiconque-jean-lassalle-revient-sur-son-audition-dans-l-affaire-de-viol-presume-1660332",
+      "https://www.sudouest.fr/politique/jean-lassalle/l-enquete-pour-viol-et-agression-sexuelle-qui-visait-jean-lassalle-finalement-classee-sans-suite-19139080.php"
+    ]
+  }
+]

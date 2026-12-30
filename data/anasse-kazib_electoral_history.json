@@ -1,0 +1,26 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Presidential election 2022 (candidacy not validated)",
+    "date": "2022-04",
+    "role_sought": "President of the Republic",
+    "result": "Not on the ballot: 160 of the 500 endorsements required",
+    "vote_share": "",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-cheminot-anasse-kazib-annonce-sa-candidature_8040020.html",
+      "https://www.lefigaro.fr/politique/trotskiste-critique-de-lfi-le-cheminot-anasse-kazib-annonce-sa-candidature-a-l-election-presidentielle-2027-20260602"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Legislative election 2024, 2nd constituency of Seine-Saint-Denis",
+    "date": "2024-06-30",
+    "role_sought": "Member of the National Assembly (député)",
+    "result": "Not elected (1,128 votes in the first round)",
+    "vote_share": "3.67%",
+    "source_url": [
+      "https://www.revolutionpermanente.fr/Candidature-d-Anasse-Kazib-une-campagne-hors-norme-pour-defendre-une-voix-revolutionnaire",
+      "https://www.francetvinfo.fr/elections/reportage-legislatives-2024-que-proposent-les-candidats-de-seine-saint-denis-pour-repondre-aux-problemes-de-logement_6617814.html"
+    ]
+  }
+]

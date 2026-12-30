@@ -1,0 +1,73 @@
+[
+  {
+    "id": "work-1",
+    "role": "Founder of the association",
+    "organization": "Les Ruches (Les Ruches Françaises)",
+    "start_date": "2026-05",
+    "end_date": null,
+    "description": "Citizens' movement founded by Juan Branco, which supports his candidacy in the 2027 presidential election. The association was declared at the Paris police prefecture in May 2026; the movement's guide is dated January 2026.",
+    "source_url": [
+      "https://ruches.org/juan-branco/parti-politique",
+      "https://ruches.org/presentation"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Lawyer (avocat)",
+    "organization": "Paris bar (barreau de Paris)",
+    "start_date": "2017-04",
+    "end_date": null,
+    "description": "Sworn in in April 2017. Before that, he coordinated the legal team of WikiLeaks founder Julian Assange from 2015. As a lawyer he defended people involved in the yellow vests movement. He was suspended from practice for nine months in October 2025.",
+    "source_url": [
+      "https://www.franceinfo.fr/economie/transports/gilets-jaunes/des-grandes-ecoles-aux-gilets-jaunes-en-passant-par-wikileaks-qui-est-juan-branco-l-auteur-de-crepuscule-en-guerre-contre-macron_3421861.html",
+      "https://www.lefigaro.fr/flash-actu/l-avocat-juan-branco-suspendu-en-appel-pour-avoir-viole-le-secret-de-l-enquete-pour-viol-le-visant-20251024"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Independent expert",
+    "organization": "Special Criminal Court of the Central African Republic (Cour pénale spéciale), on a contract with the UN mission Minusca",
+    "start_date": "2018-05",
+    "end_date": "2018-05",
+    "description": "One of three lawyers asked to assist the Special Criminal Court. The UN mission ended his contract at the end of May 2018, after he had publicly accused its forces of killing more than 30 civilians in Bangui. The mission relied on a clause against acting contrary to the interests of the United Nations; he said he had been removed for reporting an established fact and because of his work for WikiLeaks.",
+    "source_url": [
+      "https://fr.africanews.com/2018/05/31/centrafrique-la-minusca-expulse-un-expert-francais-qui-l-accuse-de-crimes/"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Senior Research Fellow in international law",
+    "organization": "Max Planck Institute Luxembourg",
+    "start_date": "2015",
+    "end_date": "2016",
+    "description": "Research post in Luxembourg, held until his return to Paris in 2016.",
+    "source_url": [
+      "https://ruches.org/juan-branco",
+      "https://www.franceinfo.fr/economie/transports/gilets-jaunes/des-grandes-ecoles-aux-gilets-jaunes-en-passant-par-wikileaks-qui-est-juan-branco-l-auteur-de-crepuscule-en-guerre-contre-macron_3421861.html"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Visiting researcher",
+    "organization": "Yale Law School",
+    "start_date": "2013",
+    "end_date": "2014",
+    "description": "Visiting researcher in the United States while preparing his thesis on the International Criminal Court.",
+    "source_url": [
+      "https://ruches.org/juan-branco",
+      "https://www.franceinfo.fr/economie/transports/gilets-jaunes/des-grandes-ecoles-aux-gilets-jaunes-en-passant-par-wikileaks-qui-est-juan-branco-l-auteur-de-crepuscule-en-guerre-contre-macron_3421861.html"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "External collaborator (collaborateur extérieur)",
+    "organization": "French Ministry of Foreign Affairs",
+    "start_date": "2012",
+    "end_date": "2013",
+    "description": "Worked for a year with the special adviser to the minister, Laurent Fabius, on speeches and human rights.",
+    "source_url": [
+      "https://www.franceinfo.fr/economie/transports/gilets-jaunes/des-grandes-ecoles-aux-gilets-jaunes-en-passant-par-wikileaks-qui-est-juan-branco-l-auteur-de-crepuscule-en-guerre-contre-macron_3421861.html",
+      "https://ruches.org/faq"
+    ]
+  }
+]

@@ -2360,6 +2360,593 @@
       ],
       "statement_fr": "Il a annoncé sa candidature le 9 novembre 2026, avec le slogan « La France qu'on veut ». Il se dit « ni de droite, ni de gauche » et franceinfo le classe parmi les « Divers ». Il a tenu son premier meeting de campagne en Guadeloupe le 26 décembre 2026.",
       "name": "Teddy Riner"
+    },
+    "jean-lassalle": {
+      "status": "declared",
+      "statement": "Jean Lassalle announced on Paris Première on 7 December 2026 that he is standing in the presidential election for the third time, after 2017 and 2022. He has said that he will not stand if he does not obtain the 500 required endorsements.",
+      "statement_fr": "Jean Lassalle a annoncé sur Paris Première, le 7 décembre 2026, qu'il se présente pour la troisième fois à l'élection présidentielle, après 2017 et 2022. Il a déclaré qu'il n'irait pas s'il n'obtenait pas les 500 parrainages requis.",
+      "since": "2026-12-07",
+      "party": "Résistons !",
+      "source_url": [
+        "https://www.larepubliquedespyrenees.fr/politique/presidentielle-2027-jean-lassalle-officialise-sur-un-plateau-tele-31855077.php",
+        "https://www.larepubliquedespyrenees.fr/elections/presidentielle/malgre-la-dette-des-europeennes-en-2024-jean-lassalle-se-dit-confiant-pour-la-presidentielle-de-2027-31916552.php"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "agriculture",
+          "text": "Proposes a statutory salary equal to the minimum wage (Smic) for the person who runs the household and/or brings up the children. He put the idea forward in an interview on farming at the Sommet de l'élevage livestock show, before declaring his candidacy.",
+          "original": "J’attribuerai un salaire légal d’un Smic pour celui ou celle qui s’occuperait de la gestion dans le foyer et/ou de l’éducation des enfants",
+          "date": "2026-10-08",
+          "source_url": [
+            "https://www.pleinchamp.com/actualite/jean-lassalle-agriculteurs-reprenez-vos-reves.-parce-que-les-reves-ca-permet-de-sortir-du-cauchemar"
+          ]
+        }
+      ],
+      "name": "Jean Lassalle"
+    },
+    "anasse-kazib": {
+      "status": "declared",
+      "statement": "Anasse Kazib announced on 1 June 2026 that he intends to run for Révolution permanente, and launched his campaign at a rally in Paris on 21 November 2026. His campaign site says he needs 500 endorsements (parrainages) from elected officials to appear on the ballot. It also says that his 2027 programme is still being drafted, and lists first measures in the meantime.",
+      "statement_fr": "Anasse Kazib a annoncé le 1er juin 2026 son intention d'être candidat pour Révolution permanente, et a lancé sa campagne lors d'un meeting à Paris le 21 novembre 2026. Son site de campagne indique qu'il a besoin de 500 parrainages d'élus pour figurer sur le bulletin de vote. Il précise aussi que son programme pour 2027 est en cours d'élaboration et présente, en attendant, de premières mesures.",
+      "since": "2026-06-01",
+      "party": "Révolution permanente (RP)",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-cheminot-anasse-kazib-annonce-sa-candidature_8040020.html",
+        "https://www.mediapart.fr/journal/politique/221126/paris-anasse-kazib-defend-l-imperatif-d-une-candidature-revolutionnaire",
+        "https://anasse2027.fr/nous-parrainer",
+        "https://anasse2027.fr/programme"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "work_pensions",
+          "text": "Proposes to cut the working week immediately to 28 hours without loss of pay, and to ban layoffs.",
+          "original": "Réduire immédiatement le temps de travail à 28h par semaine, sans perte de salaires ni augmentation des cadences ; interdiction des licenciements",
+          "date": "2026-11-21",
+          "source_url": [
+            "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes a pension age of 60 for all and 55 for arduous jobs, with no required number of contribution years.",
+          "original": "Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d’annuité",
+          "date": "2026-11-21",
+          "source_url": [
+            "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "work_pensions",
+          "text": "Proposes a minimum wage (Smic) of 2,000 euros net, a 500-euro monthly rise in all wages and minimum social benefits, and wages indexed to inflation.",
+          "original": "SMIC à 2000 € net, revalorisation de toutes les allocations, augmentation des salaires de 500 €, indexation sur l’inflation",
+          "date": "2026",
+          "source_url": [
+            "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "economy_tax",
+          "text": "Proposes to expropriate strategic sectors such as energy, transport, banks and health and place them under workers' control, and to end public subsidies to large companies.",
+          "original": "Suppression des aides publiques aux grandes entreprises. Expropriation des secteurs stratégiques (énergie, transports, banques, santé, …) et placement sous contrôle des travailleur·ses",
+          "date": "2026-11-21",
+          "source_url": [
+            "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "housing",
+          "text": "Proposes to expropriate empty homes, and to cap and freeze rents.",
+          "original": "Expropriation des logements vides, plafonnement et gel des loyers",
+          "date": "2026",
+          "source_url": [
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "education",
+          "text": "Proposes to abolish Parcoursup, the admissions platform for higher education, and to pay students an income equal to the minimum wage, funded by employers.",
+          "original": "Abrogation de Parcoursup ; revenu étudiant à hauteur du SMIC, financé par le patronat",
+          "date": "2026",
+          "source_url": [
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "immigration",
+          "text": "Proposes to give legal status to all undocumented migrants and to establish freedom of movement and settlement.",
+          "original": "Régularisation de tous les sans-papiers, liberté de circulation et d’installation",
+          "date": "2026",
+          "source_url": [
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "security_justice",
+          "text": "Proposes to disband special police units, and an amnesty for all demonstrators, young people from working-class districts and trade unionists who, in the programme's word, were \"repressed\" (réprimés).",
+          "original": "Amnistie de tous les manifestants, jeunes de quartiers populaires et syndicalistes réprimés. Dissolution des corps spéciaux de police",
+          "date": "2026",
+          "source_url": [
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "institutions",
+          "text": "Proposes to end the Fifth Republic and to abolish the Senate and the office of president.",
+          "original": "Fin de la Ve République, du Sénat et de la figure présidentielle",
+          "date": "2026",
+          "source_url": [
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "Proposes to withdraw French troops from abroad, to stop funding for war and dismantle what the programme calls the \"French war machine\", and rejects the national universal service (SNU).",
+          "original": "Pas un euro pour la guerre, démantèlement de la machine de guerre française […] ; non au SNU et à la militarisation de nos écoles et de nos facs ; retrait des troupes françaises à l’étranger",
+          "date": "2026",
+          "source_url": [
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "society",
+          "text": "Proposes that abortion, medically assisted reproduction (PMA) and gender transition be freely accessible and free of charge.",
+          "original": "Avortement, PMA, transitions libres et gratuits",
+          "date": "2026",
+          "source_url": [
+            "https://anasse2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "environment_energy",
+          "text": "Proposes committees of workers, scientists and local residents to coordinate the clean-up of polluted soil and water.",
+          "original": "Construire des comités de travailleur·ses, scientifiques et riverains pour coordonner la dépollution des sols et de l’eau",
+          "date": "2026",
+          "source_url": [
+            "https://anasse2027.fr/programme"
+          ]
+        }
+      ],
+      "name": "Anasse Kazib"
+    },
+    "natacha-polony": {
+      "status": "declared",
+      "statement": "Natacha Polony announced on France Inter on 14 October 2026 that she is a candidate in the presidential election. She stands for Nous sommes la France, the movement she launched in September 2026, with the support of République souveraine and the Mouvement républicain et citoyen (MRC). On 20 December 2026 she said she had promises of sponsorship from 324 elected officials; 500 sponsorships are needed to stand. Her site lists 15 first measures and says the full, costed programme will be presented in January 2027.",
+      "statement_fr": "Natacha Polony a annoncé le 14 octobre 2026 sur France Inter qu'elle est candidate à l'élection présidentielle. Elle se présente pour Nous sommes la France, le mouvement qu'elle a lancé en septembre 2026, avec le soutien de République souveraine et du Mouvement républicain et citoyen (MRC). Le 20 décembre 2026, elle a dit avoir recueilli 324 promesses de parrainage d'élus ; il faut 500 parrainages pour se présenter. Son site présente 15 premières mesures et indique que le programme complet et chiffré sera présenté en janvier 2027.",
+      "since": "2026-10-14",
+      "party": "Nous sommes la France",
+      "source_url": [
+        "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-7h50/l-invite-de-7h50-du-mercredi-14-octobre-2026-3340206",
+        "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html",
+        "https://www.letemps.ch/en/world/france/essayist-natacha-polony-runs-for-president-to-propose-a-production-policy-on-french-soil",
+        "https://www.republique-souveraine.fr/natacha-polony-2027/",
+        "https://mrc53.over-blog.com/2026/10/presidentielle-le-mrc-apporte-son-soutien-a-natacha-polony.html",
+        "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
+        "https://www.npolony.fr/projet/mesures"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "Proposes a sovereign wealth fund of at least 400 billion euros, fed in particular by household savings through tax incentives, with the aim of creating one million direct industrial jobs by 2040, and a priority for French, then European, production in public procurement.",
+          "original": "Un fonds souverain doté d’au moins 400 milliards d’euros, alimenté notamment par l’épargne des Français grâce à des incitations fiscales […] avec l’objectif de créer un million d’emplois industriels directs d’ici 2040 ; instaurer une priorité à la production française, puis européenne, dans les achats publics",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to raise net pay by 250 euros a month for wages up to 4,500 euros gross, by moving part of employee and employer social contributions to a broader-based social levy (CSG), and to stop index-linking pensions above 2,500 euros a month.",
+          "original": "J’augmenterai de 250 € le salaire net mensuel des Français jusqu’à 4 500 € brut […] par un basculement d’une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie ; une désindexation des pensions de retraite supérieures à 2 500 euros par mois",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "health",
+          "text": "Proposes three years of compulsory service in under-served areas for new doctors in specialities with shortages, to place 10,000 more general practitioners and 10,000 more specialists there, and 4,000 more places a year in medical studies.",
+          "original": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension permettra de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés. Cette politique s’accompagnera de l’ouverture de 4 000 places supplémentaires par an en médecine",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "education",
+          "text": "Proposes to replace the baccalaureate with anonymous national certificates in each core skill, which pupils could take from the first year of lower secondary school (sixième) to the final year, when they are ready and as many times as they wish.",
+          "original": "Instaurer des certifications nationales anonymes pour mesurer objectivement le niveau de chaque élève de la sixième jusqu’à la terminale",
+          "date": "2026-12-17",
+          "source_url": [
+            "https://www.npolony.fr/projet/mesures",
+            "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "immigration",
+          "text": "Proposes to make family reunification conditional on five years of residence and earnings of twice the gross minimum wage (Smic), to have asylum applications processed outside the country, and to make illegal residence a criminal offence again.",
+          "original": "Conditionnement du regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à 2 SMIC bruts, l’externalisation des demandes d’asile […] Le délit de séjour irrégulier sera rétabli.",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "security_justice",
+          "text": "Proposes short, immediate minimum prison sentences that cannot be reduced, from the first conviction, for deliberate physical violence, offences committed with a weapon and drug trafficking.",
+          "original": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "environment_energy",
+          "text": "Proposes to make the electricity company EDF a national public monopoly again and to restart the nuclear programme, including research on fourth-generation reactors, thorium and fusion.",
+          "original": "Je rendrai à EDF sa vocation de grand service public national monopolistique […] et je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://www.npolony.fr/discours/premier-meeting"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "agriculture",
+          "text": "Proposes a law on a guaranteed minimum farm income, so that no farmer working full time earns less than the minimum wage (Smic), and priority for French products in public canteens, hospitals and other public bodies where possible.",
+          "original": "Une loi sur le revenu agricole minimum garanti ; Aucun agriculteur travaillant à temps plein ne doit gagner moins que le SMIC ; cantines publiques, hôpitaux, casernes, administrations, prisons et universités doivent s’approvisionner prioritairement en produits français lorsque c’est possible",
+          "date": "2026-05-30",
+          "source_url": [
+            "https://www.npolony.fr/projet/paysans"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "europe_foreign",
+          "text": "Proposes a carbon tax on imports from outside the European Union in vital industries, including finished goods, and would demand that 90% of the national share of customs revenue go to the country where the goods end up.",
+          "original": "Nous instaurerons la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis ; j’exigerai que 90 % de la part nationale des recettes douanières reviennent au pays de destination finale des marchandises",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://www.npolony.fr/discours/premier-meeting"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "institutions",
+          "text": "Proposes a citizens' initiative referendum: one million signatures in 18 months to propose a constitutional change, 500,000 in one year to propose a law, or 500,000 in 100 days to seek the repeal of a newly passed law. Budget laws would be excluded.",
+          "original": "Le référendum d’initiative citoyenne leur permettra de proposer une modification de la Constitution avec un million de signatures en dix-huit mois, de proposer une loi avec 500 000 signatures en un an ou de demander l’abrogation d’une loi nouvellement votée avec 500 000 signatures en cent jours. Les lois budgétaires seront exclues de ce dispositif.",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "housing",
+          "text": "Proposes a national points system, modelled on the Netherlands, that sets the maximum rent of regulated homes according to their features and quality, with newly capped rents frozen for five years unless the home is improved.",
+          "original": "Inspiré du modèle néerlandais, un système national de points permettra de déterminer le loyer maximal des logements soumis à la réglementation en fonction de leurs caractéristiques et de leur qualité réelle. Les loyers nouvellement plafonnés seront gelés pendant cinq ans, sauf amélioration du logement.",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "society",
+          "text": "Proposes an enforceable national right to childcare from the age of six months, with 200,000 more places by 2032 and priority for single-parent families.",
+          "original": "Instaurer un nouveau droit national et opposable à une solution de garde dès l’âge de six mois. Pour rendre ce droit effectif, 200 000 places d’accueil supplémentaires seront créées d’ici 2032, avec une priorité accordée aux familles monoparentales.",
+          "date": "2026-12",
+          "source_url": [
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        }
+      ],
+      "name": "Natacha Polony"
+    },
+    "juan-branco": {
+      "status": "declared",
+      "statement": "Juan Branco announced on Sud Radio on 19 December 2025 that he is a candidate in the 2027 presidential election. He is standing with Les Ruches, the movement he founded. As for every candidate, 500 sponsorships (parrainages) from elected officials are required to be on the ballot.",
+      "statement_fr": "Juan Branco a annoncé sur Sud Radio, le 19 décembre 2025, qu'il était candidat à l'élection présidentielle de 2027. Il se présente avec Les Ruches, le mouvement qu'il a fondé. Comme pour tout candidat, 500 parrainages d'élus sont nécessaires pour figurer parmi les candidats du premier tour.",
+      "since": "2025-12-19",
+      "party": "Les Ruches",
+      "source_url": [
+        "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle",
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://ruches.org/juan-branco/parti-politique",
+        "https://ruches.org/juan-branco/candidat-presidentielle-2027"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "institutions",
+          "text": "Proposes a referendum to create a citizens' initiative referendum (RIC) on all subjects and to make elected mandates revocable at every level.",
+          "original": "Création d’un RIC en toutes matières ; Instauration du principe de mandat révocable, et de la possibilité permanente de transformer le mandat représentatif en mandat impératif, à toute échelle",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "europe_foreign",
+          "text": "Proposes referendums on France's membership of the European Union and of the euro.",
+          "original": "Référendums sur l’appartenance à l’Union européenne et à l’euro",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "defence",
+          "text": "Proposes a referendum on leaving NATO, and another on compulsory military service for all with a civilian option: six months in common, then a choice between six months of military service and twelve months of civilian service.",
+          "original": "Référendum sur la sortie de l’OTAN ; Référendum proposant un service militaire obligatoire pour tous, avec options civile et militaire (six mois communs à tous, puis le choix entre un service civil de douze mois ou un service militaire de six mois)",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "economy_tax",
+          "text": "Proposes to nationalise the electricity, water, health and telecoms markets and the motorways.",
+          "original": "Nationalisation du marché de l’électricité, de l’eau, de la santé, des télécoms et des autoroutes",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "economy_tax",
+          "text": "Proposes to bring back the wealth tax (ISF), with the amounts paid counted towards inheritance tax (précompte), to end inheritance and gift duties (DMTG) for 90% of tax households, and to raise the taxation of inheritances above 40 million euros, to a confiscatory level from 100 million.",
+          "original": "Rétablissement de l’ISF avec un mécanisme de précompte sur les droits de succession ; Fin des DMTG pour 90% des foyers fiscaux ; Rehaussement des seuils de taxation de l’héritage au-delà de 40 millions d’euros (confiscatoire à partir de 100 millions)",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "work_pensions",
+          "text": "Proposes to raise the minimum wage (Smic) to at least 1,500 euros net a month, a national floor that each territory could exceed, to end the in-work benefit (prime d'activité) and to end the 10% tax allowance on pensions.",
+          "original": "Déconcentration du SMIC, avec rehaussement du seuil minimal national à 1500 euros net ; Suppression de la prime d’activité ; Suppression de l’abattement fiscal de 10% pour les retraites",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet",
+            "https://ruches.org/le-projet/questions/smic"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "health",
+          "text": "Proposes to abolish complementary health insurance, public and private, and absorb it into a single social security system.",
+          "original": "Abolition des complémentaires santé et mutuelles publiques et privées, institutions de prévoyance, complémentaires collectives, etc. et absorption au sein d’un grand système unique de sécurité sociale intégrale",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "education",
+          "text": "Proposes an immediate 30% increase in the budgets of public universities and research bodies, paid for by ending the research tax credit (CIR).",
+          "original": "Augmentation immédiate de 30 % des budgets de toutes les structures universitaires et de recherche publiques françaises, financée par la suppression du CIR",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "security_justice",
+          "text": "Proposes to restore juries in full for serious crimes and extend them to the criminal courts that try lesser offences (tribunaux correctionnels), and to replace the anti-crime squads (BAC) with neighbourhood police.",
+          "original": "Les jurés d’assises seront intégralement rétablis pour les infractions criminelles et intégrés en correctionnelle ; Suppression des brigades anticriminalité (BAC) au profit d’une police de proximité",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "immigration",
+          "text": "Proposes a two-level asylum system, one level based on the person's individual situation and keeping all current rights, the other based on geographical origin, and objective integration criteria, with obligations of service to the nation, for regularising undocumented migrants.",
+          "original": "Création d’un système d’asile de deux niveaux (premier niveau lié à la qualité individuelle, préservant l’ensemble des prérogatives actuelles ; deuxième niveau lié à l’origine géographique) ; Mise en place de critères objectivables d’intégration concernant les étrangers, accompagnée d’obligations de service à la nation, dans le cadre des régularisations de personnes dénuées de titres de séjour",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "agriculture",
+          "text": "Proposes to restore guaranteed floor prices and minimum entry prices for farm products, and a moratorium on farmers' debt with its restructuring.",
+          "original": "Rétablissement des prix planchers garantis et prix minimum d’entrée ; Moratoire et restructuration de la dette des agriculteurs",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "environment_energy",
+          "text": "Proposes to build 14 EPR2 nuclear reactors and develop a sodium-cooled fast-neutron reactor industry.",
+          "original": "Construction de 14 EPR 2, développement d’une filière intégrée RNR-NA",
+          "date": "2026-07-16",
+          "source_url": [
+            "https://ruches.org/le-projet"
+          ]
+        }
+      ],
+      "name": "Juan Branco"
+    },
+    "clara-egger": {
+      "status": "declared",
+      "statement": "Solution démocratique announced Clara Egger's candidacy in a press release dated 19 April 2026. It is her second bid: in 2022, with the collective Espoir RIC, she did not obtain the 500 sponsorships from elected officials needed to stand. On 3 July 2026 the party said it was ready to withdraw her candidacy in favour of a better-placed candidate who met four conditions, the first being to make a citizens' initiative referendum on the Constitution (RIC constituant) their first campaign promise.",
+      "statement_fr": "Solution démocratique a annoncé la candidature de Clara Egger dans un communiqué daté du 19 avril 2026. C'est sa deuxième tentative : en 2022, avec le collectif Espoir RIC, elle n'avait pas obtenu les 500 parrainages d'élus nécessaires pour se présenter. Le 3 juillet 2026, le parti s'est dit prêt à retirer sa candidature au profit d'un candidat mieux placé qui remplirait quatre conditions, la première étant de faire du référendum d'initiative citoyenne constituant (RIC constituant) sa première promesse de campagne.",
+      "since": "2026-04-19",
+      "party": "Solution démocratique",
+      "source_url": [
+        "https://solutiondemocratique.fr/presidentielle2027-annonce-candidature-clara-egger/",
+        "https://www.ledauphine.com/politique/2026/05/21/l-ardechoise-clara-egger-est-candidate-a-l-election-presidentielle-pour-retablir-un-equilibre-democratique",
+        "https://solutiondemocratique.fr/a-quelle-condition-nous-sommes-pret-a-retirer-notre-candidature-a-la-presidentielle/"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "institutions",
+          "text": "Proposes to put to a referendum, in the week after the prime minister is appointed, a revision of Article 89 of the Constitution: 700,000 citizens could trigger a referendum on a constitutional change by signing within 18 months, and every constitutional revision would require a referendum.",
+          "original": "Dans la semaine qui suit la nomination du Premier ministre, et sur sa proposition, soumettre à référendum la révision de l'article 89 publiée sur notre site ; un seuil de signatures de 700 000 citoyens en 18 mois et un référendum obligatoire sur les révisions constitutionnelles",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-ric-rip-50-nuances-de-referendums-dans-les-programmes-des-candidats"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "economy_tax",
+          "text": "Proposes to submit the budget adopted by Parliament to a referendum every year, with no deficit allowed without the explicit consent of voters. If voters rejected it, the government would ask Parliament for a special law letting it start the year with the previous year's operating expenditure until voters approved a new version.",
+          "original": "Aucun déficit ne pourra être inscrit dans la loi de finances sans le consentement explicite des électeurs. Chaque année, la loi de finances adoptée par le Parlement sera soumise à référendum ; en cas de rejet de la loi de finances par les citoyens, le gouvernement demandera d'urgence au Parlement une loi spéciale l'autorisant à commencer l'année avec les dépenses de fonctionnement de l'année précédente, sauf urgence particulièrement grave, jusqu'à ce qu'un nouveau projet soit approuvé par les électeurs.",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "institutions",
+          "text": "Proposes that the president refuse to sign ordinances that would deprive Parliament of a debate, oppose the use of Article 49.3 except in exceptional circumstances linked to particularly flagrant emergencies, and dissolve the National Assembly only if Parliament cannot form or support a government or if citizens explicitly ask for it.",
+          "original": "Le président refusera de signer les ordonnances qui priveraient le Parlement d'un débat qui lui revient (article 13) et s'opposera en Conseil des ministres au recours au 49.3, sauf circonstances exceptionnelles liées à des urgences particulièrement flagrantes ; ne dissoudre l'Assemblée nationale que dans deux cas : lorsque le Parlement se révèle incapable de former ou de soutenir un gouvernement, ou lorsque les citoyens le demandent explicitement",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "security_justice",
+          "text": "Proposes to submit any law affecting the functioning of the judiciary to a referendum, and to require that nominees to the Constitutional Council be approved by at least three fifths of the votes cast in the competent committees of both houses of Parliament.",
+          "original": "Garantir l'indépendance de l'autorité judiciaire, comme le prescrit l'article 64, en soumettant ainsi à référendum toute loi qui affecte le fonctionnement du pouvoir judiciaire ; chaque candidat devra être approuvé par au moins trois cinquièmes des suffrages exprimés au sein des commissions compétentes des deux assemblées",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "europe_foreign",
+          "text": "Proposes that treaties with constitutional implications always be put to a vote of citizens, and that other treaties follow, in addition to the current procedure, a citizens' procedure defined and approved by voters before the president ratifies them.",
+          "original": "Les traités qui ont des implications constitutionnelles donneront obligatoirement lieu à un vote des citoyens. Les autres suivront, en plus de la procédure actuelle, une procédure citoyenne définie et approuvée par les électeurs. Le traité ne sera ratifié qu'à l'issue de ce processus et, en cas de vote, qu'avec l'accord des électeurs.",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "europe_foreign",
+          "text": "Proposes to do everything possible to negotiate withdrawal clauses with European Union partners for commitments that French voters reject in a direct vote, and to negotiate an exit from the Union if voters decided to leave it.",
+          "original": "Il fera tout son possible pour négocier avec nos partenaires des clauses de retrait applicables aux engagements que les Français rejetteraient par la voie directe. De même, si les Français décident que la France doit quitter l'Union européenne, ce qui est leur droit, le président respectera leur volonté et négociera la sortie dans leur intérêt.",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "work_pensions",
+          "text": "Proposes to submit the main pension reforms to a referendum, and to commission and publish a survey of the groups that have special pension schemes, in particular senior civil servants and political office-holders.",
+          "original": "Le président veillera donc à ce que les principales réformes soient systématiquement expliquées et soumises à référendum ; le président fera réaliser une enquête sur les catégories qui bénéficient de régimes spéciaux de retraite, en particulier les hauts fonctionnaires et les responsables politiques. Cet état des lieux sera rendu public.",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "environment_energy",
+          "text": "Proposes, if citizens do not launch an initiative themselves, a referendum on a government framework bill on the place of nuclear power, on which the president would take no side, and referendums on the main environmental policies and treaties.",
+          "original": "En l'absence d'initiative citoyenne, le président soumettra à référendum un projet de loi d'orientation proposé par le gouvernement. Arbitre de la bonne tenue du vote, il ne prendra pas lui-même position ; les principales politiques environnementales du gouvernement et du Parlement, comme les traités dans ce domaine, seront systématiquement soumises à référendum.",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "immigration",
+          "text": "Proposes a review, in the first year, of the immigration policies of the past thirty years, and referendums on the most important immigration decisions if enough French citizens ask for them.",
+          "original": "Dès la première année, l'équipe présidentielle dressera un bilan des politiques migratoires menées depuis trente ans ; les décisions les plus importantes en matière migratoire seront soumises à référendum si suffisamment de Français le demandent.",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "defence",
+          "text": "Proposes that decisions on armed intervention taken urgently by the government and confirmed by Parliament could be challenged in a popular vote, and that defence decisions be made transparent within the limits of the country's strategic interests.",
+          "original": "Les décisions de défense nationale et d'intervention armée seront rendues transparentes, dans la limite et le respect des intérêts stratégiques du pays. Les décisions prises en urgence par le gouvernement, puis confirmées par le Parlement (article 35), pourront être remises en cause par un vote populaire.",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "institutions",
+          "text": "Proposes to bring together the mayors of France in the first year to draft reforms giving them a direct part in territorial reform, and to hold consultations in the overseas territories on their status, beginning with New Caledonia.",
+          "original": "Dès la première année, le président réunira les maires de France pour élaborer des réformes qui les associent directement aux réformes territoriales et leur permettent d'agir efficacement contre la fracture territoriale ; dès la première année également, le président organisera des consultations dans les outre-mer, à commencer par la Nouvelle-Calédonie.",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "health",
+          "text": "Proposes to ask the government for regular public reports on how well the health system works, covering access to care, prevention, waiting times and the distribution of professionals and facilities, and referendums on the most important health decisions, including investment.",
+          "original": "Le président demandera au gouvernement de dresser un bilan régulier de l'efficacité du système de santé, notamment en matière d'accès aux soins, de prévention, de délais de prise en charge et de répartition territoriale des professionnels et des établissements. Ces évaluations seront rendues publiques ; les décisions les plus importantes, notamment l'investissement sur les systèmes de santé, seront soumises à référendum",
+          "date": "2026-11-05",
+          "source_url": [
+            "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/"
+          ]
+        }
+      ],
+      "name": "Clara Egger"
     }
   },
   "others": {
@@ -2369,10 +2956,6 @@
       {
         "name": "Augustin Billetdoux",
         "party": ""
-      },
-      {
-        "name": "Juan Branco",
-        "party": "Les Ruches"
       },
       {
         "name": "Joël Chevé",
@@ -2387,24 +2970,12 @@
         "party": ""
       },
       {
-        "name": "Clara Egger",
-        "party": "Solution démocratique"
-      },
-      {
-        "name": "Anasse Kazib",
-        "party": "Révolution permanente"
-      },
-      {
         "name": "Selma Labib",
         "party": "Nouveau Parti anticapitaliste-Révolutionnaires"
       },
       {
         "name": "Francis Lalanne",
         "party": ""
-      },
-      {
-        "name": "Jean Lassalle",
-        "party": "Résistons"
       },
       {
         "name": "Jean-François Legendre",
@@ -2429,10 +3000,6 @@
       {
         "name": "Philippe Petit",
         "party": "Union des démocrates et écologistes de Martinique"
-      },
-      {
-        "name": "Natacha Polony",
-        "party": ""
       },
       {
         "name": "Erwan Rohou",

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Rape and sexual assault investigation, closed by an order of no case to answer (non-lieu) that is under appeal",
+    "period": "2021-2026",
+    "type": "Criminal",
+    "status": "appeal_pending",
+    "court": "Paris judicial court (tribunal judiciaire de Paris), investigating judge",
+    "description": "Juan Branco was placed under formal investigation (mis en examen) for rape on 23 November 2021 after a complaint about events in spring 2021. The investigation also covered accusations by two other women, of rape and of sexual assault, about events in 2017. On 6 August 2026 the Paris prosecutor's office asked for a trial for the 2021 accusation and for the other two to be dropped. On 11 December 2026 the investigating judge ordered no case to answer (non-lieu) on all of them. The three complainants appealed. Branco denied the accusations throughout the investigation.",
+    "outcome": "No case to answer (non-lieu) ordered on 11 December 2026; appeal by the three complainants pending before the investigating chamber of the Paris Court of Appeal.",
+    "presumption_note": "No trial and no conviction. Juan Branco is presumed innocent; an investigating judge closed the case in his favour, and that order is under appeal.",
+    "key_facts": [
+      "The judge's order pointed to contradictions in the 2021 complainant's statements and found neither violence, threat nor surprise.",
+      "The lawyer for the 2021 complainant called the decision incomprehensible.",
+      "Branco said he had spent nearly six years seeing his name attached to \"crimes that I did not commit\"."
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html",
+      "https://www.lefigaro.fr/faits-divers/la-justice-prononce-un-non-lieu-en-faveur-de-l-avocat-juan-branco-poursuivi-pour-viols-20261211",
+      "https://www.lefigaro.fr/faits-divers/le-parquet-de-paris-requiert-le-renvoi-en-proces-pour-viol-de-l-avocat-juan-branco-20260901",
+      "https://www.lefigaro.fr/faits-divers/juan-branco-mis-en-examen-mardi-pour-viol-selon-une-source-proche-du-dossier-20211124"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Disciplinary suspension from the Paris bar for publishing extracts of a judicial investigation",
+    "period": "2023-2025",
+    "type": "Disciplinary",
+    "status": "other",
+    "court": "Disciplinary body of the Paris bar; Paris Court of Appeal (cour d'appel de Paris)",
+    "description": "In June 2023 Juan Branco published online extracts of the investigation that concerned him, including records of interviews with women who accused him. On 8 October 2024 the disciplinary body of the Paris bar banned him from practising for three years, 27 months of them suspended, for breaches of the profession's principles and of professional secrecy. He was also sanctioned for publicly discrediting magistrates and investigators who worked on his case, Le Figaro reported with AFP. The Paris Court of Appeal confirmed the decision on 16 October 2025. His movement says that he published the extracts to defend himself.",
+    "outcome": "Three-year ban from practising, 27 months of it suspended (nine months to serve), confirmed on appeal on 16 October 2025. The copy published by the Paris bar notes a further appeal to the Court of Cassation (pourvoi); the pages consulted do not give its result.",
+    "presumption_note": "This is a professional disciplinary sanction, not a criminal conviction.",
+    "key_facts": [
+      "The nine months took effect in October 2025.",
+      "The decision also bars him from elected positions in the profession's bodies for five years and orders 20 hours of ethics training."
+    ],
+    "source_url": [
+      "https://www.avocatparis.org/sites/bdp/files/2025-11/AD_241008_386422_387600_BRANCO.pdf",
+      "https://www.avocatparis.org/sites/bdp/files/2025-11/CA_Paris_251016_24-18012_branco_0.pdf",
+      "https://www.lefigaro.fr/flash-actu/l-avocat-juan-branco-suspendu-en-appel-pour-avoir-viole-le-secret-de-l-enquete-pour-viol-le-visant-20251024",
+      "https://ruches.org/faq"
+    ]
+  },
+  {
+    "id": "jus-3",
+    "case": "Arrest and charges in Senegal while defending the opposition leader Ousmane Sonko",
+    "period": "2023",
+    "type": "Criminal (Senegal)",
+    "status": "other",
+    "court": "Investigating judge in Dakar, Senegal",
+    "description": "In June 2023 Juan Branco, a lawyer for the Senegalese opposition leader Ousmane Sonko, announced a complaint in France and a request to the International Criminal Court against President Macky Sall. In July the Senegalese prosecutor's office opened an investigation and a warrant for his arrest was issued. He entered Senegal secretly and appeared at a press conference in Dakar on 30 July. He was arrested in Mauritania on 5 August, handed to the Senegalese authorities and charged the next day with offences including attack (attentat), conspiracy and spreading false news. He was released under judicial supervision and expelled to France on 7 August. His lawyers called the proceedings a use of criminal law for political ends; he said he had been kidnapped in Mauritania by hooded men.",
+    "outcome": "Released under judicial supervision and expelled to France on 7 August 2023. The pages consulted report no trial.",
+    "presumption_note": "The charges were brought by the Senegalese authorities and contested by his lawyers. No conviction is reported in the pages consulted.",
+    "key_facts": [
+      "Charged on 6 August 2023 with attack, conspiracy, spreading false news and acts likely to compromise public security.",
+      "Released and expelled the following day."
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/societe/justice/senegal-l-avocat-franco-espagnol-juan-branco-ecroue-a-dakar_5992736.html",
+      "https://www.lefigaro.fr/international/senegal-pourquoi-juan-branco-a-ete-arrete-pour-complot-a-dakar-20230807",
+      "https://information.tv5monde.com/afrique/ce-quil-faut-savoir-de-larrestation-juan-branco-au-senegal-2663543"
+    ]
+  }
+]

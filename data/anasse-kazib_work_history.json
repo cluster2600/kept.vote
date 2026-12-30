@@ -1,0 +1,50 @@
+[
+  {
+    "id": "work-1",
+    "role": "Railway signalman (aiguilleur)",
+    "organization": "SNCF, Le Bourget",
+    "start_date": "2012",
+    "end_date": null,
+    "description": "Signalman at the Le Bourget marshalling yard in Seine-Saint-Denis, on a three-shift rota.",
+    "source_url": [
+      "https://www.lecourrierdelatlas.com/cinq-choses-a-savoir-sur-candidat-cheminot-anasse-kazib/",
+      "https://www.streetpress.com/sujet/1621253141-anasse-kazib-cheminot-racise-musulman-ouvrier-quartiers-populaires-candidat-presidentielle-politique-npa"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Union delegate (délégué syndical)",
+    "organization": "SUD Rail",
+    "start_date": "2015",
+    "end_date": null,
+    "description": "Union delegate at the SNCF from 2015, active in the 2018 strike against the reform of the company. Still described as a SUD Rail trade unionist in June 2026.",
+    "source_url": [
+      "https://www.lecourrierdelatlas.com/cinq-choses-a-savoir-sur-candidat-cheminot-anasse-kazib/",
+      "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-cheminot-anasse-kazib-annonce-sa-candidature_8040020.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Panellist, \"Les Grandes Gueules\"",
+    "organization": "RMC",
+    "start_date": "2018-05",
+    "end_date": "2020-03",
+    "description": "Regular panellist on the RMC talk show, alongside his job at the SNCF.",
+    "source_url": [
+      "https://actu.fr/ile-de-france/le-bourget_93013/2min41-de-temps-de-parole-anasse-kazib-candidat-a-la-presidentielle-veut-saisir-le-csa_48747974.html"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Spokesperson (porte-parole)",
+    "organization": "Révolution permanente",
+    "start_date": "not verified",
+    "end_date": null,
+    "description": "Spokesperson of the far-left organisation Révolution permanente. The cited pages show him in this role in May 2024, June 2025 and 2026; they do not give the date he took it up.",
+    "source_url": [
+      "https://www.politis.fr/articles/2024/05/face-a-la-repression-contre-ritchy-thibault-faire-bloc-et-etre-solidaire/",
+      "https://www.lagazettefrance.fr/article/conflit-israelo-palestinien-le-proces-du-militant-anasse-kazib-pour-apologie-du-terrorisme-reporte",
+      "https://anasse2027.fr/pourquoi-nous-soutenir"
+    ]
+  }
+]

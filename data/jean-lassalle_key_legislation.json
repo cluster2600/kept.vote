@@ -1,0 +1,52 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Health pass bill (projet de loi relatif à la gestion de la crise sanitaire)",
+    "year": "2021",
+    "area": "Public health and civil liberties",
+    "description": "Voted against the bill extending the COVID-19 health pass, at first reading on 22 July 2021 and on the final text on 25 July 2021.",
+    "source_url": [
+      "https://2017-2022.nosdeputes.fr/jean-lassalle/votes"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Bill on the protection and promotion of regional languages (proposition de loi relative à la protection des langues régionales et à leur promotion)",
+    "year": "2021",
+    "area": "Culture and education",
+    "description": "Voted for the bill at second reading in the National Assembly on 8 April 2021.",
+    "source_url": [
+      "https://2017-2022.nosdeputes.fr/jean-lassalle/votes"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Private member's bill on recognising blank votes (proposition de loi pour la reconnaissance effective du vote blanc)",
+    "year": "2021",
+    "area": "Elections",
+    "description": "In March 2021 he announced that he had tabled a bill to count blank votes among the votes cast in the presidential election. The source reports the tabling only, not an adoption.",
+    "source_url": [
+      "https://www.larepubliquedespyrenees.fr/politique/jean-lassalle/reconnaissance-du-vote-blanc-jean-lassalle-a-depose-une-proposition-de-loi-5254358.php"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Bill against discrimination based on accent",
+    "year": "2020",
+    "area": "Discrimination",
+    "description": "Said in the debate of 26 November 2020 that he would not vote for the bill, explaining that he did not ask to be protected because of the way he speaks. The Assembly passed it at first reading by 98 votes to 3.",
+    "source_url": [
+      "https://www.larepubliquedespyrenees.fr/politique/jean-lassalle/discrimination-sur-l-accent-pourquoi-jean-lassalle-n-a-pas-vote-la-loi-5197534.php"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Mountain areas law (loi de modernisation, de développement et de protection des territoires de montagne)",
+    "year": "2016",
+    "area": "Regional development",
+    "description": "Voted against the final text on 21 December 2016, as he had at first reading in October. Two other members abstained.",
+    "source_url": [
+      "https://www.ledauphine.com/haute-savoie/2016/12/21/la-loi-montagne-votee-a-l-assemblee-nationale"
+    ]
+  }
+]
