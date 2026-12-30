@@ -1,0 +1,53 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Ban on smoking in public places (interdiction de fumer dans les lieux publics)",
+    "year": "2006",
+    "area": "Public health",
+    "description": "Measure introduced while he was minister of health.",
+    "source_url": [
+      "https://www.sudradio.fr/la-biographie-et-le-cv-de-xavier-bertrand"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Law no. 2007-1224 on social dialogue and continuity of public service in land passenger transport (loi sur le dialogue social et la continuité du service public dans les transports terrestres réguliers de voyageurs)",
+    "year": "2007",
+    "area": "Labour and transport",
+    "description": "Government bill, often called the 'minimum service' law, which he tabled in the Senate on 4 July 2007 as minister of labour. The Constitutional Council found it in line with the Constitution on 16 August 2007 and it was promulgated on 21 August 2007.",
+    "source_url": [
+      "https://www.senat.fr/dossier-legislatif/pjl06-363.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Law no. 2008-111 on purchasing power (loi pour le pouvoir d'achat)",
+    "year": "2008",
+    "area": "Labour",
+    "description": "Government bill he tabled in the National Assembly on 12 December 2007 as minister of labour, adopted under the urgent procedure and promulgated on 8 February 2008.",
+    "source_url": [
+      "https://www.senat.fr/dossier-legislatif/pjl07-151.html"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Law no. 2008-789 renewing social democracy and reforming working time (loi portant rénovation de la démocratie sociale et réforme du temps de travail)",
+    "year": "2008",
+    "area": "Labour",
+    "description": "Government bill he tabled on 18 June 2008 as minister of labour. The Constitutional Council struck down part of it on 7 August 2008; the rest was promulgated on 20 August 2008.",
+    "source_url": [
+      "https://www.senat.fr/dossier-legislatif/pjl07-448.html"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Law no. 2011-2012 strengthening the safety of medicines and health products (loi relative au renforcement de la sécurité sanitaire du médicament et des produits de santé)",
+    "year": "2011",
+    "area": "Health",
+    "description": "Government bill he tabled on 1 August 2011 after the Mediator case, meant among other things to make links between health professionals and the drug industry more transparent. The National Assembly passed it by 309 votes to 31 at first reading; the Communists, Greens and Left Party voted against, the Greens calling it timid, and the Socialists abstained. It was promulgated on 29 December 2011.",
+    "source_url": [
+      "https://www.senat.fr/dossier-legislatif/pjl11-005.html",
+      "https://www.france24.com/fr/20111004-france-assemblee-sante-vote-projet-loi-reforme-controle-medicaments-gouvernement-pharmacie-mediator-servier"
+    ]
+  }
+]

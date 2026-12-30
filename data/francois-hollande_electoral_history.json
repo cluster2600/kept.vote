@@ -1,0 +1,88 @@
+[
+  {
+    "id": "elec-1",
+    "election": "French presidential election 2012, second round",
+    "date": "2012-05-06",
+    "role_sought": "President of the Republic",
+    "result": "Elected (18,000,668 votes, against 16,860,685 for Nicolas Sarkozy)",
+    "vote_share": "51.6%",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2012/2012154PDR.htm",
+      "https://www.france24.com/fr/20120515-francois-hollande-officiellement-president-republique-investiture-elysee-passation-pouvoir-nicolas-sarkozy-france"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "French presidential election 2012, first round",
+    "date": "2012-04",
+    "role_sought": "President of the Republic",
+    "result": "First of ten candidates, qualified for the second round (10,272,705 votes)",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "French legislative election 2024, 1st constituency of Corrèze, second round",
+    "date": "2024-07-07",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected in a three-way contest (37.63% in the first round)",
+    "vote_share": "43.10%",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/legislatives/resultats-des-legislatives-2024-francois-hollande-elisabeth-borne-marie-caroline-le-pen-decouvrez-les-scores-des-principales-personnalites-politiques-au-2nd-tour_6642015.html",
+      "https://www.franceinfo.fr/elections/legislatives/resultats-legislatives-2024-l-ancien-president-francois-hollande-arrive-en-tete-en-correze-avec-37-63-des-suffrages-se-dirige-vers-une-triangulaire_6631338.html"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Socialist presidential primary 2011 (primaire citoyenne), second round",
+    "date": "2011-10-16",
+    "role_sought": "Socialist candidate for President of the Republic",
+    "result": "Won against Martine Aubry (1,607,268 votes)",
+    "vote_share": "56.6%",
+    "source_url": [
+      "https://www.franceinfo.fr/politique/primaire-ps-les-resultats-definitifs-valides-du-deuxieme-tour_260803.html"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "French legislative election 1997, Corrèze",
+    "date": "1997",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected; he then held the seat until 2012",
+    "source_url": [
+      "https://www.elysee.fr/francois-hollande"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "French legislative election 1993, Corrèze",
+    "date": "1993",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected (lost his seat)",
+    "source_url": [
+      "https://www.elysee.fr/francois-hollande"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "French legislative election 1988, 1st constituency of Corrèze",
+    "date": "1988",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "source_url": [
+      "https://www.france24.com/fr/20120507-francois-hollande-president-republique-election-candidat-normal"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "French legislative election 1981, 3rd constituency of Corrèze",
+    "date": "1981-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected (beaten in the first round; Jacques Chirac was his opponent)",
+    "source_url": [
+      "https://www.france24.com/fr/20120507-francois-hollande-president-republique-election-candidat-normal",
+      "https://www.elysee.fr/francois-hollande"
+    ]
+  }
+]

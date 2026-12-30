@@ -1,0 +1,56 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Law opening marriage to same-sex couples (Loi ouvrant le mariage aux couples de personnes de même sexe)",
+    "year": "2013",
+    "area": "Civil rights",
+    "description": "Allows same-sex couples to marry and to adopt. Parliament adopted it on 23 April 2013 by 331 votes to 225 in the National Assembly, after large street protests. The Constitutional Council upheld it on 17 May 2013. It did not open medically assisted procreation to female couples.",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2013/2013669DC.htm",
+      "https://www.theguardian.com/world/2013/apr/23/france-approves-same-sex-marriage"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Laws on transparency in public life (Lois du 11 octobre 2013 relatives à la transparence de la vie publique)",
+    "year": "2013",
+    "area": "Public ethics",
+    "description": "Strengthened the checks on the assets and interests of public officials, which are carried out by the High Authority for Transparency in Public Life (HATVP). Hollande had announced that ministers and members of parliament would have to publish details of their finances after his budget minister, Jérôme Cahuzac, admitted holding a secret foreign bank account.",
+    "source_url": [
+      "https://www.hatvp.fr/la-haute-autorite/",
+      "https://www.theguardian.com/world/2013/apr/03/hollande-denies-covering-up-tax-tsar"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Law limiting the holding of several elected offices (loi sur le non-cumul des mandats)",
+    "year": "2014",
+    "area": "Institutions",
+    "description": "Bars members of parliament, from 2017, from also holding local executive offices such as mayor. France 24 lists it among the campaign promises that Hollande kept.",
+    "source_url": [
+      "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Labour law (Loi relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, or loi El Khomri)",
+    "year": "2016",
+    "area": "Labour",
+    "description": "Gives company agreements priority over sector agreements on working time, rewrites the grounds for economic dismissal, and creates a personal activity account and a right to disconnect. The government passed it in the National Assembly under Article 49.3 of the Constitution, without a vote on the text. The Constitutional Council struck down some provisions on 4 August 2016.",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2016/2016736DC.htm",
+      "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Energy transition law (Loi relative à la transition énergétique pour la croissance verte)",
+    "year": "2015",
+    "area": "Energy and climate",
+    "description": "Sets targets for renewable energy, energy savings and a smaller share of nuclear power and fossil fuels. France 24 wrote in 2016 that the way to reach the targets was sometimes unclear. The Constitutional Council struck down some provisions on 13 August 2015.",
+    "source_url": [
+      "https://www.conseil-constitutionnel.fr/decision/2015/2015718DC.htm",
+      "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage"
+    ]
+  }
+]

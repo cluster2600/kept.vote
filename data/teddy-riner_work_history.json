@@ -1,0 +1,48 @@
+[
+  {
+    "id": "work-1",
+    "role": "Professional judoka (club employee)",
+    "organization": "Levallois Sporting Club",
+    "start_date": "2009-09",
+    "end_date": "2017-08",
+    "description": "Employed by the multi-sport club of Levallois-Perret, which was largely funded by the town.",
+    "source_url": [
+      "https://www.franceinfo.fr/sports/trois-questions-sur-les-400-000-euros-de-salaire-de-teddy-riner-a-levallois_957723.html",
+      "https://www.20minutes.fr/sport/2123639-20170830-teddy-riner-signe-psg-relance-section-judo-club-parisien"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Professional judoka",
+    "organization": "Paris Saint-Germain Judo",
+    "start_date": "2017-09",
+    "end_date": null,
+    "description": "Joined when the club reopened its judo section. He extended his contract in September 2026.",
+    "source_url": [
+      "https://www.20minutes.fr/sport/2123639-20170830-teddy-riner-signe-psg-relance-section-judo-club-parisien",
+      "https://www.ladepeche.fr/2026/12/01/teddy-riner-une-aide-de-200-000-euros-par-an-de-la-part-de-lagence-nationale-du-sport-le-judoka-et-candidat-a-la-presidentielle-2027-na-plus-combattu-13680853.php"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Ambassador (unpaid)",
+    "organization": "UNICEF France",
+    "start_date": "2018-02",
+    "end_date": "2026-11",
+    "description": "UNICEF France suspended the role on 17 November 2026 because of his candidacy, citing its political neutrality. It thanked him for his work for children's rights.",
+    "source_url": [
+      "https://www.franceinfo.fr/sports/judo/teddy-riner/unicef-france-suspend-la-mission-d-ambassadeur-de-teddy-riner-en-raison-de-sa-candidature-a-la-presidentielle_8287055.html"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Sponsor (parrain) of the 2025 national cause on mental health",
+    "organization": "French government campaign (grande cause nationale)",
+    "start_date": "2025",
+    "end_date": "2025",
+    "description": "Chosen as the public face of the mental health campaign for 2025.",
+    "source_url": [
+      "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/un-nouveau-crime-raciste-teddy-riner-parrain-de-la-sante-mentale-odezenne-ca-dit-quoi-ce-3-juin_7276371.html"
+    ]
+  }
+]

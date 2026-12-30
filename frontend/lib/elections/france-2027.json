@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "facts": [
     {
       "key": "first_round",
@@ -12,6 +12,12 @@
       "text": "The second round, if one is needed, is set for Sunday 25 April 2027.",
       "text_fr": "Le second tour, s'il est nécessaire, aura lieu le dimanche 25 avril 2027.",
       "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1940"
+    },
+    {
+      "key": "saturday_voting",
+      "text": "In Guadeloupe, Martinique, French Guiana, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin and French Polynesia, people vote on the Saturday before each round, because of the time difference.",
+      "text_fr": "En Guadeloupe, en Martinique, en Guyane, à Saint-Pierre-et-Miquelon, à Saint-Barthélemy, à Saint-Martin et en Polynésie française, le vote a lieu le samedi qui précède chaque tour, en raison du décalage horaire.",
+      "source_url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
     },
     {
       "key": "sponsorship_deadline",
@@ -203,12 +209,13 @@
     },
     "marine-le-pen": {
       "status": "declared",
-      "statement": "Marine Le Pen announced her candidacy for the Rassemblement National on 7 July 2026 on the TF1 evening news, a few hours after the Paris court of appeal ruling in the assistants case, and said she would appeal to the Cour de cassation. Her cassation appeal is due to be heard on 4 March 2027.",
+      "statement": "Marine Le Pen announced her candidacy for the Rassemblement National on 7 July 2026 on the TF1 evening news, a few hours after the Paris court of appeal ruling in the assistants case, and said she would appeal to the Cour de cassation. Her cassation appeal is due to be heard on 4 March 2027. The ruling is expected in late March or at the very start of April, shortly before the first round.",
       "since": "2026-07-07",
       "party": "Rassemblement National (RN)",
       "source_url": [
         "https://www.publicsenat.fr/actualites/politique/presidentielle-marine-le-pen-est-candidate-et-se-pourvoit-en-cassation",
-        "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/"
+        "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/",
+        "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril"
       ],
       "proposals": [
         {
@@ -335,7 +342,7 @@
         }
       ],
       "name": "Marine Le Pen",
-      "statement_fr": "Marine Le Pen a annoncé sa candidature pour le Rassemblement national le 7 juillet 2026 au journal de 20 heures de TF1, quelques heures après l'arrêt de la cour d'appel de Paris dans l'affaire des assistants parlementaires, et a dit se pourvoir en cassation. Son pourvoi doit être examiné le 4 mars 2027."
+      "statement_fr": "Marine Le Pen a annoncé sa candidature pour le Rassemblement national le 7 juillet 2026 au journal de 20 heures de TF1, quelques heures après l'arrêt de la cour d'appel de Paris dans l'affaire des assistants parlementaires, et a dit se pourvoir en cassation. Son pourvoi doit être examiné le 4 mars 2027. La décision est attendue fin mars ou au tout début d'avril, peu avant le premier tour."
     },
     "eric-zemmour": {
       "status": "declared",
@@ -2166,6 +2173,193 @@
       ],
       "name": "Delphine Batho",
       "statement_fr": "Delphine Batho a annoncé sa candidature le 25 novembre 2025 dans un entretien à L'Obs, et Génération Écologie l'a investie début juin 2026. Elle se présente en dehors de la primaire de la gauche, à laquelle elle s'est opposée."
+    },
+    "francois-hollande": {
+      "status": "potential",
+      "statement": "François Hollande has not declared a candidacy for the 2027 presidential election. In August 2026 France 24 listed him among those holding themselves ready to stand. On 25 December 2026 franceinfo reported that he had still not declared and quoted him as saying that there would be decisions to take at the end of January.",
+      "since": "2026-08-25",
+      "party": "Parti socialiste (PS)",
+      "source_url": [
+        "https://www.france24.com/fr/france/20260825-france-presidentielle-2027-melenchon-glucksmann-tondelier-et-les-autres-combien-de-candidats-a-gauche",
+        "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+      ],
+      "proposals": [],
+      "statement_fr": "François Hollande n'a pas déclaré de candidature à l'élection présidentielle de 2027. En août 2026, France 24 le citait parmi ceux qui se tiennent prêts à se présenter. Le 25 décembre 2026, franceinfo indiquait qu'il ne s'était toujours pas déclaré et rapportait ses propos selon lesquels il y aurait des décisions à prendre fin janvier.",
+      "name": "François Hollande"
+    },
+    "gilles-platret": {
+      "status": "declared",
+      "statement": "He declared himself a candidate at a press conference on 8 October 2026. He is the miscellaneous-right (divers droite) mayor of Chalon-sur-Saône and a former vice-president of Les Républicains.",
+      "since": "2026-10-08",
+      "party": "Miscellaneous right (divers droite)",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "work_pensions",
+          "text": "Proposes to repeal the 35-hour working week.",
+          "original": "abroger les 35 heures",
+          "date": "2026-10-09",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-divers-droite-de-chalon-sur-saone-gilles-platret-annonce-sa-candidature_AN-202610090630.html"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "immigration",
+          "text": "Proposes to \"re-establish borders\".",
+          "original": "rétablir les frontières",
+          "date": "2026-10-09",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-divers-droite-de-chalon-sur-saone-gilles-platret-annonce-sa-candidature_AN-202610090630.html"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "society",
+          "text": "Proposes to ban the wearing of the veil in public spaces.",
+          "original": "interdire le voile dans l’espace public",
+          "date": "2026-10-09",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-divers-droite-de-chalon-sur-saone-gilles-platret-annonce-sa-candidature_AN-202610090630.html"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "economy_tax",
+          "text": "Proposes to bring public debt below 100% of GDP.",
+          "original": "réduire la dette en dessous de 100% du PIB",
+          "date": "2026-10-09",
+          "source_url": [
+            "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-divers-droite-de-chalon-sur-saone-gilles-platret-annonce-sa-candidature_AN-202610090630.html"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "education",
+          "text": "Proposes to end the autonomy of universities, in his words to \"eradicate wokeism\".",
+          "original": "fin de l'autonomie des universités pour éradiquer le wokisme",
+          "date": "2026-10-09",
+          "source_url": [
+            "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-divers-droite-de-chalon-sur-saone-gilles-platret-annonce-sa-candidature_AN-202610090630.html"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "institutions",
+          "text": "Proposes to elect members of parliament by a single-round majority vote.",
+          "original": "changer le mode de scrutin et aller vers un mode anglo-saxon, avec un scrutin uninominal à 1 tour",
+          "date": "2026-10-09",
+          "source_url": [
+            "https://www.info-chalon.com/articles/2026/10/09/114461/presidentielle-abrogation-des-35h-retablissement-des-frontieres-nationales-decheance-des-mandats-pour-les-ennemis-de-l-interieur-gilles-platret-s-elance-dans-la-presidentielle-2027/"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "institutions",
+          "text": "Proposes to strip of their mandates elected officials who, in his words, support \"enemies within\", naming La France insoumise.",
+          "original": "déchoir des mandats les élus locaux et nationaux qui soutiennent les ennemis de l'intérieur comme les Lfistes",
+          "date": "2026-10-09",
+          "source_url": [
+            "https://www.info-chalon.com/articles/2026/10/09/114461/presidentielle-abrogation-des-35h-retablissement-des-frontieres-nationales-decheance-des-mandats-pour-les-ennemis-de-l-interieur-gilles-platret-s-elance-dans-la-presidentielle-2027/"
+          ]
+        }
+      ],
+      "statement_fr": "Il s'est déclaré candidat lors d'une conférence de presse le 8 octobre 2026. Il est maire (divers droite) de Chalon-sur-Saône et ancien vice-président des Républicains.",
+      "name": "Gilles Platret"
+    },
+    "teddy-riner": {
+      "status": "declared",
+      "statement": "He announced his candidacy on 9 November 2026, under the slogan \"La France qu'on veut\" (The France we want). He says he is \"neither right nor left\", and franceinfo lists him as \"Divers\" (miscellaneous). He held his first campaign rally in Guadeloupe on 26 December 2026.",
+      "since": "2026-11-09",
+      "party": "Independent (listed as \"Divers\")",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.france24.com/fr/france/20261109-le-champion-olympique-de-judo-teddy-riner-annonce-sa-candidature-%C3%A0-l-%C3%A9lection-pr%C3%A9sidentielle",
+        "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+        "https://www.ladepeche.fr/2026/12/01/teddy-riner-une-aide-de-200-000-euros-par-an-de-la-part-de-lagence-nationale-du-sport-le-judoka-et-candidat-a-la-presidentielle-2027-na-plus-combattu-13680853.php"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "economy_tax",
+          "text": "Proposes to reduce the charges levied on labour.",
+          "original": "réduire les charges sur le travail",
+          "date": "2026",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to move away from the 35-hour working week, which he calls a \"straitjacket\" (carcan).",
+          "original": "sortir du carcan des 35 heures",
+          "date": "2026",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "work_pensions",
+          "text": "Proposes to reform pensions, possibly with a funded component (capitalisation).",
+          "original": "réformer les retraites, peut-être avec une dose de capitalisation",
+          "date": "2026",
+          "source_url": [
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "economy_tax",
+          "text": "Proposes to cap the prices of ten basic products in the overseas territories, with fixed prices negotiated by the prefect with consumer groups.",
+          "original": "plafonner les prix de dix produits de première nécessité",
+          "date": "2026-12-29",
+          "source_url": [
+            "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-lutte-contre-le-narcotrafic-emploi-teddy-riner-devoile-les-premieres-mesures-de-son-programme-pour-les-outre-mer-13723614.php"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "education",
+          "text": "Proposes more university centres and training facilities in the overseas territories, so that young people can study and work there.",
+          "original": "multiplier les pôles universitaires et les structures de formation",
+          "date": "2026-12-29",
+          "source_url": [
+            "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-lutte-contre-le-narcotrafic-emploi-teddy-riner-devoile-les-premieres-mesures-de-son-programme-pour-les-outre-mer-13723614.php"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "security_justice",
+          "text": "Proposes to target the money of drug traffickers through better tracing of financial flows, and to increase border checks.",
+          "original": "Il faut attaquer le système narcotrafic, les narcotrafiquants au portefeuille",
+          "date": "2026-12-29",
+          "source_url": [
+            "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-lutte-contre-le-narcotrafic-emploi-teddy-riner-devoile-les-premieres-mesures-de-son-programme-pour-les-outre-mer-13723614.php"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "europe_foreign",
+          "text": "Says France should stop giving Ukraine money it does not have. He later said he did not rule out helping Ukraine, but wanted transparency on the spending.",
+          "original": "arrêtons de donner de l'argent que nous n'avons pas",
+          "date": "2026-11-25",
+          "source_url": [
+            "https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle",
+            "https://www.france24.com/fr/france/20261202-france-presidentielle-2027-teddy-riner-campagne-qui-en-finit-plus-prendre-eau"
+          ]
+        }
+      ],
+      "statement_fr": "Il a annoncé sa candidature le 9 novembre 2026, avec le slogan « La France qu'on veut ». Il se dit « ni de droite, ni de gauche » et franceinfo le classe parmi les « Divers ». Il a tenu son premier meeting de campagne en Guadeloupe le 26 décembre 2026.",
+      "name": "Teddy Riner"
     }
   },
   "others": {
@@ -2237,15 +2431,7 @@
         "party": "Union des démocrates et écologistes de Martinique"
       },
       {
-        "name": "Gilles Platret",
-        "party": ""
-      },
-      {
         "name": "Natacha Polony",
-        "party": ""
-      },
-      {
-        "name": "Teddy Riner",
         "party": ""
       },
       {

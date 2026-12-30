@@ -1,0 +1,80 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Municipal election, Chalon-sur-Saône, first round",
+    "date": "2026-03-15",
+    "role_sought": "Mayor (head of the list En avant Chalon)",
+    "result": "Elected",
+    "vote_share": "61.48%",
+    "source_url": [
+      "https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/27/71/71076/",
+      "https://www.lesechos.fr/pme-regions/bourgogne-franche-comte/a-chalon-sur-saone-gilles-platret-sort-renforce-des-elections-municipales-2221123"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Legislative election, Saône-et-Loire",
+    "date": "2024",
+    "role_sought": "Member of the National Assembly (député)",
+    "result": "Not elected",
+    "vote_share": "",
+    "source_url": [
+      "https://www.ici.fr/bourgogne-franche-comte/saone-et-loire-71/chalon-sur-saone/municipales-2026-qui-sont-les-candidats-a-chalon-sur-saone-et-quel-est-leur-programme-3607400"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Regional election, Bourgogne-Franche-Comté, second round",
+    "date": "2021-06-27",
+    "role_sought": "President of the Regional Council (head of the LR-UDI-DLF list)",
+    "result": "List came second; presidency not won",
+    "vote_share": "24.23%",
+    "source_url": [
+      "https://www.ici.fr/infos/politique/direct-elections-regionales-suivez-le-second-tour-et-les-resultats-en-bourgogne-franche-comte-1624286744"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Municipal election, Chalon-sur-Saône, first round",
+    "date": "2020-03-15",
+    "role_sought": "Mayor (head of the list En avant Chalon)",
+    "result": "Elected",
+    "vote_share": "52.93%",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/municipales-2020-chalon-saone-maire-sortant-gilles-platret-ete-reelu-au-1er-tour-1800528.html"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Legislative election, 5th constituency of Saône-et-Loire, first round",
+    "date": "2017-06-11",
+    "role_sought": "Member of the National Assembly (député)",
+    "result": "Second; qualified for the run-off",
+    "vote_share": "19.66%",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/legislatives-2017-resultats-du-1er-tour-5e-circonscription-saone-loire-1271693.html"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Municipal election, Chalon-sur-Saône, first round",
+    "date": "2014-03-23",
+    "role_sought": "Mayor (UMP, supported by UDI and MoDem)",
+    "result": "Elected",
+    "vote_share": "52.39%",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/2014/03/22/1er-tour-des-municipales-chalon-sur-saone-severe-defaite-du-maire-c-sirugue-battu-au-1er-tour-par-g-platret-438869.html"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Municipal election, Chalon-sur-Saône",
+    "date": "2008-03",
+    "role_sought": "Mayor (supported by the UMP)",
+    "result": "Not elected mayor",
+    "vote_share": "",
+    "source_url": [
+      "https://www.estrepublicain.fr/politique/2021/03/28/gilles-platret-maire-(lr)-de-chalon-sur-saone-la-laicite-en-bandouliere-et-adepte-du-buzz-mediatique"
+    ]
+  }
+]

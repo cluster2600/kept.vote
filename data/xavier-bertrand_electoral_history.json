@@ -1,0 +1,57 @@
+[
+  {
+    "id": "elec-1",
+    "election": "National Assembly election, Aisne 2nd constituency",
+    "date": "2002",
+    "role_sought": "Deputy",
+    "result": "Elected",
+    "source_url": [
+      "https://www.sudradio.fr/la-biographie-et-le-cv-de-xavier-bertrand"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "National Assembly election, Aisne 2nd constituency (second round)",
+    "date": "2012-06-17",
+    "role_sought": "Deputy",
+    "result": "Re-elected, narrowly, against Anne Ferreira (PS)",
+    "source_url": [
+      "https://www.huffingtonpost.fr/2012/06/17/xavier-bertrand-resultats-legislatives-ump-aisne-ferreira_n_1603799.html"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Regional election, Nord-Pas-de-Calais-Picardie (second round)",
+    "date": "2015-12-13",
+    "role_sought": "President of the region",
+    "result": "Elected against Marine Le Pen (FN, 42.23%), after the Socialist list withdrew; his list had 24.97% in the first round",
+    "vote_share": "57.77%",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/regionales/resultats-des-elections-regionales-dans-les-hauts-de-france-xavier-bertrand-remporte-le-second-tour-avec-53-des-voix-selon-notre-estimation-ipsos-sopra-steria_4675141.html",
+      "https://www.bfmtv.com/politique/elections/regionales/resultats-regionales-xavier-bertrand-bat-marine-le-pen-en-nord-pas-de-calais-picardie_AN-201512130061.html"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Regional election, Hauts-de-France (second round)",
+    "date": "2021-06-27",
+    "role_sought": "President of the region",
+    "result": "Re-elected, ahead of Sébastien Chenu (RN, 25.65%) and Karima Delli (left and Greens, 21.98%)",
+    "vote_share": "52.37%",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/regionales/resultats-des-elections-regionales-dans-les-hauts-de-france-xavier-bertrand-remporte-le-second-tour-avec-53-des-voix-selon-notre-estimation-ipsos-sopra-steria_4675141.html"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Les Républicains members' vote to choose the 2022 presidential candidate (first round)",
+    "date": "2021-12-02",
+    "role_sought": "Presidential candidate of Les Républicains",
+    "result": "Eliminated, fourth of five",
+    "vote_share": "22.36%",
+    "source_url": [
+      "https://www.rtl.fr/actu/politique/congres-lr-bertrand-barnier-et-juvin-appellent-a-voter-pour-valerie-pecresse-au-2nd-tour-7900102293",
+      "https://www.bfmtv.com/politique/elections/presidentielle/en-direct-dernieres-heures-de-vote-au-congres-lr-les-resultats-du-premier-tour-annonces-a-14h30_LN-202112020248.html"
+    ]
+  }
+]

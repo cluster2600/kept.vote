@@ -1,0 +1,24 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Defamation case brought by Mediapart",
+    "period": "2010-2014",
+    "type": "Defamation (as defendant)",
+    "description": "On 6 July 2010, as secretary general of the UMP, Bertrand said the news site Mediapart used 'fascist methods' in its reporting on the Bettencourt affair. Mediapart filed a complaint, and in July 2011 it was reported that he had been placed under formal investigation for public defamation. He did not dispute the remark and said that politicians' freedom of expression was at stake. The trial date before the Paris criminal court was 12 February 2013.",
+    "status": "acquitted",
+    "outcome": "Acquitted (relaxé) by the Paris criminal court. The prosecution did not appeal. In October 2014 the court of appeal, ruling only on the civil claim, upheld the judgment and dismissed Mediapart's case.",
+    "court": "Paris criminal court (tribunal correctionnel); court of appeal",
+    "presumption_note": "Acquitted. One of Mediapart's lawyers said after the appeal ruling that the site was considering an appeal to the Court of Cassation; no such ruling was found in the sources consulted.",
+    "key_facts": [
+      "6 July 2010: the remark",
+      "4 July 2011: his formal investigation for public defamation is reported",
+      "12 February 2013: trial date, Paris criminal court",
+      "October 2014: the court of appeal rules against Mediapart"
+    ],
+    "source_url": [
+      "https://www.jeanmarcmorandini.com/article-328021-methodes-fascistes-mediapart-deboute-en-appel-contre-xavier-bertrand.html",
+      "https://www.lequotidiendumedecin.fr/actus-medicales/politique-de-sante/proces-xavier-bertrand-confronte-mediapart",
+      "https://www.ozap.com/actu/xavier-bertrand-examen-diffamation/432912"
+    ]
+  }
+]

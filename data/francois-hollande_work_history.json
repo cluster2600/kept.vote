@@ -1,0 +1,93 @@
+[
+  {
+    "id": "work-1",
+    "role": "President of the Republic (Président de la République)",
+    "organization": "French Republic",
+    "start_date": "2012-05",
+    "end_date": "2017",
+    "description": "Head of state of France for one five-year term. He was proclaimed elected by the Constitutional Council on 10 May 2012 and did not stand again in 2017.",
+    "source_url": [
+      "https://www.elysee.fr/francois-hollande",
+      "https://www.conseil-constitutionnel.fr/decision/2012/2012154PDR.htm"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of the National Assembly for the 1st constituency of Corrèze (Député de la Corrèze)",
+    "organization": "National Assembly (Assemblée nationale)",
+    "start_date": "2024-07",
+    "end_date": null,
+    "description": "Elected in the snap election of July 2024 as a candidate of the left-wing alliance Nouveau Front populaire, twelve years after leaving the Assembly.",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/legislatives/resultats-des-legislatives-2024-francois-hollande-elisabeth-borne-marie-caroline-le-pen-decouvrez-les-scores-des-principales-personnalites-politiques-au-2nd-tour_6642015.html",
+      "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "President of the General Council of Corrèze (Président du conseil général de la Corrèze)",
+    "organization": "General Council of Corrèze (Conseil général de la Corrèze)",
+    "start_date": "2008",
+    "end_date": "2012",
+    "description": "Head of the elected council of the Corrèze department until he became President of the Republic.",
+    "source_url": [
+      "https://www.elysee.fr/francois-hollande"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Mayor of Tulle (Maire de Tulle)",
+    "organization": "Municipality of Tulle",
+    "start_date": "2001",
+    "end_date": "2008",
+    "description": "Mayor of Tulle, in the Corrèze department.",
+    "source_url": [
+      "https://www.elysee.fr/francois-hollande"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "First Secretary of the Parti socialiste (Premier secrétaire du Parti socialiste)",
+    "organization": "Parti socialiste (PS)",
+    "start_date": "1997",
+    "end_date": "2008",
+    "description": "Leader of the party. France 24 says he took over in 1997, when Lionel Jospin became Prime Minister; the Élysée biography gives the dates 1998-2008. He had been the party's national secretary for economic questions from November 1994 and its spokesperson from 1995. Martine Aubry succeeded him.",
+    "source_url": [
+      "https://www.france24.com/fr/20120507-francois-hollande-president-republique-election-candidat-normal",
+      "https://www.elysee.fr/francois-hollande"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Member of the National Assembly for Corrèze (Député de la Corrèze)",
+    "organization": "National Assembly (Assemblée nationale)",
+    "start_date": "1997",
+    "end_date": "2012",
+    "description": "Second period in the National Assembly, until his election as President of the Republic.",
+    "source_url": [
+      "https://www.elysee.fr/francois-hollande"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Member of the National Assembly for Corrèze (Député de la Corrèze)",
+    "organization": "National Assembly (Assemblée nationale)",
+    "start_date": "1988",
+    "end_date": "1993",
+    "description": "First period in the National Assembly. He lost the seat in 1993.",
+    "source_url": [
+      "https://www.elysee.fr/francois-hollande"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Adviser at the Élysée (chargé de mission), then chief of staff to the government spokesperson (directeur de cabinet)",
+    "organization": "Presidency of the Republic and government of Pierre Mauroy",
+    "start_date": "1981",
+    "end_date": "1983",
+    "description": "Adviser at the Élysée after the election of François Mitterrand in 1981; in 1983 chief of staff to two successive government spokespersons, Max Gallo and Roland Dumas.",
+    "source_url": [
+      "https://www.elysee.fr/francois-hollande"
+    ]
+  }
+]

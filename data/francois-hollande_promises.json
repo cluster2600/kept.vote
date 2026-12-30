@@ -1,0 +1,201 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Open marriage and adoption to same-sex couples before mid-2013",
+    "description": "In his 2012 campaign Hollande promised a law on same-sex marriage and adoption before mid-2013.",
+    "date_made": "2012",
+    "category": "Civil rights",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "The law was adopted by Parliament on 23 April 2013 and upheld by the Constitutional Council on 17 May 2013, within the announced time. It opened both marriage and adoption. Medically assisted procreation for female couples, which rights campaigners had asked for, was not part of it.",
+    "key_evidence": [
+      "The Guardian reported in November 2012 that he had promised a law before mid-2013.",
+      "The Constitutional Council upheld the law on 17 May 2013 (decision 2013-669 DC)."
+    ],
+    "source_url": [
+      "https://www.theguardian.com/society/2012/nov/07/french-government-same-sex-marriage",
+      "https://www.conseil-constitutionnel.fr/decision/2013/2013669DC.htm",
+      "https://www.publicsenat.fr/actualites/politique/chomage-terrorisme-mariage-homosexuel-le-bilan-fortement-contraste-de-hollande"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.theguardian.com/society/2012/nov/07/french-government-same-sex-marriage",
+      "outcome": "https://www.conseil-constitutionnel.fr/decision/2013/2013669DC.htm"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Create 60,000 posts in education over five years",
+    "description": "In the programme presented on 26 January 2012 Hollande promised 60,000 additional posts in education.",
+    "date_made": "2012-01-26",
+    "category": "Education",
+    "status": "kept",
+    "confidence_score": 0.75,
+    "reasoning": "Public Sénat wrote in May 2017 that the numerical target had been reached. France 24 wrote in December 2016 that the promise was kept on paper, because the posts were entered in successive budgets, but that some were not filled by qualified teachers for lack of successful exam candidates.",
+    "key_evidence": [
+      "Public Sénat, May 2017: the numerical target was reached, without a decisive effect on equal opportunity.",
+      "France 24, December 2016: posts entered in the budgets, some of them not filled by tenured staff."
+    ],
+    "source_url": [
+      "https://www.theguardian.com/world/2012/jan/26/francois-hollande-french-presidential-manifesto",
+      "https://www.publicsenat.fr/actualites/politique/chomage-terrorisme-mariage-homosexuel-le-bilan-fortement-contraste-de-hollande",
+      "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.theguardian.com/world/2012/jan/26/francois-hollande-french-presidential-manifesto",
+      "outcome": "https://www.publicsenat.fr/actualites/politique/chomage-terrorisme-mariage-homosexuel-le-bilan-fortement-contraste-de-hollande"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Restore retirement at 60 for people who started work young",
+    "description": "In his 2012 campaign Hollande promised to restore the right to retire at 60 for people who had started work at 18 and had paid contributions for the full period (41 years at the time).",
+    "date_made": "2012",
+    "category": "Pensions",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "A decree published in early July 2012 and applied from 1 November 2012 opened retirement at 60 to people who had started work before the age of 20 and had a full career. The commitment covered this group, not everyone. The teaching site Lumni, which publishes the archive report, calls the conditions very restrictive. A further reform in 2013 gradually lengthened the contribution period to 43 years.",
+    "key_evidence": [
+      "France 24, December 2016: the retirement age was brought back to 60 for people who started work before 20 and had a full career, in line with a campaign promise.",
+      "Lumni: decree of July 2012, in force from 1 November 2012."
+    ],
+    "source_url": [
+      "https://enseignants.lumni.fr/fiche-media/00000005341/francois-hollande-pour-un-retour-a-l-age-de-la-retraite-a-60ans.html",
+      "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://enseignants.lumni.fr/fiche-media/00000005341/francois-hollande-pour-un-retour-a-l-age-de-la-retraite-a-60ans.html",
+      "outcome": "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Tax income above one million euros a year at 75%",
+    "description": "On 27 February 2012 Hollande proposed a new 75% income tax band for people earning more than one million euros a year.",
+    "date_made": "2012-02-27",
+    "category": "Taxation",
+    "status": "compromise",
+    "confidence_score": 0.85,
+    "reasoning": "The Constitutional Council struck down the first version in December 2012. The measure was changed into a levy of 50% paid by companies on very high salaries, not by the people who earned them. It applied for two years, 2013 and 2014, and was then dropped.",
+    "key_evidence": [
+      "The Guardian: the tax was adjusted to a 50% rate payable by companies after the ruling of December 2012.",
+      "The Guardian, citing finance ministry studies: it raised 260 million euros in 2013 and 160 million euros in 2014."
+    ],
+    "source_url": [
+      "https://www.france24.com/fr/20120228-hollande-impot-75-riche-revenus-presidentielle-france-socialiste-critique-fisc",
+      "https://www.theguardian.com/world/2014/dec/31/france-drops-75percent-supertax",
+      "https://www.franceinfo.fr/economie/impots/reforme-fiscale/les-six-rates-de-francois-hollande-sur-la-fiscalite_562905.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.france24.com/fr/20120228-hollande-impot-75-riche-revenus-presidentielle-france-socialiste-critique-fisc",
+      "outcome": "https://www.theguardian.com/world/2014/dec/31/france-drops-75percent-supertax"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Reverse the rise in unemployment within a year",
+    "description": "On 9 September 2012, on the television channel TF1, President Hollande gave himself one year to reverse the unemployment curve (inverser la courbe du chômage).",
+    "date_made": "2012-09-09",
+    "category": "Employment",
+    "status": "broken",
+    "confidence_score": 0.95,
+    "reasoning": "The number of jobseekers was still rising at the end of 2013. In January 2014 the number of people without any work registered as jobseekers reached 3,316,200 in mainland France, a record at the time. France 24 wrote in December 2016 that the reversal came about, timidly, three years later than promised.",
+    "key_evidence": [
+      "France 24, February 2014: the commitment to bring unemployment down in 2013 had failed.",
+      "France 24, December 2016: 3.48 million jobseekers in mainland France, 556,000 more than at the start of the term."
+    ],
+    "source_url": [
+      "https://www.france24.com/fr/20120909-tf1-hollande-accelere-combatif-gouvernement-redresser-france-fiscalite-impots-chomage",
+      "https://www.france24.com/fr/20140226-chomage-progresse-france-hausse",
+      "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.france24.com/fr/20120909-tf1-hollande-accelere-combatif-gouvernement-redresser-france-fiscalite-impots-chomage",
+      "outcome": "https://www.france24.com/fr/20140226-chomage-progresse-france-hausse"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Close the Fessenheim nuclear power plant by the end of 2016",
+    "description": "On 14 September 2012, opening the environmental conference in Paris, President Hollande said that the Fessenheim plant would be closed at the end of 2016. In his campaign he had promised to close it before the end of his term.",
+    "date_made": "2012-09-14",
+    "category": "Energy",
+    "status": "broken",
+    "confidence_score": 0.95,
+    "reasoning": "The plant was still running when his term ended. A decree in 2017 confirmed the closure, but it took place only in 2020, under his successor. Franceinfo attributes the delay in particular to the late completion of the Flamanville reactor, which was meant to take over.",
+    "key_evidence": [
+      "France 24, December 2016: the promise to close Fessenheim will not have been kept.",
+      "Franceinfo, 2022: the actual closure dates from February 2020."
+    ],
+    "source_url": [
+      "https://www.france24.com/fr/20120914-hollande-conference-environnement-centrale-fessenheim-nucleaire-fermeture-fin-2016-paris",
+      "https://www.franceinfo.fr/politique/emmanuel-macron/fermeture-de-l-epr-de-fessenheim-le-discours-d-elisabethborne-a-evolue-ces-deux-dernieresannees_5340631.html",
+      "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.france24.com/fr/20120914-hollande-conference-environnement-centrale-fessenheim-nucleaire-fermeture-fin-2016-paris",
+      "outcome": "https://www.franceinfo.fr/politique/emmanuel-macron/fermeture-de-l-epr-de-fessenheim-le-discours-d-elisabethborne-a-evolue-ces-deux-dernieresannees_5340631.html"
+    }
+  },
+  {
+    "id": "prom-8",
+    "title": "Balance the public budget by the end of the term",
+    "description": "One of the 60 commitments of Hollande's 2012 programme: \"I will restore a balanced budget by the end of my term\" (Je rétablirai l'équilibre budgétaire en fin de mandat).",
+    "date_made": "2012-01-26",
+    "category": "Public finances",
+    "status": "broken",
+    "confidence_score": 0.95,
+    "reasoning": "The budget was not balanced by the end of the term. Public Sénat's review of May 2017 gives a public deficit still at 3.4% of GDP and a government forecast of 2.8% for 2017. France 24 noted in December 2016 that even the first step, a deficit below 3% in 2013, was expected only in 2017.",
+    "key_evidence": [
+      "Public Sénat, May 2017: government forecast of a 2.8% deficit for 2017, not a balanced budget.",
+      "France 24, December 2016: the deficit was expected to fall below 3% only in 2017."
+    ],
+    "source_url": [
+      "https://www.publicsenat.fr/actualites/politique/chomage-terrorisme-mariage-homosexuel-le-bilan-fortement-contraste-de-hollande",
+      "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage",
+      "https://www.france24.com/fr/20120404-hollande-devoile-agenda-premiere-annee-elysee-presidentielle-programme-socialiste-election"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.publicsenat.fr/actualites/politique/chomage-terrorisme-mariage-homosexuel-le-bilan-fortement-contraste-de-hollande",
+      "outcome": "https://www.france24.com/fr/20161201-france-bilan-mandat-hollande-mariage-tous-chomage-terrorisme-chomage"
+    }
+  },
+  {
+    "id": "prom-9",
+    "title": "End the seats of former presidents on the Constitutional Council",
+    "description": "Commitment 47 of Hollande's 2012 programme: former presidents of the Republic would no longer sit on the Constitutional Council.",
+    "date_made": "2012-01-26",
+    "category": "Institutions",
+    "status": "broken",
+    "confidence_score": 0.9,
+    "reasoning": "The change needed a revision of the Constitution, which was not adopted. TF1 Info wrote in April 2016 that the promise had still not been kept. The Constitutional Council's own site still describes nine appointed members and, in addition, members by right, the status that the Constitution gives to former presidents.",
+    "key_evidence": [
+      "TF1 Info, April 2016: the promise had still not been kept a year before the presidential election.",
+      "Constitutional Council, page read in December 2026: nine appointed members, to whom members by right are added."
+    ],
+    "source_url": [
+      "https://www.tf1info.fr/politique/conseil-constitutionnel-fabius-rappelle-a-hollande-sa-promesse-sur-les-ex-presidents-1508535.html",
+      "https://www.conseil-constitutionnel.fr/le-conseil-constitutionnel/les-membres",
+      "https://www.france24.com/fr/20120404-hollande-devoile-agenda-premiere-annee-elysee-presidentielle-programme-socialiste-election"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.tf1info.fr/politique/conseil-constitutionnel-fabius-rappelle-a-hollande-sa-promesse-sur-les-ex-presidents-1508535.html",
+      "outcome": "https://www.conseil-constitutionnel.fr/le-conseil-constitutionnel/les-membres"
+    }
+  }
+]

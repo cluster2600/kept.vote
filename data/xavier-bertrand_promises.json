@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Give up his seat as deputy and his post as mayor to head the region",
+    "description": "On 14 December 2015, the day after winning the regional election, he said he was leaving his posts as deputy for Aisne and mayor of Saint-Quentin to devote himself to the region.",
+    "date_made": "2015-12-14",
+    "category": "Institutions",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "He resigned from both posts in early 2016. Le Figaro noted that he had committed to this during the regional campaign and that the law would have let him stay a deputy until 2017. The verdict covers those two posts only: he kept a seat on the Saint-Quentin council and the presidency of its urban community.",
+    "key_evidence": [
+      "La Croix reported on 15 December 2015 that he was leaving his posts as deputy and mayor",
+      "Le Figaro reported on 31 March 2016 that he had resigned from both, as he had committed to do in the campaign"
+    ],
+    "source_url": [
+      "https://www.la-croix.com/Actualite/France/Xavier-Bertrand-veut-se-consacrer-a-sa-region-2015-12-15-1393117",
+      "https://www.lefigaro.fr/politique/le-scan/2016/03/31/25001-20160331ARTFIG00211-pour-compenser-son-non-cumul-bertrand-a-augmente-ses-indemnites.php"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.la-croix.com/Actualite/France/Xavier-Bertrand-veut-se-consacrer-a-sa-region-2015-12-15-1393117",
+      "outcome": "https://www.lefigaro.fr/politique/le-scan/2016/03/31/25001-20160331ARTFIG00211-pour-compenser-son-non-cumul-bertrand-a-augmente-ses-indemnites.php"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Trains on time, seated passengers and warnings of delays (the 'triple A')",
+    "description": "In 2015, the year of the regional election, he promised in writing a 'triple A' for regional trains: on time, with passengers seated, and warned when there is a delay (à l'heure, assis, averti).",
+    "date_made": "2015",
+    "category": "Transport",
+    "status": "broken",
+    "confidence_score": 0.7,
+    "reasoning": "In January 2020 the region's vice-president for transport said the SNCF was not delivering trains that were on time, with seated and informed passengers, although the region had asked for it for years. In June 2021, at the end of the first term, he told franceinfo that the target had not been met. The region blamed the SNCF, which ran the trains, said it applied penalties, and chose to open some lines to competition. The verdict covers the 2016-2021 term.",
+    "key_evidence": [
+      "franceinfo quoted his 2015 promise and the vice-president's admission in June 2021 that the target was not met",
+      "France 3 reported in January 2020 that, according to the region, the SNCF was not providing this service"
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/politique/xavier-bertrand/elections-regionales-2021-on-a-passe-au-crible-le-bilan-de-xavier-bertrand-a-la-tete-des-hauts-de-france_4644761.html",
+      "https://france3-regions.franceinfo.fr/hauts-de-france/ter-hauts-france-voici-lignes-qui-vont-etre-ouvertes-concurrence-1781329.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.franceinfo.fr/politique/xavier-bertrand/elections-regionales-2021-on-a-passe-au-crible-le-bilan-de-xavier-bertrand-a-la-tete-des-hauts-de-france_4644761.html",
+      "outcome": "https://france3-regions.franceinfo.fr/hauts-de-france/ter-hauts-france-voici-lignes-qui-vont-etre-ouvertes-concurrence-1781329.html"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Regional aid for employees who drive to work",
+    "description": "On taking office as president of the region in January 2016, he said it would pay part of the transport costs of employees who go to work by car.",
+    "date_made": "2016-01-04",
+    "category": "Employment",
+    "status": "compromise",
+    "confidence_score": 0.7,
+    "reasoning": "In February 2021 the national audit office (Cour des comptes) described a regional transport aid of 20 euros a month for employees who have to use their own vehicle. The aid exists, but only for employees under an income ceiling who work more than 20 kilometres from home. The report quoted job-centre advisers as saying that the conditions were too restrictive and left out some workers.",
+    "key_evidence": [
+      "BFMTV listed the measure among his proposals on 5 January 2016",
+      "The Cour des comptes described the 20-euro monthly aid in 2021, with its income and distance conditions"
+    ],
+    "source_url": [
+      "https://www.bfmtv.com/politique/les-republicains/nord-xavier-bertrand-baisse-les-indemnites-des-elus-de-la-region_AN-201601050004.html",
+      "https://www.ccomptes.fr/system/files/2021-03/20210225-mobilite-acces-emploi-rapport.pdf"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.bfmtv.com/politique/les-republicains/nord-xavier-bertrand-baisse-les-indemnites-des-elus-de-la-region_AN-201601050004.html",
+      "outcome": "https://www.ccomptes.fr/system/files/2021-03/20210225-mobilite-acces-emploi-rapport.pdf"
+    }
+  }
+]
