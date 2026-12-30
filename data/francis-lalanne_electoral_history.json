@@ -1,0 +1,62 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2007 legislative election (Bas-Rhin)",
+    "date": "2007",
+    "role_sought": "Member of the National Assembly (Mouvement écologiste indépendant)",
+    "result": "Not elected",
+    "vote_share": "3.51%",
+    "source_url": [
+      "https://www.ici.fr/emissions/les-portraits-de-jean-paul-billo-2012-2013/francis-lalanne"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2019 European election",
+    "date": "2019-05",
+    "role_sought": "Member of the European Parliament (head of the list Alliance jaune)",
+    "result": "Not elected",
+    "vote_share": "0.54%",
+    "source_url": [
+      "https://www.lexpress.fr/actualites/1/societe/classement-de-l-enquete-contre-francis-lalanne-qui-avait-appele-a-mettre-l-etat-hors-d-etat-de-nuire_2148016.html",
+      "https://www.20minutes.fr/justice/2983231-20210222-francis-lalanne-vise-enquete-apres-avoir-appele-mettre-etat-hors-etat-nuire"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2022 legislative election (Charente, 3rd constituency)",
+    "date": "2022-06",
+    "role_sought": "Member of the National Assembly (France Libre)",
+    "result": "Not elected: 963 votes in the first round. The Constitutional Council (Conseil constitutionnel) rejected his request to annul the election on 5 August 2022",
+    "vote_share": "2.12%",
+    "source_url": [
+      "https://elections.hautanjou.fr/legislatives/2022/circonscription/16/1603/3eme-circonscription",
+      "https://www.lindependant.fr/2022/05/21/legislatives-2022-francis-lalanne-depose-sa-candidature-en-charente-10309158.php",
+      "https://www.conseil-constitutionnel.fr/decision/2022/20225816AN.htm"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2024 European election",
+    "date": "2024-06",
+    "role_sought": "Member of the European Parliament (head of the list France Libre, with Dieudonné)",
+    "result": "Not elected",
+    "vote_share": "0.04%",
+    "source_url": [
+      "https://www.franceinfo.fr/politique/francis-lalanne-chanteur-et-ex-candidat-aux-europeennes-declare-ineligible-pendant-18-mois_7196604.html",
+      "https://www.ladepeche.fr/2026/08/18/presidentielle-2027-francis-lalanne-se-lance-a-la-conquete-de-lelysee-avec-dieudonne-a-ses-cotes-et-un-programme-tres-anti-systeme-13513301.php"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "2024 legislative election (Guadeloupe, 3rd constituency)",
+    "date": "2024-06",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected: 173 votes",
+    "vote_share": "0.59%",
+    "source_url": [
+      "https://www.franceinfo.fr/politique/francis-lalanne-chanteur-et-ex-candidat-aux-europeennes-declare-ineligible-pendant-18-mois_7196604.html",
+      "https://www.ladepeche.fr/2026/01/27/municipales-2026-il-ny-vit-pas-et-nest-pas-eligible-mais-francis-lalanne-compte-bien-se-presenter-a-lyon-13191559.php"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "elec-1",
+    "election": "French municipal elections, Arques (Aude)",
+    "date": "2014-03",
+    "role_sought": "Municipal councillor (conseiller municipal)",
+    "result": "Not elected",
+    "vote_share": "5% (7 votes)",
+    "source_url": [
+      "https://www.rtl.fr/actu/politique/christ-cosmique-grand-monarque-et-bientot-president-de-la-republique-le-videaste-complotiste-sylvain-durif-se-declare-candidat-a-l-election-de-2027-7900664715",
+      "https://www.lindependant.fr/2014/03/18/aude-le-christ-cosmique-de-bugarach-candidat-aux-municipales-d-arques,1860791.php"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "French presidential election",
+    "date": "2017-04",
+    "role_sought": "President of the Republic (Président de la République)",
+    "result": "Not on the ballot",
+    "detail": "He announced his candidacy on 6 December 2016 but did not obtain the 500 sponsorships from elected officials needed to stand.",
+    "source_url": [
+      "https://www.20minutes.fr/toulouse/1975495-20161206-video-christ-cosmique-bugarach-candidat-presidentielle",
+      "https://www.lindependant.fr/2026/08/25/pas-dalliance-avec-lalanne-mais-un-programme-anti-frontieres-sylvain-durif-le-grand-monarque-de-bugarach-se-declare-candidat-a-lelection-2027-13522400.php"
+    ]
+  }
+]

@@ -2169,6 +2169,66 @@
           "source_url": [
             "https://www.radiofrance.fr/ici/podcasts/l-invite-de-ici-poitou/delphine-batho-candidate-en-2027-les-francaises-aspirent-a-des-idees-nouvelles-et-a-des-forces-nouvelles-6628651"
           ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "health",
+          "text": "Proposes, as her first measure if elected president, to ban carcinogenic pesticides; asked whether she would do so overnight, she named those that are carcinogenic and those that are PFAS (\"forever chemicals\").",
+          "original": "L'interdiction des pesticides cancérogènes. ; Ceux qui sont cancérogènes, ceux qui sont des PFAS, qui sont des polluants éternels",
+          "date": "2026-12-24",
+          "source_url": [
+            "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "agriculture",
+          "text": "Proposes to keep public spending on agriculture at its present level, which she puts at nearly 48 billion euros a year, and to change what agricultural policy directs it towards. She also says farmers must be helped to convert to organic farming.",
+          "original": "On y consacre près de 48 milliards d'euros d'argent public chaque année dans le modèle agricole actuel. Moi, je propose de garder la même enveloppe budgétaire et de la faire bouger dans les orientations qui sont celles de la politique agricole. ; il faut aider les agricultrices et les agriculteurs à se convertir à l'agriculture biologique",
+          "date": "2026-12-24",
+          "source_url": [
+            "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "health",
+          "text": "Proposes a new national cancer plan, following on from the one launched under President Jacques Chirac, this time to tackle the causes of diseases.",
+          "original": "Je veux mobiliser notre pays autour d'un nouveau plan cancer, dans le prolongement de celui qui avait été impulsé par le président Jacques Chirac, mais cette fois pour s'attaquer aux causes des maladies.",
+          "date": "2026-12-24",
+          "source_url": [
+            "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "health",
+          "text": "Proposes to do everything she can to make the bill regulating where doctors set up practice become law, in order to act against areas short of doctors (déserts médicaux). She says the National Assembly has passed it and that it is held up in the Senate.",
+          "original": "Et la loi a été votée par l'Assemblée nationale pour réguler l'installation des médecins. Et cette loi qui est pour l'instant bloquée au Sénat, si les Françaises et les Français m'accordent leur confiance, je ferai tout pour qu'elle devienne la loi de la République",
+          "date": "2026-12-24",
+          "source_url": [
+            "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "agriculture",
+          "text": "Proposes to rename the Ministry of Agriculture the \"Ministry of Agriculture and Eating Well\" (ministère de l'Agriculture et du Bien-Manger), saying that food security must be a priority.",
+          "original": "je renommerai notamment le ministère de l'Agriculture, le ministère de l'Agriculture et du Bien-Manger. Parce que cette question de la sécurité alimentaire doit être une priorité.",
+          "date": "2026-12-24",
+          "source_url": [
+            "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "economy_tax",
+          "text": "Proposes to base the state budget on objectives for the state of health of France instead of GDP growth objectives. This is how she explains what she means by degrowth; she uses the term \"differentiated degrowth\" (décroissance différenciée).",
+          "original": "On parle de baser le budget de l'État sur des objectifs d'état de santé de la France qui ne sont plus des objectifs de croissance du PIB.",
+          "date": "2026-12-24",
+          "source_url": [
+            "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition"
+          ]
         }
       ],
       "name": "Delphine Batho",
@@ -2287,30 +2347,10 @@
       ],
       "proposals": [
         {
-          "id": "prop-1",
-          "theme": "economy_tax",
-          "text": "Proposes to reduce the charges levied on labour.",
-          "original": "réduire les charges sur le travail",
-          "date": "2026",
-          "source_url": [
-            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
-          ]
-        },
-        {
           "id": "prop-2",
           "theme": "work_pensions",
           "text": "Proposes to move away from the 35-hour working week, which he calls a \"straitjacket\" (carcan).",
           "original": "sortir du carcan des 35 heures",
-          "date": "2026",
-          "source_url": [
-            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
-          ]
-        },
-        {
-          "id": "prop-3",
-          "theme": "work_pensions",
-          "text": "Proposes to reform pensions, possibly with a funded component (capitalisation).",
-          "original": "réformer les retraites, peut-être avec une dose de capitalisation",
           "date": "2026",
           "source_url": [
             "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
@@ -2947,68 +2987,1319 @@
         }
       ],
       "name": "Clara Egger"
+    },
+    "selma-labib": {
+      "status": "declared",
+      "statement": "The NPA-Révolutionnaires announced on 17 June 2026 that it would present its spokesperson Selma Labib, a bus driver in the Paris region, and launched her campaign at a rally in Paris on 28 November 2026. She needs 500 endorsements (parrainages) from elected officials to appear on the ballot. On 23 November 2026 the party said its activists had met nearly 10,000 mayors and were continuing the search. In a letter on the budget published on 26 October 2026, she wrote that the policy she defends would not be carried out within the current institutions and could only be imposed through collective struggles.",
+      "statement_fr": "Le NPA-Révolutionnaires a annoncé le 17 juin 2026 qu'il présenterait sa porte-parole Selma Labib, conductrice de bus en région parisienne, et a lancé sa campagne lors d'un meeting à Paris le 28 novembre 2026. Elle a besoin de 500 parrainages d'élus pour être officiellement candidate. Le 23 novembre 2026, le parti a indiqué que ses militants avaient rencontré près de 10 000 maires et poursuivaient leurs recherches. Dans une lettre sur le budget publiée le 26 octobre 2026, elle écrit que la politique qu'elle défend ne sera pas mise en œuvre dans le cadre des institutions actuelles et ne pourra être imposée que par des luttes collectives.",
+      "since": "2026-06-17",
+      "party": "Nouveau Parti anticapitaliste - Révolutionnaires (NPA-R)",
+      "source_url": [
+        "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-npa-revolutionnaires-annonce-presenter-la-candidature-de-sa-porte-parole-selma-labib_AD-202606170500.html",
+        "https://npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante",
+        "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+        "https://npa-revolutionnaires.org/articles/samedi-28-novembre-conference-de-presse-et-meeting-du-npa-r-de-lancement-de-campagne-selma-labib-une-candidate-ouvriere-et-revolutionnaire-pour-en-finir-avec-le-capitalisme",
+        "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "work_pensions",
+          "text": "Proposes to ban layoffs, stop all job cuts and shorten working time without loss of pay until unemployment is eliminated.",
+          "original": "Imposer l’interdiction des licenciements, l’arrêt de toutes les suppressions d’emplois et la baisse du temps de travail sans perte de salaire, jusqu’à l’extinction du chômage",
+          "date": "2026-09-28",
+          "source_url": [
+            "https://npa-revolutionnaires.org/wp-content/uploads/2026/09/260919_4p-campagne-A4.pdf",
+            "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes a wage rise of at least 400 euros, with no wage or pension below 2,200 euros net a month.",
+          "original": "l’augmentation des salaires d’au moins 400 euros et aucun salaire ou pension inférieurs à 2200 euros",
+          "date": "2026-12-21",
+          "source_url": [
+            "https://npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+            "https://npa-revolutionnaires.org/wp-content/uploads/2026/09/260919_4p-campagne-A4.pdf"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "work_pensions",
+          "text": "Proposes a large, general increase in wages, pensions and benefits, and their indexation to prices.",
+          "original": "L’augmentation massive, générale des salaires mais aussi des pensions et des allocations, et leur indexation sur les prix",
+          "date": "2026-09-28",
+          "source_url": [
+            "https://npa-revolutionnaires.org/wp-content/uploads/2026/09/260919_4p-campagne-A4.pdf"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "work_pensions",
+          "text": "Proposes large-scale recruitment, with workers themselves assessing how many staff are needed in workplaces, schools and hospitals.",
+          "original": "Imposer l’interdiction des licenciements et des embauches massives […] Dans chaque atelier, dans tous les services, dans toutes les écoles et les hôpitaux, c’est à nous-mêmes de recenser et de chiffrer les besoins en embauches",
+          "date": "2026-09-28",
+          "source_url": [
+            "https://npa-revolutionnaires.org/wp-content/uploads/2026/09/260919_4p-campagne-A4.pdf"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "economy_tax",
+          "text": "Proposes to abolish VAT and fuel taxes and replace them with a steeply progressive tax on income and on the profits of large companies.",
+          "original": "suppression de la TVA et des taxes sur les carburants, remplacées par un impôt fortement progressif sur les revenus et les bénéfices des grandes entreprises",
+          "date": "2026-10-26",
+          "source_url": [
+            "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "economy_tax",
+          "text": "Proposes to cancel the public debt.",
+          "original": "annulation de la dette pour mettre fin à la rente des financiers",
+          "date": "2026-10-26",
+          "source_url": [
+            "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "economy_tax",
+          "text": "Proposes to bring banks and financial institutions into social ownership (socialisation), in order to take back control of the financing of the economy and public services.",
+          "original": "socialisation des banques et institutions financières, pour reprendre la main sur le financement de l’économie et des services publics",
+          "date": "2026-10-26",
+          "source_url": [
+            "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "economy_tax",
+          "text": "Proposes to bring large companies into social ownership without compensation, and to direct production towards human needs and environmental requirements.",
+          "original": "socialisation des grandes entreprises, sans indemnité ni rachat, pour reprendre en main la production et l’orienter vers la résolution des besoins de l’humanité et des impératifs environnementaux plutôt que de servir les profits",
+          "date": "2026-10-26",
+          "source_url": [
+            "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances",
+            "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "economy_tax",
+          "text": "Proposes to abolish reductions in social security contributions and other tax and social security exemptions for companies and large fortunes.",
+          "original": "suppression des allègements de cotisations sociales et autres niches fiscales et sociales pour les entreprises et les grandes fortunes",
+          "date": "2026-10-26",
+          "source_url": [
+            "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "economy_tax",
+          "text": "Proposes capital controls to end tax evasion and tax optimisation.",
+          "original": "contrôle des capitaux pour mettre fin à l’évasion et l’optimisation fiscale",
+          "date": "2026-10-26",
+          "source_url": [
+            "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "immigration",
+          "text": "Proposes equal rights for French and foreign nationals, freedom of movement and settlement, and open borders.",
+          "original": "l’égalité des droits entre Français et étrangers. […] la liberté de circulation et d’installation. […] « de l’air, ouvrons les frontières »",
+          "date": "2026-11-28",
+          "source_url": [
+            "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+            "https://npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue"
+          ]
+        }
+      ],
+      "name": "Selma Labib"
+    },
+    "augustin-billetdoux": {
+      "status": "declared",
+      "statement": "Augustin Billetdoux declared his candidacy in September 2025 in a video posted on social media, according to franceinfo and ICI. His campaign site states: \"I am a candidate in the presidential election\" (Je suis candidat à l'élection présidentielle). He describes his candidacy as \"resolutely left-wing\" (résolument à gauche) and \"not tied to any party\" (liée à aucun parti). He defends what he calls \"public service capitalism\" (un capitalisme de service public), in which private companies would address \"social and environmental emergencies\" at their own scale.",
+      "statement_fr": "Augustin Billetdoux a déclaré sa candidature en septembre 2025 dans une vidéo publiée sur les réseaux sociaux, selon franceinfo et ICI. Son site de campagne indique : « Je suis candidat à l'élection présidentielle. » Il décrit sa candidature comme « résolument à gauche » et indique qu'elle n'est « liée à aucun parti ». Il défend ce qu'il appelle « un capitalisme de service public », dans lequel les entreprises privées s'attaqueraient à leur échelle aux « urgences sociales et environnementales ».",
+      "since": "2025-09",
+      "party": "Independent",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "https://billetdoux2027.fr/"
+      ],
+      "proposals": [],
+      "name": "Augustin Billetdoux"
+    },
+    "joel-cheve": {
+      "status": "declared",
+      "statement": "Joël Chevé put himself forward in a letter to elected officials dated 27 March 2026, which reminds them that they alone hold the power to sponsor presidential candidates (parrainage). franceinfo lists him among the declared candidates and reports that his candidacy is meant to be apolitical. He says that he is standing to carry out a single project, the \"Remontée citoyenne\", and that he makes no promises on specific policy areas, which he wants citizens to take up through that channel.",
+      "statement_fr": "Joël Chevé a proposé sa candidature dans une lettre aux élus datée du 27 mars 2026, qui leur rappelle qu'eux seuls détiennent le pouvoir de parrainer les candidats à la présidentielle. franceinfo le compte parmi les candidats déclarés et indique que sa candidature se veut apolitique. Il dit se présenter pour mener à bien un seul projet, la « Remontée citoyenne », et ne faire aucune promesse sur des sujets précis, dont il souhaite que les citoyens se saisissent par ce canal.",
+      "since": "2026-03-27",
+      "party": "La France adulte (LaFA)",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://joelcheve.fr/assets/docs/lettre-LaFA.pdf",
+        "https://joelcheve.fr/comparons/"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "institutions",
+          "text": "Proposes a permanent right for citizens to submit requests to the State, the \"Remontée citoyenne\", online, at a local counter or with the help of a mediator. Each of the seven types of request, from a simple opinion to a reasoned reform proposal, would be time-stamped, sent to the competent authority and given a reasoned, traceable reply.",
+          "original": "la Remontée Citoyenne institue un droit permanent de saisine : chaque contribution fait l’objet d’un suivi horodaté, d’une orientation vers l’autorité compétente et d’une obligation de réponse motivée et traçable. […] que ce soit en ligne, au guichet de proximité (mairie, intercommunalité, permanence itinérante) ou avec l’aide d’un médiateur, chaque personne peut formuler facilement une requête destinée à l’État.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "institutions",
+          "text": "Proposes to divide the executive into two powers: a central decision-making power (pouvoir décisionnaire) that would issue regulations and oversee civil servants, and a local implementing power (pouvoir appliquant) that would apply the law, coordinate law enforcement (force publique) and collect taxes.",
+          "original": "La France Adulte propose une architecture dans laquelle le pouvoir exécutif serait séparé en deux. […] Un pouvoir décisionnaire, central, logé dans la capitale. […] Il édicterait les règlements et gérerait/contrôlerait les fonctionnaires. […] Et un pouvoir appliquant, local, au plus près des communes et des préfectures. Il veillerait à l'application du Droit, coordonnerait la force publique, percevrait les impôts.",
+          "date": "2026-10-31",
+          "source_url": [
+            "https://joelcheve.fr/assets/docs/resume-projet-la-france-adulte.pdf",
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "security_justice",
+          "text": "Proposes that citizens be able to report, with evidence and the relevant legal text, an abuse of authority or a rule not applied by the police or any other public official whose orders they must obey. A report would trigger a check or an explanation, not an automatic penalty for the official.",
+          "original": "En cas d’excès de zèle, d’abus d’autorité ou de non-application d’une règle sur le terrain, vous pouvez signaler la situation preuves et texte de référence à l’appui. Il ne s’agit jamais de punir arbitrairement un agent sur simple signalement, mais de déclencher une vérification ou une explication.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "institutions",
+          "text": "Proposes a legal right to a reasoned public answer from public officials to any admissible, argued question of general interest that has not already been answered, and a right for one person or a group to submit argued reform proposals for formal examination by the assemblies and administrations.",
+          "original": "Toute question recevable, argumentée et d’intérêt général n’ayant pas déjà reçu de réponse publique vérifiée, ouvre droit par la loi à un enregistrement horodaté et à une réponse publique motivée. […] ce droit d’initiative permet de soumettre des propositions étayées à l’instruction formelle des assemblées et des administrations compétentes, dans le plein respect de la souveraineté parlementaire.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "security_justice",
+          "text": "Proposes that people who show that a right is not being respected in their case have it handled directly by the local administration when the law already covers it, and that gaps in the rules be passed up to the Government. Recourse to the courts would remain open; the stated aim is to settle disputes early and reduce the courts' caseload.",
+          "original": "l’administration locale intervient directement lorsque le cas est déjà prévu par les textes. Si votre dossier révèle un angle mort de la réglementation qui ne trouve de solution à aucun échelon territorial, il remonte jusqu’au Gouvernement afin que la règle soit clarifiée ou adaptée, sans jamais priver le citoyen de ses voies de recours devant la justice.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "institutions",
+          "text": "Proposes to test the \"Remontée citoyenne\" in 2028 on about 10% of the population, in two contrasting regions of mainland France and one overseas territory, with 8,000 to 10,000 trained staff, a budget of around €110 million to €185 million and an independent evaluation team.",
+          "original": "Une expérimentation couvrirait environ 10 % de la population (deux régions hexagonales contrastées et un territoire ultramarin) en s’appuyant sur 8 à 10 mille agents formés, pour un budget de l’ordre de 110 à 185 M€.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "institutions",
+          "text": "Proposes to start the procedure for revising the Constitution (Article 89) in 2030, if the results of the trial justify it, so as to make the \"Remontée citoyenne\" permanent.",
+          "original": "Si les résultats de l’expérimentation le justifient, j’engagerai alors la procédure de l’article 89 en étroite collaboration avec l’Assemblée nationale et le Sénat pour que la Constitution pérennise la Remontée Citoyenne",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "economy_tax",
+          "text": "Proposes that the gradual roll-out of the \"Remontée citoyenne\" be the only new item put to Parliament in each year's budget, with other changes limited to adjustments based on needs observed in public services. He estimates its running cost at €250 million to €440 million a year once fully in place, and gives €0.62 billion to €1.24 billion for its operation and initial roll-out.",
+          "original": "La seule ligne nouvelle soumise chaque année au vote du Parlement concernera le déploiement progressif de la Remontée Citoyenne […] Son coût de fonctionnement en régime de croisière est estimé entre 250 et 440 M€ par an",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "institutions",
+          "text": "Proposes, until the new channel is in place, to rely as far as possible on the Economic, Social and Environmental Council (CESE), citizens' petitions, citizens' assemblies drawn by lot and existing consultation platforms such as Agora. He says that, once this consultation is running smoothly, he will be able to make public how the conclusions were taken into account or set aside, and why.",
+          "original": "Autant que possible, je m’appuierai sur le CESE par l’intermédiaire du Gouvernement, sur des pétitions citoyennes et sur des assemblées citoyennes tirées au sort. […] je pourrai rendre publique la manière dont les conclusions ont été prises en compte ou écartées, et pourquoi.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "institutions",
+          "text": "Proposes to ask Parliament to deliberate again on a law, or to refer it to the Constitutional Council, if it were about to be promulgated against the reasoned opinion of citizens. He notes that the first option needs the prime minister's countersignature and that the second applies only to constitutional questions.",
+          "original": "Si une loi était sur le point d’être promulguée malgré l’avis contraire et argumenté des citoyens, je demanderais au Parlement une nouvelle délibération ou je saisirais le Conseil constitutionnel.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "institutions",
+          "text": "Proposes that town halls have a list of permitted adaptations to national rules, drawn up in liaison with the prefecture, which would guarantee their legal soundness, instead of applying uniform standards.",
+          "original": "plutôt que de subir des normes rigides et uniformes, les mairies disposeraient d’un cahier des charges des adaptations permises, en lien avec la préfecture chargée d’en garantir la sécurité juridique.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "europe_foreign",
+          "text": "Proposes, as long as the \"Remontée citoyenne\" is not in place, to refer to the Constitutional Council every international commitment that he considers likely to contain a clause contrary to the Constitution.",
+          "original": "Faute de Remontée Citoyenne, chaque fois qu’un engagement international me paraîtra susceptible de comporter une clause contraire à la Constitution, je saisirai le Conseil constitutionnel.",
+          "date": "2026-12-12",
+          "source_url": [
+            "https://joelcheve.fr/programme/"
+          ]
+        }
+      ],
+      "name": "Joël Chevé"
+    },
+    "sylvain-durif": {
+      "status": "declared",
+      "statement": "Sylvain Durif announced his candidacy on 23 August 2026 in a short video on his social media accounts. It is his second bid: he did not obtain the 500 sponsorships from elected officials needed to stand in 2017. Replying to comments on the video, he said he was \"against borders\" when asked about immigration, and that he was not considering an alliance with Francis Lalanne, another declared candidate; L'Indépendant noted that he gave no further detail of his programme. On 18 November 2026 he joined Francis Lalanne and Dieudonné on stage at Lalanne's meeting in Montauban; franceinfo says he took part to mark their \"partnership\".",
+      "statement_fr": "Sylvain Durif a annoncé sa candidature le 23 août 2026 dans une courte vidéo publiée sur ses réseaux sociaux. C'est sa deuxième tentative : il n'avait pas obtenu les 500 parrainages d'élus nécessaires pour se présenter en 2017. En réponse à des commentaires sous la vidéo, il s'est dit « contre les frontières » à propos de l'immigration et a indiqué ne pas envisager d'alliance avec Francis Lalanne, lui aussi candidat déclaré ; L'Indépendant relevait qu'il ne détaillait pas davantage son programme. Le 18 novembre 2026, il est monté sur scène avec Francis Lalanne et Dieudonné lors du meeting de Francis Lalanne à Montauban ; selon franceinfo, il y a participé pour acter leur « partenariat ».",
+      "since": "2026-08-23",
+      "party": "Independent (listed as \"Divers\")",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.lindependant.fr/2026/08/25/pas-dalliance-avec-lalanne-mais-un-programme-anti-frontieres-sylvain-durif-le-grand-monarque-de-bugarach-se-declare-candidat-a-lelection-2027-13522400.php",
+        "https://www.ladepeche.fr/2026/08/25/presidentielle-2027-le-videaste-sylvain-durif-connu-comme-le-grand-monarque-ou-encore-le-christ-cosmique-annonce-se-presenter-aux-prochaines-elections-13522666.php",
+        "https://www.ladepeche.fr/2026/11/19/presidentielle-2027-a-montauban-le-meeting-de-francis-lalanne-avec-dieudonne-et-sylvain-durif-le-grand-monarque-attire-une-centaine-de-personnes-13659418.php"
+      ],
+      "proposals": [],
+      "name": "Sylvain Durif"
+    },
+    "francis-lalanne": {
+      "status": "declared",
+      "statement": "Francis Lalanne announced his candidacy in a press release published on 18 August 2026, with the support of the citizens' movement France Libre. According to franceinfo, the themes of his programme include taking national sovereignty back in hand, a far-reaching reform of the justice system and a more direct and participatory democracy. He campaigns with the comedian Dieudonné, who has been convicted several times of inciting racial hatred and who, according to franceinfo, would be his prime minister if he were elected. His campaign site says he needs the signatures of 500 mayors for his candidacy to be validated.",
+      "statement_fr": "Francis Lalanne a annoncé sa candidature dans un communiqué publié le 18 août 2026, avec le soutien du mouvement citoyen France Libre. Selon franceinfo, les thèmes de son programme comprennent la reprise en main de la souveraineté nationale, une réforme profonde de la justice et une démocratie plus directe et participative. Il fait campagne avec l'humoriste Dieudonné, condamné à plusieurs reprises pour incitation à la haine raciale et qui, selon franceinfo, serait son Premier ministre s'il était élu. Son site de campagne indique qu'il a besoin de la signature de 500 maires pour que sa candidature soit validée.",
+      "since": "2026-08-18",
+      "party": "France Libre",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-chanteur-francis-lalanne-officiellement-candidat-premier-meeting-vendredi-a-paris_8153588.html",
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://dieudolalanne2027.com/"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "europe_foreign",
+          "text": "Proposes an organised exit of France from the European Union, to regain control of its laws and borders.",
+          "original": "Frexit organisé : Sortie de l'Union Européenne pour retrouver la maîtrise de nos lois et de nos frontières.",
+          "date": "2026-08-18",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme",
+            "https://www.ladepeche.fr/2026/08/18/presidentielle-2027-francis-lalanne-se-lance-a-la-conquete-de-lelysee-avec-dieudonne-a-ses-cotes-et-un-programme-tres-anti-systeme-13513301.php"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "defence",
+          "text": "Proposes that France leave NATO, withdraw its troops operating abroad in territories at war, and stop subsidies granted to countries at war to support one country against another.",
+          "original": "Sortie de l'OTAN : Retrouver notre indépendance militaire et diplomatique […] ; Retrait des troupes françaises intervenant à l’étranger sur des territoires en guerre ; Fin des subventions allouées à des pays en guerre pour soutenir un pays contre un autre.",
+          "date": "2026",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme",
+            "https://www.ladepeche.fr/2026/08/18/presidentielle-2027-francis-lalanne-se-lance-a-la-conquete-de-lelysee-avec-dieudonne-a-ses-cotes-et-un-programme-tres-anti-systeme-13513301.php"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "economy_tax",
+          "text": "Proposes to return to the franc as the national currency and to take back control of the Banque de France.",
+          "original": "Souveraineté monétaire : Retour au Franc et reprise en main de la Banque de France.",
+          "date": "2026-08-18",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme",
+            "https://www.ladepeche.fr/2026/08/18/presidentielle-2027-francis-lalanne-se-lance-a-la-conquete-de-lelysee-avec-dieudonne-a-ses-cotes-et-un-programme-tres-anti-systeme-13513301.php"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "institutions",
+          "text": "Proposes to write into the Constitution a citizens' initiative referendum (référendum d'initiative citoyenne, RIC) on all subjects, and to create a constituent assembly.",
+          "original": "RIC (Référendum d'Initiative Citoyenne) : Inscription du RIC en toutes matières dans la Constitution. Création d’une assemblée constituante.",
+          "date": "2026-08-18",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme",
+            "https://www.ladepeche.fr/2026/08/18/presidentielle-2027-francis-lalanne-se-lance-a-la-conquete-de-lelysee-avec-dieudonne-a-ses-cotes-et-un-programme-tres-anti-systeme-13513301.php"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "institutions",
+          "text": "Proposes to make government decisions transparent, including by installing cameras to film the meetings of the Council of Ministers.",
+          "original": "Transparence au niveau des décisions gouvernementales, y compris par la mise en place de caméras filmant les réunions du Conseil des ministres […]",
+          "date": "2026",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "economy_tax",
+          "text": "Proposes to make public transport free of charge.",
+          "original": "Mise en place de la gratuité des transports publics.",
+          "date": "2026",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme",
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "economy_tax",
+          "text": "Proposes a radical cut in taxes, above all those on motor fuel, and a sharp cut in the charges paid by very small, small and medium-sized businesses and craftspeople.",
+          "original": "Baisse radicale des impôts et surtout des taxes sur les carburants. ; Soutien aux TPE/PME et artisans : Baisse drastique des charges […]",
+          "date": "2026",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "institutions",
+          "text": "Proposes to align the pay of all elected officials with the average pay in France and to reduce the annual pay of senior civil servants.",
+          "original": "alignement du salaire de tous les élus sur le salaire moyen des Français, et réduction du salaire annuel des hauts fonctionnaires.",
+          "date": "2026",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "health",
+          "text": "Proposes to end health passes and medical obligations, and to ban in the Constitution any discrimination based on medical status.",
+          "original": "Fin du pass et des obligations médicales : Interdiction constitutionnelle de toute discrimination basée sur le statut médical.",
+          "date": "2026-08-18",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme",
+            "https://www.ladepeche.fr/2026/08/18/presidentielle-2027-francis-lalanne-se-lance-a-la-conquete-de-lelysee-avec-dieudonne-a-ses-cotes-et-un-programme-tres-anti-systeme-13513301.php"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "security_justice",
+          "text": "Proposes to install cameras in all courtrooms and offices where statements are taken, and on police officers during operations, with recordings that judicial officers (huissiers) could consult.",
+          "original": "Mise en place de caméras aux enregistrements consultables par huissiers dans toutes les salles d’audience, les bureaux de déposition, et sur les policiers en intervention.",
+          "date": "2026",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "economy_tax",
+          "text": "Proposes to nationalise companies that have a social purpose and bring the state a profit, and to recover national assets transferred to private companies.",
+          "original": "Nationalisation des entreprises à vocation sociale et assurant un profit à l’État. ; Restauration du Service public et récupération du Patrimoine National cédé à des entreprises privées.",
+          "date": "2026",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "society",
+          "text": "Proposes total freedom of expression, through the repeal of laws that his programme says restrict public debate.",
+          "original": "Liberté d'expression totale : Abrogation des lois liberticides qui musèlent le débat public.",
+          "date": "2026-08-18",
+          "source_url": [
+            "https://dieudolalanne2027.com/programme",
+            "https://www.ladepeche.fr/2026/08/18/presidentielle-2027-francis-lalanne-se-lance-a-la-conquete-de-lelysee-avec-dieudonne-a-ses-cotes-et-un-programme-tres-anti-systeme-13513301.php"
+          ]
+        }
+      ],
+      "name": "Francis Lalanne"
+    },
+    "erwan-rohou": {
+      "status": "declared",
+      "statement": "The Mouvement écologiste indépendant (MEI) chose Erwan Rohou as its candidate in August 2026, at its summer meeting in Rodez, and he launched his campaign in Strasbourg in September. In a statement published on 20 November 2026, the party's co-presidents said that the rapprochement with Jean-Luc Mélenchon announced by Marine Tondelier committed only Europe Écologie Les Verts, and that independent ecologists had their own candidate. In 2022 the MEI's founder, Antoine Waechter, did not obtain the 500 sponsorships from elected officials needed to stand.",
+      "statement_fr": "Le Mouvement écologiste indépendant (MEI) a désigné Erwan Rohou comme candidat en août 2026, lors de ses journées d'été à Rodez, et celui-ci a lancé sa campagne à Strasbourg en septembre. Dans un communiqué publié le 20 novembre 2026, les coprésidents du parti ont déclaré que le rapprochement avec Jean-Luc Mélenchon annoncé par Marine Tondelier n'engageait qu'Europe Écologie Les Verts, et que les écologistes indépendants avaient leur propre candidat. En 2022, le fondateur du MEI, Antoine Waechter, n'avait pas obtenu les 500 parrainages d'élus nécessaires pour se présenter.",
+      "since": "2026-08",
+      "party": "Mouvement écologiste indépendant (MEI)",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.dna.fr/elections/2026/09/11/erwan-rohou-candidat-du-mouvement-ecologiste-independant",
+        "https://les-ecologistes-mei.org/les-ecologistes-ne-rejoignent-pas-monsieur-melenchon/",
+        "https://les-ecologistes-mei.org/erwan-rohou/"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "agriculture",
+          "text": "Proposes a gradual phase-out of pesticides, which he considers achievable by 2040, based on support for farmers and payment for environmental services rather than coercion, with an immediate ban, without exemptions, on the most dangerous products and on those over which serious doubt remains.",
+          "original": "Une telle sortie des pesticides, par l'encouragement à des pratiques agroécologiques éprouvées comme la rotation des cultures et par la rémunération des services environnementaux en veillant à revaloriser les MAEC (mesures agro-environnementales et climatiques) peut ainsi se concevoir à l'horizon 2040. Les produits les plus dangereux ou pour lesquels il persiste un doute sérieux doivent cependant être interdits immédiatement, sans dérogation.",
+          "date": "2026-12-09",
+          "source_url": [
+            "https://les-ecologistes-mei.org/pesticides-accompagner-les-agriculteurs-plutot-que-contraindre/"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "agriculture",
+          "text": "Proposes that the State seek equal treatment of French and imported products as regards their quality, including their chemical content, and set a VAT rate that gives no advantage to plant-protection products.",
+          "original": "Je propose que l'État accompagne ces changements de pratique par plusieurs voies : rechercher une égalité de traitement entre produits français et importés quant à leur qualité (dont la charge en produits chimiques), établir une TVA non avantageuse pour les produits phytosanitaires […]",
+          "date": "2026-12-09",
+          "source_url": [
+            "https://les-ecologistes-mei.org/pesticides-accompagner-les-agriculteurs-plutot-que-contraindre/"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "environment_energy",
+          "text": "Proposes a 25-year forest programme under public control, with interim targets every five years, which could include ageing reserves in public forests, financial incentives for protected old-growth areas in private forests, fewer clear-cuts and the restoration of forest soils.",
+          "original": "Cette orientation pourrait notamment s'appuyer sur : La création de réserves de vieillissement dans les forêts publiques. L'encouragement à la création d'îlots de sénescence dans les forêts privées, assorti d'incitations financières. La protection stricte de ces îlots. La réduction des coupes rases et un meilleur encadrement des coupes sanitaires. Un programme national de restauration des sols forestiers […] ; Je propose ainsi un programme de transformation sur 25 ans, sous maîtrise d'ouvrage publique, avec des objectifs intermédiaires tous les cinq ans.",
+          "date": "2026-12-09",
+          "source_url": [
+            "https://les-ecologistes-mei.org/reponse-au-syndicat-des-exploitants-de-la-filiere-bois/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "environment_energy",
+          "text": "Proposes a moratorium on new infrastructure that is not indispensable, and stricter application of the limits on building over natural land, with former industrial and urban sites reused first.",
+          "original": "je plaide en faveur d'un moratoire sur les nouvelles infrastructures non indispensables (et peu le sont réellement) ; Sur la limitation de l'artificialisation des sols, il me semble que trop de situations dérogatoires sont tolérées. Il convient au contraire de les appliquer plus fermement et de favoriser le réemploi autant que possible des friches industrielles ou urbaines avant d'empiéter plus encore sur le milieu naturel.",
+          "date": "2026-12-09",
+          "source_url": [
+            "https://les-ecologistes-mei.org/reponses-aux-questions-du-collectif-la-colere-des-sans-trains/"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "economy_tax",
+          "text": "Proposes to abolish the many tax breaks that allow the wealthiest to avoid tax, and to end State aid to companies gradually, including the payment of a substantial part of their social contributions, starting with aid that carries no conditions or that funds dividends.",
+          "original": "Supprimer les nombreuses niches fiscales qui permettent aux plus aisés de se soustraire à l'impôt, Arrêter progressivement les aides d'État aux entreprises et la prise en charge d'une partie substantielle des charges sociales en particulier, en priorité lorsque ces aides ne sont assorties d'aucune contrepartie et en priorité absolue lorsque ces aides servent les dividendes des actionnaires […]",
+          "date": "2026-12-09",
+          "source_url": [
+            "https://les-ecologistes-mei.org/reponses-aux-questions-du-collectif-la-colere-des-sans-trains/"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "environment_energy",
+          "text": "Proposes to consolidate rail services wherever possible without raising subsidies above their current level, by shortening decision-making at the operators, and to change the statutes of the rail infrastructure manager so that it has an incentive to make the fullest use of the network.",
+          "original": "Ma proposition est de consolider l'offre ferroviaire partout où cela est possible. ; Ma proposition n'est donc pas de subventionner le ferroviaire au-delà des sommes actuellement engagées qui ne sont pas négligeables, mais de raccourcir et de responsabiliser les processus de décision chez les opérateurs […] ; Les statuts du gestionnaire d'infrastructure évolueront de sorte à ce qu'il soit incité à maximiser le rendement de l'actif dont il a la charge […]",
+          "date": "2026-12-09",
+          "source_url": [
+            "https://les-ecologistes-mei.org/reponses-aux-questions-du-collectif-la-colere-des-sans-trains/"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "security_justice",
+          "text": "Proposes to speed up court proceedings by simplifying legislation, to have existing penalties applied rather than systematically change them, and to conduct large-scale special operations in priority policing districts (quartiers de reconquête républicaine).",
+          "original": "Des opérations spéciales et de grande ampleur sont à conduire dans les quartiers de reconquête républicaine ; Il est par contre urgent d'accélérer les procédures de justice en simplifiant les textes, de sorte que la loi s'applique le plus possible ; Il me semble que les peines prévues ne sont pas la difficulté, mais qu'il s'agit le plus possible de les voir appliquer.",
+          "date": "2026-12-18",
+          "source_url": [
+            "https://les-ecologistes-mei.org/reponse-derwan-rohou-sur-les-violences-du-17-octobre-2026/"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "institutions",
+          "text": "Proposes a legal pact for nature that would unify environmental rules and provide in time for an environment judge, and an independent Defender of the Environment with powers of alert, mediation and suspensive veto.",
+          "original": "Un Pacte juridique pour la Nature, pour unifier les règles, renforcer l'indépendance des autorités environnementales et prévoir à terme un Juge de l'environnement. Une gouvernance plus indépendante grâce à un Défenseur de l'Environnement doté de pouvoirs d'alerte, de médiation et de veto suspensif.",
+          "date": "2026-10-02",
+          "source_url": [
+            "https://les-ecologistes-mei.org/le-livre-blanc-du-mouvement-ecologiste-independant/",
+            "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "environment_energy",
+          "text": "Says that France does not need to add intermittent power capacity to what is already installed, authorised or under review and can wait for the 14 EPR2 nuclear reactors to enter service, and wants to reduce energy demand through moderate use and energy efficiency.",
+          "original": "Autrement dit, la France n'a pas besoin d'ajouter encore des capacités intermittentes, elle peut attendre sereinement la mise en service des 14 EPR2, sans dégrader davantage ses paysages ni ses milieux naturels. ; La France ne décarbonera durablement qu'en réduisant sa demande énergétique. Cela suppose deux leviers : la sobriété, qui organise les usages sans imposer la pénurie, et l'efficacité énergétique",
+          "date": "2026-09-29",
+          "source_url": [
+            "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "environment_energy",
+          "text": "In the white paper presented with his party, proposes a minimum distance between wind turbines and homes of ten times the height of the turbine, priority for solar power on land that is already built over, and a right for municipalities to object to energy projects with stated reasons.",
+          "original": "Distance minimale habitations-éoliennes 10 fois la hauteur. Priorité au solaire sur surfaces artificialisées. Évaluation cumulative obligatoire. Droit d'opposition motivée des communes.",
+          "date": "2026-10-05",
+          "source_url": [
+            "https://les-ecologistes-mei.org/le-livre-blanc-du-mouvement-ecologiste-independant-1/",
+            "https://les-ecologistes-mei.org/le-livre-blanc-du-mouvement-ecologiste-independant/"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "environment_energy",
+          "text": "In the white paper presented with his party, proposes a national ecological restoration programme that would include removing the 5,000 most obsolete obstacles on rivers, renaturing river banks, and using large irrigation reservoirs (bassines) only as a last resort.",
+          "original": "Restauration des cours d'eau. Bassines uniquement en dernier recours. ; Effacement de 5 000 obstacles les plus obsolètes. Zones d'expansion de crues, renaturation des berges.",
+          "date": "2026-10-05",
+          "source_url": [
+            "https://les-ecologistes-mei.org/le-livre-blanc-du-mouvement-ecologiste-independant-1/",
+            "https://les-ecologistes-mei.org/le-livre-blanc-du-mouvement-ecologiste-independant/"
+          ]
+        }
+      ],
+      "name": "Erwan Rohou"
+    },
+    "mira-markovic": {
+      "status": "declared",
+      "statement": "The Parti animaliste presented Mira Markovic as its candidate at a press conference on 2 October 2026. She held her first campaign rally in Paris on 14 November 2026, at the congress marking the party's tenth anniversary. The party is seeking the 500 sponsorships from elected officials that she needs to stand; in 2022 its candidate, Hélène Thouy, obtained 139. On 8 October 2026 Agra Presse noted that the party had not yet published its programme for 2027.",
+      "statement_fr": "Le Parti animaliste a présenté Mira Markovic comme sa candidate lors d'une conférence de presse le 2 octobre 2026. Elle a tenu son premier meeting de campagne à Paris le 14 novembre 2026, lors du congrès des dix ans du parti. Le parti est à la recherche des 500 parrainages d'élus dont elle a besoin pour se présenter ; en 2022, sa candidate, Hélène Thouy, en avait obtenu 139. Le 8 octobre 2026, Agra Presse relevait que le parti n'avait pas encore publié son programme pour 2027.",
+      "since": "2026-10-02",
+      "party": "Parti animaliste",
+      "source_url": [
+        "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.agra.fr/articles/presidentielle-la-cofondatrice-mira-markovic-est-la-candidate-du-parti-animaliste",
+        "https://www.cnews.fr/france/2026-10-02/presidentielle-2027-si-nous-ne-sommes-pas-la-personne-ne-parle-des-animaux",
+        "https://savoir-animal.fr/presidentielle-2027-mira-markovic-interpelle-candidats-sur-animaux/"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "institutions",
+          "text": "Proposes to create an independent ministry for animal welfare (ministère de la Condition animale).",
+          "original": "la création d'un ministère indépendant de la Condition animale",
+          "date": "2026-10-02",
+          "source_url": [
+            "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "agriculture",
+          "text": "Proposes to end intensive livestock farming; HuffPost reports that the party's priorities include financial support for livestock farmers to convert.",
+          "original": "la sortie de l'élevage intensif",
+          "date": "2026-10-02",
+          "source_url": [
+            "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+            "https://www.huffingtonpost.fr/politique/article/pour-la-presidentielle-2027-la-candidate-du-parti-animaliste-mira-markovic-cherche-les-500-parrainages_334061.html"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "society",
+          "text": "Proposes to end hunting and bullfighting, which the party calls cruel practices; HuffPost describes this as a ban on both.",
+          "original": "la fin des pratiques cruelles comme la chasse et la corrida",
+          "date": "2026-10-02",
+          "source_url": [
+            "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+            "https://www.huffingtonpost.fr/politique/article/pour-la-presidentielle-2027-la-candidate-du-parti-animaliste-mira-markovic-cherche-les-500-parrainages_334061.html"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "security_justice",
+          "text": "Proposes to include animals in the ORSEC plans, the state's emergency response plans for disasters.",
+          "original": "l'intégration des animaux aux plans de secours ORSEC",
+          "date": "2026-10-02",
+          "source_url": [
+            "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+            "https://www.agra.fr/articles/presidentielle-la-cofondatrice-mira-markovic-est-la-candidate-du-parti-animaliste"
+          ]
+        }
+      ],
+      "name": "Mira Markovic"
+    },
+    "benoit-mathieu": {
+      "status": "declared",
+      "statement": "Benoît Mathieu began his campaign on 30 March 2026, when he left Chauffailles (Saône-et-Loire) by bicycle to ask mayors without a party label for the 500 sponsorships needed to stand. He has since given up the social and economic programme he had begun to write, saying that such a programme should be drawn up with citizens, and campaigns on a new Constitution. On 22 December 2026 he announced an alliance with Jean-François Legendre, Manolo Mlekuz, Thibaut Damien and the collective La Démocratie Nouvelle to obtain the sponsorships for one of their candidacies, which they said would be chosen by mid-January 2027.",
+      "statement_fr": "Benoît Mathieu a commencé sa campagne le 30 mars 2026, en quittant Chauffailles (Saône-et-Loire) à vélo pour chercher auprès de maires sans étiquette les 500 parrainages nécessaires pour se présenter. Il a depuis renoncé au programme socio-économique qu'il avait commencé à écrire, estimant qu'un tel programme doit être construit avec les citoyens, et fait campagne sur une nouvelle Constitution. Le 22 décembre 2026, il a annoncé une alliance avec Jean-François Legendre, Manolo Mlekuz, Thibaut Damien et le collectif La Démocratie Nouvelle afin d'obtenir les parrainages pour l'une de leurs candidatures, qui doit selon eux être désignée d'ici la mi-janvier 2027.",
+      "since": "2026-03-30",
+      "party": "Independent (sans étiquette)",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.ici.fr/nouvelle-aquitaine/creuse-23/evaux-les-bains/c-est-la-premiere-fois-que-je-viens-en-creuse-a-27-ans-il-parcourt-la-france-a-velo-pour-devenir-president-2595353",
+        "https://benoitmathieu2027.fr/le-candidat",
+        "https://www.rtl.fr/actu/politique/on-n-a-pas-encore-determine-qui-sera-sur-le-bulletin-cinq-candidats-a-la-presidentielle-unissent-leurs-forces-pour-decrocher-les-500-parrainages-7900710086",
+        "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "institutions",
+          "text": "Proposes to entrust the drafting of a new Constitution to 500 citizens drawn by lot. The draw, supervised by the Economic, Social and Environmental Council (CESE), would seek diversity of age, gender, social category, level of education and territory, with explicit attention to the overseas territories.",
+          "original": "Confier à 500 citoyens tirés au sort la rédaction de la nouvelle Constitution. Un tirage au sort encadré par le CESE, une structure indépendante, constituera un groupe diversifié selon l’âge, le genre, les catégories sociales, le niveau de diplôme, les territoires et la situation géographique, avec une attention explicite à l’outre-mer.",
+          "date": "2026-12-28",
+          "source_url": [
+            "https://benoitmathieu2027.fr/programme",
+            "https://benoitmathieu2027.fr/presse/dossier-de-presse-benoit-mathieu-2027.pdf"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "institutions",
+          "text": "Proposes to give these 500 citizens nine months to draft the text, in twelve three-day sessions and ten committees of 50 people, with the support of specialists holding different views.",
+          "original": "Leur donner neuf mois de délibération, dans douze sessions de trois jours, avec l’appui de spécialistes aux points de vue différents pour une indépendance garantie. […] Les 500 citoyens travailleront en dix commissions de 50 personnes et en petits groupes pour assurer des échanges équilibrés.",
+          "date": "2026-12-28",
+          "source_url": [
+            "https://benoitmathieu2027.fr/programme",
+            "https://benoitmathieu2027.fr/presse/dossier-de-presse-benoit-mathieu-2027.pdf"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "institutions",
+          "text": "Proposes to use the referendum procedure of Article 11 of the Constitution twice: at the start, for voters to approve the process, and at the end, for them to decide on the text drafted by the citizens.",
+          "original": "Engager la procédure constitutionnelle de référendum prévue par l’article 11 pour que les Français valident le processus dès le début et se prononcent sur le texte issu des travaux à la fin.",
+          "date": "2026-12-28",
+          "source_url": [
+            "https://benoitmathieu2027.fr/programme",
+            "https://benoitmathieu2027.fr/presse/dossier-de-presse-benoit-mathieu-2027.pdf"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "institutions",
+          "text": "Proposes that the president resign after the referendum on the new Constitution and that new elections be held under its rules. Until then, the country would continue to be governed by the prime minister of the majority.",
+          "original": "Pendant ce temps, le pays continue d'être gouverné normalement par le premier ministre de la majorité […] Démission du président : Sa mission de refonte des institutions est accomplie. […] Nouvelles élections : Organisées selon les nouvelles règles de la nouvelle Constitution.",
+          "date": "2026-12",
+          "source_url": [
+            "https://benoitmathieu2027.fr/le-candidat"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "institutions",
+          "text": "Proposes to open idea boxes in every town hall and to hold public meetings throughout the drafting. The proposals collected would be passed on to the 500 citizens and published in full.",
+          "original": "Nous ouvrons des boîtes à idées dans toutes les mairies et organisons des rencontres pour que chacun ait son mot à dire. Ces échanges se poursuivront tout au long des travaux. Les propositions et les priorités exprimées seront transmises aux 500 citoyens et publiées dans leur intégralité pour nourrir les débats et la rédaction du texte.",
+          "date": "2026-12",
+          "source_url": [
+            "https://benoitmathieu2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "institutions",
+          "text": "Proposes to cover the transport, accommodation and meals of the citizens drawn by lot, and to provide allowances, childcare and accessibility arrangements so that they can take part.",
+          "original": "Les frais de transport, d’hébergement et de restauration seront pris en charge. Des indemnités, des solutions de garde, des aménagements d’accessibilité et des compensations adaptées permettront aux participants de contribuer sans subir une charge disproportionnée.",
+          "date": "2026-12-28",
+          "source_url": [
+            "https://benoitmathieu2027.fr/programme",
+            "https://benoitmathieu2027.fr/presse/dossier-de-presse-benoit-mathieu-2027.pdf"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "institutions",
+          "text": "Proposes to publish the convention's rules when it opens, covering the quorum, majorities and appeals, and then to publish its votes, minority positions and changes to the text.",
+          "original": "Le règlement publié dès l’ouverture fixera le nombre minimum de participants nécessaire pour voter, les majorités et les règles de recours. Les points de vue qui n’ont pas obtenu la majorité, les votes et les changements apportés au texte seront publiés.",
+          "date": "2026-12",
+          "source_url": [
+            "https://benoitmathieu2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "institutions",
+          "text": "Proposes to publish a detailed budget and regular reports on the spending, contracts and allowances of the process, with financial oversight and an independent evaluation. His programme quotes preparatory estimates of about 167 to 253 million euros in total: 17 to 33 million for the convention and 150 to 220 million for a national referendum.",
+          "original": "Les documents de chiffrage préparatoires évaluent l’organisation de la convention entre 17 et 33 millions d’euros et un référendum national entre 150 et 220 millions d’euros, soit un ordre de grandeur total de 167 à 253 millions d’euros. Un budget détaillé et des rapports réguliers publieront les dépenses, contrats, indemnisations, prestations et coûts électoraux. Le contrôle financier et l’évaluation indépendante accompagneront l’ensemble du processus.",
+          "date": "2026-12",
+          "source_url": [
+            "https://benoitmathieu2027.fr/programme"
+          ]
+        }
+      ],
+      "name": "Benoît Mathieu"
+    },
+    "antoine-mikolajczak": {
+      "status": "declared",
+      "statement": "Members of Équinoxe chose Antoine Mikolajczak as their candidate in an internal vote held by majority judgment (jugement majoritaire). Franceinfo and Oise Hebdo date the decision to April 2026, and the party launched its campaign on 27 June 2026 in Saint-Père-sur-Loire (Loiret). According to La Croix, he campaigns as a trio with the two campaign co-directors, party president Alexia de Montgolfier and Louis Brémaud. The party has published twelve flagship measures under three priorities (deciding collectively, producing in France, living in good health) and says a full, costed programme will follow. As for every candidate, 500 sponsorships (parrainages) from elected officials are required to be on the ballot.",
+      "statement_fr": "Les adhérents d'Équinoxe ont choisi Antoine Mikolajczak comme candidat lors d'un vote interne au jugement majoritaire. Franceinfo et Oise Hebdo situent cette désignation en avril 2026, et le parti a lancé sa campagne le 27 juin 2026 à Saint-Père-sur-Loire (Loiret). Selon La Croix, il mène campagne en trinôme avec les deux codirecteurs de campagne, la présidente du parti, Alexia de Montgolfier, et Louis Brémaud. Le parti a publié douze mesures phares réparties en trois priorités (décider collectivement, produire en France, vivre en bonne santé) et annonce un programme complet et chiffré. Comme pour tout candidat, 500 parrainages d'élus sont nécessaires pour figurer au premier tour.",
+      "since": "2026-04",
+      "party": "Équinoxe",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.oisehebdo.fr/2026/09/18/nord-equinoxe-politique/",
+        "https://www.la-croix.com/politique/presidentielle-2027-equinoxe-le-pari-d-une-democratie-renouvelee-20261225",
+        "https://parti-equinoxe.fr/equinoxe-le-pari-dune-democratie-renouvelee-la-croix/",
+        "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/",
+        "https://parti-equinoxe.fr/retour-sur-le-lancement-de-campagne-dequinoxe/",
+        "https://parti-equinoxe.fr/programme-2027/"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "institutions",
+          "text": "Proposes that the president be elected by majority judgment (jugement majoritaire) for a single seven-year term and concentrate on representing the country and guaranteeing that institutions function properly. A government could take office only after a confidence vote in the National Assembly on a programme published beforehand.",
+          "original": "Le président ou la présidente de la République se concentre sur son rôle de représentation et de garant du bon fonctionnement des institutions. Il ou elle est élu au jugement majoritaire, pour un mandat unique de sept ans ; Le gouvernement tire sa légitimité de la confiance de l’Assemblée nationale. Son entrée en fonction est conditionnée à un vote de confiance, sur la base d’un programme pré-publié.",
+          "date": "2026-11",
+          "source_url": [
+            "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+            "https://parti-equinoxe.fr/programme-2027/"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "institutions",
+          "text": "Proposes a National Assembly elected by a mixed system in which each voter has two votes, one for a constituency member and one for national proportional representation, with a share of seats matching the proportion of blank votes given to citizens drawn by lot. The Senate would be made up of representatives drawn by lot from among local elected officials.",
+          "original": "Chaque électeur dispose de deux voix aux élections législatives : l’une pour choisir un député de sa circonscription, l’autre pour déterminer la représentation des forces politiques à l’échelle nationale ; une part des sièges, correspondant à la proportion de votes blancs, est attribuée à des citoyennes et citoyens tirés au sort ; Le Sénat est composé de représentants tirés au sort parmi les élus locaux",
+          "date": "2026-11",
+          "source_url": [
+            "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+            "https://parti-equinoxe.fr/programme-2027/"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "institutions",
+          "text": "Proposes to replace the départements and the intermunicipal bodies (intercommunalités) with 350 local units called \"pays de France\". Their boundaries would be settled during the first three years of the term by an assembly of citizens, elected officials and experts (Assise des territoires), which would also decide the future of the regions.",
+          "original": "un échelon de proximité qui remplace les départements et les intercommunalités : les 350 pays de France. Une Assise des territoires est organisée, pendant les trois premières années du mandat, pour amender, améliorer et adopter ce redécoupage. Elle décide aussi de l'avenir des régions.",
+          "date": "2026-11",
+          "source_url": [
+            "https://parti-equinoxe.fr/programme-2027/",
+            "https://parti-equinoxe.fr/programme-2027/une-competence-un-echelon-un-budget/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "security_justice",
+          "text": "Proposes that serious breaches of probity committed by elected officials in office (embezzlement, corruption, unlawful taking of interest) be punished in particular by permanent ineligibility, that public prosecutors be fully independent of the Ministry of Justice, and that elected office be limited to two terms in the same post, except for mayors of small municipalities.",
+          "original": "Les atteintes graves à la probité (détournement de fonds, corruption, prise illégale d’intérêts) commises par les personnes élues dans l’exercice de leurs fonctions seront lourdement sanctionnées, notamment par l’inéligibilité définitive ; les magistrats du parquet seront complètement indépendants du ministère de la Justice ; L’exercice des mandats électifs sera limité dans le temps, à deux mandats pour une même fonction, à l’exception des maires des petites communes.",
+          "date": "2026-11",
+          "source_url": [
+            "https://parti-equinoxe.fr/programme-2027/",
+            "https://parti-equinoxe.fr/programme-2027/des-elus-qui-rendent-des-comptes/"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "environment_energy",
+          "text": "Proposes a permanent citizens' chamber for ecology, made up of 150 people drawn by lot and organised by the Economic, Social and Environmental Council (CESE), to set ecological objectives. It could veto laws contrary to its orientations, which would oblige Parliament to re-examine them, but only if it put forward an alternative.",
+          "original": "Une Chambre citoyenne pour l’écologie est organisée par le Conseil économique, social et environnemental (CESE). Guidée par la science et des experts, cette assemblée de 150 citoyens et citoyennes tirés au sort définit des objectifs écologiques ; Elle possède ainsi un droit de veto sur les lois votées, afin d’obliger le réexamen d’une loi contraire aux orientations indiquées par la Chambre. Ce veto ne peut être activé que lorsque la Chambre propose en retour un autre consensus sur le sujet bloqué.",
+          "date": "2026-11",
+          "source_url": [
+            "https://parti-equinoxe.fr/programme-2027/proteger-le-climat-au-dela-dun-mandat/",
+            "https://parti-equinoxe.fr/programme-2027/"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "environment_energy",
+          "text": "Proposes a tax on fossil fuels according to their greenhouse gas emissions, paid by all users, aiming for a carbon price of at least 100 euros per tonne of CO2 equivalent by 2030. Of the proceeds, 80% would be paid to households as a monthly carbon income independent of their own emissions, and 20% would finance the transition.",
+          "original": "Les énergies fossiles sont taxées selon leurs émissions de gaz à effet de serre, quel que soit leur utilisateur ou utilisatrice (entreprise, particulier, collectivité, etc.). Le prix du carbone est progressivement ajusté pour suivre une trajectoire de réduction des émissions fixée démocratiquement, en visant a minima 100€/tCO2e à horizon 2030. 80% des bénéfices de cette taxe sont redistribués aux ménages sous forme d’un revenu carbone mensuel, indépendant de leurs propres émissions.",
+          "date": "2026-11",
+          "source_url": [
+            "https://parti-equinoxe.fr/programme-2027/",
+            "https://parti-equinoxe.fr/programme-2027/recompenser-les-menages-les-plus-sobres/"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "economy_tax",
+          "text": "Proposes to make public aid to companies subject to conditions: beforehand, such as no convictions for environmental damage or tax fraud and activity in France, and afterwards, for targeted aid, such as meeting job-creation targets. Public procurement would favour sovereignty, in particular in defence, energy and digital technology.",
+          "original": "L’octroi d’aides publiques aux entreprises est soumis à des conditions ex ante (absence de condamnations pour atteintes à l’environnement, fraude fiscale, activités en France, etc.) et ex post pour les aides ciblées (atteinte des objectifs de création d’emploi, maintien d’une activité, dépôt de brevet, etc.) ; La commande publique française et européenne privilégie la souveraineté, en particulier pour la défense, l’énergie et le numérique.",
+          "date": "2026-11",
+          "source_url": [
+            "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+            "https://parti-equinoxe.fr/programme-2027/"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "health",
+          "text": "Proposes that private-practice doctors be able to set up only according to priority needs defined in each area after consultation, and that the public service commitment contract (Contrat d'engagement de service public, CESP) become the default for all medical students, who could decline it. Those who kept it would receive financial support during their studies and then work in a public or equivalent institution or in an under-served area.",
+          "original": "Dans chaque territoire, les installations de médecins libéraux sont conditionnées aux besoins prioritaires, établis à partir de la consultation des parties prenantes (citoyens, professionnels, élus, etc.) ; Le Contrat d’engagement de service public (CESP) est systématisé pour tous les étudiants en médecine, comme régime par défaut. Ceux (externes ou internes) qui le souhaitent peuvent le refuser ou l’arrêter en cours de formation.",
+          "date": "2026-11",
+          "source_url": [
+            "https://parti-equinoxe.fr/programme-2027/un-soignant-pres-de-chez-vous/",
+            "https://parti-equinoxe.fr/programme-2027/"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "economy_tax",
+          "text": "Proposes, in a counter-budget for 2027, to bring the public deficit down to 3.9% of GDP with about 46 billion euros of spending cuts, 25 billion of them from pensions above 1,650 euros net a month, and 59 billion euros of additional revenue, while spending 32 billion euros on investment and purchasing power. The revenue measures include restoring a wealth tax (ISF) on non-professional assets on the pre-2018 scale and the housing tax (taxe d'habitation) for the 20% best-off households.",
+          "original": "nous ramenons le déficit à 3,9% du PIB, dès l’année prochaine ; −46 Mds d’euros de dépenses +59 Mds d’euros de recettes ; Rééquilibrer les hautes pensions de retraite : −25 Mds d’euros ; Cette baisse des pensions s’appliquera sur l’ensemble des retraites de base, des complémentaires et des droits dérivés dont le montant total est supérieur à 1650€ net par mois ; nous investissons 32 milliards d’euros dans notre avenir et pour notre pouvoir d’achat ; Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018 ; la taxe d’habitation est rétablie uniquement pour les 20% de ménages les plus aisés",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://parti-equinoxe.fr/contre-budget-2027/"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "environment_energy",
+          "text": "Proposes, in a counter-budget for 2027, to spend 2 billion euros on low-carbon electricity: 0.6 billion on nuclear power, 0.6 billion on the grid and 0.8 billion on solar and wind power. The state would also lend 2 billion euros to EDF for new EPR2 reactors.",
+          "original": "Nous investissons dans le nucléaire (0,6 milliard d’euros), nous finançons le réseau électrique (0,6) et nous soutenons le solaire et l’éolien (0,8). En parallèle, nous prêtons deux milliards d’euros à EDF pour les EPR2",
+          "date": "2026-11-18",
+          "source_url": [
+            "https://parti-equinoxe.fr/contre-budget-2027/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "work_pensions",
+          "text": "Proposes to move from 2029 to a pay-as-you-go pension system based on individual notional accounts, in which each euro contributed is recorded. The minimum retirement age would be 63, except for early retirement on grounds of health or occupational wear, and the reference age would be 64, rising to 65 in 2050 and 66 around 2070.",
+          "original": "À partir de 2029, chaque euro cotisé est inscrit sur un compte individuel, dit « notionnel » : il enregistre des droits, mais l’argent n’y est pas placé ; Âge minimum : 63 ans. Personne ne peut partir avant, sauf départ anticipé pour raison de santé ou d’usure professionnelle ; Âge de référence : 64 ans, puis 65 ans en 2050 et 66 ans vers 2070.",
+          "date": "2026-12-18",
+          "source_url": [
+            "https://parti-equinoxe.fr/reforme-retraites/"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "work_pensions",
+          "text": "Proposes a collective pension reserve fund, paid into for forty years at an average of 27 billion euros a year. Current pensioners would contribute through a reduction phased in from 2027 to 2032 and reaching 10% of net pensions on average, increasing with the size of the pension; small pensions would be exempt.",
+          "original": "Le fonds est alimenté pendant quarante ans, à hauteur de 27 Md€ par an en moyenne ; Les retraités actuels contribuent par une baisse de leur pension, qui monte progressivement de 2027 à 2032 jusqu’à 10 % en moyenne des pensions nettes. Elle ne s’applique qu’aux pensions calculées selon l’ancien système. Les petites pensions en sont exonérées, et l’effort augmente avec le montant de la pension.",
+          "date": "2026-12-18",
+          "source_url": [
+            "https://parti-equinoxe.fr/reforme-retraites/"
+          ]
+        }
+      ],
+      "name": "Antoine Mikolajczak"
+    },
+    "manolo-mlekuz": {
+      "status": "declared",
+      "statement": "Manolo Mlekuz is standing with the movement Trajectoire; the press reported his candidacy from May 2026, while he was travelling around France in a van to ask mayors for the 500 sponsorships required. He told RMC on 3 July 2026 that his project was solely institutional, and he wants to be a president \"without power\" (sans pouvoir) who would convene a constituent assembly. On 22 December 2026 he announced an alliance with Benoît Mathieu, Jean-François Legendre, Thibaut Damien and the collective La Démocratie Nouvelle: they are pooling their resources so that one of their candidacies can reach the 500 sponsorships. The alliance had not yet named a lead candidate and said it would choose that candidacy by mid-January 2027.",
+      "statement_fr": "Manolo Mlekuz se présente avec le mouvement Trajectoire ; la presse a fait état de sa candidature à partir de mai 2026, alors qu'il parcourait la France en van pour demander aux maires les 500 parrainages nécessaires. Il a déclaré à RMC le 3 juillet 2026 que son projet était uniquement institutionnel, et il veut être un président « sans pouvoir » qui convoquerait une assemblée constituante. Le 22 décembre 2026, il a annoncé une alliance avec Benoît Mathieu, Jean-François Legendre, Thibaut Damien et le collectif La Démocratie Nouvelle : ils mettent leurs moyens en commun pour que l'une de leurs candidatures atteigne les 500 parrainages. L'alliance n'avait pas encore désigné de chef de file et a indiqué qu'elle choisirait cette candidature d'ici la mi-janvier 2027.",
+      "since": "2026-05",
+      "party": "Trajectoire",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.valeursactuelles.com/politique/presidentielle-2027-un-candidat-anti-systeme-de-20-ans-sillonne-la-france-en-van-pour-obtenir-ses-parrainages",
+        "https://rmc.bfmtv.com/actualites/politique/si-j-arrive-a-l-elysee-ce-candidat-pour-2027-age-de-20-ans-veut-etre-un-president-sans-pouvoir_AV-202607030571.html",
+        "https://www.rtl.fr/actu/politique/on-n-a-pas-encore-determine-qui-sera-sur-le-bulletin-cinq-candidats-a-la-presidentielle-unissent-leurs-forces-pour-decrocher-les-500-parrainages-7900710086",
+        "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "institutions",
+          "text": "Proposes to convene a constituent assembly of 200 citizens, drawn by lot to be representative of the population, to write a new Constitution.",
+          "original": "Je n'ai qu'une seule mesure : une fois élu, je réunis une assemblée constituante de 200 Français représentatifs pour décider d'une nouvelle Constitution",
+          "date": "2026",
+          "source_url": [
+            "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+            "https://trajectoire2027.fr/"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "institutions",
+          "text": "Proposes to open the process with a double referendum in June or July 2027, held on the same day as the first round of legislative elections. According to the detailed programme published by his movement, a white paper by the NGO Démocratie Ouverte, voters would be asked whether they want to end the Fifth Republic and write a new Constitution, and whether they approve the procedure for writing it.",
+          "original": "Scrutin couplé : en même temps que le 1er tour des législatives, organisation du double référendum déclenchant et institutionnalisant le processus constituant.",
+          "date": "2026",
+          "source_url": [
+            "https://trajectoire2027.fr/programme",
+            "https://trajectoire2027.fr/docs/programme-detaille-trajectoire.pdf"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "institutions",
+          "text": "Proposes to dissolve the National Assembly and, after the legislative elections, to appoint as prime minister the leader of the party or coalition that came first. The government would conduct national policy, as in a period of cohabitation, while the president stayed in the background and guaranteed the integrity of the constituent assembly.",
+          "original": "Si nous sommes au pouvoir, nous procéderons à une nouvelle dissolution et, à l'issue des élections législatives, le ou la président·e du parti ou de la coalition arrivée en tête sera nommé·e Premier ou Première ministre. Il ou elle sera chargé·e de composer un gouvernement et de diriger la politique de la nation pendant cette période.",
+          "date": "2026",
+          "source_url": [
+            "https://trajectoire2027.fr/programme",
+            "https://rmc.bfmtv.com/actualites/politique/si-j-arrive-a-l-elysee-ce-candidat-pour-2027-age-de-20-ans-veut-etre-un-president-sans-pouvoir_AV-202607030571.html"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "institutions",
+          "text": "Proposes a nationwide public debate on the political system (États généraux de la démocratie) from September 2027 to January 2028, held locally, in the media and on social networks. Its conclusions would be handed to the constituent assembly.",
+          "original": "Débat de société pour un nouveau système politique. Débat public depuis les territoires, dans les médias et sur les réseaux sociaux. [...] Remise de la synthèse et des conclusions des États généraux de la démocratie à l'assemblée constituante, pour nourrir ses travaux et affiner sa feuille de route.",
+          "date": "2026",
+          "source_url": [
+            "https://trajectoire2027.fr/programme",
+            "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "institutions",
+          "text": "Proposes to put the new Constitution to a referendum in December 2028. If it were adopted, the Fifth Republic would end and a Sixth Republic would begin on 1 January 2029, with elections under the new rules during that year.",
+          "original": "Décembre 2028. Référendum constituant. Adoption de la nouvelle Constitution. 1er janvier 2029. Changement de régime. Fin de la Ve République et promulgation de la VIe République.",
+          "date": "2026",
+          "source_url": [
+            "https://trajectoire2027.fr/programme",
+            "https://www.valeursactuelles.com/politique/presidentielle-2027-un-candidat-anti-systeme-de-20-ans-sillonne-la-france-en-van-pour-obtenir-ses-parrainages"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "institutions",
+          "text": "Proposes to leave the presidency once the constituent process is over, whether the new Constitution is adopted or rejected.",
+          "original": "Que la nouvelle Constitution soit adoptée ou rejetée, nous quittons la présidence de la République une fois le processus terminé.",
+          "date": "2026",
+          "source_url": [
+            "https://trajectoire2027.fr/programme"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "institutions",
+          "text": "Proposes that the first referendum also allow the current Constitution to be revised by citizens' initiative referendum (RIC), on a petition signed by one million people, as a safeguard if the constituent process failed. The measure is in the detailed programme published by his movement, a white paper by the NGO Démocratie Ouverte.",
+          "original": "Revoir la procédure de modification de la Vème République en ajoutant la possibilité de la réviser à l'avenir par référendum d'initiative citoyenne. [...] à l'initiative du peuple par voie de pétition recueillant un million de signatures.",
+          "date": "2026",
+          "source_url": [
+            "https://trajectoire2027.fr/docs/programme-detaille-trajectoire.pdf"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "institutions",
+          "text": "Proposes that the citizens drawn by lot for the constituent assembly sit full time, with leave and a right to return to an equal post for employees, and be paid on the scale of members of the National Assembly, about 7,500 euros gross a month. The measure is in the detailed programme published by his movement, a white paper by the NGO Démocratie Ouverte.",
+          "original": "la loi d'initiative constituante prévoit le déclenchement d'un congé citoyen avec retour dans leur entreprise à poste égal après les travaux de l'assemblée. [...] rétribués durant toute la durée de leur mandat, selon la grille des députés français (environ 7500 euros brut mensuel).",
+          "date": "2026",
+          "source_url": [
+            "https://trajectoire2027.fr/docs/programme-detaille-trajectoire.pdf"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "institutions",
+          "text": "Proposes that, if voters rejected the draft Constitution, the assembly work for a further three to six months on a new version and put it to another referendum. The process would stop after a third rejection. The measure is in the detailed programme published by his movement, a white paper by the NGO Démocratie Ouverte.",
+          "original": "En cas de rejet de la proposition de nouvelle constitution par référendum, l'assemblée citoyenne continue son travail durant 3 à 6 mois pour proposer une nouvelle version du texte [...] En cas de 3ème \"non\" à la 3ème proposition de nouvelle constitution, le processus constituant est stoppé.",
+          "date": "2026",
+          "source_url": [
+            "https://trajectoire2027.fr/docs/programme-detaille-trajectoire.pdf"
+          ]
+        }
+      ],
+      "name": "Manolo Mlekuz"
+    },
+    "philippe-petit": {
+      "status": "declared",
+      "statement": "Philippe Petit, president of the Union des démocrates et écologistes de Martinique (UDEM) and of the UDI's Martinique federation, made public in late 2022 his intention to take part in the 2027 presidential election. In May 2023 Martinique la 1ère reported that he had nine supporters towards the 500 sponsorships required, seven from Martinique and two from Guadeloupe. On 18 December 2026 franceinfo listed him among the declared candidates; it says he wants to bring \"the identity of the overseas territories\" and \"territorial equality\" with mainland France into the campaign.",
+      "statement_fr": "Philippe Petit, président de l'Union des démocrates et écologistes de Martinique (UDEM) et de la fédération martiniquaise de l'UDI, a rendu publique fin 2022 son intention de participer à l'élection présidentielle de 2027. En mai 2023, Martinique la 1ère indiquait qu'il avait obtenu neuf soutiens, sept de Martinique et deux de Guadeloupe, sur les 500 parrainages nécessaires. Le 18 décembre 2026, franceinfo le comptait parmi les candidats déclarés et indiquait qu'il veut porter dans cette campagne « l'identité de l'outre-mer » et « l'égalité territoriale » avec l'Hexagone.",
+      "since": "2022",
+      "party": "Union des démocrates et écologistes de Martinique (UDEM)",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://la1ere.franceinfo.fr/martinique/presidentielle-2027-le-martiniquais-philippe-petit-cherche-les-500-signatures-pour-etre-candidat-1400938.html"
+      ],
+      "proposals": [],
+      "name": "Philippe Petit"
+    },
+    "serge-tinland": {
+      "status": "declared",
+      "since": "2025-09",
+      "party": "Independent (listed as \"Divers\")",
+      "statement": "Serge Tinland published a declaration of candidacy on his campaign site; it carries no publication date, but the text refers to the situation \"on 25 September 2025\". franceinfo lists him among the declared candidates. It is his third bid: he did not obtain the 500 sponsorships from elected officials needed to stand in 2017 or 2022. He says that he is standing under no party label, without a campaign office or a campaign budget, using only his website and social media. franceinfo describes him as non-partisan and reports that he criticises the \"elites\", whom he wants to see tried and imprisoned.",
+      "statement_fr": "Serge Tinland a publié une déclaration de candidature sur son site de campagne ; elle ne porte pas de date de publication, mais le texte fait référence à la situation « au 25 septembre 2025 ». franceinfo le compte parmi les candidats déclarés. C'est sa troisième tentative : il n'avait pas obtenu les 500 parrainages d'élus nécessaires pour se présenter en 2017 ni en 2022. Il dit se présenter sans étiquette politique, sans bureau ni budget de campagne, avec pour seuls moyens son site et les réseaux sociaux. franceinfo le décrit comme apartisan et rapporte qu'il critique les « élites », qu'il souhaite voir jugées et incarcérées.",
+      "source_url": [
+        "https://www.sergetinland2027.fr/declaration-de-candidature-de-serge-tinland-a-lelection-presidentielle-de-2022/",
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "work_pensions",
+          "text": "Proposes an unconditional universal basic income of 1,800 euros a month for adults and 900 euros a month for minors, from birth to death. It would replace all existing benefits, including unemployment and housing benefits, and be financed by VAT, which would be raised as needed.",
+          "original": "1800 € par mois pour les adultes et 900 € par mois pour les mineurs, de la naissance au décès ; Sans contrepartie ; Cette allocation pour tous viendrait à remplacer l’ensemble des aides, allocations chômage, aides aux logements,… Cette mesure phare et unique en Europe et dans le monde serait financée par la TVA (avec une augmentation de celle-ci proportionnelle aux besoins de financement du programme du revenu universel pour tous)",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/",
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "work_pensions",
+          "text": "Proposes to raise the minimum wage (SMIC) to 1,600 euros net a month, and to set the full-rate pension at 55 with retirement at 60 at the latest, with adjustments for people in the most arduous sectors. Pensions would be fully indexed to the cost of living.",
+          "original": "Il doit passer à 1600 € mensuels net ; Retraite à taux plein à 55 ans et départ à 60 ans maximum, avec des aménagements pour celles et ceux qui travaillent dans les secteurs les plus pénibles ; indexation totale des pensions sur l’indice du coût de la vie",
+          "date": "2024-10-27",
+          "source_url": [
+            "https://www.sergetinland2027.fr/social/"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "europe_foreign",
+          "text": "Proposes a referendum on whether France should leave the European Union. If voters chose to leave, France would withdraw under Article 50 of the Treaty on European Union, give up the euro and return to the franc, with a controlled devaluation of 20% against the US dollar and the Chinese yuan.",
+          "original": "Référendum sur la sortie immédiate ou non de l’Europe ; Si Oui par le peuple de France , sortie immédiate de l’Europe et de l’euro ; Sortie de l’Union européenne d’une façon officielle et légale par l’application de l’article 50 du traité sur l’Union européenne ; Revenir au franc avec dévaluation contrôlée de 20% par rapport au dollar américain et au yuan chinois",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/",
+            "https://www.sergetinland2027.fr/politique-europeenne/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "defence",
+          "text": "Proposes to leave NATO immediately, withdraw French forces from theatres of war abroad to focus on protecting French territory, and create a voluntary civil military service of at least six months. His financing plan also provides for ending aid to Ukraine and the increase in the defence budget planned up to 2030.",
+          "original": "Sortie immédiate de l’OTAN. Sortie de la France des théâtres de guerre dans le monde afin de mettre l’accent sur la protection du territoire français et de son peuple ; Service militaire civil non obligatoire de 6 mois minimum ; Par l’arrêt des aides à l’ Ukraine ; par l’arrêt de l’augmentation du budget de l’armée prévu jusqu’en 2030",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/",
+            "https://www.sergetinland2027.fr/militaire/"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "environment_energy",
+          "text": "Proposes a scheduled closure of all nuclear power plants in the short and medium term, to be replaced by solar thermal plants across the country. No new wind farms would be built and existing ones would be dismantled.",
+          "original": "Fermeture programmée de toutes les centrales nucléaires à court et moyen terme. En remplacement, ouverture de centrale solaire thermique sur l’ensemble du territoire. Fin des implantations des parcs éoliens sur le territoire français, avec démantèlement des parcs déjà existants",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/",
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "institutions",
+          "text": "Proposes to repeal Article 49.3 of the Constitution, which he says lets a law be passed without a majority to adopt it, to abolish the Senate, and to end immediately the holding of several elected offices at once.",
+          "original": "Fin totale et immédiate du cumul de mandats ; Abrogation de l’article 49.3 afin d’en finir avec le passage en force d’une loi sans en avoir la majorité pour la faire adopter ; Fin du sénat et des sénateurs",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/",
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "institutions",
+          "text": "Proposes to dissolve the National Assembly immediately and to hold a referendum on modernising the Constitution, with the aim of establishing a Sixth Republic.",
+          "original": "Dissolution immédiate de l’Assemblée nationale ; Référendum afin que le peuple de France puisse s’exprimer librement sur la modernisation de sa constitution ; Mise en place de la VIème République",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/",
+            "https://www.sergetinland2027.fr/politique-interieure/"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "health",
+          "text": "Proposes completely free health care for people without a job, older people and all vulnerable people, and the creation of 120,000 additional beds, with specialised staff, in public hospitals.",
+          "original": "Accès aux soins totalement gratuits pour les personnes sans emploi, les personnes âgées et toutes personnes fragiles ; Créer au plus vite 120 000 lits supplémentaires avec les personnels spécialisés au sein de l’hôpital public sur l’ensemble du territoire",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/",
+            "https://www.sergetinland2027.fr/sante/"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "economy_tax",
+          "text": "Proposes, under what he calls \"normal taxation of the richest\", a compulsory flat tax of 34%, an annual wealth tax, an increase in the top two income tax rates from 41% to 45% and from 45% to 55%, and an end to tax breaks (niches fiscales). The property wealth tax (IFI) would be replaced by the former wealth tax (ISF).",
+          "original": "Par une imposition normale des plus riches (Flat tax obligatoire de 34%, fin de l’effacement des plus-values latentes, un impôt annuel sur la fortune, modification du barème en portant de 41 % à 45 % et de 45 à 55 % les deux dernières tranches de celui-ci, fin des niches fiscales !) ; Par la suppression de l’IFI (L’ Impôt sur la fortune immobilière) et son remplacement par l’ISF",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "economy_tax",
+          "text": "Proposes to stop paying interest on the public debt and to cancel the debt, and to nationalise the banks and take the motorways back into public ownership without compensation.",
+          "original": "Par la fin du paiement des intérêts de la dette publique […] et son annulation pure et simple ; Par la nationalisation des banques sans indemnité ni rachat, sans condition et aucun dédommagement ; Par la renationalisation totale des autoroutes, sans condition et aucun dédommagement",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "housing",
+          "text": "Proposes to build 150,000 social homes a year and renovate at least 600,000 other homes a year, and to control rents strictly so that they take up no more than 15% of household income.",
+          "original": "Construire 150 000 logements sociaux par an, tout en réhabilitant un minimum de 600 000 autres logements par année ; Encadrement strict des loyers afin que la part de celui-ci dans le revenu des ménages ne dépasse pas 15 %",
+          "date": "2023-03",
+          "source_url": [
+            "https://www.sergetinland2027.fr/logement/"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "immigration",
+          "text": "Proposes an entry process, covering family reunification, study and work, centred on applicants' motivation to integrate into French society, its history, culture and values. His financing plan also provides for ending contributory benefits (prestations contributives) for foreigners; he specifies that this does not cover French people of immigrant origin.",
+          "original": "Entre rapprochements familiaux, études et travail sur le territoire français, un processus adapté centré sur la motivation à intégrer la population française, son histoire, sa culture, ses valeurs, doivent être au cœur de toutes démarches d’entrée sur le territoire ; Par la fin des prestations contributives aux « étrangers » (hors français d’origine immigrée)",
+          "date": "2026-10-12",
+          "source_url": [
+            "https://www.sergetinland2027.fr/"
+          ]
+        },
+        {
+          "id": "prop-13",
+          "theme": "society",
+          "text": "Proposes to repeal the Gayssot Act (loi Gayssot), the 1990 law that makes it an offence to deny crimes against humanity committed by the Nazi regime. He gives freedom of expression and of historical research as his reasons.",
+          "original": "Abrogation de la loi Gayssot ! En effet, il en va des libertés individuelles, de la liberté d’expression la plus élémentaire qu’il faut absolument préserver.",
+          "date": "2026",
+          "source_url": [
+            "https://www.sergetinland2027.fr/politique-des-libertes-individuelles/"
+          ]
+        }
+      ],
+      "name": "Serge Tinland"
+    },
+    "christian-collovati": {
+      "status": "declared",
+      "statement": "franceinfo named Christian Collovati among the 37 declared candidates in its list of 18 December 2026, under \"Divers\" (miscellaneous). LCP and Le Dauphiné Libéré also name him among the candidates, the latter under the name Le Peuple français 2027. These pages do not say when he announced his candidacy. According to franceinfo, he sets out his project on a website called Le Peuple français. ICI describes the project as far right (d'extrême-droite). ICI and franceinfo report that he promises a \"security shock\" (choc sécuritaire), with a six-month state of emergency and a curfew against crime.",
+      "statement_fr": "franceinfo a cité Christian Collovati parmi les 37 candidats déclarés de sa liste du 18 décembre 2026, dans la catégorie « Divers ». LCP et Le Dauphiné Libéré le citent aussi parmi les candidats, le second sous le nom Le Peuple français 2027. Ces pages ne disent pas quand il a annoncé sa candidature. Selon franceinfo, il détaille son projet sur un site nommé Le Peuple français. ICI qualifie ce projet « d'extrême-droite ». ICI et franceinfo rapportent qu'il promet un « choc sécuritaire », avec un état d'urgence de six mois et un couvre-feu contre la délinquance.",
+      "since": "2026",
+      "party": "Le Peuple français 2027 (listed as \"Divers\" by franceinfo)",
+      "source_url": [
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "https://www.ledauphine.com/elections/2026/10/14/plus-de-30-personnes-dont-sept-femmes-qui-sont-les-candidats-declares-ou-potentiels",
+        "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133"
+      ],
+      "proposals": [],
+      "name": "Christian Collovati"
+    },
+    "jean-francois-legendre": {
+      "status": "declared",
+      "statement": "The website of the movement À nous maintenant, dated 2026, puts forward Jean-François Legendre's candidacy as that of a citizen from outside the political parties. The movement's manifesto, which he wrote, says it is desirable that political parties disappear. franceinfo listed him among the 37 declared candidates on 18 December 2026, and Le Dauphiné Libéré also names him in its list of declared or potential candidates. The movement calls obtaining the 500 sponsorships from elected officials that a candidate needs the crucial step, and says that sponsoring a candidate is not necessarily a sign of political support.",
+      "statement_fr": "Le site du mouvement À nous maintenant, daté de 2026, présente la candidature de Jean-François Legendre comme celle d'un citoyen extérieur aux partis politiques. Le manifeste du mouvement, dont il est l'auteur, juge souhaitable que les partis politiques disparaissent. franceinfo l'a compté parmi les 37 candidats déclarés au 18 décembre 2026, et Le Dauphiné Libéré le cite aussi dans sa liste de candidats déclarés ou potentiels. Le mouvement qualifie d'étape cruciale l'obtention des 500 parrainages d'élus nécessaires à un candidat, et affirme que parrainer un candidat n'est pas forcément un soutien politique.",
+      "since": "2026",
+      "party": "À nous maintenant",
+      "source_url": [
+        "https://www.anousmaintenant.fr/",
+        "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "https://www.ledauphine.com/elections/2026/10/14/plus-de-30-personnes-dont-sept-femmes-qui-sont-les-candidats-declares-ou-potentiels",
+        "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+      ],
+      "proposals": [
+        {
+          "id": "prop-1",
+          "theme": "institutions",
+          "text": "Proposes government-initiated referendums (référendum d'initiative gouvernementale, RIG) at three levels, depending on the importance of the subject: a vote by 1 million people drawn by lot, a vote by 10 million people drawn by lot, or a general referendum. There would be no limit on the number held each year.",
+          "original": "Cette décision sera à l'initiative du Président de la République, ce sera le référendum d'initiative gouvernementale RIG [...] Le RIG que nous proposons reposerait sur trois niveaux quantitatifs, dont le processus serait informatisé. En fonction de l'importance et de la gravité des sujets, une instance représentative décidera du niveau de la consultation. Niveau 1 : 1 million de personnes tirées au sort et représentatives de la population. Niveau 2 : 10 millions de personnes tirées au sort et représentatives de la population. Niveau 3 : Référendum général. [...] Il n'y aura pas de limite au nombre de RIG annuels.",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+          ]
+        },
+        {
+          "id": "prop-2",
+          "theme": "institutions",
+          "text": "Proposes a citizens' initiative referendum (référendum d'initiative citoyenne, RIC): a text that gathers a certain number of signatures and meets constitutional requirements would be put to the whole electorate, and the result would become law. The manifesto does not give the number of signatures and says the Constitution would have to be amended.",
+          "original": "C'est un processus horizontal, qui requiert un certain nombre de signatures citoyennes pour valider un texte qui deviendra, s'il satisfait à toutes les exigences constitutionnelles, une question soumise à la population par voie de référendum d'initiative citoyenne, le RIC. Le résultat de la consultation deviendra une loi. [...] Le RIC quant à lui concernerait systématiquement l'ensemble du corps électoral. De nombreuses modifications de la Constitution devront être implémentées pour officialiser ce mode de fonctionnement",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic",
+            "https://www.anousmaintenant.fr/"
+          ]
+        },
+        {
+          "id": "prop-3",
+          "theme": "economy_tax",
+          "text": "Proposes that the budgets of the State, the social security system and the pension system be at least balanced, with no deficit.",
+          "original": "Les budgets devront au minimum être à l'équilibre. Que ce soit celui de la Sécurité sociale, celui des retraites, celui de l'État... pas de déficit.",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic",
+            "https://www.anousmaintenant.fr/"
+          ]
+        },
+        {
+          "id": "prop-4",
+          "theme": "economy_tax",
+          "text": "Proposes to restore the public finances by reducing exemptions, subsidies and benefits, including medical reimbursements, unemployment and social benefits, tax breaks and business aid. Tax increases would apply only to high incomes, and the scope for tax optimisation and for evasion to tax havens would be sharply reduced. A citizens' assembly elected outside the parties would draw up the measures, which would be put to a referendum before being applied.",
+          "original": "Les efforts demandés ne seront pas des taxes supplémentaires, ils consisteront en des réductions des versements de l'État en termes d'exonérations, de subventions, ou encore de prestations. Donc moins de remboursements pour les actes médicaux et les médicaments, moins de prestations chômage, moins de prestations sociales, moins de niches fiscales, moins d'aides diverses aux entreprises… L'augmentation des impôts concernera uniquement les hauts revenus et il sera procédé à une forte réduction des possibilités d'optimisation fiscale et d'évasion vers les paradis fiscaux. [...] Notre engagement est que les efforts demandés seront justes, car proposés par une Assemblée citoyenne élue hors des partis. Les propositions de cette Assemblée seront ensuite soumises à référendum, avant d'être appliquées.",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+          ]
+        },
+        {
+          "id": "prop-5",
+          "theme": "society",
+          "text": "Proposes to create a ministry of green relocation (Ministère de la Relocalisation Verte), working directly with mayors, to encourage and coordinate a movement of population from the cities to rural areas and medium-sized towns.",
+          "original": "Manifeste : « Le déclenchement d'un mouvement majeur des citoyens des villes vers la campagne est une idée essentielle du mouvement A Nous Maintenant. Un Ministère de la Relocalisation Verte sera créé pour coordonner cette transformation. » Site du mouvement : « nous encouragerons un vaste mouvement de population vers les zones rurales et les villes moyennes. Un ministère dédié sera créé en lien direct avec les maires. »",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic",
+            "https://www.anousmaintenant.fr/",
+            "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+          ]
+        },
+        {
+          "id": "prop-6",
+          "theme": "agriculture",
+          "text": "Proposes an emergency telephone line for small farmers, with calls followed up immediately by on-site visits and a search for solutions, under the responsibility of the chambers of agriculture (Chambres d'agriculture). The manifesto also says small farmers would be guaranteed a decent standard of living and raises the idea of a minimum wage for them.",
+          "original": "L'aide aux petits agriculteurs sera une priorité. [...] Un numéro de téléphone d'urgence sera mis à leur disposition et leurs appels seront suivis d'effets immédiats en priorité absolue, visites sur place et identification de solutions. Les Chambres d'agriculture seront responsabilisées à cet effet. [...] Nous serons avec eux au quotidien et nous leur garantirons un niveau de vie décent, pourquoi pas un salaire minimum ?",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+          ]
+        },
+        {
+          "id": "prop-7",
+          "theme": "environment_energy",
+          "text": "Proposes to extend deposit schemes to all glass bottles, to phase out disposable products and non-essential packaging, and to impose guarantee periods on products in order to end planned obsolescence.",
+          "original": "La consigne des bouteilles en verre sera généralisée. Les produits jetables devront être progressivement éliminés, idem pour les emballages non essentiels. Nous mettrons fin à l'obsolescence programmée, en imposant des durées de garantie, qui forceront les producteurs ou revendeurs à mettre sur le marché des produits de qualité",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+          ]
+        },
+        {
+          "id": "prop-8",
+          "theme": "economy_tax",
+          "text": "Proposes that new businesses pay no tax and only symbolic social security contributions during their first three years.",
+          "original": "Beaucoup de bonnes volontés sont découragées par le parcours du combattant que représente la création d'une activité en France et par des charges qui s'abattent sur l'entreprise avant même qu'elle soit en mesure de générer du chiffre d'affaires. Nous proposerons qu'il n'y ait pas d'impôts et seulement des charges sociales symboliques pendant les trois premières années d'existence.",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+          ]
+        },
+        {
+          "id": "prop-9",
+          "theme": "security_justice",
+          "text": "Proposes to create new units of the RAID and the GIGN (police and gendarmerie intervention units), to open police stations in the towns and villages that need them, and to increase sentences and ensure they are applied. If prisons were overcrowded, agreements would be made with countries that offer to take in criminals.",
+          "original": "De nouvelles unités du RAID et du GIGN seront créées. Nous ouvrirons des commissariats dans les villes ou villages qui en auront besoin. La législation doit être renforcée, les peines augmentées et surtout appliquées. Si nos prisons débordent, nous conclurons des accords avec les pays qui proposent d'accueillir des criminels.",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+          ]
+        },
+        {
+          "id": "prop-10",
+          "theme": "immigration",
+          "text": "Proposes to receive people fleeing conflicts temporarily, on condition that they return when the political situation in their country allows it and do unpaid work during their stay; they could not obtain French nationality and their children born in France would not be naturalised. People migrating for economic reasons would no longer be accepted without a prior application to the French embassy in their country of origin. Migrants in an irregular situation would receive no aid and are to be sent back to their country of origin.",
+          "original": "Les migrants humanitaires. Ceux qui fuient les conflits et qui cherchent un endroit sécurisé pour vivre avec leur famille. [...] Nous pensons qu'il faut accueillir temporairement ces personnes aux conditions qu'elles repartent dans leur pays lorsque la situation politique le permettra et qu'elles fournissent des travaux ou prestations bénévoles durant leur séjour, en contrepartie des charges qu'elles représentent pour la société française. Il ne sera pas possible pour ces personnes d'obtenir la nationalité française et leurs enfants nés en France ne seront pas naturalisés Français [...] Les migrants économiques. [...] Ces personnes ne seront plus acceptées si elles n'ont pas fait la demande préalable auprès de l'ambassade de France de leur pays d'origine. Les migrants clandestins, donc illégaux, qui ne bénéficieront pas d'aides et qui sont voués à être renvoyés dans leur pays d'origine.",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+          ]
+        },
+        {
+          "id": "prop-11",
+          "theme": "education",
+          "text": "Proposes, as possible changes to be made with the advice of teachers, to shorten primary and secondary schooling from 15 to 12 years in total and to increase the number of placements in companies and abroad.",
+          "original": "Ce système archaïque sera adapté à la modernité de notre monde avec l'avis et les conseils du corps enseignant [...] Les pistes de changement pourraient être : Durée globale (élémentaire + secondaire) réduite à 12 ans au lieu de 15. [...] Les stages en entreprises et à l'étranger seront intensifiés.",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+          ]
+        },
+        {
+          "id": "prop-12",
+          "theme": "europe_foreign",
+          "text": "Proposes to renegotiate the European Union laws and directives that the manifesto considers too penalising for member states. It says France's alliances and partnerships, including the EU, NATO and the UN, should be kept and strengthened, and that it would be desirable for them to change, for example by ending the unanimity rule in the EU or the veto at the UN.",
+          "original": "Cependant, certaines législations ou directives éditées par l'Union sont trop pénalisantes pour les États et devront être renégociées. [...] Nos alliances et partenariats sont nombreux (Union Européenne, Organisation du traité de l'Atlantique nord, Organisation des Nations unies, Organisation Mondiale du Commerce…) : ils doivent perdurer et être renforcés. Pour les adapter aux changements du monde il est souhaitable de les faire évoluer (par exemple, supprimer la règle de l'unanimité au sein de l'UE ou celle du veto au sein de l'ONU).",
+          "date": "2026",
+          "source_url": [
+            "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/mobilebasic"
+          ]
+        }
+      ],
+      "name": "Jean-François Legendre"
     }
   },
   "others": {
     "date": "2026-12-18",
     "source_url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
-    "names": [
-      {
-        "name": "Augustin Billetdoux",
-        "party": ""
-      },
-      {
-        "name": "Joël Chevé",
-        "party": "La France adulte"
-      },
-      {
-        "name": "Christian Collovati",
-        "party": ""
-      },
-      {
-        "name": "Sylvain Durif",
-        "party": ""
-      },
-      {
-        "name": "Selma Labib",
-        "party": "Nouveau Parti anticapitaliste-Révolutionnaires"
-      },
-      {
-        "name": "Francis Lalanne",
-        "party": ""
-      },
-      {
-        "name": "Jean-François Legendre",
-        "party": "À nous maintenant"
-      },
-      {
-        "name": "Mira Markovic",
-        "party": "Parti animaliste"
-      },
-      {
-        "name": "Benoît Mathieu",
-        "party": ""
-      },
-      {
-        "name": "Antoine Mikolajczak",
-        "party": "Équinoxe"
-      },
-      {
-        "name": "Manolo Mlekuz",
-        "party": "Trajectoire"
-      },
-      {
-        "name": "Philippe Petit",
-        "party": "Union des démocrates et écologistes de Martinique"
-      },
-      {
-        "name": "Erwan Rohou",
-        "party": "Mouvement écologiste indépendant"
-      },
-      {
-        "name": "Serge Tinland",
-        "party": ""
-      }
-    ]
+    "names": []
   }
 }

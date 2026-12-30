@@ -1,0 +1,62 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Ineligibility over the campaign accounts of the 2024 European election",
+    "period": "2025-2026",
+    "type": "Electoral law",
+    "description": "On 17 April 2025 the Council of State declared Francis Lalanne ineligible for eighteen months because he had not filed campaign accounts as a candidate in the 2024 European election. It noted that he had sent documents by email to the campaign accounts commission (CNCCFP), but that they did not amount to campaign accounts. In January 2026 La Dépêche reported that his lawyer had contested the decision before a court, saying that the supporting documents had been sent and that his client had never been summoned to explain himself. In February 2026 his legal challenge to be allowed to stand in the municipal election in Lyon was rejected.",
+    "status": "other",
+    "outcome": "Declared ineligible for eighteen months",
+    "court": "Conseil d'État",
+    "presumption_note": "This is a decision of the electoral judge, not a criminal conviction.",
+    "key_facts": [
+      "Decision of 17 April 2025: ineligible for eighteen months.",
+      "His legal challenge over the 2026 municipal election in Lyon was rejected in February 2026."
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/politique/francis-lalanne-chanteur-et-ex-candidat-aux-europeennes-declare-ineligible-pendant-18-mois_7196604.html",
+      "https://www.ladepeche.fr/2026/01/27/municipales-2026-il-ny-vit-pas-et-nest-pas-eligible-mais-francis-lalanne-compte-bien-se-presenter-a-lyon-13191559.php",
+      "https://www.ladepeche.fr/2026/08/18/presidentielle-2027-francis-lalanne-se-lance-a-la-conquete-de-lelysee-avec-dieudonne-a-ses-cotes-et-un-programme-tres-anti-systeme-13513301.php"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Theft of a phone and damage to a door",
+    "period": "2023-2025",
+    "type": "Criminal",
+    "description": "In a judgment reported in March 2025, the criminal court of Aix-en-Provence found Francis Lalanne guilty of the theft of a former partner's mobile phone, on 29 January 2023, which he later gave back, and of damage to the door of her building, on 11 February 2023. It sentenced him to 120 day-fines of 10 euros. La Provence reported that he did not attend the hearing of 6 February. In October 2026, commenting on a later conviction, his lawyer spoke of a context of mutual complaints.",
+    "status": "convicted",
+    "outcome": "Found guilty; 120 day-fines of 10 euros",
+    "court": "Tribunal correctionnel d'Aix-en-Provence",
+    "presumption_note": "First-instance conviction. The sources consulted do not mention an appeal.",
+    "key_facts": [
+      "The facts date from January and February 2023.",
+      "The sentence was 120 day-fines of 10 euros."
+    ],
+    "source_url": [
+      "https://www.laprovence.com/article/faits-divers-justice/41223274105986/a-aix-le-chanteur-francis-lalanne-condamne-pour-vol-et-degradation-a-aix-en-provence",
+      "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "https://www.parismatch.be/actualites/people/2026/10/12/francis-lalanne-candidat-a-lelection-presidentielle-condamne-a-six-mois-de-prison-avec-sursis-pour-abandon-de-famille-le-chanteur-fait-appel-LAMK53HQ4NBHLLONYDKOUF5E3Y/"
+    ]
+  },
+  {
+    "id": "jus-3",
+    "case": "Non-payment of maintenance (abandon de famille)",
+    "period": "2025-2026",
+    "type": "Criminal",
+    "description": "On 8 October 2026 the criminal court of Aix-en-Provence sentenced Francis Lalanne to a six-month suspended prison sentence and 6,500 euros in damages, provisionally enforceable, for abandon de famille, the offence of not paying court-ordered maintenance. He appealed. His lawyer spoke of a context of mutual complaints and said that his client had left a sum of money at the time of the separation.",
+    "status": "appeal_pending",
+    "outcome": "Six-month suspended prison sentence and 6,500 euros in damages at first instance; under appeal",
+    "court": "Tribunal correctionnel d'Aix-en-Provence",
+    "presumption_note": "He has appealed, so the conviction is not final and he is presumed innocent.",
+    "key_facts": [
+      "First-instance judgment of 8 October 2026.",
+      "franceinfo reported in December 2026 that he had appealed."
+    ],
+    "source_url": [
+      "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "https://www.midilibre.fr/2026/10/10/francis-lalanne-de-nouveau-face-a-la-justice-le-chanteur-condamne-a-de-la-prison-avec-sursis-pour-abandon-de-famille-et-pension-non-payee-13594576.php",
+      "https://www.parismatch.be/actualites/people/2026/10/12/francis-lalanne-candidat-a-lelection-presidentielle-condamne-a-six-mois-de-prison-avec-sursis-pour-abandon-de-famille-le-chanteur-fait-appel-LAMK53HQ4NBHLLONYDKOUF5E3Y/"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2022 presidential election",
+    "date": "2022-04",
+    "role_sought": "President of the Republic (Président de la République)",
+    "result": "Not on the ballot: no sponsorship obtained, by his own account, of the 500 required",
+    "source_url": [
+      "https://st2027leblog.blogspot.com/",
+      "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2017 presidential election",
+    "date": "2017-04",
+    "role_sought": "President of the Republic (Président de la République)",
+    "result": "Not on the ballot: no sponsorship obtained of the 500 required",
+    "source_url": [
+      "https://www.nicematin.com/societe/vie-locale/ce-nicois-qui-reve-de-la-presidence-de-la-republique-22430",
+      "https://www.20minutes.fr/elections/3232951-20220210-presidentielle-2022-serge-tinland-candidat-premiere-republique-citoyenne-ovnis-bien-etre-humanite"
+    ]
+  }
+]

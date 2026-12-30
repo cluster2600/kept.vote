@@ -1,0 +1,25 @@
+[
+  {
+    "id": "work-1",
+    "role": "Presidential candidate (candidat à l'élection présidentielle)",
+    "organization": "Équinoxe",
+    "start_date": "2026-04",
+    "end_date": null,
+    "description": "Chosen in an internal vote of party members held by majority judgment (jugement majoritaire). Franceinfo dates the decision to April 2026.",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Party activist: field organiser, then head of the local group for the 5th arrondissement of Paris (responsable du groupe local)",
+    "organization": "Équinoxe",
+    "start_date": "2024",
+    "end_date": null,
+    "description": "Involved in the party since the 2024 European elections, first organising field campaigning, then leading its local group in the 5th arrondissement of Paris, where he headed its list in the 2026 municipal elections.",
+    "source_url": [
+      "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/"
+    ]
+  }
+]

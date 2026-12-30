@@ -1,0 +1,25 @@
+[
+  {
+    "id": "elec-1",
+    "election": "European Parliament election 2024 (France)",
+    "date": "2024-06-09",
+    "role_sought": "Member of the European Parliament (head of the list \"Pour un monde sans frontières ni patrons, urgence révolution !\")",
+    "result": "Not elected",
+    "vote_share": "0.15%",
+    "source_url": [
+      "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-npa-revolutionnaires-annonce-presenter-la-candidature-de-sa-porte-parole-selma-labib_AD-202606170500.html",
+      "https://npa-revolutionnaires.org/articles/europeennes-2024-le-npa-revolutionnaires-a-depose-sa-liste-communique"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Municipal election 2026, Ivry-sur-Seine (first round)",
+    "date": "2026-03-15",
+    "role_sought": "Municipal councillor (head of the list \"NPA-Révolutionnaires - Ivry ouvrière et révolutionnaire\")",
+    "result": "Not elected (eliminated in the first round, no seat)",
+    "vote_share": "3.58%",
+    "source_url": [
+      "https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/11/94/94041/index.html"
+    ]
+  }
+]

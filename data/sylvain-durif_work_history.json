@@ -1,0 +1,37 @@
+[
+  {
+    "id": "work-1",
+    "role": "Chairman and chief executive (président-directeur général)",
+    "organization": "Elvita",
+    "start_date": "2004-03-16",
+    "end_date": "2012-12-22",
+    "description": "Company registered in Paris in 2004 under the activity code for application software publishing.",
+    "source_url": [
+      "https://www.societe.com/societe/elvita-451705248.html"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "President (président)",
+    "organization": "Elvita",
+    "start_date": "2012-12-22",
+    "end_date": null,
+    "description": "Heads the same company, now a simplified joint-stock company (société par actions simplifiée).",
+    "source_url": [
+      "https://www.societe.com/societe/elvita-451705248.html",
+      "https://www.conspiracywatch.info/notice/sylvain-durif"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Online video creator (vidéaste)",
+    "organization": "Own channels on YouTube and other social media",
+    "start_date": "2012-12",
+    "end_date": null,
+    "description": "Has published videos on YouTube since December 2012; Libération counted 286 videos and more than 71,000 subscribers in December 2019.",
+    "source_url": [
+      "https://www.liberation.fr/checknews/2019/12/16/sylvain-durif-alias-le-christ-cosmique-est-il-mort_1769460/",
+      "https://www.ladepeche.fr/2026/08/25/presidentielle-2027-le-videaste-sylvain-durif-connu-comme-le-grand-monarque-ou-encore-le-christ-cosmique-annonce-se-presenter-aux-prochaines-elections-13522666.php"
+    ]
+  }
+]

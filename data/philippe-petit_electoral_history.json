@@ -1,0 +1,24 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2024 legislative election, Martinique's 4th constituency",
+    "date": "2024-06",
+    "role_sought": "Member of the National Assembly (UDI)",
+    "result": "Not elected: eliminated in the first round with 2,316 votes",
+    "source_url": [
+      "https://la1ere.franceinfo.fr/martinique/legislatives-2024-en-martinique-les-sortants-se-maintiennent-et-des-candidats-inattendus-emergent-au-second-tour-1501652.html",
+      "https://la1ere.franceinfo.fr/martinique/second-tour-des-legislatives-2024-quelles-consignes-de-vote-en-martinique-1502324.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2022 legislative election, Martinique's 4th constituency",
+    "date": "2022-06",
+    "role_sought": "Member of the National Assembly (UDI)",
+    "result": "Not elected",
+    "source_url": [
+      "https://la1ere.franceinfo.fr/martinique/legislatives-2022-en-martinique-quelles-forces-en-presence-a-fort-de-france-et-dans-le-sud-1291312.html",
+      "https://la1ere.franceinfo.fr/martinique/legislatives-en-martinique-jean-philippe-nilor-conserve-son-siege-dans-la-4e-circonscription-1295536.html"
+    ]
+  }
+]

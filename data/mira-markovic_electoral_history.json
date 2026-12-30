@@ -1,0 +1,23 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2020 Paris municipal election",
+    "date": "2020",
+    "role_sought": "Paris councillor, 18th arrondissement (Parti animaliste)",
+    "result": "Elected",
+    "source_url": [
+      "https://parti-animaliste.fr/elu/douchka-markovic",
+      "https://www.lequotidiendupharmacien.fr/exercice-pro/politique-de-sante/lacademie-de-medecine-reagit-au-siderant-plaidoyer-pour-le-bien-etre-des-rats"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2014 Paris municipal election",
+    "date": "2014",
+    "role_sought": "Councillor of the 18th arrondissement of Paris",
+    "result": "Elected",
+    "source_url": [
+      "https://parti-animaliste.fr/bureau"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2017 legislative election",
+    "date": "2017-06",
+    "role_sought": "Deputy, 13th constituency of Paris (listed by the Interior Ministry as miscellaneous right, DVD)",
+    "result": "Candidate in the first round",
+    "source_url": [
+      "https://tabular-api.data.gouv.fr/api/resources/a3ce8a56-3e0f-46aa-8df9-17b7534a6d3d/data/?Nom%20candidat__exact=ROHOU&columns=Libell%C3%A9%20du%20d%C3%A9partement,Libell%C3%A9%20circonscription,Nom%20candidat,Pr%C3%A9nom%20candidat,Date%20naissance%20candidat,Nuance%20candidat,Profession%20candidat",
+      "https://les-ecologistes-mei.org/erwan-rohou/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2024 European Parliament election",
+    "date": "2024-06",
+    "role_sought": "Member of the European Parliament (list Écologie positive et territoires, led by Yann Wehrling)",
+    "result": "Candidate, 25th on the list",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "https://les-ecologistes-mei.org/erwan-rohou/"
+    ]
+  }
+]

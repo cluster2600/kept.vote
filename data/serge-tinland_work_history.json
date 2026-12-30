@@ -1,0 +1,48 @@
+[
+  {
+    "id": "work-1",
+    "role": "Author of the \"République citoyenne\" project and presidential candidate",
+    "organization": "Independent",
+    "start_date": "2020-03",
+    "end_date": null,
+    "description": "Works on his political project and his successive presidential candidacies. He describes himself as a non-partisan essayist (essayiste apartisan).",
+    "source_url": [
+      "https://www.sergetinland2027.fr/biographie/",
+      "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Head of aviation training development (Responsable du Développement des Formations Aéronautiques)",
+    "organization": "IFAERO, aviation training institute of the Nice Côte d'Azur Chamber of Commerce and Industry",
+    "start_date": "2007",
+    "end_date": "2020-02",
+    "description": "Developed initial and continuing aviation training courses. By his own account he had worked for the institute since November 2002, first as a consultant and then as a training adviser.",
+    "source_url": [
+      "https://www.sergetinland2027.fr/biographie/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Aviation teacher (maître auxiliaire)",
+    "organization": "Nice education authority (Académie de Nice)",
+    "start_date": "1999",
+    "end_date": "2002",
+    "description": "Taught aviation as a non-tenured teacher in the state school system.",
+    "source_url": [
+      "https://www.sergetinland2027.fr/biographie/"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Professional diver and diving instructor (plongeur professionnel, moniteur d'État)",
+    "organization": "Various employers, in France and abroad",
+    "start_date": "1987",
+    "end_date": "1998",
+    "description": "Worked for 11 years, by his own account, as a professional diver and state-certified diving instructor.",
+    "source_url": [
+      "https://www.sergetinland2027.fr/biographie/",
+      "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+    ]
+  }
+]
