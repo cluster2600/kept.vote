@@ -73,5 +73,18 @@
       "https://ps.al/familja-jone/edi-rama/",
       "https://news.bbc.co.uk/1/hi/world/europe/3815985.stm"
     ]
+  },
+  {
+    "id": "elec-8",
+    "election": "Local election in Tirana, May 2011",
+    "date": "2011-05-08",
+    "role_sought": "Mayor of Tirana",
+    "result": "Lost narrowly to Lulzim Basha (Democratic Party) after a disputed count. The first count put Rama 10 votes ahead; after ballots cast in the wrong boxes were counted, the election commission declared Basha the winner, and the Electoral College upheld this on 8 July 2011. Rama said the process was rigged.",
+    "source_url": [
+      "https://www.tiranatimes.com/basha-elected-new-democratic-party-leader_115446/",
+      "https://top-channel.tv/english/basha-we-achieved-a-legal-victory/",
+      "https://top-channel.tv/english/cec-decision-that-announces-basha-as-winner/",
+      "https://www.socialistinternational.org/news/press-releases/article/mayoral-election-result-in-tirana-must-be-respected-1088/"
+    ]
   }
 ]

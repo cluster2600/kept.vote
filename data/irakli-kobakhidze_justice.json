@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": "jus-1",
+    "case": "Civil claim by Mzia Amaglobeli for a retraction of his statements",
+    "period": "2025",
+    "type": "Civil claim over allegedly false statements",
+    "description": "The jailed journalist Mzia Amaglobeli asked the court to make Kobakhidze retract two statements of July 2025, in which he said she had slapped a police chief on instructions from foreign forces in order to damage the image of the police. Neither Kobakhidze nor a representative attended the hearing.",
+    "status": "dismissed",
+    "outcome": "The judge terminated the case at the first hearing, on 24 November 2025, saying that a claim is not admissible over statements made in political debate. Her lawyer called the decision a dangerous precedent. The pages consulted do not say whether an appeal was filed.",
+    "court": "Tbilisi City Court",
+    "presumption_note": "This was a civil claim, not a criminal case, and it ended without any finding of liability against him.",
+    "key_facts": [
+      "The contested statements were made on 10 and 23 July 2025, according to Publika",
+      "They were broadcast on Imedi TV and on the Adjara public broadcaster, according to Publika"
+    ],
+    "source_url": [
+      "https://oc-media.org/georgian-judge-dismisses-mzia-amaghlobelis-lawsuit-against-prime-minister-kobakhidze/",
+      "https://publika.ge/mosamartleshewyvita-saqme-romlitac-amaghlobeli-kobakhidzisgan-braldebebis-uaryofas-moitkhovda/"
+    ]
+  }
+]

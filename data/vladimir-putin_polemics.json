@@ -104,5 +104,86 @@
       "https://www.bbc.co.uk/news/world-europe-55872249",
       "https://www.dw.com/en/russian-activist-says-he-toured-putins-rumored-palace/a-56306908"
     ]
+  },
+  {
+    "id": "pol-7",
+    "title": "Downing of flight MH17",
+    "period": "2014-2025",
+    "category": "War",
+    "description": "Malaysia Airlines flight MH17 was shot down over eastern Ukraine on 17 July 2014, killing all 298 people on board. On 8 February 2023 the international Joint Investigation Team said there were strong indications that Putin decided on supplying the Buk missile system to the separatists, but that the evidence was not conclusive and that he enjoys immunity as head of state. The Kremlin said it could not accept the results because Russia had not taken part in the investigation, and that no reasons had been given for the statements about Putin. On 9 July 2025 the European Court of Human Rights held Russia responsible for the downing. Russia has denied any involvement.",
+    "status": "no_charges",
+    "key_facts": [
+      "The investigators said it is not known whether the separatists' request presented to the president explicitly mentioned a Buk system.",
+      "Kremlin spokesman Dmitry Peskov, 9 February 2023: \"Russia did not take any part in this investigation and, accordingly, we cannot accept its results\".",
+      "The 2025 ruling of the European Court of Human Rights concerns the Russian state, not Putin personally."
+    ],
+    "source_url": [
+      "https://www.prosecutionservice.nl/latest/news/2023/02/08/jit-mh17-strong-indications-that-russian-president-decided-on-supplying-buk",
+      "https://www.rnz.co.nz/news/world/483914/strong-indications-putin-involved-in-mh17-downing-prosecutors-say-as-probe-ends",
+      "https://tass.com/politics/1574117",
+      "https://www.government.nl/latest/news/2025/07/09/european-court-of-human-rights-russia-responsible-for-downing-of-flight-mh17"
+    ]
+  },
+  {
+    "id": "pol-8",
+    "title": "Salisbury nerve agent attack and the Dawn Sturgess Inquiry",
+    "period": "2018-2025",
+    "category": "Security services",
+    "description": "In March 2018 former Russian intelligence officer Sergei Skripal and his daughter were poisoned with a nerve agent in Salisbury, England. Dawn Sturgess, a British woman, died in July 2018 after spraying herself with Novichok left in a discarded perfume bottle. A British public inquiry reported on 4 December 2025 that the attempt to kill Skripal must have been authorised by Putin, and that he and the others involved were morally responsible for her death. The Kremlin denies any involvement.",
+    "status": "political",
+    "key_facts": [
+      "The finding comes from a public inquiry chaired by former judge Anthony Hughes, not from a criminal court.",
+      "After the report the United Kingdom sanctioned the Russian military intelligence agency GRU and summoned the Russian ambassador.",
+      "Russian foreign ministry spokeswoman Maria Zakharova called the sanctions \"illegitimate\" and said they were imposed under \"trumped-up excuses\"."
+    ],
+    "source_url": [
+      "https://www.dawnsturgess.independent-inquiry.uk/",
+      "https://www.bbc.com/news/live/cr4drxwk4dxt",
+      "https://www.irishtimes.com/world/uk/2025/12/04/putin-bears-moral-responsibility-for-novichok-death-of-uk-woman-inquiry-finds/",
+      "https://www.aljazeera.com/news/2025/12/4/russias-putin-found-morally-responsible-for-nerve-agent-death-in-uk"
+    ]
+  },
+  {
+    "id": "pol-9",
+    "title": "Wagner mutiny and death of Yevgeny Prigozhin",
+    "period": "2023",
+    "category": "Security services",
+    "description": "On 23 and 24 June 2023 the Wagner mercenary group led by Yevgeny Prigozhin took control of the military headquarters in Rostov-on-Don and sent a convoy towards Moscow. In a televised address Putin spoke of an armed mutiny and of betrayal and said those responsible would be punished. Under a deal announced on 24 June, charges against Prigozhin were dropped. He died with nine other people when his plane crashed on 23 August 2023. Unnamed Western officials quoted in the media suggested it was revenge for the mutiny; the Kremlin called this \"a complete lie\".",
+    "status": "political",
+    "key_facts": [
+      "The Kremlin said Putin received Prigozhin and other Wagner commanders five days after the mutiny ended.",
+      "A preliminary United States intelligence assessment concluded that an intentional explosion caused the crash.",
+      "In October 2023 Putin said fragments of hand grenades had been found in the bodies and that there had been no external impact on the plane."
+    ],
+    "source_url": [
+      "http://en.kremlin.ru/events/president/news/71496",
+      "https://www.bbc.com/news/world-europe-66006880",
+      "https://www.bbc.com/news/world-europe-66154909",
+      "https://www.aljazeera.com/news/2023/8/25/absolute-lie-kremlin-denies-role-in-yevgeny-prigozhin-plane-crash",
+      "https://www.aljazeera.com/news/2023/10/6/putin-suggests-wagner-mercenary-chiefs-plane-brought-down-by-grenade-blast"
+    ]
+  },
+  {
+    "id": "pol-10",
+    "title": "Banning of Memorial and laws on \"discrediting\" the army",
+    "period": "2021-2026",
+    "category": "Civil liberties",
+    "description": "On 28 December 2021 Russia's Supreme Court ordered the closure of the human rights group International Memorial for not marking posts with its \"foreign agent\" status; its lawyers called the case absurd. Earlier that month Putin had said that Memorial was one of the most reputable organisations but had repeatedly committed violations and was defending organisations listed in Russia as terrorist and extremist. On 4 March 2022 he signed laws punishing \"false information\" about the armed forces and actions \"discrediting\" them. Human Rights Watch said they criminalise independent war reporting and protest against the war. The Kremlin said such a tough law was needed because of an \"information war\" against Russia.",
+    "status": "political",
+    "key_facts": [
+      "The laws of March 2022 provide for penalties of up to 15 years in prison.",
+      "27 February 2024: Memorial co-chair Oleg Orlov is sentenced to two and a half years in prison for \"repeatedly discrediting\" the armed forces; he was released in the prisoner exchange of August 2024.",
+      "9 April 2026: the Supreme Court designates the \"International Public Movement Memorial\" as extremist after a lawsuit by the Justice Ministry. The court called its activities \"vocally anti-Russian\"; Memorial's human rights centre called the ruling unlawful."
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-59808624",
+      "http://en.kremlin.ru/events/president/news/67331",
+      "https://www.hrw.org/news/2022/03/07/russia-criminalizes-independent-war-reporting-anti-war-protests",
+      "https://interfax.com/newsroom/top-stories/75605/",
+      "https://www.bbc.com/news/world-europe-68413372",
+      "https://www.theguardian.com/world/article/2024/aug/01/evan-gershkovich-other-foreign-citizens-freed-russia-prisoner-swap",
+      "https://www.hrw.org/news/2026/04/10/russia-memorial-rights-group-declared-extremist",
+      "https://meduza.io/en/news/2026/04/09/memorial-human-rights-center-suspends-all-work-in-russia-after-supreme-court-designates-movement-extremist"
+    ]
   }
 ]
