@@ -7,5 +7,13 @@
   "content_lang": "en",
   "party": "Independent (listed as \"Divers\")",
   "bio": "Teddy Riner is a French judoka, born in Pointe-à-Pitre (Guadeloupe), and a declared candidate in the 2027 French presidential election. He holds more titles than any other French judoka, with five Olympic gold medals and 11 world titles. He was an ambassador for UNICEF France from 2018 until the charity suspended the role in November 2026, and sponsor (parrain) of the government's 2025 mental health campaign (grande cause nationale). He announced his candidacy on 9 November 2026, under the slogan \"La France qu'on veut\" (The France we want), and says he is \"neither right nor left\". The parliamentary channel LCP lists him among the candidates who come from civil society.",
-  "birth_date": "1989-04-07"
+  "birth_date": "1989-04-07",
+  "portrait": {
+    "file": "teddy-riner.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg",
+    "author": "Georges Biard",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrieved": "2026-12-30"
+  }
 }
