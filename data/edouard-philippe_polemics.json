@@ -1,11 +1,11 @@
 [
   {
     "id": "ep-pol-hatvp-2014",
-    "title": "Déclaration patrimoniale incomplète en 2014 — avertissement HATVP",
-    "description": "En 2014, lors de sa déclaration de situation patrimoniale en tant que député-maire du Havre, Édouard Philippe a systématiquement indiqué 'aucune idée' concernant la valeur de ses biens immobiliers et mentionné des prix d'achat parfois en francs sans actualiser les estimations. La HATVP lui a adressé une appréciation (avertissement formel) pour déclaration incomplète et fantaisiste. Il n'avait pas donné suite aux demandes de clarification. Il s'agissait d'un manquement procédural sans suite judiciaire.",
+    "title": "Déclaration patrimoniale incomplète en 2014 — appréciation de la HATVP",
+    "description": "En 2014, lors de sa déclaration de situation patrimoniale en tant que député-maire du Havre, Édouard Philippe a systématiquement indiqué 'aucune idée' concernant la valeur de ses biens immobiliers et mentionné des prix d'achat parfois en francs sans actualiser les estimations. La HATVP a assorti sa déclaration d'une « appréciation » destinée à informer les citoyens d'un manque de transparence : c'est le troisième de ses quatre niveaux d'intervention, avant le signalement au parquet, et Le Lanceur y voit une « sorte de blâme sans incidence ». Il n'avait pas donné suite aux demandes de clarification. Il s'agissait d'un manquement procédural sans suite judiciaire.",
     "date": "2014",
     "category": "Transparence patrimoniale",
-    "status": "Classé — avertissement HATVP sans suite judiciaire",
+    "status": "resolved",
     "source_url": "https://www.lelanceur.fr/edouard-philippe-traine-savate-sur-la-transparence/"
   },
   {
@@ -20,11 +20,16 @@
   {
     "id": "ep-pol-pnf-cite-numerique",
     "title": "Enquête du Parquet national financier — Cité numérique du Havre",
-    "description": "Le Parquet national financier (PNF) a ouvert une enquête préliminaire à la suite d'un signalement par un lanceur d'alerte en septembre 2023, suivie de perquisitions en avril 2024. En mai 2025, le PNF a pris un réquisitoire introductif (7 mai 2025) et saisi un juge d'instruction pour des soupçons de détournement de fonds publics, favoritisme, prise illégale d'intérêts et corruption passive, en lien avec l'attribution à l'association LH French Tech de la gestion de la Cité numérique du Havre en juillet 2020, assortie d'une compensation de 2,154 millions d'euros de fonds publics. Édouard Philippe a démenti avoir enfreint la loi et a déclaré qu'une éventuelle mise en examen ne l'empêcherait pas de maintenir sa candidature à la présidentielle 2027. L'enquête est en cours ; présomption d'innocence applicable ; aucune décision définitive de justice n'a été rendue.",
-    "date": "2025-05-07",
+    "description": "Le Parquet national financier (PNF) a ouvert une enquête préliminaire à la suite d'un signalement par une lanceuse d'alerte en septembre 2023, suivie de perquisitions en avril 2024 et d'une plainte avec constitution de partie civile en juin 2025. Le 7 mai 2026, le PNF a pris un réquisitoire introductif et un juge d'instruction a été saisi pour des soupçons de détournement de fonds publics, favoritisme, prise illégale d'intérêts et concussion, en lien avec l'attribution à l'association LH French Tech de la gestion de la Cité numérique du Havre en juillet 2020, assortie d'une compensation prévue de 2,154 millions d'euros de fonds publics. Selon Echos Plus, les faits présumés de concussion concernent la directrice générale des services de la communauté urbaine. Édouard Philippe a démenti avoir enfreint la loi et a déclaré qu'aucune décision non définitive de justice ne l'empêcherait d'être candidat à la présidentielle 2027. Le 29 octobre 2026, il a été entendu par deux juges d'instruction et placé sous le statut de témoin assisté, moins incriminant qu'une mise en examen ; il n'a pas été mis en examen. Selon LCP, l'enquête porte aussi sur des faits présumés de harcèlement moral au sein de la collectivité. L'enquête est en cours ; présomption d'innocence applicable ; aucune décision définitive de justice n'a été rendue.",
+    "date": "2026-05-07",
     "category": "Enquête judiciaire — finances publiques locales",
-    "status": "Enquête en cours devant un juge d'instruction — aucune mise en examen notifiée publiquement à ce jour",
-    "source_url": "https://www.franceinfo.fr/politique/edouard-philippe/detournement-de-fonds-publics-favoritisme-prise-illegale-d-interets-ce-que-l-on-sait-de-l-enquete-a-venir-au-havre-visant-edouard-philippe-candidat-a-la-presidentielle-2027_8016002.html"
+    "status": "ongoing",
+    "source_url": [
+      "https://www.franceinfo.fr/politique/edouard-philippe/detournement-de-fonds-publics-favoritisme-prise-illegale-d-interets-ce-que-l-on-sait-de-l-enquete-a-venir-au-havre-visant-edouard-philippe-candidat-a-la-presidentielle-2027_8016002.html",
+      "https://echosplus.com/2026/05/20/edouard-philippe-vise-par-une-information-judiciaire-du-pnf-sur-la-cite-numerique-du-havre/",
+      "https://echosplus.com/2026/05/28/edouard-philippe-aucune-decision-non-definitive-ne-freinera-sa-route-vers-2027/",
+      "https://lcp.fr/actualites/soupcons-de-detournement-de-fonds-publics-edouard-philippe-place-sous-le-statut-de"
+    ]
   },
   {
     "id": "ep-pol-80kmh",

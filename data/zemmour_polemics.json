@@ -1,20 +1,20 @@
 [
   {
     "id": "conviction-2011-discrimination-raciale",
-    "title": "Conviction (2011): incitement to racial discrimination — 'most drug dealers are Black or Arab'",
+    "title": "Conviction (2011): incitement to racial discrimination — 'most traffickers are Black and Arab'",
     "period": "2010–2011",
     "category": "criminal_conviction",
-    "description": "On 6 March 2010 on Canal+'s 'Salut les Terriens', Zemmour said most drug traffickers are Black and Arab ('c'est un fait'), and on France Ô the same day said employers 'have the right' to refuse to hire Black or Arab applicants. In February 2011 the 17th chamber of the Tribunal correctionnel de Paris convicted him of provocation à la discrimination raciale and incitement to employment discrimination: €2,000 suspended fine plus €10,000 in damages to anti-racist associations. The defamation framing on 'contrôle au faciès' was not upheld as defamation.",
+    "description": "On 6 March 2010 on Canal+'s 'Salut les Terriens', Zemmour said most drug traffickers are Black and Arab ('c'est un fait'), and on France Ô the same day said employers 'have the right' to refuse to hire Black or Arab applicants. On 18 February 2011 the 17th chamber of the Tribunal correctionnel de Paris convicted him of provocation à la discrimination raciale (incitement to racial discrimination) in two judgments, one for each remark, with a suspended fine of €1,000 in each (€2,000 in total). He was ordered to pay damages of €1,000 to each of three associations and €1 to each of two others, plus legal costs. He was acquitted of racial defamation over the remark on traffickers.",
     "status": "resolved",
     "confidence_score": 0.95,
     "key_facts": [
-      "Court: Tribunal correctionnel de Paris (17th chamber), February 2011",
-      "Offence: provocation à la discrimination raciale + incitement to employment discrimination",
-      "Penalty: €2,000 suspended fine + €10,000 damages",
-      "Final: he did not appeal — conviction is definitive",
-      "Note: the €1,000 figure sometimes cited is incorrect; it was €2,000 suspended"
+      "Court: Tribunal correctionnel de Paris (17th chamber), two judgments on 18 February 2011",
+      "Offence: provocation à la discrimination raciale, for each of the two remarks; acquitted of racial defamation",
+      "Penalty: two suspended fines of €1,000 (€2,000 in total), plus damages and legal costs",
+      "Final: he did not appeal — conviction is definitive"
     ],
     "source_url": [
+      "https://www.20minutes.fr/societe/672603-20110218-societe-eric-zemmour-reconnu-coupable-provocation-discrimination-raciale",
       "https://fr.news.yahoo.com/quelles-sont-condamnations-zemmour-154742449.html"
     ]
   },
@@ -60,10 +60,10 @@
   },
   {
     "id": "conviction-2020-mineurs-isoles",
-    "title": "Conviction (2022, final 2025): incitement to racial hatred — unaccompanied foreign minors 'thieves, rapists, murderers'",
+    "title": "Conviction (2022, final 2025): complicity in incitement to racial hatred — unaccompanied foreign minors 'thieves, rapists, murderers'",
     "period": "2020–2025",
     "category": "criminal_conviction",
-    "description": "On 29 September 2020 on CNews's 'Face à l'info', Zemmour said unaccompanied foreign minors 'have no business here, they are thieves, they are murderers, they are rapists'. On 17 January 2022 the Tribunal correctionnel de Paris convicted him of provocation à la haine/discrimination raciale and racial insult and fined him €10,000 (CNews's publication director was also convicted). The Cour d'appel de Paris upheld the conviction and the €10,000 fine on 12 September 2024, calling the remarks 'particularly outrageous and degrading'. The Cour de cassation rejected his final appeal on 2 December 2025, making the conviction definitive.",
+    "description": "On 29 September 2020 on CNews's 'Face à l'info', Zemmour said unaccompanied foreign minors 'have no business here, they are thieves, they are murderers, they are rapists'. On 17 January 2022 the Tribunal correctionnel de Paris, calling the remarks 'particularly insulting and degrading' ('particulièrement outrageants et dégradants'), convicted him of complicity in provocation à la haine (incitement to hatred) and in racist public insult and fined him €10,000 (CNews's publication director was also convicted). The Cour d'appel de Paris upheld the conviction and the €10,000 fine (100 day-fines of €100) on 12 September 2024. The Cour de cassation rejected his final appeal on 2 December 2025, making the conviction definitive.",
     "status": "resolved",
     "confidence_score": 0.9,
     "key_facts": [
@@ -84,7 +84,7 @@
     "title": "Conviction (final 2026): contesting a crime against humanity — Pétain 'saved' French Jews",
     "period": "2019–2026",
     "category": "criminal_conviction",
-    "description": "On 21 October 2019 on CNews's 'Face à l'info' (debate with Bernard-Henri Lévy), Zemmour claimed Marshal Pétain 'saved' French Jews during the Occupation — a thesis also central to his 2014 book 'Le Suicide français' and rejected by the historical consensus. He was acquitted (relaxe) at first instance (2021) and on appeal (2022); the Cour de cassation overturned the acquittal in September 2023, ruling the offence can apply even regarding a person not himself convicted of crimes against humanity. The Cour d'appel de Paris reconvicted him on 2 April 2025 for contestation de crime contre l'humanité (€10,000 fine plus symbolic damages). The Cour de cassation rejected his final appeal on 24 November 2026, making the conviction definitive.",
+    "description": "On 21 October 2019 on CNews's 'Face à l'info' (debate with Bernard-Henri Lévy), Zemmour claimed Marshal Pétain 'saved' French Jews during the Occupation — a thesis also central to his 2014 book 'Le Suicide français' and rejected by the historical consensus. He was acquitted (relaxe) at first instance (2021) and on appeal (2022); the Cour de cassation overturned the acquittal in September 2023, ruling the offence can apply even regarding a person not himself convicted of crimes against humanity. The Cour d'appel de Paris convicted him on 2 April 2025 for contestation de crime contre l'humanité (€10,000 fine plus symbolic damages). The Cour de cassation rejected his final appeal on 24 November 2026, making the conviction definitive.",
     "status": "resolved",
     "confidence_score": 0.9,
     "key_facts": [
@@ -103,38 +103,40 @@
   },
   {
     "id": "conviction-2018-hapsatou-sy",
-    "title": "Conviction (2023, upheld on appeal): racist insult — Hapsatou Sy 'name' remark",
-    "period": "2018–2023",
+    "title": "Conviction (2023, final 2025): racist insult — Hapsatou Sy 'name' remark",
+    "period": "2018–2025",
     "category": "criminal_conviction",
-    "description": "In September 2018 on 'Salut les Terriens', Zemmour told television host Hapsatou Sy that her first name was 'an insult to France' and that her mother should have named her 'Corinne'. He was convicted of injure raciste (racist insult): a €4,000 fine plus €3,000 in damages to Sy at first instance (January 2023), and the conviction was confirmed by the Cour d'appel de Paris.",
+    "description": "In September 2018, at the recording of C8's 'Les Terriens du dimanche', Zemmour told television host Hapsatou Sy that her first name was 'an insult to France' and that her mother should have named her 'Corinne'. He was convicted of injure raciste (racist insult): a €4,000 fine plus €3,000 in damages to Sy at first instance (January 2023). The Cour d'appel de Paris confirmed the conviction in March 2024, and the Cour de cassation rejected his final appeal on 2 September 2025, making it definitive.",
     "status": "resolved",
     "confidence_score": 0.92,
     "key_facts": [
-      "Remarks: September 2018, 'Salut les Terriens'",
+      "Remarks: September 2018, recording of 'Les Terriens du dimanche' (C8)",
       "First instance (Jan 2023): €4,000 fine + €3,000 damages",
-      "Cour d'appel de Paris: conviction confirmed",
+      "Cour d'appel de Paris, March 2024: conviction confirmed; Cour de cassation, 2 September 2025: appeal rejected, conviction FINAL",
       "Offence: injure raciste (racist insult)"
     ],
     "source_url": [
       "https://www.lecourrierdelatlas.com/injure-envers-hapsatou-sy-la-condamnation-deric-zemmour-confirmee/",
-      "https://fr.news.yahoo.com/quelles-sont-condamnations-zemmour-154742449.html"
+      "https://www.liberation.fr/societe/police-justice/eric-zemmour-condamne-a-4-000-euros-damende-pour-injure-a-caractere-raciste-contre-hapsatou-sy-20230112_ELMN3BD6S5CKDAFASAUQXJSVYI/",
+      "https://www.laprovence.com/article/faits-divers-justice/3629043260574814/le-prenom-dhapsatou-sy-insulte-a-la-france-la-condamnation-deric-zemmour-confirmee-7-ans-de-combat-termine"
     ]
   },
   {
     "id": "acquittals-relaxes",
     "title": "Acquittals: cases where Zemmour was cleared",
-    "period": "2014–2016",
+    "period": "2014–2018",
     "category": "legal_acquittal",
-    "description": "Not every prosecution led to conviction. Over a 2014 RTL remark listing groups said to 'replace' historic invaders and 'rob' the French, he was acquitted (relaxe) because the court held the words targeted only 'a fraction' of the groups. Over a 2014 interview in Italy's Corriere della Sera ('Muslims have their own civil code, the Quran'), he was convicted in 2015 (€10,000) but acquitted by the Cour d'appel, which held it was not proven he knew the remarks would be published in France. These are distinct from the 'Convention de la droite' and 'Pétain' cases, which included acquittal phases later overturned and ending in conviction.",
+    "description": "Not every prosecution led to conviction. Over a 2014 RTL remark listing groups said to 'replace' historic invaders and 'rob' the French, he was acquitted (relaxe) because the court held the words targeted only 'a fraction' of the groups. Over a 2014 interview in Italy's Corriere della Sera ('Muslims have their own civil code, the Quran'), he was convicted in 2015 (€3,000) and again on appeal in November 2016; the Cour de cassation annulled that ruling, and in November 2018 the Cour d'appel acquitted him, holding it was not proven he knew the remarks would be published in France. These are distinct from the 'Convention de la droite' and 'Pétain' cases, which included acquittal phases later overturned and ending in conviction.",
     "status": "resolved",
     "confidence_score": 0.85,
     "key_facts": [
       "2014 RTL 'invasions' remark: acquitted (relaxe)",
-      "2014 Corriere della Sera interview: convicted 2015, acquitted on appeal",
+      "2014 Corriere della Sera interview: convicted 2015 and on appeal 2016, annulled by the Cour de cassation, acquitted November 2018",
       "Do not conflate with the Convention de la droite / Pétain cases, which ended in conviction"
     ],
     "source_url": [
-      "https://fr.news.yahoo.com/quelles-sont-condamnations-zemmour-154742449.html"
+      "https://fr.news.yahoo.com/quelles-sont-condamnations-zemmour-154742449.html",
+      "https://www.franceinfo.fr/politique/eric-zemmour/leur-code-civil-c-est-le-coran-eric-zemmour-relaxe-en-appel-apres-des-propos-polemiques-sur-les-musulmans_3077665.html"
     ]
   },
   {
@@ -177,7 +179,7 @@
     "title": "Allegations of inappropriate behaviour and sexual assault (Mediapart, 2022)",
     "period": "1999–2022",
     "category": "allegation",
-    "description": "On 8 March 2022, during the presidential campaign, Mediapart published a video investigation in which eight women accused Zemmour of inappropriate behaviour and sexual assault over a period spanning roughly 1999–2019 (including a former intern and a former Socialist Party women's-rights official who alleged a forced kiss). THESE ARE ALLEGATIONS ONLY. No criminal complaint, charge or conviction arising from them was reported in the available sources; Zemmour declined to comment. They must be presented as unproven allegations, not legal findings.",
+    "description": "On 8 March 2022, during the presidential campaign, Mediapart published a video investigation in which eight women accused Zemmour of inappropriate behaviour and sexual assault over a period spanning roughly 1999–2019 (including a former intern and a former Socialist Party women's-rights official who alleged a forced kiss). THESE ARE ALLEGATIONS ONLY. No criminal complaint, charge or conviction arising from them was reported in the available sources; Zemmour did not reply to Mediapart; his entourage accused the site of trying to 'pull off a stunt' on Women's Day by 'recycling' testimony published the year before. They must be presented as unproven allegations, not legal findings.",
     "status": "no_charges",
     "confidence_score": 0.7,
     "key_facts": [
@@ -187,7 +189,8 @@
       "Must be labelled as unproven allegations"
     ],
     "source_url": [
-      "https://www.franceinfo.fr/politique/eric-zemmour/huit-femmes-accusent-eric-zemmour-de-comportements-inappropries-et-d-agressions-sexuelles-dans-une-enquete-video-de-mediapart_4998279.html"
+      "https://www.franceinfo.fr/politique/eric-zemmour/huit-femmes-accusent-eric-zemmour-de-comportements-inappropries-et-d-agressions-sexuelles-dans-une-enquete-video-de-mediapart_4998279.html",
+      "https://www.franceinter.fr/politique/les-femmes-qui-accusent-eric-zemmour-de-violences-sexuelles-temoignent-dans-une-enquete-video-de-mediapart"
     ]
   },
   {

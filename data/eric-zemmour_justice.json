@@ -414,22 +414,25 @@
   },
   {
     "id": "zemmour-relaxes-multiples",
-    "case": "Multiples relaxes (2008, 2014 x2, 2016, 2017, 2019) — affaires diverses de provocation à la haine / discrimination",
-    "period": "2008-2019",
+    "case": "Relaxes dans des affaires de provocation à la haine, de diffamation ou d'injure (propos de 2008, 2014, 2016 et 2019)",
+    "period": "2008-2024",
     "type": "acquittal",
-    "description": "Éric Zemmour, fréquemment poursuivi, a été relaxé à plusieurs reprises dans des affaires de propos polémiques: la presse fait état de relaxes en 2008, 2014 (à deux reprises), 2016, 2017 et 2019. Son avocat décomptait une quinzaine à seize poursuites pour une seule condamnation alors considérée comme définitive (le chiffre des condamnations définitives a depuis augmenté avec les arrêts de cassation de 2025).",
+    "description": "Éric Zemmour, fréquemment poursuivi, a obtenu plusieurs relaxes. Article de 2008 sur Patrick Lozès, fondateur du Cran (diffamation): plaignant débouté, décision confirmée en appel en juin 2013. Chronique sur RTL de mai 2014 (provocation à la haine raciale et diffamation raciale): relaxe en septembre 2015, confirmée en appel en juin 2016. Entretien au Corriere della Sera d'octobre 2014 (provocation à la haine envers les musulmans): relaxe en appel en novembre 2018, après l'annulation d'une condamnation par la Cour de cassation. Propos de mai 2016 sur Cécile Duflot (diffamation): relaxe en février 2018. Propos d'octobre 2019 sur CNews (injure homophobe): relaxe en appel en septembre 2024, après une condamnation en première instance. D'autres relaxes, pour des propos de 2022, font l'objet de fiches distinctes. En novembre 2021, son avocat décomptait seize procédures depuis 2011; France Inter recensait alors deux condamnations pour provocation à la haine (2011 et 2019). D'autres condamnations sont devenues définitives depuis.",
     "status": "acquitted",
-    "outcome": "Plusieurs relaxes prononcées pour des charges similaires (incitation à la haine/discrimination).",
+    "outcome": "Relaxes ou rejet de la plainte dans cinq affaires (provocation à la haine, diffamation, injure).",
     "court": "Juridictions correctionnelles et cours d'appel (diverses)",
-    "presumption_note": "Relaxes: aucune culpabilité retenue dans ces dossiers. Le nombre exact et le détail de chaque relaxe varient selon les sources.",
+    "presumption_note": "Relaxes: aucune culpabilité retenue dans ces dossiers. Pour les propos d'octobre 2019, l'association Stop Homophobie a annoncé son intention de se pourvoir en cassation; aucune décision ultérieure n'a été trouvée.",
     "key_facts": [
-      "Relaxes rapportées en 2008, 2014 (x2), 2016, 2017 et 2019",
-      "Son avocat décomptait 15-16 poursuites au total",
-      "Les détracteurs surévaluent parfois le nombre de condamnations effectives"
+      "Relaxes prononcées en 2015 (confirmée en 2016), février 2018, novembre 2018 et septembre 2024; plainte de 2008 rejetée, décision confirmée en 2013",
+      "En novembre 2021, son avocat décomptait 16 procédures depuis 2011"
     ],
     "source_url": [
+      "https://www.franceinter.fr/justice/affaires-en-cours-condamnations-relaxes-ou-en-sont-les-procedures-judiciaires-contre-eric-zemmour",
+      "https://www.franceinfo.fr/politique/eric-zemmour/leur-code-civil-c-est-le-coran-eric-zemmour-relaxe-en-appel-apres-des-propos-polemiques-sur-les-musulmans_3077665.html",
+      "https://www.20minutes.fr/justice/4109845-20240912-zemmour-condamne-appel-provocation-haine-raciale-relaxe-injures-homophobes",
+      "https://www.franceinfo.fr/politique/eric-zemmour/poursuivi-pour-provocation-a-la-haine-en-raison-de-l-origine-eric-zemmour-relaxe_7350891.html",
       "https://fr.news.yahoo.com/quelles-sont-condamnations-zemmour-154742449.html",
-      "https://www.nbcnews.com/news/world/zemmour-french-presidential-candidate-faces-hate-trial-rcna5835"
+      "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite-apres-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_8297988.html"
     ]
   },
   {
