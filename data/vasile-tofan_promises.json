@@ -1,0 +1,125 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Put the Vulcănești-Chișinău power line into service by the end of August 2026",
+    "description": "In his investiture speech Tofan said the Vulcănești-Chișinău line had to be in service by the end of August 2026. In July he also announced 27 August as the date.",
+    "date_made": "2026-07-21",
+    "category": "Energy",
+    "status": "compromise",
+    "confidence_score": 0.8,
+    "reasoning": "The line was delivered, but not by the date given. On 21 August the energy minister said it would not be commissioned on 27 August because of a fault in a transformer. It was launched on 8 November 2026, about ten weeks after the deadline. Several earlier deadlines had been missed under previous governments.",
+    "key_evidence": [
+      "21 July 2026: the investiture speech sets the end of August 2026 as the deadline",
+      "8 November 2026: the 400 kV line is launched in the presence of President Sandu and EU Commissioner Marta Kos"
+    ],
+    "source_url": [
+      "https://gov.md/en/node/10169",
+      "https://newsmaker.md/ro/dup%C4%83-mai-multe-am%C3%A2n%C4%83ri-linia-electric%C4%83-vulc%C4%83ne%C8%99ti-chi%C8%99in%C4%83u-a-fost-lansat%C4%83-maia-sandu-nimeni-nu-ne-mai-poate-%C8%99antaja-stinge-lumina",
+      "https://www.europalibera.md/a/dupa-mai-bine-de-doi-ani-de-amanari-linia-independentei-energetice-a-fost-lansata-in-prezenta-comisarei-marta-kos/33893291.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://gov.md/en/node/10169",
+      "outcome": "https://newsmaker.md/ro/dup%C4%83-mai-multe-am%C3%A2n%C4%83ri-linia-electric%C4%83-vulc%C4%83ne%C8%99ti-chi%C8%99in%C4%83u-a-fost-lansat%C4%83-maia-sandu-nimeni-nu-ne-mai-poate-%C8%99antaja-stinge-lumina"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Open all six EU accession negotiation clusters in 2026",
+    "description": "In his investiture speech Tofan said that all six clusters of the accession negotiations with the European Union had to be opened in 2026.",
+    "date_made": "2026-07-21",
+    "category": "European integration",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "The last two clusters were opened at the intergovernmental conference in Brussels on 18 December 2026, so all six were open before the end of the year. The result also depended on the EU member states: RFE/RL reported that the way was cleared after Hungary stopped opposing the last two clusters. Opening a cluster starts the talks on it and does not mean that its chapters are closed.",
+    "key_evidence": [
+      "21 July 2026: the speech sets 2026 as the year for opening all six clusters",
+      "18 December 2026: the last two clusters are opened in Brussels"
+    ],
+    "source_url": [
+      "https://gov.md/en/node/10169",
+      "https://newsmaker.md/ro/video-moldova-ue-negocierile-cu-ue-sunt-lansate-complet-tofan-suntem-pe-ultimele-sute-de-metri",
+      "https://www.europalibera.md/a/ungaria-a-cedat-ucraina-si-moldova-aproape-sa-deschida-ultimele-capitole-de-negocieri-pentru-aderarea-la-ue/33922552.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://gov.md/en/node/10169",
+      "outcome": "https://newsmaker.md/ro/video-moldova-ue-negocierile-cu-ue-sunt-lansate-complet-tofan-suntem-pe-ultimele-sute-de-metri"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Audit the central administration and merge or close institutions",
+    "description": "In his investiture speech Tofan announced a functional audit of ministries, agencies and subordinate institutions, with some to be reorganised or merged and those no longer useful to be closed.",
+    "date_made": "2026-07-21",
+    "category": "Public administration",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "On 28 December 2026 the government decided to cut 1,031 posts in 26 ministries and agencies, most of them vacant. Mergers of institutions and agencies were announced for a second stage in 2027, so the larger part of the commitment is still to come.",
+    "key_evidence": [
+      "28 December 2026: decision to cut 1,031 posts",
+      "The secretary general of the government said several institutions and agencies would be merged in 2027"
+    ],
+    "source_url": [
+      "https://gov.md/en/node/10169",
+      "https://www.europalibera.md/a/guvernul-tofan-taie-peste-o-mie-de-posturi-la-stat-si-pregateste-un-nou-val-de-optimizari-pentru-2027/33929226.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://gov.md/en/node/10169",
+      "outcome": "https://www.europalibera.md/a/guvernul-tofan-taie-peste-o-mie-de-posturi-la-stat-si-pregateste-un-nou-val-de-optimizari-pentru-2027/33929226.html"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Cut the budget deficit by at least two points of GDP by 2029",
+    "description": "In his investiture speech Tofan set the goal of reducing the budget deficit by at least two percentage points of GDP by 2029, compared with 2026.",
+    "date_made": "2026-07-21",
+    "category": "Public finances",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "The 2027 budgets plan a national public deficit of 4.8% of GDP, against about 6% in 2026. This is a plan and not yet a result, and the target date is 2029. Tofan said the government still had work to do and was aiming for a deficit below 3% of GDP.",
+    "key_evidence": [
+      "National public deficit: about 6% of GDP in 2026, 4.8% planned for 2027",
+      "18 December 2026: Parliament adopts a state budget with a deficit of 4.7% of GDP"
+    ],
+    "source_url": [
+      "https://gov.md/en/node/10169",
+      "https://www.europalibera.md/a/guvernul-adopta-un-buget-responsabil-pentru-2027-cu-un-deficit-mai-mic-dar-tot-mare/33901097.html",
+      "https://www.europalibera.md/a/a-fost-adoptat-bugetul-de-stat-pe-anul-viitor-prevede-incasari-mai-mari-cu-15-iar-cheltuieli-cu-numai-8-5/33923586.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://gov.md/en/node/10169",
+      "outcome": "https://www.europalibera.md/a/guvernul-adopta-un-buget-responsabil-pentru-2027-cu-un-deficit-mai-mic-dar-tot-mare/33901097.html"
+    }
+  },
+  {
+    "id": "prom-7",
+    "title": "Make the Convergence Fund for the Transnistrian region operational from 1 January 2027",
+    "description": "In his investiture speech Tofan said the Convergence Fund (Fondul de convergență) would be operational from 1 January 2027, with public rules and transparent reporting.",
+    "date_made": "2026-07-21",
+    "category": "Reintegration",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "The government approved the fund's operating rules on 14 December 2026, with starting capital of 50 million lei. The start date of 1 January 2027 had not been reached when this record was written. Requests from civil society to let non-governmental organisations receive money directly were refused.",
+    "key_evidence": [
+      "14 December 2026: the government approves the fund's operating rules",
+      "Start planned for 1 January 2027 with 50 million lei from the budget"
+    ],
+    "source_url": [
+      "https://gov.md/en/node/10169",
+      "https://www.europalibera.md/a/fondul-de-convergenta-gata-de-lansare-chiveri-incasarile-vor-creste-considerabil-din-2027/33919491.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://gov.md/en/node/10169",
+      "outcome": "https://www.europalibera.md/a/fondul-de-convergenta-gata-de-lansare-chiveri-incasarile-vor-creste-considerabil-din-2027/33919491.html"
+    }
+  }
+]

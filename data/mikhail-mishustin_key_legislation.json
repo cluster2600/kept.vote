@@ -1,0 +1,56 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "National economic recovery plan after the COVID-19 shutdown",
+    "year": "2020",
+    "area": "Economy",
+    "description": "Three-phase plan presented by Mishustin to President Putin on 2 June 2020: stabilise the situation by the third quarter of 2020, restore the economy and incomes by the second quarter of 2021, then return to sustained growth by the end of 2021. Its cost was put at about 5 trillion roubles.",
+    "source_url": [
+      "http://en.kremlin.ru/events/president/news/63445"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Government Order No. 430-r on the list of \"unfriendly\" foreign states and territories",
+    "year": "2022",
+    "area": "Sanctions response",
+    "description": "Order of his government dated 5 March 2022 listing states and territories said to commit unfriendly acts against Russia, including the United States, the member states of the European Union, the United Kingdom and Ukraine. Under a presidential decree of the same day, Russian debtors were allowed to pay creditors from these countries in roubles.",
+    "source_url": [
+      "http://government.ru/news/44745/"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Legalisation of parallel imports",
+    "year": "2022",
+    "area": "Trade",
+    "description": "In response to sanctions and company withdrawals, his government allowed listed goods to be imported without the permission of the trademark owner. The Bank of Finland's institute BOFIT reported that imports of many such goods were permitted from 7 May 2022. Mishustin told the State Duma in April 2022 that this was only a partial solution to the supply problem.",
+    "source_url": [
+      "http://government.ru/news/45073/",
+      "https://www.bofit.fi/en/monitoring/weekly/2022/vw202219_3/"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Comprehensive programme for the development of the air transport industry to 2030",
+    "year": "2022",
+    "area": "Industry",
+    "description": "Programme approved by his government in summer 2022, providing for more than a thousand civil aircraft to be produced by 2030. According to the magazine Expert, an update in spring 2024 put back the market entry of almost all airliners by several years, and 994 deliveries were planned by 2030.",
+    "source_url": [
+      "http://government.ru/news/48832/",
+      "https://expert.ru/news/mikhail-mishustin-prizval-bystree-naladit-massovyy-vypusk-peredovykh-samoletov"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Tax changes for 2026: value-added tax raised from 20% to 22%",
+    "year": "2025",
+    "area": "Taxation",
+    "description": "His government approved the draft 2026-2028 budget, which came with a rise in the standard VAT rate from 20% to 22% and a lower revenue threshold at which small businesses pay VAT. President Putin signed the law on 28 November 2025. Mishustin told the State Duma in February 2026 that these were difficult decisions needed for defence and security, social policy and support for the regions.",
+    "source_url": [
+      "https://www.bfm.ru/news/584889",
+      "https://www.themoscowtimes.com/2025/11/28/putin-signs-law-raising-russias-value-added-tax-to-22-a91275",
+      "https://expert.ru/obshchestvo/mikhail-mishustin-otchitalsya-o-rabote-pravitelstva-za-2025-god-glavnoe"
+    ]
+  }
+]

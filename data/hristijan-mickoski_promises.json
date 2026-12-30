@@ -1,0 +1,131 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Raise every pension by 5,000 denars before June 2025",
+    "description": "On 26 June 2024, days after taking office, Mickoski announced a flat rise of 2,500 denars for all pensioners from September and another 2,500 denars in March, so that the election promise of 5,000 denars would be met before June 2025.",
+    "date_made": "2024-06-26",
+    "category": "Pensions",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The Assembly passed the law on 12 September 2024 with the two steps he had announced. The news site SDK.MK counts two flat rises of 2,500 denars since the party came to power, followed by two of 1,000 denars. The Fiscal Council warned that the measure weakens the pension fund in the long run, but the commitment itself was carried out.",
+    "key_evidence": [
+      "The law of 12 September 2024 set increases of 2,500 denars for September 2024 and March 2025.",
+      "In August 2026 SDK.MK reported that pensions had risen twice by 2,500 denars and twice by 1,000 denars."
+    ],
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/vo-budhetot-nema-pari-ama-so-rebalansot-od-septemvri-ke-ima-linearno-zgolemuvane-na-penziite-za-2-500-denari-kazha-mitskoski/",
+      "https://sdk.mk/index.php/makedonija/nema-veke-linearno-pokachuvane-penziite-od-septemvri-ke-rastat-spored-zakonskite-usoglasuvana-za-da-gi-zashtitime-penzionerite-kazha-mitskoski/",
+      "https://sdk.mk/index.php/makedonija/vo-sobranie-pominaa-zakonskite-izmeni-za-linearno-zgolemuvane-na-penziite-za-5-000-denari/",
+      "https://meta.mk/linearnoto-pokachuvanje-na-penziite-bara-povisoki-danoci-i-raboten-vek-do-67-godini-i-za-mazhi-i-za-zheni/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://sdk.mk/index.php/makedonija/vo-budhetot-nema-pari-ama-so-rebalansot-od-septemvri-ke-ima-linearno-zgolemuvane-na-penziite-za-2-500-denari-kazha-mitskoski/",
+      "outcome": "https://sdk.mk/index.php/makedonija/nema-veke-linearno-pokachuvane-penziite-od-septemvri-ke-rastat-spored-zakonskite-usoglasuvana-za-da-gi-zashtitime-penzionerite-kazha-mitskoski/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Lower the price of electricity from January 2025",
+    "description": "On 20 June 2024, as prime minister-designate tabling changes to the Energy Law, Mickoski promised that electricity would become cheaper from January 2025 for households and for industry.",
+    "date_made": "2024-06-20",
+    "category": "Energy",
+    "status": "broken",
+    "confidence_score": 0.85,
+    "reasoning": "On 18 December 2024 the energy regulator announced that household prices would go up, not down, from 1 January 2025, by 0.68% to 2.24% depending on consumption. The supplier had asked for 4.4%. The rise was small, but the promised cut for households did not come on the date given. The sources used here do not cover the price for industry.",
+    "key_evidence": [
+      "The regulator raised household prices by 0.68%, 0.90%, 1.93% and 2.24% for the four consumption blocks from 1 January 2025.",
+      "The regulator said it had reduced the supplier's request of 4.4%."
+    ],
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/mitskoski-veti-namaluvane-na-tsenata-na-strujata-od-januari-kako-chekor-za-gushene-na-inflatsijata/",
+      "https://sdk.mk/index.php/makedonija/od-prvi-januari-tsenata-na-strujata-se-zgolemuva-od-0-68-do-2-24-otsto/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://sdk.mk/index.php/makedonija/mitskoski-veti-namaluvane-na-tsenata-na-strujata-od-januari-kako-chekor-za-gushene-na-inflatsijata/",
+      "outcome": "https://sdk.mk/index.php/makedonija/od-prvi-januari-tsenata-na-strujata-se-zgolemuva-od-0-68-do-2-24-otsto/"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Govern without the DUI party",
+    "description": "During the 2024 campaign Mickoski said that he would not enter a coalition with the Democratic Union for Integration (DUI), the largest ethnic Albanian party, because he considered it corrupt. He repeated it on election night.",
+    "date_made": "2024-05-07",
+    "category": "Government",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The government elected on 23 June 2024 was formed by VMRO-DPMNE, the Vredi coalition and ZNAM, without DUI. Two weeks earlier, votes from the DUI-led group had helped him reach the two-thirds majority needed to enlarge the government, which opponents criticised, but DUI did not join the cabinet.",
+    "key_evidence": [
+      "The coalition of June 2024 consists of VMRO-DPMNE, the parties of the Vredi coalition and ZNAM.",
+      "The DUI-led European Front left the chamber about an hour and a half earlier and did not vote for the government."
+    ],
+    "source_url": [
+      "https://www.dw.com/en/north-macedonia-frustrated-voters-set-to-punish-government/a-69014477",
+      "https://www.slobodenpecat.mk/en/izbrana-novata-vlada-chij-pretsedatel-e-hristijan-mickoski/",
+      "https://sdk.mk/index.php/izbori-2024/mitskoski-proglasi-golema-pobeda-i-najavi-deka-vo-novata-vlada-nema-da-bide-dui-i-ke-pregovara-so-site-opozitsiski-partii/",
+      "https://sdk.mk/index.php/makedonija/mitskoski-so-dui-vo-2-30-po-polnok-napravi-dvotretinsko-mnozinstvo-za-da-ja-proshiri-vladata-od-20-na-24-ministerstva/",
+      "https://sdk.mk/index.php/makedonija/mitskoski-dade-zakletva-kako-premier-na-republika-severna-makedonija-veti-deka-ke-stori-se-da-ja-ispravi-greshkata-no-ostanuva-posveten-na-prespanskiot-dogovor/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.dw.com/en/north-macedonia-frustrated-voters-set-to-punish-government/a-69014477",
+      "outcome": "https://www.slobodenpecat.mk/en/izbrana-novata-vlada-chij-pretsedatel-e-hristijan-mickoski/"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Finish the Kičevo-Ohrid motorway by the end of 2026",
+    "description": "On a site visit on 14 August 2025, Mickoski, his transport minister and the head of the roads company said that the announced deadline for the 57 km motorway, the end of 2026, would be respected. Work began in 2014.",
+    "date_made": "2025-08-14",
+    "category": "Infrastructure",
+    "status": "broken",
+    "confidence_score": 0.85,
+    "reasoning": "The road will not be finished by the date he gave. Legal changes passed in February 2026 allowed a contract annex with June 2027 as the new deadline, and in December 2026 Mickoski said that the whole road would be open in May or June 2027. Long sections have opened under his government, including 11.5 km with the Preseka tunnels on 8 December 2026, which brought the total in use to 45.5 km. The verdict concerns the date only: the work continues.",
+    "key_evidence": [
+      "45.5 of 57 km were in use on 8 December 2026.",
+      "The annex made possible in February 2026 adds 186 million euros and moves the deadline to June 2027.",
+      "Mickoski spoke of the first quarter of 2027 in May 2026, and of May or June 2027 in December 2026."
+    ],
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/kluchkata-kaj-podmole-se-pushta-najdotsna-do-utre-a-avtopatot-kichevo-ohrid-ke-se-zavrshi-vo-najaveniot-rok-do-krajot-na-2026-reche-mitskoski/",
+      "https://sdk.mk/index.php/makedonija/pushtena-za-soobrakaj-delnitsata-so-tunelite-i-vijaduktite-na-preseka-del-od-avtopatot-ohrid-kichevo/",
+      "https://sdk.mk/index.php/makedonija/ushte-186-milioni-evra-za-avtopatot-kichevo-ohrid-noviot-rok-za-zavrshuvane-e-juni-idnata-godina/",
+      "https://sdk.mk/index.php/makedonija/avtopatot-kichevo-ohrid-ke-bide-tselosno-pushten-vo-soobrakaj-vo-prviot-kvartal-od-2027-sleduva-zavrshuvane-na-plaoshnik-veli-mitskoski/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://sdk.mk/index.php/makedonija/kluchkata-kaj-podmole-se-pushta-najdotsna-do-utre-a-avtopatot-kichevo-ohrid-ke-se-zavrshi-vo-najaveniot-rok-do-krajot-na-2026-reche-mitskoski/",
+      "outcome": "https://sdk.mk/index.php/makedonija/pushtena-za-soobrakaj-delnitsata-so-tunelite-i-vijaduktite-na-preseka-del-od-avtopatot-ohrid-kichevo/"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "No constitutional change to meet Bulgaria's demands while he leads the party",
+    "description": "At a protest on 18 June 2022, as opposition leader, Mickoski said that the Constitution would not be changed to include Bulgaria's demands as long as he was president of VMRO-DPMNE, whose votes are needed for the two-thirds majority.",
+    "date_made": "2022-06-18",
+    "category": "Foreign policy",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "He still leads the party and the amendment had not been adopted by October 2026, when the President of the European Commission told him that it remained on the table. The pledge therefore still holds. As Prime Minister he has offered a variant: in July 2024 he said the amendments could be adopted at once if they took effect only when all EU members had ratified the country's accession.",
+    "key_evidence": [
+      "In October 2026 he said he was not satisfied that the constitutional change was still being asked for.",
+      "In July 2024 he proposed adopting the amendments with delayed effect."
+    ],
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/dodeka-jas-sum-pretsedatel-na-vmro-dpmne-ustavot-nema-da-se-smeni-za-da-bidat-bugarskite-barana-del-od-nego-kazha-mitskoski-na-protestot-pred-vladata/",
+      "https://sdk.mk/index.php/makedonija/ne-sum-zadovolen-od-porakite-shto-gi-isprati-fon-der-lajen-taa-jasno-kazha-deka-promenata-na-ustavot-stoi-na-masa-kazha-mitskoski/",
+      "https://sdk.mk/index.php/makedonija/spremni-sme-sega-gi-usvoime-ustavnite-izmeni-no-da-stapat-vo-sila-koga-site-chlenki-na-eu-ke-go-ratifikuvaat-pristapniot-protokol-kazha-mitskoski-vo-sad/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://sdk.mk/index.php/makedonija/dodeka-jas-sum-pretsedatel-na-vmro-dpmne-ustavot-nema-da-se-smeni-za-da-bidat-bugarskite-barana-del-od-nego-kazha-mitskoski-na-protestot-pred-vladata/",
+      "outcome": "https://sdk.mk/index.php/makedonija/ne-sum-zadovolen-od-porakite-shto-gi-isprati-fon-der-lajen-taa-jasno-kazha-deka-promenata-na-ustavot-stoi-na-masa-kazha-mitskoski/"
+    }
+  }
+]

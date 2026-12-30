@@ -1,0 +1,156 @@
+[
+  {
+    "id": "prom-1",
+    "title": "No increase in the retirement age while he is president",
+    "description": "During his 2005 televised question-and-answer session, Putin said he was against raising the retirement age and that no such decision would be taken while he was president.",
+    "date_made": "2005-09-27",
+    "category": "Pensions",
+    "status": "broken",
+    "confidence_score": 0.85,
+    "reasoning": "In October 2018, as president, he signed a law raising the pension age in stages to 65 for men and 60 for women. In an August 2018 address he described the 2005 statement as covering the period until the end of his presidential term, said the pension system had been preserved when he left office in 2008, and said changes had since become necessary. The verdict rests on the wording used in 2005, \"while I am President\", which his spokesman also described in 2018 as a promise not to raise the age as president.",
+    "key_evidence": [
+      "2005: \"I am against raising the retirement age. And while I am President, such a decision will not be taken.\"",
+      "The law signed in October 2018 raises the age in stages from 1 January 2019 to 65 (men) and 60 (women)."
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/russia-kremlin-distances-putin-from-plan-to-raise-retirement-age/29292183.html",
+      "https://www.interfax.ru/russia/631759",
+      "http://en.kremlin.ru/events/president/transcripts/23190",
+      "http://en.kremlin.ru/events/president/news/58405"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.rferl.org/a/russia-kremlin-distances-putin-from-plan-to-raise-retirement-age/29292183.html",
+      "outcome": "https://www.interfax.ru/russia/631759"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "No more than two consecutive presidential terms",
+    "description": "Asked in May 2018 whether he would really leave office at the end of his term, Putin said the Constitution allowed no more than two consecutive terms, that he was then serving his second, and that he intended to keep to the Constitution in the future.",
+    "date_made": "2018-05-25",
+    "category": "Institutions",
+    "status": "broken",
+    "confidence_score": 0.75,
+    "reasoning": "The amendments he brought into force in July 2020 reset his term count, and on 7 May 2024 he began a third consecutive term. Interfax reported the 2018 answer as confirming his intention not to be president for more than two consecutive terms. His literal words were that he would keep to the Constitution, and his 2024 candidacy was lawful under the Constitution as amended in 2020, but not under the two-term rule he had cited.",
+    "key_evidence": [
+      "May 2018: \"The Constitution clearly states: no more than two consecutive terms. I am now in my second consecutive term.\" (translated from Russian)",
+      "One of the 2020 amendments resets his term-limit clock to zero.",
+      "He was sworn in again on 7 May 2024."
+    ],
+    "source_url": [
+      "https://www.interfax.ru/forumspb/614379",
+      "https://www.rferl.org/a/putin-inauguration-western-boycott-russia/32936441.html",
+      "https://www.rferl.org/a/30704684.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.interfax.ru/forumspb/614379",
+      "outcome": "https://www.rferl.org/a/putin-inauguration-western-boycott-russia/32936441.html"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Maternity capital from the first child",
+    "description": "In his address to parliament on 15 January 2020, Putin said families would be entitled to maternity capital of 466,617 roubles from the birth of the first child, effective 1 January 2020, and to a higher amount of 616,617 roubles after a second child.",
+    "date_made": "2020-01-15",
+    "category": "Family policy",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "A law he signed on 1 March 2020 extended maternity capital to first children at the announced amount and added 150,000 roubles for a second child. Interfax later reported, citing the Labour Ministry, that families with a first child have been able to use it since 1 January 2020.",
+    "key_evidence": [
+      "January 2020 address: 466,617 roubles for a first child, 616,617 roubles after a second.",
+      "The law signed on 1 March 2020 sets the same amounts."
+    ],
+    "source_url": [
+      "https://www.interfax.ru/russia/691247",
+      "https://www.interfax.ru/russia/697283",
+      "https://www.interfax.ru/russia/880416"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.interfax.ru/russia/691247",
+      "outcome": "https://www.interfax.ru/russia/880416"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "No additional call-up of reservists for the war in Ukraine",
+    "description": "In a video address for International Women's Day, reported on 7 March 2022, Putin said conscripts were not and would not be involved in the fighting in Ukraine and that there would be no additional call-up of reservists.",
+    "date_made": "2022-03-07",
+    "category": "Defence",
+    "status": "broken",
+    "confidence_score": 0.95,
+    "reasoning": "On 21 September 2022 he announced a partial mobilisation and said citizens in the reserve would be called up; the defence minister put the number at 300,000. This verdict concerns the reservists only, not the statement about conscripts.",
+    "key_evidence": [
+      "March 2022: \"There will be no additional call-up of reservists, either.\"",
+      "21 September 2022: only citizens currently in the reserve will be subject to call-up (translated from Russian)."
+    ],
+    "source_url": [
+      "https://interfax.com/newsroom/top-stories/75928/",
+      "https://www.bbc.com/russian/news-62977634",
+      "https://www.themoscowtimes.com/2022/03/07/putin-says-will-not-send-conscripts-or-reservists-to-ukraine-a76812"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://interfax.com/newsroom/top-stories/75928/",
+      "outcome": "https://www.bbc.com/russian/news-62977634"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Key tax parameters fixed until 2030",
+    "description": "In his address to parliament on 29 February 2024, Putin proposed that, once a round of tax changes had been adopted, key tax parameters be locked in until 2030 to give investors stable and predictable conditions.",
+    "date_made": "2024-02-29",
+    "category": "Taxation",
+    "status": "broken",
+    "confidence_score": 0.8,
+    "reasoning": "A law he signed on 28 November 2025 raised value added tax from 20 to 22 percent from 1 January 2026, four years before the end of the announced period. The 2024 passage did not list the parameters concerned. In December 2025 he said the increase was the more honest, direct and reliable way to fund the budget and that he hoped it would be temporary.",
+    "key_evidence": [
+      "February 2024: \"I propose locking in key tax parameters until 2030\".",
+      "The law signed in November 2025 raises VAT from 20 to 22 percent from 2026."
+    ],
+    "source_url": [
+      "https://interfax.com/newsroom/top-stories/99949/",
+      "https://www.interfax.ru/russia/1060477",
+      "https://www.interfax.ru/russia/1062033",
+      "http://en.kremlin.ru/events/president/news/73585"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://interfax.com/newsroom/top-stories/99949/",
+      "outcome": "https://www.interfax.ru/russia/1060477"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Minimum wage of 35,000 roubles by 2030",
+    "description": "In his address to parliament on 29 February 2024, Putin said the monthly minimum wage should nearly double to 35,000 roubles by 2030.",
+    "date_made": "2024-02-29",
+    "category": "Wages",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "The minimum wage was 19,242 roubles when he spoke. A law he signed in November 2025 set it at 27,093 roubles from 1 January 2026, and in November 2026 the State Duma passed a rise to 28,935 roubles from 1 January 2027. The target has not been reached and its deadline has not passed.",
+    "key_evidence": [
+      "February 2024: 19,242 roubles per month, with a target of 35,000 by 2030.",
+      "27,093 roubles per month from 1 January 2026.",
+      "28,935 roubles from 1 January 2027 in the law passed by the State Duma in November 2026."
+    ],
+    "source_url": [
+      "https://meduza.io/en/news/2024/02/29/putin-says-russia-s-minimum-wage-should-reach-35-000-rubles-equivalent-to-385-per-month-nearly-twice-its-current-level-by-2030",
+      "https://www.interfax.ru/russia/1060516",
+      "https://expert.ru/news/gosduma-prinyala-zakon-o-povyshenii-mrot-v-2027-godu"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://meduza.io/en/news/2024/02/29/putin-says-russia-s-minimum-wage-should-reach-35-000-rubles-equivalent-to-385-per-month-nearly-twice-its-current-level-by-2030",
+      "outcome": "https://www.interfax.ru/russia/1060516"
+    }
+  }
+]

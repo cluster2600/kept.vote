@@ -1,0 +1,66 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Federal law on the award and payment of pensions (pension reform)",
+    "year": "2018",
+    "area": "Pensions",
+    "description": "Signed on 3 October 2018. Raises the age for the state old-age insurance pension in stages from 1 January 2019 to 65 for men and 60 for women.",
+    "source_url": [
+      "http://kremlin.ru/acts/news/58703",
+      "https://www.interfax.ru/russia/631759"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Federal law extending maternity (family) capital to the first child",
+    "year": "2020",
+    "area": "Family policy",
+    "description": "Signed in March 2020. Gives families whose first child was born or adopted from 1 January 2020 the right to maternity capital, set at 466,617 roubles.",
+    "source_url": [
+      "http://kremlin.ru/acts/news/62902",
+      "https://www.interfax.ru/russia/697283"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "2020 amendments to the Constitution of the Russian Federation",
+    "year": "2020",
+    "area": "Institutions",
+    "description": "Package of more than 200 amendments brought into force on 4 July 2020 by a decree signed the day before, after a national vote. One of them resets the count of Putin's previous presidential terms.",
+    "source_url": [
+      "https://www.rferl.org/a/30704684.html"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Executive Order on Declaring Partial Mobilisation in the Russian Federation",
+    "year": "2022",
+    "area": "Defence",
+    "description": "Signed on 21 September 2022. Provides for calling up citizens for service in the armed forces during the war in Ukraine.",
+    "source_url": [
+      "http://en.kremlin.ru/acts/news/69391",
+      "https://www.bbc.com/russian/news-62977634"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Federal law suspending the New START treaty",
+    "year": "2023",
+    "area": "Arms control",
+    "description": "Signed on 28 February 2023. Suspends the 2010 treaty with the United States limiting strategic offensive arms. The Kremlin justified it by saying the United States had failed to perform its inspection obligations.",
+    "source_url": [
+      "http://en.kremlin.ru/acts/news/70599"
+    ]
+  },
+  {
+    "id": "leg-6",
+    "law_name": "Federal law amending the Tax Code (VAT increase)",
+    "year": "2025",
+    "area": "Taxation",
+    "description": "Raises the rate of value added tax from 20 to 22 percent from 1 January 2026 and lowers the income threshold above which small businesses under the simplified system pay VAT.",
+    "source_url": [
+      "http://kremlin.ru/acts/news/78582",
+      "https://www.interfax.ru/russia/1060477"
+    ]
+  }
+]

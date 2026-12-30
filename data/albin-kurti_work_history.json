@@ -1,0 +1,50 @@
+[
+  {
+    "id": "work-1",
+    "role": "Prime Minister (Kryeministër)",
+    "organization": "Government of the Republic of Kosovo",
+    "start_date": "2021-03",
+    "end_date": null,
+    "description": "Elected by the Assembly on 22 March 2021 with 67 votes to 30. He stayed on in a caretaker role after the February 2025 election, was elected again on 11 February 2026 with 66 votes, and again on 13 September 2026 with 62 votes in favour and 8 against, in a vote the main opposition parties boycotted.",
+    "source_url": [
+      "https://prishtinainsight.com/kurti-elected-prime-minister-for-the-second-time/",
+      "https://prishtinainsight.com/kosovo-mps-elect-new-government-ending-year-long-deadlock/",
+      "https://www.srf.ch/news/international/neue-regierung-im-kosovo-kurti-bleibt-premier-opposition-boykottiert-abstimmung"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Prime Minister (first term)",
+    "organization": "Government of the Republic of Kosovo",
+    "start_date": "2020-02",
+    "end_date": "2020-06",
+    "description": "Headed a coalition with the Democratic League of Kosovo (LDK), elected on 3 February 2020 with 66 votes. The government lost a no-confidence vote brought by the LDK on 25 March 2020, by 82 votes to 32, and stayed in a caretaker role until a new government was approved in June 2020.",
+    "source_url": [
+      "https://prishtinainsight.com/kurti-elected-prime-minister/",
+      "https://www.theguardian.com/world/2020/mar/26/kosovo-government-falls-in-vote-of-no-confidence",
+      "https://www.rferl.org/a/kosovo-elections-hoti-parliament/31012759.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "President of the party",
+    "organization": "Lëvizja Vetëvendosje! (LVV)",
+    "start_date": "2018-01",
+    "end_date": null,
+    "description": "Re-elected to lead the party in January 2018. He had been its president before, until March 2015. He and other activists created it in June 2005 as a movement, which was later registered as a political party.",
+    "source_url": [
+      "https://kryeministri.rks-gov.net/en/biography-of-the-prime-minister/"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Secretary of the Office of the General Political Representative",
+    "organization": "Kosovo Liberation Army (KLA)",
+    "start_date": "1998-08",
+    "end_date": "1999-04",
+    "description": "Worked for the KLA's political representative, Adem Demaçi, from August 1998. Serbian police arrested him in Prishtina on 27 April 1999, the date used here as the end of this role.",
+    "source_url": [
+      "https://kryeministri.rks-gov.net/en/biography-of-the-prime-minister/"
+    ]
+  }
+]

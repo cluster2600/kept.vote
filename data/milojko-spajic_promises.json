@@ -1,0 +1,207 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Average net wage of 1,000 euros within a year",
+    "description": "On 10 February 2024, at a press conference on his government's first 100 days, Spajić said he would resign if the average wage was not 1,000 euros within a year.",
+    "date_made": "2024-02-10",
+    "category": "Economy",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "The statistics office Monstat put the average net wage at 1,012 euros for December 2024, inside the one-year deadline. The rise followed the Europe Now 2 programme, which cut pension contributions from October 2024. Monstat still reported an average above 1,000 euros in June 2026.",
+    "key_evidence": [
+      "Monstat: average net wage of 1,012 euros in December 2024, up 24.3% in a year",
+      "Monstat: average net wage of 1,036 euros in June 2026"
+    ],
+    "source_url": [
+      "https://biznis.rs/novac/premijer-crne-gore-najavio-ostavku-ako-za-godinu-dana-prosecna-plata-ne-bude-1-000-evra/",
+      "https://monstat.org/uploads/files/zarade/2024/12/RAD_CG_Decembar_2024.pdf",
+      "https://monstat.org/uploads/files/zarade/2026/6/RAD_CG_Jun_2026.pdf",
+      "https://www.danas.rs/svet/milojko-spajic-crna-gora-euro-model/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://biznis.rs/novac/premijer-crne-gore-najavio-ostavku-ako-za-godinu-dana-prosecna-plata-ne-bude-1-000-evra/",
+      "outcome": "https://monstat.org/uploads/files/zarade/2024/12/RAD_CG_Decembar_2024.pdf"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Minimum wage of 700 euros within a year",
+    "description": "In the same pledge of 10 February 2024, Spajić said he would resign if the minimum wage was not 700 euros within a year.",
+    "date_made": "2024-02-10",
+    "category": "Economy",
+    "status": "compromise",
+    "confidence_score": 0.75,
+    "reasoning": "From October 2024 the minimum wage rose from 450 euros to two levels: 600 euros, or 800 euros for jobs requiring higher qualifications. Spajić presented this as a minimum of 700 euros on average. Workers on the lower level therefore did not reach the promised 700 euros.",
+    "key_evidence": [
+      "Minimum wage set at 600 and 800 euros from October 2024, depending on the job's qualifications",
+      "In July 2024 Spajić said the minimum wage would be 700 euros 'on average'"
+    ],
+    "source_url": [
+      "https://www.novilist.hr/novosti/svijet/crnogorski-premijer-najavio-ostavku-ako-prosjecna-placa-ne-bude-1000-eura/",
+      "https://www.danas.rs/svet/milojko-spajic-crna-gora-euro-model/",
+      "https://www.danas.rs/svet/region/premijer-crne-gore-najavljuje-uskoro-prosecna-plaza-hiljadu-evra-nema-povecanja-pdv-a/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.novilist.hr/novosti/svijet/crnogorski-premijer-najavio-ostavku-ako-prosjecna-placa-ne-bude-1000-eura/",
+      "outcome": "https://www.danas.rs/svet/milojko-spajic-crna-gora-euro-model/"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Minimum pension of 450 euros",
+    "description": "A minimum pension of 450 euros was part of the programme on which Spajić led his party into the June 2023 parliamentary election. It had first been listed among the movement's goals for 2023 when it was launched on 27 June 2022.",
+    "date_made": "2023-06",
+    "category": "Social policy",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "The minimum pension was about 200 euros when the movement was launched in June 2022. In February 2024, about 100 days after Spajić's government took office, the daily Danas reported that 70,000 pensioners were already receiving the 450-euro minimum.",
+    "key_evidence": [
+      "Minimum pension of about 200 euros in June 2022",
+      "Danas, February 2024: 70,000 pensioners already receive the 450-euro minimum"
+    ],
+    "source_url": [
+      "https://www.slobodnaevropa.org/a/spajic-milatovic-evropa-sad-crna-gora/31916993.html",
+      "https://www.danas.rs/svet/region/ostavka-premijera-crne-gore-ako-za-godinu-dana-plate-ne-budu-koliko-je-obecao/",
+      "https://www.slobodnaevropa.org/a/vlada-crne-gore-spajic-plate-penzije/33041500.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.slobodnaevropa.org/a/vlada-crne-gore-spajic-plate-penzije/33041500.html",
+      "outcome": "https://www.danas.rs/svet/region/ostavka-premijera-crne-gore-ako-za-godinu-dana-plate-ne-budu-koliko-je-obecao/"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Seven-hour working day",
+    "description": "On 1 May 2023, as head of his party's election list, Spajić proposed cutting the working day to seven hours. The party said the move from 40 to 35 hours a week would be the first reform put to the Social Council once it formed a government.",
+    "date_made": "2023-05-01",
+    "category": "Labour",
+    "status": "in_progress",
+    "confidence_score": 0.6,
+    "reasoning": "The announced timetable was missed: in April 2024 the labour minister said the change would happen that year, but in June 2025 it was still awaited. Spajić said in May 2025 that a solution was close and announced talks with unions and employers. A report on the Labour Act amendments adopted in April 2026 lists parental leave and flexible work, and no general seven-hour day. No source was found showing that the measure has been introduced since.",
+    "key_evidence": [
+      "April 2024: the labour minister said the seven-hour day would come that year",
+      "June 2025: Deutsche Welle reported that it was still awaited",
+      "April 2026: Labour Act amendments reported without a general seven-hour day"
+    ],
+    "source_url": [
+      "https://n1info.rs/region/da-li-ce-crna-gora-skratiti-radni-dan-na-sedam-sati/",
+      "https://vreme.com/drustvo/socijalna-drzava-crnogorci-bi-da-rade-sedam-sati-dnevno/",
+      "https://www.danas.rs/svet/region/spajic-sedmocasnovno-radno-vreme/",
+      "https://n1info.rs/biznis/crna-gora-uvodi-sedmocasovno-radno-vreme/",
+      "https://www.antenam.net/clanak/skupstina-usvojila-izmjene-i-dopune-zakona-o-radu-evo-koje-su-novine"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://n1info.rs/region/da-li-ce-crna-gora-skratiti-radni-dan-na-sedam-sati/",
+      "outcome": "https://vreme.com/drustvo/socijalna-drzava-crnogorci-bi-da-rade-sedam-sati-dnevno/"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Close four EU negotiating chapters by the end of 2024",
+    "description": "On 20 September 2024 Spajić wrote that Montenegro would close four chapters in its EU accession talks by the end of the year.",
+    "date_made": "2024-09-20",
+    "category": "European Union",
+    "status": "compromise",
+    "confidence_score": 0.8,
+    "reasoning": "Three chapters were closed in December 2024, during Hungary's presidency of the EU Council, one fewer than announced. More were closed later: the total stood at 27 on 15 December 2026.",
+    "key_evidence": [
+      "Three chapters closed in December 2024, against four announced"
+    ],
+    "source_url": [
+      "https://www.antenam.net/clanak/338657-spajic-do-kraja-godine-zatvoricemo-cetiri-poglavlja",
+      "https://www.antenam.net/clanak/349388-organizovali-prijem-povodom-zatvaranja-pregovarackih-poglavlja-spajic-na-zapadnom-balkanu-opet-duvaju-vjetrovi-eurooptimizma",
+      "https://n1info.rs/region/milojko-spajic-crna-gora-evropska-unija-2-poglavlja/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.antenam.net/clanak/338657-spajic-do-kraja-godine-zatvoricemo-cetiri-poglavlja",
+      "outcome": "https://www.antenam.net/clanak/349388-organizovali-prijem-povodom-zatvaranja-pregovarackih-poglavlja-spajic-na-zapadnom-balkanu-opet-duvaju-vjetrovi-eurooptimizma"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Close all EU negotiating chapters by the end of 2026",
+    "description": "On 18 November 2025, at an EU enlargement forum in Brussels, Spajić said Montenegro would close all negotiating chapters by the end of the following year.",
+    "date_made": "2025-11-18",
+    "category": "European Union",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "The deadline is 31 December 2026, one day after this review, so no final verdict is given. After the accession conference of 15 December 2026, 27 of the 33 opened chapters were provisionally closed. On 22 December Spajić said the date of the next conference depended on the member states and that issues with Croatia still had to be settled. The promise is not met unless those six close by the end of the year.",
+    "key_evidence": [
+      "27 of 33 opened chapters closed as of 15 December 2026",
+      "On 22 December 2026 Spajić said six chapters remained and gave no date for the next conference",
+      "In November 2026 he had called closing the rest by year-end ambitious but achievable"
+    ],
+    "source_url": [
+      "https://www.antenam.net/clanak/388755-spajic-u-briselu-sva-poglavlja-cemo-zatvoriti-do-kraja-sljedece-godine-ne-trazimo-precice",
+      "https://n1info.rs/region/milojko-spajic-crna-gora-evropska-unija-2-poglavlja/",
+      "https://www.danas.rs/svet/region/spajic-poglavlja-eu-kraj-godine/",
+      "https://www.antenam.net/clanak/spajic-nakon-hapsenja-radunovica-onaj-ko-je-napravio-probleme-taj-treba-licno-i-da-odgovara"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.antenam.net/clanak/388755-spajic-u-briselu-sva-poglavlja-cemo-zatvoriti-do-kraja-sljedece-godine-ne-trazimo-precice",
+      "outcome": "https://n1info.rs/region/milojko-spajic-crna-gora-evropska-unija-2-poglavlja/"
+    }
+  },
+  {
+    "id": "prom-7",
+    "title": "Start work on the second motorway section in 2025",
+    "description": "On 27 September 2024 Spajić's office rejected reports of a 2026 start and said work on the second section of the Bar-Boljare motorway would begin in 2025.",
+    "date_made": "2024-09-27",
+    "category": "Infrastructure",
+    "status": "broken",
+    "confidence_score": 0.75,
+    "reasoning": "Preparatory work on the 23-kilometre Mateševo-Andrijevica section was formally launched on 26 June 2026, about six months after the promised year had ended. The construction contract was signed only at the end of February 2026. The project did go ahead, with a 150-million-euro EU grant and the support of the European Bank for Reconstruction and Development.",
+    "key_evidence": [
+      "Construction contract signed at the end of February 2026",
+      "Preparatory work launched at a ceremony in Mateševo on 26 June 2026",
+      "Spajić said he had wanted the ceremony to take place two years earlier"
+    ],
+    "source_url": [
+      "https://www.antenam.net/clanak/339495-kabinet-spajica-radovi-na-autoputu-pocinju-2025-godine",
+      "https://www.vijesti.me/vijesti/ekonomija/815188/poceli-pripremni-radovi-na-drugoj-dionici-auto-puta-od-mateseva-do-andrijevice-spajic-asov-je-u-zemlji"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.antenam.net/clanak/339495-kabinet-spajica-radovi-na-autoputu-pocinju-2025-godine",
+      "outcome": "https://www.vijesti.me/vijesti/ekonomija/815188/poceli-pripremni-radovi-na-drugoj-dionici-auto-puta-od-mateseva-do-andrijevice-spajic-asov-je-u-zemlji"
+    }
+  },
+  {
+    "id": "prom-8",
+    "title": "Minimum wages of 1,000 to 1,400 euros from January 2027",
+    "description": "On 17 September 2026 Spajić said that from January the minimum net wage would be 1,000, 1,250 or 1,400 euros, depending on the education a job requires.",
+    "date_made": "2026-09-17",
+    "category": "Economy",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "Parliament adopted the six laws on 22 December 2026, with implementation still dependent on the 2027 budget. President Jakov Milatović signed all but the law abolishing pension contributions, which he returned to parliament. The increases are due to apply from January 2027, so the result cannot be judged yet.",
+    "key_evidence": [
+      "Six laws adopted on 22 December 2026",
+      "Law abolishing pension contributions returned to parliament on 24 December 2026"
+    ],
+    "source_url": [
+      "https://www.antenam.net/clanak/spajic-obecava-vece-plate-od-januara-minimalac-do-1400-penzije-preko-600-eura",
+      "https://europeanwesternbalkans.com/2026/12/22/montenegros-parliament-adopts-controversial-euro-model-economic-reform/",
+      "https://www.antenam.net/clanak/spajic-milatovicu-igrate-se-sudbinama-hiljada-gradana"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.antenam.net/clanak/spajic-obecava-vece-plate-od-januara-minimalac-do-1400-penzije-preko-600-eura",
+      "outcome": "https://europeanwesternbalkans.com/2026/12/22/montenegros-parliament-adopts-controversial-euro-model-economic-reform/"
+    }
+  }
+]

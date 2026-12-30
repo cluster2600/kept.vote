@@ -1,0 +1,29 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "Yale University",
+    "qualification": "Master's degree in International Economy",
+    "years": "2016",
+    "source_url": [
+      "https://www.government.is/ministries/prime-ministers-office/prime-minister/"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "Boston University",
+    "qualification": "Master's degree in Economics",
+    "years": "2014",
+    "source_url": [
+      "https://www.government.is/ministries/prime-ministers-office/prime-minister/"
+    ]
+  },
+  {
+    "id": "edu-3",
+    "institution": "University of Iceland (Háskóli Íslands)",
+    "qualification": "Bachelor's degree in Economics",
+    "years": "2011",
+    "source_url": [
+      "https://www.government.is/ministries/prime-ministers-office/prime-minister/"
+    ]
+  }
+]

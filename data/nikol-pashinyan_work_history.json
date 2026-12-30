@@ -1,0 +1,47 @@
+[
+  {
+    "id": "work-1",
+    "role": "Prime Minister of Armenia",
+    "organization": "Government of the Republic of Armenia",
+    "start_date": "2018-05",
+    "end_date": null,
+    "description": "Elected by parliament on 8 May 2018. He resigned in October 2018 and again in April 2021 so that early elections could be held, staying on as acting prime minister each time. Reappointed in January 2019, August 2021 and August 2026.",
+    "source_url": [
+      "https://www.primeminister.am/en/pm-pashinyan",
+      "https://www.azatutyun.am/a/29214870.html"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of the National Assembly",
+    "organization": "National Assembly of Armenia (Ազգային ժողով)",
+    "start_date": "2012",
+    "end_date": "2018-05",
+    "description": "Elected in 2012 on the list of the Armenian National Congress and in 2017 with the Yelk (Way Out) bloc, whose parliamentary group he led from May 2017. He chaired the parliament's Ethics Committee in 2012-13.",
+    "source_url": [
+      "https://www.primeminister.am/en/pm-pashinyan"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Founder and board member",
+    "organization": "Civil Contract (Քաղաքացիական պայմանագիր)",
+    "start_date": "2013",
+    "end_date": null,
+    "description": "Founded Civil Contract in 2013 as a public-political association. It became a party, and he has sat on its board since 2015.",
+    "source_url": [
+      "https://www.primeminister.am/en/pm-pashinyan"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Editor-in-chief",
+    "organization": "Haykakan Zhamanak (daily newspaper)",
+    "start_date": "1999",
+    "end_date": "2012",
+    "description": "Took over the daily in 1999, after Oragir, the newspaper he had founded in 1998, was closed following court decisions.",
+    "source_url": [
+      "https://www.primeminister.am/en/pm-pashinyan"
+    ]
+  }
+]

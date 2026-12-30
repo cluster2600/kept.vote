@@ -1,0 +1,20 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "Yerevan State University, Faculty of Economics",
+    "qualification": "Bachelor's degree",
+    "years": "2007-2011",
+    "source_url": [
+      "https://www.ysu.am/ru/faculty/78/54105"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "Yerevan State University, Faculty of International Relations",
+    "qualification": "Master's degree",
+    "years": "2011-2013",
+    "source_url": [
+      "https://www.ysu.am/ru/faculty/78/54105"
+    ]
+  }
+]

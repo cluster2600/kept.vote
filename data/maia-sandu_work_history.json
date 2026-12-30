@@ -1,0 +1,82 @@
+[
+  {
+    "id": "work-1",
+    "role": "President of the Republic of Moldova",
+    "organization": "Presidency of the Republic of Moldova (Președinția Republicii Moldova)",
+    "start_date": "2020-12",
+    "end_date": null,
+    "description": "Sworn in on 24 December 2020 after winning the runoff of 15 November 2020. Began a second term on 24 December 2024 after winning the runoff of 3 November 2024.",
+    "source_url": [
+      "https://presedinte.md/eng/biography"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Prime Minister",
+    "organization": "Government of the Republic of Moldova",
+    "start_date": "2019-06",
+    "end_date": "2019-11",
+    "description": "Headed a coalition of the ACUM bloc and the Party of Socialists (PSRM). The Constitutional Court first declared the government unconstitutional, then annulled those rulings, which ended the dual-power crisis of June 2019. Parliament dismissed the government on 12 November 2019 with 63 votes, on a Socialist motion, after the government assumed responsibility for a bill letting the prime minister pre-select candidates for prosecutor general. The motion's authors said this would politicise the prosecution service; Sandu said the Socialists were afraid of an independent prosecutor general.",
+    "source_url": [
+      "https://presedinte.md/eng/biography",
+      "https://www.rferl.org/a/moldova-s-entire-constitutional-court-resigns/30022221.html",
+      "https://romania.rferl.org/a/republica-moldova-maia-sandu-motiune-cenzura-guvern-demis/30266114.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of Parliament",
+    "organization": "Parliament of the Republic of Moldova",
+    "start_date": "2019-02",
+    "end_date": "2019-06",
+    "description": "Elected in February 2019 as co-leader of the ACUM bloc, formed by PAS and the Dignity and Truth Platform (Platforma DA).",
+    "source_url": [
+      "https://presedinte.md/eng/biography",
+      "https://www.europalibera.md/a/30905765.html"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Party President",
+    "organization": "Party of Action and Solidarity (Partidul Acțiune și Solidaritate, PAS)",
+    "start_date": "2016-05",
+    "end_date": "2020-12",
+    "description": "Founded the party in May 2016 and led it until she resigned after winning the 2020 presidential election.",
+    "source_url": [
+      "https://presedinte.md/eng/biography"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Minister of Education",
+    "organization": "Government of the Republic of Moldova",
+    "start_date": "2012-07",
+    "end_date": "2015-07",
+    "description": "First government office, held until July 2015.",
+    "source_url": [
+      "https://presedinte.md/eng/biography"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Adviser to the Executive Director",
+    "organization": "World Bank, Washington",
+    "start_date": "2010-06",
+    "end_date": "2012-07",
+    "description": "Worked in Washington until her appointment as Minister of Education.",
+    "source_url": [
+      "https://presedinte.md/eng/biography"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Director, Directorate-General for Macroeconomic Policy and Development Programs",
+    "organization": "Ministry of Economy and Trade of the Republic of Moldova",
+    "start_date": "2005-08",
+    "end_date": "2006-07",
+    "description": "Civil service post, after working as an economist at the World Bank office in Chișinău from March 1998 to August 2005.",
+    "source_url": [
+      "https://presedinte.md/eng/biography"
+    ]
+  }
+]

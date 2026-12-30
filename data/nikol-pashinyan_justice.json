@@ -1,0 +1,62 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Conviction for slander and libel as editor of Oragir",
+    "period": "1999-2000",
+    "type": "Criminal defamation",
+    "description": "On 31 August 1999 a Yerevan court sentenced Pashinyan, then editor of the opposition daily Oragir, to one year in prison on five counts of slander, libel and refusing to obey a court order. He appealed and said the authorities wanted to silence him for political reasons. The Committee to Protect Journalists protested to the government, and Human Rights Watch described the case as a blow to press freedom.",
+    "status": "convicted",
+    "outcome": "One-year prison sentence that was never served, according to his official biography, which says the court of appeal postponed it.",
+    "court": "Court of first instance, Yerevan; Court of Appeals",
+    "presumption_note": "This was a first-instance conviction under appeal in 2000. He maintained that it was politically motivated.",
+    "key_facts": [
+      "The newspaper was shut down in June 1999",
+      "The Committee to Protect Journalists called it the first criminal libel prosecution of a journalist in post-Soviet Armenia"
+    ],
+    "source_url": [
+      "https://cpj.org/2000/03/attacks-on-the-press-1999-armenia/",
+      "https://www.hrw.org/legacy/wr2k/Eca-01.htm",
+      "https://www.primeminister.am/en/pm-pashinyan"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Conviction over the March 2008 post-election unrest",
+    "period": "2008-2022",
+    "type": "Criminal case (organising mass disorder)",
+    "description": "Ten people died when security forces clashed with opposition protesters in Yerevan on 1 March 2008. Pashinyan, one of the speakers at the rallies, went into hiding and surrendered in July 2009. On 19 January 2010 a Yerevan court sentenced him to seven years in prison for organising mass riots and cleared him of assaulting a police officer. The Court of Appeals upheld the sentence in March 2010 but ruled that he would serve about half of it under an amnesty. He and his party called the case political.",
+    "status": "convicted",
+    "outcome": "Released under a general amnesty on 27 May 2011 after one year and 11 months. On 18 January 2022 the European Court of Human Rights ruled that Armenia had violated his rights to freedom of expression, peaceful assembly, and liberty and security.",
+    "court": "Court of first instance, Yerevan; Court of Appeals; European Court of Human Rights",
+    "presumption_note": "He and his supporters called the charges trumped-up. The European Court of Human Rights later found that the authorities had violated his rights; his own government, as respondent, did not comment on the allegations before that court.",
+    "key_facts": [
+      "Acquitted of assaulting a police officer in 2007",
+      "He sought no financial compensation at the European Court"
+    ],
+    "source_url": [
+      "https://www.azatutyun.am/a/1933625.html",
+      "https://www.azatutyun.am/a/1978658.html",
+      "https://oc-media.org/armenian-pm-wins-case-against-armenia-in-strasbourg-court/",
+      "https://www.primeminister.am/en/pm-pashinyan"
+    ]
+  },
+  {
+    "id": "jus-3",
+    "case": "Civil lawsuits by Samvel Karapetyan for insult and defamation",
+    "period": "2026",
+    "type": "Civil",
+    "description": "Opposition leader Samvel Karapetyan filed three civil lawsuits against Pashinyan in 2026, one for insult over a campaign remark of 29 May and two for defamation over statements in November that he had taken public money and was a robber. He asks for public apologies or retractions and compensation. Pashinyan has filed two lawsuits against Karapetyan over statements about him, and also asks for retractions and compensation.",
+    "status": "ongoing",
+    "outcome": "No ruling reported as of December 2026.",
+    "court": "Armenian civil court (no hearing scheduled as of early December 2026)",
+    "presumption_note": "These are civil claims that no court has ruled on; nothing has been established against either side.",
+    "key_facts": [
+      "The third lawsuit was filed on 30 November 2026",
+      "Compensation sought: 3 million drams for the insult claim and 6 million drams in the latest claim"
+    ],
+    "source_url": [
+      "https://oc-media.org/karapetyan-sues-pashinyan-for-insulting-him-during-campaign/",
+      "https://jam-news.net/karapetyan-pashinyan-legal-battle-opposition-figure-and-prime-minister-file-lawsuits-against-each-other/"
+    ]
+  }
+]

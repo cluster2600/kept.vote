@@ -1,0 +1,77 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Parliamentary election, May 2025 (party leader)",
+    "date": "2025-05-11",
+    "role_sought": "Prime Minister (fourth term)",
+    "result": "Won: 83 of 140 seats for the Socialist Party. The opposition alleged fraud and vote-buying.",
+    "vote_share": "52.1%",
+    "source_url": [
+      "https://www.france24.com/en/europe/20250514-albania-socialist-parliamentary-elections",
+      "https://www.reporter.al/2026/11/24/elisa-spiropali-perjashtohet-nga-grupi-parlamentar-i-ps/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Parliamentary election, April 2021 (party leader)",
+    "date": "2021-04-25",
+    "role_sought": "Prime Minister (third term)",
+    "result": "Won: 74 of 140 seats for the Socialist Party (figures with 98% of ballots counted). The opposition leader alleged massive fraud.",
+    "vote_share": "49%",
+    "source_url": [
+      "https://www.dw.com/en/albania-pm-edi-rama-secures-third-term-for-socialist-party/a-57356202"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Parliamentary election, June 2017 (party leader)",
+    "date": "2017-06-25",
+    "role_sought": "Prime Minister (second term)",
+    "result": "Won: 74 of 140 seats for the Socialist Party (figures with more than 95% of ballots counted), enough to govern without a coalition partner.",
+    "vote_share": "48%",
+    "source_url": [
+      "https://www.dw.com/en/albanias-socialists-win-ruling-majority-in-parliamentary-elections/a-39409376"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Parliamentary election, June 2013 (party leader)",
+    "date": "2013-06",
+    "role_sought": "Prime Minister",
+    "result": "Won: a landslide for the Socialist Party that ended eight years of conservative rule. Rama became prime minister in September 2013.",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-17679574"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Parliamentary election, 2009 (party leader)",
+    "date": "2009",
+    "role_sought": "Prime Minister",
+    "result": "Lost narrowly to Sali Berisha's Democratic Party. The Socialists alleged vote-rigging and demonstrated for a partial recount.",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-17681099"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Local elections in Tirana, 2003 and 2007",
+    "date": "2007",
+    "role_sought": "Mayor of Tirana",
+    "result": "Re-elected in 2003 and again in 2007",
+    "source_url": [
+      "https://ps.al/familja-jone/edi-rama/"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Local election in Tirana, 2000",
+    "date": "2000",
+    "role_sought": "Mayor of Tirana",
+    "result": "Elected, with the support of the Socialist Party",
+    "source_url": [
+      "https://ps.al/familja-jone/edi-rama/",
+      "https://news.bbc.co.uk/1/hi/world/europe/3815985.stm"
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Return 140,000 displaced people to Karabakh and East Zangezur by the end of 2026",
+    "description": "At his inauguration in February 2024 Aliyev said the first phase of the Great Return programme would be completed by the end of 2026, when 140,000 displaced people would have returned to their ancestral lands.",
+    "date_made": "2024-02-14",
+    "category": "Reconstruction and resettlement",
+    "status": "broken",
+    "confidence_score": 0.8,
+    "reasoning": "The commitment had a number and a deadline, the end of December 2026. RFE/RL reported on 20 November 2026, weeks before the deadline, that Baku itself claimed 41,000 returns, a figure it could not verify independently. That is less than a third of the target. Large-scale construction has taken place; an academic interviewed by RFE/RL cited landmines and social factors among the reasons for the gap.",
+    "key_evidence": [
+      "Target set by Aliyev in February 2024: 140,000 people returned by the end of 2026",
+      "Official figure reported on 20 November 2026: 41,000 people returned",
+      "In an interview in January 2026 Aliyev said that 70,000 people already lived there, not all of them displaced people, and that 120,000 to 140,000 'may live and work there' by the end of the year"
+    ],
+    "source_url": [
+      "https://president.az/en/articles/view/64527",
+      "https://www.rferl.org/a/nagorno-karabakh-satellite-images-massive-development-few-people/33901996.html",
+      "https://president.az/en/articles/view/71213"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://president.az/en/articles/view/64527",
+      "outcome": "https://www.rferl.org/a/nagorno-karabakh-satellite-images-massive-development-few-people/33901996.html"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Create the Zangezur corridor to Nakhchivan",
+    "description": "In a televised interview in April 2021 Aliyev said Azerbaijan was implementing the Zangezur corridor, a land link to its Nakhchivan exclave through southern Armenia, 'whether Armenia likes it or not', and would otherwise enforce it.",
+    "date_made": "2021-04-20",
+    "category": "Transport and foreign policy",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "A route through Armenia, the Trump Route for International Peace and Prosperity (TRIPP), emerged from the agreement signed at the White House in August 2025. In January 2026 Aliyev presented it as the Zangezur corridor under a possibly different name. It is to be developed by a US-Armenian company and to preserve Armenia's sovereignty and jurisdiction, so it was agreed rather than enforced. In September 2026 RFE/RL reported that no construction had begun and feasibility studies were still under way.",
+    "key_evidence": [
+      "The August 2025 White House agreement provides for transit between mainland Azerbaijan and Nakhchivan through Armenian territory",
+      "As of 24 September 2026 no construction had begun on the route",
+      "A further declaration on the route was signed on the occasion of the G20 summit in December 2026"
+    ],
+    "source_url": [
+      "https://president.az/en/articles/view/51216",
+      "https://www.rferl.org/a/tripp-armenia-azerbaijan-us-investment-transit-corridor/33863442.html",
+      "https://president.az/en/articles/view/75189",
+      "https://president.az/en/articles/view/71213"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://president.az/en/articles/view/51216",
+      "outcome": "https://www.rferl.org/a/tripp-armenia-azerbaijan-us-investment-transit-corridor/33863442.html"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Sue Russia in international courts over the Azerbaijan Airlines crash",
+    "description": "In July 2025 Aliyev announced that Azerbaijan was preparing lawsuits in international courts against Russia over the December 2024 crash of an Azerbaijan Airlines plane that killed 38 people. He demanded an admission of guilt, prosecution of those responsible and compensation.",
+    "date_made": "2025-07-19",
+    "category": "Justice and foreign policy",
+    "status": "compromise",
+    "confidence_score": 0.7,
+    "reasoning": "The dispute was settled between the two governments; the report on the settlement mentions no lawsuit. In a joint statement of 15 April 2026 the two foreign ministries announced a settlement including compensation and acknowledged an unintentional strike by an air defence system in Russian airspace. Acknowledgement and compensation, two of Aliyev's demands, were thus met at least in part; the report does not mention any prosecution, and the financial terms were not disclosed.",
+    "key_evidence": [
+      "Joint statement of 15 April 2026 announced an 'appropriate settlement, including the payment of compensation'",
+      "The statement acknowledged an 'unintentional strike by an air defense system in Russian airspace'",
+      "Neither side disclosed the financial terms"
+    ],
+    "source_url": [
+      "https://www.euronews.com/2025/07/20/azerbaijan-to-file-international-lawsuits-against-russia-over-aktau-plane-crash-president-",
+      "https://www.themoscowtimes.com/2026/04/15/russia-agrees-to-pay-damages-for-azerbaijan-plane-crash-that-killed-38-a92509"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.euronews.com/2025/07/20/azerbaijan-to-file-international-lawsuits-against-russia-over-aktau-plane-crash-president-",
+      "outcome": "https://www.themoscowtimes.com/2026/04/15/russia-agrees-to-pay-damages-for-azerbaijan-plane-crash-that-killed-38-a92509"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Create about 5,000 MW of renewable energy capacity by the end of 2030",
+    "description": "At his inauguration in February 2024 Aliyev said that, according to government plans, about 5,000 megawatts of renewable energy, mainly solar, wind and hydropower, should be created in Azerbaijan by the end of 2030.",
+    "date_made": "2024-02-14",
+    "category": "Energy",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "The deadline is the end of 2030. According to the presidential website, the 445 MW Bilasuvar solar plant opened on 24 December 2026 and raised total renewable capacity to 2,615 MW; this is all installed capacity, not only what was added since the speech. The state electricity company says green energy supplied 20.8% of the electricity it generated in 2026. These are official figures.",
+    "key_evidence": [
+      "Installed renewable capacity of 2,615 MW after the Bilasuvar plant opened in December 2026 (official figure)",
+      "Installed solar capacity of 826.9 MW (official figure)",
+      "Share of green energy in 2026 electricity generation: 20.8%, according to the state company Azerenerji"
+    ],
+    "source_url": [
+      "https://president.az/en/articles/view/64527",
+      "https://president.az/en/articles/view/75423",
+      "https://report.az/en/energy/green-energy-accounts-for-nearly-21-of-azerbaijan-s-power-generation"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://president.az/en/articles/view/64527",
+      "outcome": "https://president.az/en/articles/view/75423"
+    }
+  }
+]

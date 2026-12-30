@@ -1,0 +1,125 @@
+[
+  {
+    "id": "prom-1",
+    "title": "New homes within 2020 for everyone made homeless by the 2019 earthquake",
+    "description": "After the earthquake of 26 November 2019, Rama promised that reconstruction would be completed within 2020. On 30 December 2019 he said all those living in villages must be in their new homes within 2020.",
+    "date_made": "2019-12-30",
+    "category": "Housing",
+    "status": "broken",
+    "confidence_score": 0.93,
+    "reasoning": "The deadline was missed. Two years after the earthquake about 1,400 families had received keys, and the government put the end of the works in 2022. A Tirana municipality document lists 463 families still waiting for housing in December 2025. The government blamed the pandemic for early delays. In 2026 Rama called the reconstruction a success story and put the delay in Tirana down to the lack of leadership at city hall.",
+    "key_evidence": [
+      "November 2021: about 1,400 families had received keys, against a promise to finish in 2020",
+      "December 2025: 463 families affected by the earthquake still waiting for housing in Tirana",
+      "November 2026: BIRN reported that the programme still had no clear end date"
+    ],
+    "source_url": [
+      "https://shqiptarja.com/lajm/2-vite-nga-termeti-1400-familje-futen-ne-shtepite-e-reja-u-premtua-te-mbyllej-ne-2020-rindertimi-perfundon-ne-2022",
+      "https://www.reporter.al/2026/11/24/programi-i-rindertimit-zvarritet-per-vdekje-ne-bashkine-e-tiranes/",
+      "https://faktoje.al/parate-e-rindertimit-mbaruan-por-mijera-banore-ende-presin-celesat-e-shtepise/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://shqiptarja.com/lajm/2-vite-nga-termeti-1400-familje-futen-ne-shtepite-e-reja-u-premtua-te-mbyllej-ne-2020-rindertimi-perfundon-ne-2022",
+      "outcome": "https://www.reporter.al/2026/11/24/programi-i-rindertimit-zvarritet-per-vdekje-ne-bashkine-e-tiranes/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Zero tax on basic food",
+    "description": "In the 2013 campaign, as candidate for prime minister, Rama said families would no longer pay 20% tax on bread, milk, eggs, oil, flour and rice, and that food tax would be cut to zero. According to the fact-checker Faktoje, he undertook to answer for it if it was not done within four years.",
+    "date_made": "2013",
+    "category": "Taxation",
+    "status": "broken",
+    "confidence_score": 0.8,
+    "reasoning": "The zero rate was never introduced, and the four-year period ended in 2017. In November 2026 parliament approved in principle a 2027 tax package cutting VAT on 54 basic food products from 20% to 6% while raising the standard rate to 21%. Faktoje rated the promise as not kept in February 2024 and, because of the proposed partial cut, as partly kept in October 2026; it is rated broken here because both the rate and the deadline promised were missed.",
+    "key_evidence": [
+      "Faktoje, October 2026: the 2013 promise was not fulfilled for more than a decade",
+      "18 November 2026: cut from 20% to 6% for 54 food products approved in principle for 2027, not zero"
+    ],
+    "source_url": [
+      "https://faktoje.al/si-u-harrua-premtimi-per-heqjen-e-tvsh-se/",
+      "https://www.reporter.al/2026/11/20/fmn-kundershton-uljen-e-tvsh-se-per-ushqimet-dhe-heqjen-e-takses-se-qarkullimit/",
+      "https://faktoje.al/lista-tvsh-per-ushqimet-ulet-nga-20-ne-6-por-rritet-per-turizmin/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://faktoje.al/si-u-harrua-premtimi-per-heqjen-e-tvsh-se/",
+      "outcome": "https://faktoje.al/lista-tvsh-per-ushqimet-ulet-nga-20-ne-6-por-rritet-per-turizmin/"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Average public-sector pay of 900 euros by 2024",
+    "description": "In March 2023, before the local elections, Rama announced a pay plan intended to bring the average wage in the public sector to 900 euros a month within 2024.",
+    "date_made": "2023-03",
+    "category": "Wages",
+    "status": "kept",
+    "confidence_score": 0.75,
+    "reasoning": "The statistics institute INSTAT reported an average public-sector wage of 96,856 lek in the third quarter of 2024, or 987 euros at the exchange rate of the time. The target was met in euros. Economists quoted by Faktoje noted that the fall of the euro against the lek helped: at the rate in force when the plan was announced, the same wage would have been 857 euros, and the average stayed below the 102,000 lek that Faktoje gave as the goal in 2023.",
+    "key_evidence": [
+      "Starting point at the end of 2022: about 70,000 lek (620 euros)",
+      "Third quarter of 2024: 96,856 lek (987 euros at the current rate, 857 euros at the 2023 rate)"
+    ],
+    "source_url": [
+      "https://faktoje.al/rritja-e-pages-mesatare-shqiperia-ne-gare-per-tiu-afruar-rajonit/",
+      "https://faktoje.al/propaganda-me-pagen-900-euro-ne-shtet/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://faktoje.al/rritja-e-pages-mesatare-shqiperia-ne-gare-per-tiu-afruar-rajonit/",
+      "outcome": "https://faktoje.al/propaganda-me-pagen-900-euro-ne-shtet/"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Start building Vlora airport by June 2018",
+    "description": "On 17 January 2018 Rama wrote that the government had the formal request for Vlora airport and that the building site would open by June.",
+    "date_made": "2018-01-17",
+    "category": "Infrastructure",
+    "status": "broken",
+    "confidence_score": 0.88,
+    "reasoning": "Works did not start in 2018. The negotiation with the first bidders did not lead to a building site that year; a concession was signed with another consortium in April 2021 and works began on 28 November 2021. Later opening dates in 2025 and spring 2026 were also missed, and in August 2026 the infrastructure ministry said it had started proceedings to end the concession contract.",
+    "key_evidence": [
+      "Works began on 28 November 2021, more than three years after the date announced",
+      "August 2026: the airport was not operating and the ministry had begun steps to terminate the contract"
+    ],
+    "source_url": [
+      "https://faktoje.al/projekti-per-aeroportin-e-vlores-shtyn-fluturimin-per-vitin-tjeter/",
+      "https://faktoje.al/mallkimi-i-parandjere-i-rames-aeroporti-i-vlores-drejt-arbitrazhit/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://faktoje.al/projekti-per-aeroportin-e-vlores-shtyn-fluturimin-per-vitin-tjeter/",
+      "outcome": "https://faktoje.al/mallkimi-i-parandjere-i-rames-aeroporti-i-vlores-drejt-arbitrazhit/"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Shut down TikTok for at least a year",
+    "description": "On 21 December 2024, after a 14-year-old was stabbed to death in a fight that had started on social media, Rama announced that the government would shut down TikTok for at least one year from 2025.",
+    "date_made": "2024-12-21",
+    "category": "Digital policy",
+    "status": "compromise",
+    "confidence_score": 0.8,
+    "reasoning": "The government blocked the app in March 2025 and lifted the block in early February 2026, so it lasted almost a year and not the full year announced. Users could still reach the app through VPNs. In March 2026 the Constitutional Court ruled that the ban had restricted freedom of expression and of the press. Rama said TikTok was reopened because the company had taken additional measures as a result of the ban.",
+    "key_evidence": [
+      "Blocked in March 2025, block suspended in early February 2026",
+      "11 March 2026: Constitutional Court ruled that the ban violated freedom of expression and press freedom"
+    ],
+    "source_url": [
+      "https://www.france24.com/en/europe/20241221-albania-to-shut-down-tiktok-for-one-year-after-fatal-school-stabbing",
+      "https://www.france24.com/en/live-news/20260311-albania-tiktok-ban-violated-free-speech-court-rules"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.france24.com/en/europe/20241221-albania-to-shut-down-tiktok-for-one-year-after-fatal-school-stabbing",
+      "outcome": "https://www.france24.com/en/live-news/20260311-albania-tiktok-ban-violated-free-speech-court-rules"
+    }
+  }
+]

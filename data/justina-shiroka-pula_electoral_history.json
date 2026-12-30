@@ -1,0 +1,25 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2026 presidential election (indirect, by the Assembly)",
+    "date": "2026-10-06",
+    "role_sought": "President of the Republic of Kosovo",
+    "result": "Elected",
+    "vote_share": "81 votes in the 120-seat Assembly; 1 for Eliza Hoxha, 2 invalid",
+    "source_url": [
+      "https://president-ksgov.net/justina-shiroka-pula-zgjedhet-presidente-e-republikes-se-kosoves/",
+      "https://prishtinainsight.com/kosovo-elects-president-dodging-new-political-deadlock/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2010 parliamentary election",
+    "date": "2010-12",
+    "role_sought": "Member of the Assembly (PDK)",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://www.cidob.org/lider-politico/justina-shiroka-pula"
+    ]
+  }
+]

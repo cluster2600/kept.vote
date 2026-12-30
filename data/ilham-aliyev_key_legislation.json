@@ -1,0 +1,56 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Constitutional referendum removing the presidential term limit",
+    "year": "2009",
+    "area": "Constitution",
+    "description": "In December 2008 parliament voted 100 to 7 to hold a referendum on 18 March 2009 on constitutional amendments, including the removal of the two-term limit for the president. The limit was abolished, which allowed Aliyev to stand again in 2013. A senior ruling-party official said the number of terms was not a question of democracy; the BBC described the referendum as controversial.",
+    "source_url": [
+      "https://www.rferl.org/a/Azerbaijani_Parliament_Approves_Referendum_On_Presidential_Term_Limit/1364057.html",
+      "https://www.bbc.co.uk/news/world-europe-24474753"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Constitutional referendum on a seven-year term and vice-presidents",
+    "year": "2016",
+    "area": "Constitution",
+    "description": "The September 2016 referendum organised by Aliyev extended the presidential term from five to seven years and created vice-presidential posts whose holders are appointed and dismissed by the president.",
+    "source_url": [
+      "https://www.bbc.co.uk/news/world-europe-39037943",
+      "https://www.rferl.org/a/azerbaijan-referendums-constitutional-changes-aliyev/28012681.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Law on Media",
+    "year": "2022",
+    "area": "Media",
+    "description": "Drafted on the president's instruction, passed by parliament on 30 December 2021 and signed by Aliyev in February 2022. It created a single register of media and journalists and barred local media from receiving foreign funding. Reporters Without Borders and local journalists criticised it. Aliyev has defended the ban on foreign funding of media as a way of strengthening the country's independence.",
+    "source_url": [
+      "https://www.bbc.com/russian/news-60216605",
+      "https://www.bbc.com/russian/articles/cgrx0xdkrkno"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Nagorno-Karabakh ceasefire statement with Armenia and Russia",
+    "year": "2020",
+    "area": "Foreign policy and defence",
+    "description": "Signed in November 2020 by Aliyev, Russian President Vladimir Putin and Armenia's prime minister, it ended the 2020 war. Azerbaijan kept the areas of Nagorno-Karabakh it had taken, Armenia agreed to withdraw from adjacent areas, and Russian peacekeepers were deployed.",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-54882564"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Washington joint declaration with Armenia",
+    "year": "2025",
+    "area": "Foreign policy",
+    "description": "In August 2025 Aliyev and Armenian Prime Minister Nikol Pashinyan signed a US-brokered joint declaration at the White House aimed at ending the conflict and opening transport links, including a route through Armenia to the Nakhchivan exclave. The text of a peace treaty was agreed in March 2025, but as of December 2026 a final agreement had not been completed.",
+    "source_url": [
+      "https://www.rferl.org/a/tripp-armenia-azerbaijan-us-investment-transit-corridor/33863442.html",
+      "https://www.rferl.org/a/trump-deepens-us-ties-with-azerbaijan-raising-regional-stakes/33908948.html"
+    ]
+  }
+]

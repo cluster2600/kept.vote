@@ -1,0 +1,94 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Parliamentary by-election, Yerevan constituency",
+    "date": "2010-01-10",
+    "role_sought": "Member of the National Assembly",
+    "result": "Not elected",
+    "vote_share": "37.5% (preliminary; he called the vote fraudulent)",
+    "source_url": [
+      "https://www.azatutyun.am/a/1926583.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Parliamentary election 2012 (Armenian National Congress list)",
+    "date": "2012",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://www.primeminister.am/en/pm-pashinyan"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Parliamentary election 2017 (Yelk bloc)",
+    "date": "2017-04-02",
+    "role_sought": "Member of the National Assembly",
+    "result": "Elected",
+    "vote_share": "",
+    "source_url": [
+      "https://www.primeminister.am/en/pm-pashinyan"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Vote in the National Assembly for prime minister (first vote)",
+    "date": "2018-05-01",
+    "role_sought": "Prime Minister",
+    "result": "Not elected",
+    "vote_share": "8 votes short of the 53 needed",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-43969592"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Vote in the National Assembly for prime minister (second vote)",
+    "date": "2018-05-08",
+    "role_sought": "Prime Minister",
+    "result": "Elected",
+    "vote_share": "59 of 105 members",
+    "source_url": [
+      "https://www.azatutyun.am/a/29214870.html"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Early parliamentary election 2018 (My Step Alliance)",
+    "date": "2018-12-09",
+    "role_sought": "Prime Minister",
+    "result": "First place; appointed Prime Minister",
+    "vote_share": "70.4%",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-46502681",
+      "https://www.primeminister.am/en/pm-pashinyan"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Early parliamentary election 2021 (Civil Contract)",
+    "date": "2021-06-20",
+    "role_sought": "Prime Minister",
+    "result": "First place; appointed Prime Minister",
+    "vote_share": "53.91%",
+    "source_url": [
+      "https://www.primeminister.am/en/pm-pashinyan",
+      "https://www.bbc.com/news/world-europe-57549208"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "Parliamentary election 2026 (Civil Contract)",
+    "date": "2026-06-07",
+    "role_sought": "Prime Minister",
+    "result": "First place, 64 seats; appointed Prime Minister",
+    "vote_share": "49.8% (49.7% in his official biography)",
+    "source_url": [
+      "https://www.bbc.com/news/articles/cvgel990n51o",
+      "https://www.elections.am/News/Item/2024",
+      "https://www.primeminister.am/en/pm-pashinyan"
+    ]
+  }
+]

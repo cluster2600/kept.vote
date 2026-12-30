@@ -1,0 +1,93 @@
+[
+  {
+    "id": "work-1",
+    "role": "Various posts",
+    "organization": "International Computer Club (Международный компьютерный клуб)",
+    "start_date": "1992",
+    "end_date": "1998",
+    "description": "Held various posts at this organisation before entering government service.",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Deputy head",
+    "organization": "State Tax Service of Russia (Государственная налоговая служба)",
+    "start_date": "1998",
+    "end_date": "1999",
+    "description": "Deputy head of the federal tax administration.",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Deputy Minister for Taxes and Levies",
+    "organization": "Government of the Russian Federation",
+    "start_date": "1999",
+    "end_date": "2004",
+    "description": "Deputy Minister of the Russian Federation for Taxes and Levies.",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Head",
+    "organization": "Federal Agency for the Real Estate Cadastre (Федеральное агентство кадастра объектов недвижимости)",
+    "start_date": "2004",
+    "end_date": "2006",
+    "description": "Headed the federal agency in charge of the real-estate cadastre.",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Head",
+    "organization": "Federal Agency for the Management of Special Economic Zones",
+    "start_date": "2007",
+    "end_date": "2008",
+    "description": "Headed the federal agency managing special economic zones.",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "President",
+    "organization": "UFG group of companies (OFG Invest)",
+    "start_date": "2008",
+    "end_date": "2010",
+    "description": "Worked in the private sector as president of an investment group.",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Head of the Federal Tax Service",
+    "organization": "Federal Tax Service of Russia (Федеральная налоговая служба)",
+    "start_date": "2010",
+    "end_date": "2020-01",
+    "description": "Headed the tax service for ten years, until his appointment as prime minister.",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/",
+      "https://www.rferl.org/a/russia-government-resigning-medvedev-putin/30378991.html"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Prime Minister of the Russian Federation",
+    "organization": "Government of the Russian Federation",
+    "start_date": "2020-01-16",
+    "end_date": null,
+    "description": "Appointed by President Vladimir Putin on 16 January 2020 after the resignation of Dmitry Medvedev's cabinet; the State Duma approved him with 383 votes, none against and 41 abstentions. Reappointed on 10 May 2024: 375 of the 432 deputies present voted in favour and 57 abstained, a vote RFE/RL described as seen as a formality. The prime minister is not elected by popular vote.",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/",
+      "https://www.france24.com/en/20200116-russia-putin-mishustin-mikhail-pm-prime-minister-duma-medvedev-tax",
+      "https://www.rferl.org/a/putin-mishustin-prime-minister-russia/32940834.html"
+    ]
+  }
+]

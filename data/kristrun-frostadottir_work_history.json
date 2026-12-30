@@ -1,0 +1,60 @@
+[
+  {
+    "id": "work-1",
+    "role": "Prime Minister (Forsætisráðherra)",
+    "organization": "Government of Iceland",
+    "start_date": "2024-12-21",
+    "end_date": null,
+    "description": "Heads a three-party coalition of the Social Democratic Alliance, the Liberal Reform Party and the People's Party, appointed at a State Council meeting on 21 December 2024. The number of ministers went from twelve to eleven.",
+    "source_url": [
+      "https://www.government.is/ministries/prime-ministers-office/prime-minister/",
+      "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/21/Fyrsta-raduneyti-Kristrunar-Frostadottur-skipad/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Party leader (Formaður)",
+    "organization": "Social Democratic Alliance (Samfylkingin)",
+    "start_date": "2022-10-28",
+    "end_date": null,
+    "description": "Elected leader at the party congress as the only candidate, succeeding Logi Einarsson. She was again the only candidate for the post ahead of the April 2025 congress.",
+    "source_url": [
+      "https://heimildin.is/c8kxb/kristrun-frostadottir-ordin-formadur-samfylkingarinnar/",
+      "https://www.visir.is/g/20252711644d/kristrun-ein-i-frambodi-til-formanns"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member of Parliament (Alþingismaður)",
+    "organization": "Althingi",
+    "start_date": "2021-09",
+    "end_date": null,
+    "description": "First elected in 2021 for the Reykjavík South constituency. Sat on the Budget Committee and the Economic Affairs and Trade Committee before becoming Prime Minister.",
+    "source_url": [
+      "https://www.government.is/ministries/prime-ministers-office/prime-minister/"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Chief economist",
+    "organization": "Kvika bank",
+    "start_date": "2018",
+    "end_date": "2021",
+    "description": "Chief economist of the bank before standing for parliament. The end year follows Vísir; her official English biography gives 2018-2022. She had earlier been chief economist at the Icelandic Chamber of Commerce.",
+    "source_url": [
+      "https://www.visir.is/g/20232434128d/greiddi-sina-skatta-af-hundrad-milljona-krona-hagnadi",
+      "https://www.government.is/ministries/prime-ministers-office/prime-minister/"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Analyst",
+    "organization": "Morgan Stanley (New York and London)",
+    "start_date": "2015",
+    "end_date": "2017",
+    "description": "Worked as an analyst at the investment bank. Her official biography also lists earlier work at the Icelandic Central Bank, Arion Bank and the business newspaper Viðskiptablaðið.",
+    "source_url": [
+      "https://www.government.is/ministries/prime-ministers-office/prime-minister/"
+    ]
+  }
+]

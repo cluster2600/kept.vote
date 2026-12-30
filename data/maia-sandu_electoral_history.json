@@ -1,0 +1,48 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2024 presidential election (runoff, 3 November 2024)",
+    "date": "2024-11",
+    "role_sought": "President of the Republic of Moldova",
+    "result": "Elected",
+    "vote_share": "55.33%",
+    "source_url": [
+      "https://www.france24.com/en/live-news/20241104-eu-hails-re-election-of-pro-eu-maia-sandu-in-tense-moldova-vote"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2020 presidential election (runoff, 15 November 2020)",
+    "date": "2020-11",
+    "role_sought": "President of the Republic of Moldova",
+    "result": "Elected",
+    "vote_share": "57.75%",
+    "source_url": [
+      "https://www.politico.eu/article/pro-eu-sandu-takes-moldova-presidency-in-landslide/"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "2019 parliamentary election (24 February 2019)",
+    "date": "2019-02",
+    "role_sought": "Member of Parliament",
+    "result": "Elected",
+    "vote_share": "ACUM bloc: 26 of 101 seats",
+    "source_url": [
+      "https://www.rferl.org/a/moldova-constitutional-court-confirms-parliament-elections/29812890.html",
+      "https://presedinte.md/eng/biography"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "2016 presidential election (runoff, 13 November 2016)",
+    "date": "2016-11",
+    "role_sought": "President of the Republic of Moldova",
+    "result": "Not elected",
+    "vote_share": "Lost the runoff to Igor Dodon by just over 4 percentage points",
+    "source_url": [
+      "https://www.europalibera.md/a/30905765.html",
+      "https://www.rferl.org/a/moldovana-face-critical-choice-in-presidential-run-off/28112323.html"
+    ]
+  }
+]

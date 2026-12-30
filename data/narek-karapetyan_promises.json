@@ -1,0 +1,54 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Contest the autumn 2026 local elections",
+    "description": "After the June 2026 election he told voters that the contest with the government would continue in the communities in the autumn. On 15 September 2026, as faction leader, he said Strong Armenia would \"of course\" take part in the local elections.",
+    "date_made": "2026-09-15",
+    "category": "Elections",
+    "status": "compromise",
+    "confidence_score": 0.75,
+    "reasoning": "Strong Armenia did stand in the 25 October 2026 local elections, but in only one of the 19 communities that voted, Stepanavan, where it came third with about 20%. RFE/RL's Armenian service described this as a retreat from the pledge. Senior members of the alliance said that arrests of its activists and of its mayoral candidate before the vote had weighed on the result.",
+    "key_evidence": [
+      "15 September 2026: \"Of course we will take part\", with details to follow within days",
+      "25 October 2026: the alliance ran only in the Stepanavan community, out of 19",
+      "It finished third there with about 20 percent of the vote"
+    ],
+    "source_url": [
+      "https://www.azatutyun.am/a/ouzhegh-hayastany-kmasnaktsi-tim-yntroutyounnerin/33856769.html",
+      "https://www.azatutyun.am/a/33884656.html",
+      "https://www.azatutyun.am/a/33860440.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.azatutyun.am/a/ouzhegh-hayastany-kmasnaktsi-tim-yntroutyounnerin/33856769.html",
+      "outcome": "https://www.azatutyun.am/a/33884656.html"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Not vote to put a new constitution to a referendum",
+    "description": "On 23 October 2026 he said Strong Armenia would not change its refusal to support the government's planned new constitution, even if more of its members were arrested. A two-thirds majority in parliament is needed to call the referendum, and the ruling party does not have it.",
+    "date_made": "2026-10-23",
+    "category": "Constitution",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "The position has held so far. On 16 December 2026 all 41 opposition members of parliament, his faction included, signed a declaration not to vote for sending the draft to a referendum, and the ruling party remained six votes short. The draft had not come to a vote in the reports consulted, so the pledge is still open. Prime Minister Nikol Pashinyan calls the signatories \"parties of war\" and says rejecting the new constitution could lead to another war with Azerbaijan.",
+    "key_evidence": [
+      "23 October 2026: he said the alliance would not change its stance even if more members were arrested",
+      "16 December 2026: all 41 opposition members of parliament signed the declaration",
+      "The ruling Civil Contract party lacked six votes for the required two-thirds"
+    ],
+    "source_url": [
+      "https://www.azatutyun.am/a/33883164.html",
+      "https://www.azatutyun.am/a/33922263.html",
+      "https://oc-media.org/armenian-opposition-signs-declaration-vowing-not-to-vote-for-constitution-referendum/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.azatutyun.am/a/33883164.html",
+      "outcome": "https://www.azatutyun.am/a/33922263.html"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Questions about declared wealth and real estate",
+    "period": "2020",
+    "category": "Transparency",
+    "description": "After his appointment in January 2020, several media outlets and the opposition politician Alexei Navalny questioned the origin of the income and real estate of Mishustin and his relatives. Navalny said they owned property worth about 2.8 billion roubles and alleged corruption. RFE/RL reported total declared income for him and his wife of slightly more than 1 billion roubles over ten years, and wrote at the time that he had not commented on the reports. Kommersant explained his income by business earnings placed in long-term deposits, and the investment company UFG, in a reply published by RBC, said he had earned 33.5 million dollars as a partner there in 2008-2010.",
+    "status": "no_charges",
+    "key_facts": [
+      "Reports by Proekt and the BBC on the family's real estate were cited by RFE/RL in January 2020.",
+      "28 January 2020: Navalny's organisation lists property it values at 2.78 billion roubles.",
+      "February 2020: Vedomosti reports UFG's statement on the 33.5 million dollars.",
+      "The reports consulted mention no charge against him."
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/critics-want-answers-about-source-of-russian-pm-mishustin-wealth/30396742.html",
+      "https://www.themoscowtimes.com/2020/01/29/russian-pm-mishustin-and-family-own-45m-in-property-navalny-a69072",
+      "https://www.vedomosti.ru/politics/articles/2020/02/20/823466-upravlyayuschii-za-mln-sovladeltsem",
+      "https://meduza.io/en/feature/2020/01/17/premier-technocrat"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "International sanctions over the war in Ukraine",
+    "period": "2022-present",
+    "category": "Sanctions",
+    "description": "At the Security Council meeting of 21 February 2022, three days before the full-scale invasion of Ukraine, Mishustin said Russia should get its position across and, if there was no progress, recognise the self-proclaimed Donetsk and Luhansk republics. In April 2022 the US Treasury sanctioned him as a member of that council, noting that Australia, Canada, the European Union, New Zealand and the United Kingdom had also sanctioned him. In December 2026 Mishustin said that what he called unprecedented sanctions pressure on Russia had not succeeded that year.",
+    "status": "political",
+    "key_facts": [
+      "21 February 2022: Mishustin tells the Security Council the government had been preparing for months for a possible response to recognition.",
+      "April 2022: US sanctions.",
+      "25 December 2026: Mishustin tells President Putin that the sanctions pressure did not achieve its aims."
+    ],
+    "source_url": [
+      "http://en.kremlin.ru/events/president/news/67825",
+      "https://home.treasury.gov/news/press-releases/jy0705",
+      "https://www.interfax.ru/russia/1138949"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Withdrawal from the European convention against torture",
+    "period": "2025-2026",
+    "category": "Human rights",
+    "description": "In August 2025 Mishustin signed a decree proposing that Russia leave the European Convention for the Prevention of Torture, which allows inspections of places of detention. The rights group Crew Against Torture said the decision deprived prisoners of the last formal international protections. The explanatory note to the bill said Russia could no longer take full part because the Council of Europe had blocked the appointment of a new Russian member of the monitoring committee. President Putin signed the law on 29 September 2025 and the withdrawal took effect on 1 November 2026.",
+    "status": "political",
+    "key_facts": [
+      "Russia had ratified the convention in 1998.",
+      "Russia permitted publication of only four of the monitoring committee's visit reports, according to the Council of Europe.",
+      "A Federation Council committee said Moscow continued to follow other human rights instruments."
+    ],
+    "source_url": [
+      "https://www.themoscowtimes.com/2025/08/26/russia-to-quit-europes-anti-torture-convention-a90350",
+      "https://www.vedomosti.ru/politics/news/2025/09/29/1142802-putin-podpisal",
+      "https://www.themoscowtimes.com/2026/11/02/russia-officially-withdraws-from-europes-anti-torture-convention-a94156"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Dispute over the 2026 tax increase and small businesses",
+    "period": "2025-2026",
+    "category": "Economy",
+    "description": "Entrepreneurs and business lobbies warned in autumn 2025 that lowering the VAT threshold could force thousands of small firms to close or go into the shadow economy. Mishustin announced a slower schedule. In April 2026 half of the small businesses surveyed by the Center for Strategic Research said they were no longer profitable, RBC reported; respondents named weak demand, rising costs and high borrowing rates as the main obstacles. Mishustin had told the State Duma in February 2026 that the tax decisions were difficult but necessary for defence, social policy and the regions.",
+    "status": "political",
+    "key_facts": [
+      "1 January 2026: VAT rises to 22% and firms with revenue above 20 million roubles become liable; the threshold had been 60 million.",
+      "June 2026: the State Duma votes to freeze the threshold through 2029."
+    ],
+    "source_url": [
+      "https://www.themoscowtimes.com/2025/11/06/russia-to-slow-vat-threshold-cut-for-small-businesses-after-backlash-a91068",
+      "https://www.themoscowtimes.com/2026/04/28/russias-small-businesses-slide-into-losses-after-tax-hikes-surveys-show-a92621",
+      "https://expert.ru/obshchestvo/mikhail-mishustin-otchitalsya-o-rabote-pravitelstva-za-2025-god-glavnoe",
+      "https://www.themoscowtimes.com/2026/06/24/state-duma-passes-bill-delaying-vat-tax-hikes-for-small-businesses-a93087"
+    ]
+  }
+]

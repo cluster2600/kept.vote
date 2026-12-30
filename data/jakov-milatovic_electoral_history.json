@@ -1,0 +1,35 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Presidential election, run-off",
+    "date": "2023-04",
+    "role_sought": "President of Montenegro",
+    "result": "Elected",
+    "vote_share": "58.88%",
+    "source_url": [
+      "https://www.antenam.net/clanak/282173-dik-utvrdio-rezultate-milatovicu-58-88-odsto-glasova-djukanovicu-41-12-odsto"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Presidential election, first round",
+    "date": "2023-03",
+    "role_sought": "President of Montenegro",
+    "result": "Qualified for the run-off",
+    "vote_share": "28.9%",
+    "source_url": [
+      "https://www.aa.com.tr/ba/balkan/biografija-jakova-milatovi%C4%87a-magistrirao-na-oksfordu-bio-dio-vlade-zdravka-krivokapi%C4%87a/2861867"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Podgorica local election (head of the PES list)",
+    "date": "2022-10",
+    "role_sought": "Councillor, Podgorica City Assembly",
+    "result": "Elected councillor; the second name on the list, Olivera Injac, became mayor",
+    "vote_share": "",
+    "source_url": [
+      "https://n1info.rs/region/milatovic-podneo-ostavku-na-mesto-odbornika-u-podgorickoj-skupstini/"
+    ]
+  }
+]

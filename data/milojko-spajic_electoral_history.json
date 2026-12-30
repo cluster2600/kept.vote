@@ -1,0 +1,25 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Presidential election 2023",
+    "date": "2023",
+    "role_sought": "President of Montenegro",
+    "result": "Candidacy not confirmed by the State Election Commission (18 February 2023)",
+    "vote_share": "",
+    "source_url": [
+      "https://www.danas.rs/svet/region/crna-gora-dik-nije-prihvatio-kandidaturu-milojka-spajica/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Parliamentary election 2023 (head of the PES list)",
+    "date": "2023-06",
+    "role_sought": "Member of Parliament / Prime Minister",
+    "result": "List placed first, 24 of 81 seats",
+    "vote_share": "25.55% (provisional results)",
+    "source_url": [
+      "https://www.slobodnaevropa.org/a/izbori-crna-gora-mandati-evropa-sad/32456158.html",
+      "https://www.vijesti.me/vijesti/politika/654015/pokret-evropa-sad-ide-samostalno-na-izbore-spajic-nosilac-liste"
+    ]
+  }
+]

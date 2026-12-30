@@ -1,0 +1,75 @@
+[
+  {
+    "id": "work-1",
+    "role": "Chairman (Kryetar)",
+    "organization": "Democratic Party of Albania (Partia Demokratike)",
+    "start_date": "2022-05",
+    "end_date": null,
+    "description": "Returned to the leadership through a vote that his wing of the party set for 22 May 2022. A rival wing disputed his authority until the Court of Appeal ruled in favour of his side in June 2024. Re-elected on 23 May 2026.",
+    "source_url": [
+      "https://euronews.al/en/new-dp-leader-to-be-elected-on-may-22/",
+      "https://exit.al/en/2022/07/22/sali-berisha-declared-persona-non-grata-by-uk/",
+      "https://euronews.al/en/appeals-court-gives-democratic-partys-seal-to-former-pm-sali-berisha/",
+      "https://euronews.al/en/berisha-meets-us-lawmakers-in-washington-with-talks-focused-on-albanias-political-situation/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of Parliament (Deputet)",
+    "organization": "Parliament of Albania (Kuvendi i Shqipërisë)",
+    "start_date": "2021-09",
+    "end_date": null,
+    "description": "Took a seat in the parliament elected in 2021 and was re-elected afterwards. He first won a seat in the 1991 election.",
+    "source_url": [
+      "https://www.dw.com/sq/tiran%C3%AB-basha-p%C3%ABrjashton-berish%C3%ABn-nga-grupi-parlamentar-i-pd/a-59139193",
+      "https://www.yahoo.com/news/albanian-court-begins-corruption-trial-092112855.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Prime Minister (Kryeministër)",
+    "organization": "Government of Albania",
+    "start_date": "2005-09",
+    "end_date": "2013-09",
+    "description": "Led two coalition governments, sworn in after the 2005 and 2009 parliamentary elections.",
+    "source_url": [
+      "https://www.rferl.org/a/1143478.html",
+      "https://www.cidob.org/lider-politico/sali-berisha"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Chairman (Kryetar)",
+    "organization": "Democratic Party of Albania (Partia Demokratike)",
+    "start_date": "1997",
+    "end_date": "2013",
+    "description": "Took back the party chairmanship after leaving the presidency in 1997 and stepped down after the 2013 election defeat.",
+    "source_url": [
+      "https://www.cidob.org/lider-politico/sali-berisha",
+      "http://archive.ipu.org/parline-e/reports/arc/2001_13.htm"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "President of the Republic (President i Republikës)",
+    "organization": "Republic of Albania",
+    "start_date": "1992-04",
+    "end_date": "1997-07",
+    "description": "Elected by parliament on 9 April 1992 as the first non-communist head of state since 1944. Resigned on 23 July 1997, after his party lost the early election that followed the collapse of the pyramid schemes.",
+    "source_url": [
+      "https://www.cidob.org/lider-politico/sali-berisha",
+      "https://www.rferl.org/a/1085958.html"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Co-founder and first elected chairman",
+    "organization": "Democratic Party of Albania (Partia Demokratike)",
+    "start_date": "1990-12",
+    "end_date": "1992-04",
+    "description": "Was among the founders of the first opposition party, launched on 12 December 1990, and was elected its chairman in February 1991. Gave up the post on 16 April 1992, after becoming president.",
+    "source_url": [
+      "https://www.cidob.org/lider-politico/sali-berisha"
+    ]
+  }
+]

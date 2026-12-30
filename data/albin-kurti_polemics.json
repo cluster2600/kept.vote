@@ -1,0 +1,91 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Police operation in the Serb-majority north and EU measures against Kosovo",
+    "period": "2023-2025",
+    "category": "Foreign policy",
+    "description": "In May 2023 police used tear gas and stun grenades as ethnic Albanian mayors, elected in a vote boycotted by Serbs, entered municipal buildings in the north. The United States and other Western allies accused the government of escalating tensions, and the EU imposed measures in June 2023, including limits on funding and on some high-level meetings. Dozens of NATO-led peacekeepers were injured in the violent reaction by Serbs. Kurti said Kosovo had been criticised unjustly and that Serbia faced no sanctions. In December 2025 the BBC reported that the EU had agreed to remove the measures.",
+    "status": "political",
+    "key_facts": [
+      "US Secretary of State Antony Blinken called on Kurti to halt the action, which he said was taken against US advice.",
+      "The EU measures were imposed in June 2023.",
+      "Kurti told Politico in January 2024 that the criticism was unjust."
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/northern-kosovo-clashes-police-protestsers-ethnic-albanian-mayors/32429637.html",
+      "https://prishtinainsight.com/kosovo-heads-to-polls-on-sunday-to-elect-new-parliament/",
+      "https://www.politico.eu/article/kosovo-albin-kurti-want-back-eu-good-graces-comeuppance-serbia/",
+      "https://www.bbc.com/news/articles/ce3z3w4wy0go"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "United States suspends its planned Strategic Dialogue with Kosovo",
+    "period": "2025",
+    "category": "Foreign policy",
+    "description": "On 12 September 2025 the US embassy said Washington had indefinitely suspended a planned Strategic Dialogue because of actions and statements by Kurti, then caretaker Prime Minister, without saying which ones. Days earlier he had accused the Constitutional Court of acting as a shadow of the opposition. His spokesperson said the government's actions served long-term stability and that it welcomed concrete criticism.",
+    "status": "political",
+    "key_facts": [
+      "The embassy statement named Kurti.",
+      "The opposition LDK called it the lowest point in relations with the United States.",
+      "Kosovo's president was still calling for the dialogue to resume in December 2026."
+    ],
+    "source_url": [
+      "https://prishtinainsight.com/us-blames-kosovos-kurti-after-suspending-strategic-dialogue/",
+      "https://www.rferl.org/a/us-suspends-strategic-dialogue-kosovo-serbia/33531871.html",
+      "https://prishtinainsight.com/kosovo-president-urges-renewal-of-us-strategic-dialogue-eu-integration-and-mutual-recognition-with-serbia/"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Dispute with the Special Prosecution over a witness summons and its chief prosecutor",
+    "period": "2024-2026",
+    "category": "Justice",
+    "description": "From December 2024 Kurti did not comply with several summonses to testify as a witness in an inquiry into state food reserves. He said he was ready to testify but that prosecutors should come to his office, and accused them of fighting the government rather than crime. In 2026 he publicly called for the replacement of the chief special prosecutor, Blerim Isufaj, whom the Prosecutorial Council dismissed on 2 October. The Kosovo Law Institute criticised the dismissal as hasty and not transparent. The Council said it was unrelated to political influence.",
+    "status": "political",
+    "key_facts": [
+      "Kurti was summoned as a witness, not as a suspect.",
+      "The inquiry concerned about 600,000 euros of state reserves of wheat, oil and sugar.",
+      "The Council cited mismanagement and failure to fulfil duties as grounds for the dismissal."
+    ],
+    "source_url": [
+      "https://prishtinainsight.com/pm-kurti-refuses-to-testify-over-alleged-misuse-of-kosovos-reserves/",
+      "https://www.evropaelire.org/a/kpk-shkarkon-blerim-isufajn-kryeprokuror-speciales/33869252.html"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Failure to elect a president and dissolution of the Assembly",
+    "period": "2026",
+    "category": "Institutions",
+    "description": "In March 2026 opposition parties boycotted the presidential vote after Vetëvendosje put forward its own candidate and rejected a second term for President Vjosa Osmani, who then dissolved the Assembly. The leader of the opposition Democratic Party of Kosovo (PDK) blamed Kurti's party for the failure. Kurti called the decree unconstitutional, and the Constitutional Court overturned it. No president was elected within the new deadline either, which led to the election of 7 June 2026. The Assembly elected Justina Shiroka Pula as president on 7 October 2026.",
+    "status": "resolved",
+    "key_facts": [
+      "At least 80 of the 120 members must be present for a valid presidential vote.",
+      "The Constitutional Court ruled that the decree of 6 March 2026 had no legal effect.",
+      "The June 2026 election was the third parliamentary election in 16 months."
+    ],
+    "source_url": [
+      "https://prishtinainsight.com/kosovos-kurti-challenges-dissolution-of-parliament-over-failure-to-elect-president/",
+      "https://prishtinainsight.com/kosovo-court-gives-mps-another-month-to-elect-new-president/",
+      "https://www.dw.com/en/kosovo-pm-wins-snap-vote-but-with-no-majority/a-77447536",
+      "https://prishtinainsight.com/kosovo-president-urges-renewal-of-us-strategic-dialogue-eu-integration-and-mutual-recognition-with-serbia/"
+    ]
+  },
+  {
+    "id": "pol-5",
+    "title": "Statements on a union of Kosovo and Albania",
+    "period": "2018-2021",
+    "category": "Foreign policy",
+    "description": "Kurti has said Kosovo should have the right to join Albania, a position that, according to AFP, is seen elsewhere in the region as highly provocative. In February 2021, after his election win, he told Euronews that he thought he would vote yes in a referendum on it. He said the constitution, which bars Kosovo from joining another country, would have to be changed first, and only peacefully and democratically.",
+    "status": "political",
+    "key_facts": [
+      "In 2018 he said his party would not start a war for this goal.",
+      "In 2021 he said it must never be done by violating the constitution."
+    ],
+    "source_url": [
+      "https://www.france24.com/en/20181126-albin-kurti-kosovo-rebel-who-dreams-being-pm",
+      "https://www.euronews.com/2021/02/16/i-would-vote-to-unify-albania-and-kosovo-election-winner-albin-kurti-tells-euronews"
+    ]
+  }
+]

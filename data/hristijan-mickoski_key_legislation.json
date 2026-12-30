@@ -1,0 +1,67 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Law enlarging the government to 20 ministries and 24 members",
+    "year": "2024",
+    "area": "Government organisation",
+    "description": "Tabled by Mickoski as prime minister-designate and passed on 8 June 2024 with 88 votes. It needed a two-thirds majority, which it reached with the votes of the opposition European Front led by DUI. The Social Democrats said he had broken with what he told voters in the campaign.",
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/mitskoski-so-dui-vo-2-30-po-polnok-napravi-dvotretinsko-mnozinstvo-za-da-ja-proshiri-vladata-od-20-na-24-ministerstva/"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Amendments to the Energy Law (Закон за енергетика)",
+    "year": "2024",
+    "area": "Energy",
+    "description": "Submitted by VMRO-DPMNE and adopted by shortened procedure in June 2024 with 84 votes. They cut the supplier's margin from 11.5% to 9.9% in order to avoid or limit the rise in electricity prices due on 1 July 2024.",
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/izglasani-izmenite-na-zakonot-za-energetika-za-da-nema-poskapuvane-na-strujata-od-prvi-juli/"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Amendments to the Law on Pension and Disability Insurance: flat increase of 5,000 denars",
+    "year": "2024",
+    "area": "Pensions",
+    "description": "Adopted on 12 September 2024 with 78 votes. Every pension was to rise by the same amount, 2,500 denars in September 2024 and 2,500 denars in March 2025. In December 2024 the Fiscal Council said the increase would harm the long-term sustainability of the pension fund.",
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/vo-sobranie-pominaa-zakonskite-izmeni-za-linearno-zgolemuvane-na-penziite-za-5-000-denari/",
+      "https://sdk.mk/index.php/makedonija/vo-budhetot-nema-pari-ama-so-rebalansot-od-septemvri-ke-ima-linearno-zgolemuvane-na-penziite-za-2-500-denari-kazha-mitskoski/",
+      "https://meta.mk/linearnoto-pokachuvanje-na-penziite-bara-povisoki-danoci-i-raboten-vek-do-67-godini-i-za-mazhi-i-za-zheni/"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Law on borrowing 500 million euros from the Hungarian Export-Import Bank",
+    "year": "2024",
+    "area": "Public finance",
+    "description": "Adopted by shortened procedure on 17 September 2024 with 65 votes for and 15 against, after Mickoski announced the loan with Viktor Orbán in July. Fixed interest of 3.25%, repayment over 15 years including a three-year grace period. The Social Democrats opposed it and asked for a regular procedure with a wide debate.",
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/sobranieto-go-izglasa-zakonot-za-ungarskiot-kredit-od-500-milioni-evra/",
+      "https://mia.mk/en/story/mickoski-orban-agreement-reached-on-special-financial-cooperation-with-hungary"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Strategic partnership agreement with the United Kingdom",
+    "year": "2025",
+    "area": "Foreign policy and investment",
+    "description": "Agreed with Prime Minister Keir Starmer in Tirana in May 2025. Mickoski presented it as the basis for investments of 5 billion pounds (6 billion euros), including a railway from Tabanovce to Gevgelija and hospitals. The British ambassador denied that North Macedonia would take in migrants under it.",
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/dogovorot-so-obedinetoto-kralstvo-nosi-6-milijardi-evra-investitsii-veli-mitskoski-ambasadorot-loson-negirashe-deka-makedonija-ke-prifaka-migranti/",
+      "https://sdk.mk/index.php/makedonija/mitskoski-i-starmer-dogovorija-strateshko-partnerstvo-megu-makedonija-i-obedinetoto-kralstvo/"
+    ]
+  },
+  {
+    "id": "leg-6",
+    "law_name": "Second flat pension increase (1,000 denars twice)",
+    "year": "2025",
+    "area": "Pensions",
+    "description": "A July 2025 change to the pension law again replaced percentage indexation with an equal amount for everyone. The Constitutional Court opened proceedings on it on its own initiative in November 2025. In August 2026 Mickoski said that pensions would from then on rise only by the regular indexation set in law.",
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/ustavniot-sud-povede-postapka-protiv-linearnoto-pokachuvane-na-penziite/",
+      "https://sdk.mk/index.php/makedonija/nema-veke-linearno-pokachuvane-penziite-od-septemvri-ke-rastat-spored-zakonskite-usoglasuvana-za-da-gi-zashtitime-penzionerite-kazha-mitskoski/"
+    ]
+  }
+]

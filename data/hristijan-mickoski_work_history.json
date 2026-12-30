@@ -1,0 +1,59 @@
+[
+  {
+    "id": "work-1",
+    "role": "Prime Minister (Претседател на Владата)",
+    "organization": "Government of North Macedonia",
+    "start_date": "2024-06",
+    "end_date": null,
+    "description": "Elected by the Assembly on 23 June 2024 with 77 votes for and 22 against, at the head of a coalition of VMRO-DPMNE, Vredi and ZNAM.",
+    "source_url": [
+      "https://vlada.mk/mk-MK/vlada/sostav-na-vlada",
+      "https://www.slobodenpecat.mk/en/izbrana-novata-vlada-chij-pretsedatel-e-hristijan-mickoski/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "President of the party (претседател)",
+    "organization": "VMRO-DPMNE",
+    "start_date": "2017-12",
+    "end_date": null,
+    "description": "Succeeded Nikola Gruevski at the congress in Valandovo on 23 December 2017. Until then he was the party's secretary general. A third term followed in December 2025.",
+    "source_url": [
+      "https://prizma.mk/hristijan-mitskoski-e-naslednikot-na-gruevski/",
+      "https://sdk.mk/index.php/makedonija/mitskoski-dobi-posleden-tret-mandat-za-lider-na-vmro-dpmne/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Chair of the management board and Director General (Претседател на УО и Генерален директор)",
+    "organization": "ELEM, state electricity producer (АД Електрани на Македонија)",
+    "start_date": "2016",
+    "end_date": "2017",
+    "description": "Headed the state-owned electricity company, now called ESM.",
+    "source_url": [
+      "https://vlada.mk/mk-MK/vlada/sostav-na-vlada/pretsedatel-na-vlada"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Energy adviser to the Prime Minister (Советник за енергетика)",
+    "organization": "Government of the Republic of Macedonia",
+    "start_date": "2015",
+    "end_date": "2017",
+    "description": "Adviser to the head of government on energy.",
+    "source_url": [
+      "https://vlada.mk/mk-MK/vlada/sostav-na-vlada/pretsedatel-na-vlada"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Junior assistant, later full professor (Редовен Професор)",
+    "organization": "Faculty of Mechanical Engineering, Skopje (Машински факултет)",
+    "start_date": "2002",
+    "end_date": null,
+    "description": "Junior assistant from 2002, assistant from 2004, assistant professor from 2009, associate professor from 2014 and full professor since 2019, according to his official biography.",
+    "source_url": [
+      "https://vlada.mk/mk-MK/vlada/sostav-na-vlada/pretsedatel-na-vlada"
+    ]
+  }
+]

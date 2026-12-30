@@ -1,0 +1,108 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Full-scale invasion of Ukraine",
+    "period": "2022-present",
+    "category": "War",
+    "description": "On 24 February 2022 Putin announced a \"special military operation\" in Ukraine, saying its purpose was to protect people in Donbas and that Russia did not plan to occupy Ukrainian territory. The BBC describes it as Europe's biggest war since World War Two. On 30 September 2022 he signed treaties on the accession of four Ukrainian regions to Russia. The United States, in coordination with allies, imposed sanctions on him personally.",
+    "status": "ongoing",
+    "key_facts": [
+      "24 February 2022: Putin says \"It is not our plan to occupy the Ukrainian territory\".",
+      "25 February 2022: the US Treasury imposes sanctions on Putin.",
+      "30 September 2022: signing ceremony for the accession of the Donetsk, Lugansk, Zaporozhye and Kherson regions to Russia.",
+      "15 May 2026: 36 countries sign up to a planned special tribunal for the crime of aggression against Ukraine, which had not started work at that date.",
+      "December 2026: Russia and Ukraine commit to three 48-hour ceasefires over the holiday period; the war has not ended."
+    ],
+    "source_url": [
+      "http://en.kremlin.ru/events/president/news/67843",
+      "http://en.kremlin.ru/events/president/news/69465",
+      "https://www.bbc.com/news/world-europe-15047823",
+      "https://home.treasury.gov/news/press-releases/jy0610",
+      "https://www.euronews.com/2026/05/15/point-of-no-return-36-countries-join-special-tribunal-to-prosecute-vladimir-putin",
+      "https://www.bbc.com/news/articles/c9m228j70d4go"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Reset of presidential terms in the 2020 constitutional vote",
+    "period": "2020",
+    "category": "Institutions",
+    "description": "The constitutional amendments put to a national vote in 2020 allow Putin to seek two further terms, until 2036. The Kremlin said the amendments were necessary for the country's stability and security; critics said they were a bid to secure power for life. The Central Election Commission reported 77.9 percent in favour.",
+    "status": "political",
+    "key_facts": [
+      "Official result: 77.9 percent in favour, 21.3 percent against, turnout about 65 percent.",
+      "The amendments took effect on 4 July 2020."
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/russian-constitutional-vote-putin/30699853.html",
+      "https://www.bbc.com/news/world-europe-15047823"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Killing of Aleksandr Litvinenko",
+    "period": "2006-2021",
+    "category": "Security services",
+    "description": "Aleksandr Litvinenko, a former Russian security officer and critic of Putin, died of polonium poisoning in London in 2006. A British inquiry concluded in 2016 that Putin had probably approved the operation. In 2021 the European Court of Human Rights held Russia responsible for the killing. Russia denies any involvement and the Kremlin called the ruling \"unsubstantiated\".",
+    "status": "judicial",
+    "key_facts": [
+      "The 2016 finding comes from a public inquiry, not from a criminal court.",
+      "The 2021 ruling of the European Court of Human Rights concerns the Russian state."
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/echr-litvinenko-russia/31470671.html",
+      "https://www.bbc.com/news/world-europe-15047823"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Death in prison of Alexei Navalny",
+    "period": "2020-2026",
+    "category": "Opposition",
+    "description": "Opposition politician Alexei Navalny survived a nerve agent poisoning in 2020, was jailed in January 2021 and died in prison three years later. His widow accuses Putin of murder. In February 2026 the United Kingdom, Sweden, France, Germany and the Netherlands said analyses confirmed the presence of the toxin epibatidine and that poisoning was highly likely the cause of death. According to their statement, Russia claimed that he died of natural causes.",
+    "status": "political",
+    "key_facts": [
+      "The statement by the five European governments says Russia had the means, motive and opportunity.",
+      "The same statement records that Russia claimed Navalny died of natural causes."
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/navalny-poison-frog-toxin-death/33678392.html",
+      "https://www.bbc.com/news/world-europe-15047823"
+    ]
+  },
+  {
+    "id": "pol-5",
+    "title": "Annexation of Crimea",
+    "period": "2014",
+    "category": "Territory",
+    "description": "On 18 March 2014 Putin signed a treaty making Crimea part of Russia, two days after a referendum held while pro-Russian forces controlled the peninsula. He said the referendum was legal and its results \"more than convincing\". Ukraine, the United States and the European Union rejected the vote, and the United Nations General Assembly declared that it had no validity. In April 2014 he acknowledged that Russian servicemen had stood behind the Crimean self-defence forces, saying the aim was to let residents express their will freely.",
+    "status": "political",
+    "key_facts": [
+      "UN General Assembly vote of 27 March 2014: 100 in favour, 11 against, 58 abstentions.",
+      "The United States and the European Union refused to recognise the referendum results."
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-26630062",
+      "https://www.bbc.com/russian/russia/2014/04/140417_putin_phone_line",
+      "https://news.un.org/en/story/2014/03/464812",
+      "https://www.rferl.org/a/russia-putin-crimea/25300414.html"
+    ]
+  },
+  {
+    "id": "pol-6",
+    "title": "Allegations about a palace on the Black Sea",
+    "period": "2021",
+    "category": "Wealth",
+    "description": "In January 2021 the team of opposition politician Alexei Navalny published a video alleging that an estate near Gelendzhik had been built for Putin with illicit funds from members of his inner circle. The Kremlin called the claims \"pure nonsense\", and Putin denied that he or his family owned the property. Businessman Arkady Rotenberg, described by the BBC as a close associate of Putin, then said he was the owner.",
+    "status": "political",
+    "key_facts": [
+      "The allegation comes from Navalny's Anti-Corruption Foundation.",
+      "Kremlin spokesman Dmitry Peskov said the president \"doesn't own palaces\"."
+    ],
+    "source_url": [
+      "https://www.bbc.co.uk/news/world-europe-55732296",
+      "https://www.bbc.co.uk/news/world-europe-55872249",
+      "https://www.dw.com/en/russian-activist-says-he-toured-putins-rumored-palace/a-56306908"
+    ]
+  }
+]

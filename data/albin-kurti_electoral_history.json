@@ -1,0 +1,61 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Kosovo parliamentary election, 7 June 2026",
+    "date": "2026-06",
+    "role_sought": "Prime Minister (party leader)",
+    "result": "Party first with 53 of 120 seats; re-elected Prime Minister in September 2026",
+    "vote_share": "47.13%",
+    "source_url": [
+      "https://europeanwesternbalkans.com/2026/07/09/kosovo-cec-certifies-final-election-results-assembly-to-convene-within-30-days/",
+      "https://prishtinainsight.com/kosovo-court-orders-mps-to-elect-president-by-october-6/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Kosovo parliamentary election, 28 December 2025",
+    "date": "2025-12",
+    "role_sought": "Prime Minister (party leader)",
+    "result": "Party first with 57 of 120 seats; elected Prime Minister in February 2026",
+    "vote_share": "51.10%",
+    "source_url": [
+      "https://europeanwesternbalkans.com/2026/02/10/cec-confirms-election-results-in-kosovo/",
+      "https://www.france24.com/en/europe/20260212-kosovo-parliament-elects-albin-kurti-pm"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Kosovo parliamentary election, 9 February 2025",
+    "date": "2025-02",
+    "role_sought": "Prime Minister (party leader)",
+    "result": "Party first with 48 of 120 seats, short of a majority; no new government was formed",
+    "vote_share": "42.30%",
+    "source_url": [
+      "https://www.yahoo.com/news/kosovos-election-committee-details-results-073655994.html",
+      "https://www.srf.ch/news/international/neue-regierung-im-kosovo-kurti-bleibt-premier-opposition-boykottiert-abstimmung"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Kosovo parliamentary election, 14 February 2021",
+    "date": "2021-02",
+    "role_sought": "Prime Minister (party leader)",
+    "result": "Party first; Kurti himself was barred from the candidate list and was then elected Prime Minister by the Assembly",
+    "vote_share": "50.28%",
+    "source_url": [
+      "https://kryeministri.rks-gov.net/en/biography-of-the-prime-minister/",
+      "https://infonews.ca/news/565895/kosovo-court-bars-ex-prime-minister-from-running-in-election/"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Kosovo parliamentary election, 6 October 2019",
+    "date": "2019-10",
+    "role_sought": "Prime Minister (party candidate)",
+    "result": "Party first; elected Prime Minister in February 2020",
+    "source_url": [
+      "https://prishtinainsight.com/kurti-elected-prime-minister/",
+      "https://kryeministri.rks-gov.net/en/biography-of-the-prime-minister/"
+    ]
+  }
+]

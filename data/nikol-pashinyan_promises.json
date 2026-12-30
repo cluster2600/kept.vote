@@ -1,0 +1,128 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Hold early parliamentary elections within a year",
+    "description": "Presenting his first government programme to parliament in June 2018, Pashinyan said early elections should be held within a year and called them the government's most important task.",
+    "date_made": "2018-06-07",
+    "category": "Elections",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "The early election took place on 9 December 2018, seven months after he took office and inside the one-year limit.",
+    "key_evidence": [
+      "7 June 2018: he told parliament that elections should be held within a year",
+      "9 December 2018: early election held; his alliance won 70.4% of the vote"
+    ],
+    "source_url": [
+      "https://www.primeminister.am/en/statements-and-messages/item/2018/06/07/Nikol-Pashinyan-Speech-National-Assembly/",
+      "https://www.bbc.com/news/world-europe-46502681"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.primeminister.am/en/statements-and-messages/item/2018/06/07/Nikol-Pashinyan-Speech-National-Assembly/",
+      "outcome": "https://www.bbc.com/news/world-europe-46502681"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Hold early elections on 20 June 2021",
+    "description": "During the political crisis that followed the 2020 war, Pashinyan announced, after talks with other parliamentary leaders, that early parliamentary elections would be held on 20 June 2021.",
+    "date_made": "2021-03-18",
+    "category": "Elections",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "He resigned on 25 April 2021 to open the way for the vote, and the election was held on the announced date. His party won. The second-placed alliance alleged fraud.",
+    "key_evidence": [
+      "18 March 2021: date of 20 June announced",
+      "25 April 2021: he resigned and stayed on in a caretaker capacity",
+      "20 June 2021: election held"
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/armenia-pashinian-early-parliamentary-elections-called/31157523.html",
+      "https://www.france24.com/en/europe/20210425-armenian-prime-minister-pashinyan-announces-his-resignation-to-enable-snap-polls",
+      "https://www.bbc.com/news/world-europe-57549208"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.rferl.org/a/armenia-pashinian-early-parliamentary-elections-called/31157523.html",
+      "outcome": "https://www.bbc.com/news/world-europe-57549208"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Raise the minimum wage to 85,000 drams by 2026",
+    "description": "Presenting the 2021-2026 government programme, Pashinyan said the minimum monthly wage would rise from 68,000 to 85,000 drams.",
+    "date_made": "2021-08-18",
+    "category": "Economy",
+    "status": "broken",
+    "confidence_score": 0.75,
+    "reasoning": "The minimum wage reached 75,000 drams in 2023 and was still 75,000 drams in 2026, the last year of the programme, according to labour ministry data published by Trading Economics. That is an increase, but 10,000 drams short of the figure announced.",
+    "key_evidence": [
+      "August 2021: target of 85,000 drams announced for the 2021-2026 programme",
+      "2023: minimum wage reached 75,000 drams",
+      "2026: unchanged at 75,000 drams"
+    ],
+    "source_url": [
+      "https://www.azatutyun.am/a/31416657.html",
+      "https://tradingeconomics.com/armenia/minimum-wages"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.azatutyun.am/a/31416657.html",
+      "outcome": "https://tradingeconomics.com/armenia/minimum-wages"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Build or renovate 300 schools and 500 kindergartens in five years",
+    "description": "In August 2021 Pashinyan said 300 schools and 500 kindergartens would be built or renovated within five years.",
+    "date_made": "2021-08-18",
+    "category": "Education",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "In April 2026 he reported more than 122 schools and about 280 kindergartens and preschools completed by the end of 2025, and said the full number would be reached by December 2026. On 10 December 2026, after the five years had passed, he still spoke of it as something to come, 'by December 31', and listed it among the milestones for 2027. These figures are the government's own.",
+    "key_evidence": [
+      "August 2021: 300 schools and 500 kindergartens announced for the next five years",
+      "End of 2025: more than 122 schools and about 280 kindergartens and preschools completed",
+      "10 December 2026: completion of the full programme still described as upcoming"
+    ],
+    "source_url": [
+      "https://www.azatutyun.am/a/31416657.html",
+      "https://www.primeminister.am/en/statements-and-messages/item/2026/04/15/Nikol-Pashinyan-Speech/",
+      "https://www.primeminister.am/en/statements-and-messages/item/2026/12/10/Nikol-Pashinyan-Speech/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.azatutyun.am/a/31416657.html",
+      "outcome": "https://www.primeminister.am/en/statements-and-messages/item/2026/12/10/Nikol-Pashinyan-Speech/"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Create a foreign intelligence service within five years",
+    "description": "The programme Pashinyan presented in August 2021 provided for the creation of a foreign intelligence service in the next five years.",
+    "date_made": "2021-08-18",
+    "category": "Security",
+    "status": "kept",
+    "confidence_score": 0.8,
+    "reasoning": "Parliament approved the creation of the Foreign Intelligence Service in December 2022 and Pashinyan appointed its first head in October 2023, inside the five-year period. At the time of that appointment the service had not officially started its operations.",
+    "key_evidence": [
+      "August 2021: creation of the service announced",
+      "December 2022: approved by the National Assembly",
+      "October 2023: first head appointed"
+    ],
+    "source_url": [
+      "https://www.azatutyun.am/a/31416657.html",
+      "https://www.azatutyun.am/a/32624669.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.azatutyun.am/a/31416657.html",
+      "outcome": "https://www.azatutyun.am/a/32624669.html"
+    }
+  }
+]

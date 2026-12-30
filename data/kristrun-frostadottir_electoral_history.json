@@ -1,0 +1,37 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Icelandic parliamentary election 2024",
+    "date": "2024-11-30",
+    "role_sought": "Member of the Althingi (Reykjavík North), as party leader",
+    "result": "Elected; her party came first with 15 of 63 seats",
+    "vote_share": "20.8% (party)",
+    "source_url": [
+      "https://www.dw.com/en/iceland-opposition-social-democrats-win-election/a-70931905",
+      "https://grapevine.is/news/2024/10/29/former-mayor-dagur-b-eggertsson-running-for-parliament/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Social Democratic Alliance leadership election 2022",
+    "date": "2022-10-28",
+    "role_sought": "Party leader (Formaður)",
+    "result": "Elected (only candidate)",
+    "vote_share": "94.59%",
+    "source_url": [
+      "https://heimildin.is/c8kxb/kristrun-frostadottir-ordin-formadur-samfylkingarinnar/"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Icelandic parliamentary election 2021",
+    "date": "2021-09",
+    "role_sought": "Member of the Althingi, Reykjavík South",
+    "result": "Elected",
+    "vote_share": "9.9% (party, nationwide)",
+    "source_url": [
+      "https://www.government.is/ministries/prime-ministers-office/prime-minister/",
+      "https://www.dw.com/en/iceland-opposition-social-democrats-win-election/a-70931905"
+    ]
+  }
+]

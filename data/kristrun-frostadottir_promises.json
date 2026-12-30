@@ -1,0 +1,132 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Hold a referendum on resuming EU accession talks by 2027",
+    "description": "The coalition platform presented by Kristrún and her two partners on 21 December 2024 said a referendum on continuing Iceland's EU accession talks would be held no later than 2027.",
+    "date_made": "2024-12-21",
+    "category": "Foreign affairs",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "The commitment was to let voters decide by 2027, not to join the EU. The vote took place on 29 August 2026, ahead of the deadline. Voters rejected resuming talks by 52.8% to 47.2%, and Kristrún said the result would be respected and no accession talks would be held under her government.",
+    "key_evidence": [
+      "The platform set a deadline of 2027 for the referendum.",
+      "The referendum was held on 29 August 2026 with a turnout of 82.5%.",
+      "The No side won with 52.8% of the vote."
+    ],
+    "source_url": [
+      "https://www.visir.is/g/20242667096d/thjodaratkvaedagreidsla-um-esb-eigi-sidar-en-2027",
+      "https://www.politico.eu/article/iceland-parliament-will-discuss-withdrawing-eu-bid-after-failed-referendum/",
+      "https://www.stjornarradid.is/raduneyti/forsaetisraduneytid/forsaetisradherra/grein/2026-09-09-stefnuraeda-kristrunar-frostadottur-forsaetisradherra-9-september-2026"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.visir.is/g/20242667096d/thjodaratkvaedagreidsla-um-esb-eigi-sidar-en-2027",
+      "outcome": "https://www.politico.eu/article/iceland-parliament-will-discuss-withdrawing-eu-bid-after-failed-referendum/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Write the UN disability rights convention into law",
+    "description": "The coalition platform signed by Kristrún and the two other party leaders on 21 December 2024 committed the government to incorporating the UN Convention on the Rights of Persons with Disabilities into Icelandic law.",
+    "date_made": "2024-12-21",
+    "category": "Social policy",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "Parliament passed the government bill on 12 November 2025 with 45 votes in favour. The convention can now be relied on as a full source of law before the courts. This verdict covers the incorporation only, not the other disability measures in the platform.",
+    "key_evidence": [
+      "The platform promised to incorporate the convention.",
+      "The bill was adopted on 12 November 2025."
+    ],
+    "source_url": [
+      "https://www.stjornarradid.is/rikisstjorn/stjornarsattmali/",
+      "https://www.visir.is/g/20252802415d/samingur-sth-um-rettindi-fatlads-folks-logfestur",
+      "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/21/Fyrsta-raduneyti-Kristrunar-Frostadottur-skipad/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.stjornarradid.is/rikisstjorn/stjornarsattmali/",
+      "outcome": "https://www.visir.is/g/20252802415d/samingur-sth-um-rettindi-fatlads-folks-logfestur"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Raise pensions each year in line with the wage index",
+    "description": "The coalition platform of 21 December 2024 said disability and old-age pensions would rise every year in line with the wage index, and never by less than prices.",
+    "date_made": "2024-12-21",
+    "category": "Pensions",
+    "status": "in_progress",
+    "confidence_score": 0.8,
+    "reasoning": "Parliament passed the bill linking social security payments to the wage index on 19 March 2026. The rule that payments may not rise by less than prices was already in the law and was kept in the bill. The promise is for an increase every year: the sources show that the rule was put into law, not yet the yearly increases made under it. Opposition parties and the Central Bank criticised the cost and design.",
+    "key_evidence": [
+      "The platform promised yearly increases in line with the wage index.",
+      "The bill was adopted on 19 March 2026 with the votes of the coalition parties."
+    ],
+    "source_url": [
+      "https://www.stjornarradid.is/rikisstjorn/stjornarsattmali/",
+      "https://www.visir.is/g/20262858198d/hord-gagnryni-thegar-tenging-bota-vid-launavisitolu-var-samthykkt",
+      "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/21/Fyrsta-raduneyti-Kristrunar-Frostadottur-skipad/",
+      "https://www.visir.is/g/20262850051d/ovist-ad-fullyrding-um-kjaraglidnun-standist-skodun"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.stjornarradid.is/rikisstjorn/stjornarsattmali/",
+      "outcome": "https://www.visir.is/g/20262858198d/hord-gagnryni-thegar-tenging-bota-vid-launavisitolu-var-samthykkt"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Introduce a fiscal stability rule",
+    "description": "The coalition platform of 21 December 2024 said the government would bring public finances under control by means including a stability rule (stöðugleikaregla).",
+    "date_made": "2024-12-21",
+    "category": "Public finances",
+    "status": "kept",
+    "confidence_score": 0.75,
+    "reasoning": "By October 2025 the new rule, which limits unfunded real growth in spending, was in force and the finance minister was urging parliament to respect it in the budget. A Central Bank memo in early 2026 also refers to the stability rule in the public finance act. This verdict covers the introduction of the rule, not its effect on interest rates or inflation.",
+    "key_evidence": [
+      "The platform named a stability rule as a tool for controlling public finances.",
+      "In October 2025 the finance minister urged parliament to follow the new rule when handling the 2026 budget.",
+      "The Central Bank cited the stability rule in the public finance act in early 2026."
+    ],
+    "source_url": [
+      "https://www.stjornarradid.is/rikisstjorn/stjornarsattmali/",
+      "https://www.visir.is/g/20262850051d/ovist-ad-fullyrding-um-kjaraglidnun-standist-skodun",
+      "https://www.visir.is/g/20252789607d/-mikill-abyrgdarhluti-ef-althingi-gaetir-thess-ekki-ad-stodugleikareglan-se-virt",
+      "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/21/Fyrsta-raduneyti-Kristrunar-Frostadottur-skipad/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.stjornarradid.is/rikisstjorn/stjornarsattmali/",
+      "outcome": "https://www.visir.is/g/20252789607d/-mikill-abyrgdarhluti-ef-althingi-gaetir-thess-ekki-ad-stodugleikareglan-se-virt"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "End the state budget deficit",
+    "description": "The coalition platform of 21 December 2024 committed the government to stopping the state's deficit. In 2026 Kristrún and the finance minister said the goal of a budget without a deficit for 2027 would be reached.",
+    "date_made": "2024-12-21",
+    "category": "Public finances",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "Parliament adopted a 2027 budget on 22 December 2026 that the finance minister described as the first without a deficit since 2019. A budget is a plan, and the 2027 result is not yet known. In August 2026 the International Monetary Fund expected a surplus only from 2031, and an opposition member of the budget committee said the forecast matched his party's warnings.",
+    "key_evidence": [
+      "The 2027 budget was adopted with 29 votes in favour and 22 abstentions.",
+      "The finance minister called it the first budget without a deficit since 2019.",
+      "The IMF forecast in August 2026 did not expect a surplus until 2031."
+    ],
+    "source_url": [
+      "https://www.stjornarradid.is/rikisstjorn/stjornarsattmali/",
+      "https://www.visir.is/g/20262981350d/fjarlog-samthykkt",
+      "https://www.visir.is/g/20262918820d/hallalaus-fjarlog-ekki-i-spa-fyrr-en-arid-2031-vid-hofum-varad-vid-thessu-sidastlidid-ar-"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.stjornarradid.is/rikisstjorn/stjornarsattmali/",
+      "outcome": "https://www.visir.is/g/20262981350d/fjarlog-samthykkt"
+    }
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Tear gas in the Assembly",
+    "period": "2015-2021",
+    "type": "Criminal case",
+    "description": "On 3 January 2018 the Basic Court of Prishtina found Kurti and three other Vetëvendosje members of the Assembly guilty of using tear gas in the chamber and obstructing officials. They were protesting against a border agreement with Montenegro and an association of Serb-majority municipalities. Kurti received a suspended sentence of one year and six months. The defendants boycotted the reading of the verdict, called the trial political and said they had defended Kosovo's sovereignty. Because of this sentence, the Supreme Court upheld in January 2021 his exclusion as a candidate in the election of 14 February 2021.",
+    "status": "convicted",
+    "outcome": "Suspended sentence of 1 year and 6 months, with a two-year probation period; barred as a candidate in the February 2021 election",
+    "court": "Basic Court of Prishtina; Supreme Court of Kosovo (candidacy)",
+    "presumption_note": "Conviction at first instance with a suspended sentence. The defendants contested the case and said the trial was political. The sources cited here do not say whether the verdict was appealed.",
+    "key_facts": [
+      "The verdict was given on 3 January 2018.",
+      "The sentence was not to be served unless a new offence was committed during probation.",
+      "The Supreme Court ruled on his candidacy on 29 January 2021."
+    ],
+    "source_url": [
+      "https://prishtinainsight.com/vetevendosje-mps-found-guilty-tear-gas-case/",
+      "https://www.rferl.org/a/kosovo-court-gives-kurti-four-lawmakers-suspended-jail-terms-disrupting-parliament-tear-gas/28954053.html",
+      "https://infonews.ca/news/565895/kosovo-court-bars-ex-prime-minister-from-running-in-election/"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Demonstration of 10 February 2007",
+    "period": "2007-2010",
+    "type": "Criminal case",
+    "description": "Kurti was charged with three public order offences over a Vetëvendosje demonstration in Prishtina at which two men were killed by rubber bullets fired by police of the UN mission (UNMIK). He was held in detention and then under house arrest. In 2010 two of the charges were dropped. He was convicted on the third, taking part in a group obstructing officials, and sentenced to nine months, but released at once because of the time already spent in detention and house arrest. He denied the charge. Amnesty International said the prosecution may have been politically motivated.",
+    "status": "convicted",
+    "outcome": "Nine-month sentence, already covered by time spent in detention and house arrest",
+    "court": "District Court of Prishtina",
+    "presumption_note": "Kurti denied the charge. Amnesty International and other organisations considered that the prosecution may have been politically motivated.",
+    "key_facts": [
+      "The trial opened in 2007 under UNMIK, was adjourned in February 2008 and reopened in February 2010, after powers had passed to the EU mission (EULEX).",
+      "He had spent more than 10 months in detention and house arrest."
+    ],
+    "source_url": [
+      "https://www.amnesty.org.uk/knowledge-hub/all-resources/kosovo-serbia-vetevendosje-activists-beaten-during-kurti-arrest/",
+      "https://kryeministri.rks-gov.net/en/biography-of-the-prime-minister/"
+    ]
+  },
+  {
+    "id": "jus-3",
+    "case": "Arrest and conviction in Serbia",
+    "period": "1999-2001",
+    "type": "Wartime criminal case",
+    "description": "Serbian police arrested Kurti in Prishtina on 27 April 1999, during the war, and he was moved to prison in Serbia in June. Human Rights Watch reported that he was beaten during the arrest and sentenced to 15 years in prison on 13 March 2000. His official biography says he was released on 7 December 2001 because of international pressure, and describes him as a political prisoner. The sources cited here do not state the charges.",
+    "status": "other",
+    "outcome": "Sentenced to 15 years in 2000; released in December 2001",
+    "court": "Court in the Federal Republic of Yugoslavia (not named in the cited sources)",
+    "presumption_note": "Human Rights Watch documented his case among those of Kosovo Albanian prisoners held in Serbia, and described him as a former student activist and KLA spokesman.",
+    "key_facts": [
+      "He was arrested on 27 April 1999.",
+      "He was sentenced on 13 March 2000 after ten months in detention.",
+      "He was released on 7 December 2001."
+    ],
+    "source_url": [
+      "https://www.hrw.org/reports/2001/kosovo/undword2c.html",
+      "https://kryeministri.rks-gov.net/en/biography-of-the-prime-minister/"
+    ]
+  }
+]

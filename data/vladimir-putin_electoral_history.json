@@ -1,0 +1,61 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Russian presidential election 2000",
+    "date": "2000-03-26",
+    "role_sought": "President of the Russian Federation",
+    "result": "Elected in the first round",
+    "vote_share": "52.52% (official count, 94% of votes counted)",
+    "source_url": [
+      "https://www.rferl.org/a/1142123.html",
+      "http://en.kremlin.ru/structure/president/presidents"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Russian presidential election 2004",
+    "date": "2004-03-14",
+    "role_sought": "President of the Russian Federation",
+    "result": "Re-elected; the OSCE said the vote was well administered but lacked elements of a genuine democratic contest",
+    "vote_share": "71.2% (official count, 99% of ballots counted)",
+    "source_url": [
+      "https://www.rferl.org/a/1143117.html",
+      "https://www.rferl.org/a/1143118.html"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Russian presidential election 2012",
+    "date": "2012-03-04",
+    "role_sought": "President of the Russian Federation",
+    "result": "Elected; the monitoring group Golos said the polls could not be considered fair and open",
+    "vote_share": "Nearly 64% (official count, more than 99% of ballots counted)",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-17254548",
+      "http://en.kremlin.ru/structure/president/presidents"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Russian presidential election 2018",
+    "date": "2018-03-18",
+    "role_sought": "President of the Russian Federation",
+    "result": "Re-elected; the head of the OSCE's short-term observer mission spoke of a \"choice without real competition\"",
+    "vote_share": "76.7% (official count, nearly complete)",
+    "source_url": [
+      "https://www.rferl.org/a/russia-putin-landslide-victory-violations-vote-pressure/29108915.html"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Russian presidential election 2024",
+    "date": "2024-03-17",
+    "role_sought": "President of the Russian Federation",
+    "result": "Re-elected according to the official result; the monitoring group Golos called the vote \"the dirtiest, most falsified presidential election\" in Russian history",
+    "vote_share": "87.3% (official result)",
+    "source_url": [
+      "https://www.rferl.org/a/russia-gutterman-election-87-percent-navalny/32872027.html",
+      "http://en.kremlin.ru/structure/president/presidents"
+    ]
+  }
+]

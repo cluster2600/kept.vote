@@ -1,0 +1,107 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Democratic Party chairmanship election",
+    "date": "2026-05-23",
+    "role_sought": "Chairman of the Democratic Party",
+    "result": "Re-elected (only candidate)",
+    "vote_share": "",
+    "source_url": [
+      "https://euronews.al/en/berisha-after-re-election-as-head-of-the-democratic-party-democrats-defeated-the-most-dangerous-narco-mafia-in-europe-yesterday/",
+      "https://www.reporter.al/en/2026/05/06/zgjedhja-pa-gare-e-berishes-ne-pd-ngre-shqetesime-per-te-ardhmen-e-opozites/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Parliamentary election, as leader of the opposition alliance",
+    "date": "2025-05-11",
+    "role_sought": "Prime Minister",
+    "result": "Defeated (alliance second, 50 of 140 seats)",
+    "vote_share": "34.2% (alliance, before the diaspora count)",
+    "source_url": [
+      "https://www.france24.com/en/europe/20250514-albania-socialist-parliamentary-elections",
+      "https://www.reporter.al/en/2026/05/06/zgjedhja-pa-gare-e-berishes-ne-pd-ngre-shqetesime-per-te-ardhmen-e-opozites/"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Parliamentary election, as outgoing Prime Minister",
+    "date": "2013-06-23",
+    "role_sought": "Prime Minister",
+    "result": "Defeated (alliance won 57 of 140 seats)",
+    "vote_share": "",
+    "source_url": [
+      "http://archive.ipu.org/parline-e/reports/arc/2001_13.htm"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Parliamentary election, as outgoing Prime Minister",
+    "date": "2009-06-28",
+    "role_sought": "Prime Minister",
+    "result": "Alliance first with 70 of 140 seats; stayed in office through a coalition with the Socialist Movement for Integration (LSI)",
+    "vote_share": "",
+    "source_url": [
+      "http://news.bbc.co.uk/2/hi/8171633.stm",
+      "http://archive.ipu.org/parline-e/reports/arc/2001_09.htm"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Parliamentary election, as leader of the Democratic Party",
+    "date": "2005-07-03",
+    "role_sought": "Prime Minister",
+    "result": "Won (Democratic Party and allies 73 of 140 seats); became Prime Minister",
+    "vote_share": "",
+    "source_url": [
+      "http://archive.ipu.org/parline-e/reports/arc/2001_05.htm",
+      "https://www.rferl.org/a/1143478.html"
+    ]
+  },
+  {
+    "id": "elec-6",
+    "election": "Parliamentary election, as leader of the Union for Victory list",
+    "date": "2001-06-24",
+    "role_sought": "Parliamentary majority",
+    "result": "Defeated (46 of 140 seats)",
+    "vote_share": "37.1% (list)",
+    "source_url": [
+      "https://www.cidob.org/lider-politico/sali-berisha"
+    ]
+  },
+  {
+    "id": "elec-7",
+    "election": "Election of the President by parliament, second term",
+    "date": "1997-03-03",
+    "role_sought": "President of the Republic",
+    "result": "Re-elected for a second five-year term (one vote against, four abstentions)",
+    "vote_share": "",
+    "source_url": [
+      "https://www.cidob.org/lider-politico/sali-berisha"
+    ]
+  },
+  {
+    "id": "elec-8",
+    "election": "Election of the President by parliament",
+    "date": "1992-04-09",
+    "role_sought": "President of the Republic",
+    "result": "Elected (96 votes for, 35 against)",
+    "vote_share": "",
+    "source_url": [
+      "https://www.cidob.org/lider-politico/sali-berisha",
+      "http://archive.ipu.org/parline-e/reports/arc/2001_92.htm"
+    ]
+  },
+  {
+    "id": "elec-9",
+    "election": "First multi-party parliamentary election",
+    "date": "1991-03-31",
+    "role_sought": "Member of parliament and leader of the Democratic Party list",
+    "result": "Elected to parliament; party second with 75 of 250 seats",
+    "vote_share": "39% (party)",
+    "source_url": [
+      "https://www.cidob.org/lider-politico/sali-berisha",
+      "http://archive.ipu.org/parline-e/reports/arc/2001_91.htm"
+    ]
+  }
+]

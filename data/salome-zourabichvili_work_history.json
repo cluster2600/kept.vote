@@ -1,0 +1,99 @@
+[
+  {
+    "id": "work-1",
+    "role": "Diplomat",
+    "organization": "French diplomatic service",
+    "start_date": "1974",
+    "end_date": "2004",
+    "description": "Career in French diplomacy, with postings that included the United Nations, Washington and Chad, ending with the embassy in Tbilisi.",
+    "source_url": [
+      "https://www.sciencespo.fr/en/news/salome-zourabichvili-alumna-and-president/",
+      "https://www.france24.com/en/live-news/20241229-salome-zurabishvili-defiant-champion-of-georgia-s-eu-dream"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Ambassador of France to Georgia",
+    "organization": "French Ministry of Foreign Affairs",
+    "start_date": "2003",
+    "end_date": "2004-03",
+    "description": "Posted to Tbilisi as ambassador in 2003. She left the post when President Mikheil Saakashvili chose her as Georgia's foreign minister.",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-46376344",
+      "https://www.washingtonpost.com/archive/politics/2004/06/04/a-georgian-reborn-still-straddling-two-cultures/a5d37ba3-3c97-463d-9d56-c939107d3d14/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Minister of Foreign Affairs",
+    "organization": "Government of Georgia",
+    "start_date": "2004-03",
+    "end_date": "2005-10",
+    "description": "Foreign minister under President Mikheil Saakashvili. Prime Minister Zurab Nogaideli dismissed her in October 2005 after parliament had called for her resignation. She called on the president to dissolve parliament and said her work against corruption in Georgian embassies had created obstacles for many people. RFI reported that her French salary, which she had kept while in office, had caused resentment among colleagues.",
+    "source_url": [
+      "http://www1.rfi.fr/actufr/articles/070/article_39293.asp",
+      "https://www.rferl.org/a/former-georgian-foreign-minister-zurabishvili-endorses-saakashvili-rival/24643311.html",
+      "https://www.washingtonpost.com/archive/politics/2004/06/04/a-georgian-reborn-still-straddling-two-cultures/a5d37ba3-3c97-463d-9d56-c939107d3d14/"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Party leader",
+    "organization": "The Way of Georgia (საქართველოს გზა)",
+    "start_date": "2006",
+    "end_date": "2010-11",
+    "description": "Led this opposition party against the Saakashvili government. In 2010 she gave up the party chair and left Georgian politics for a time. In July 2012 she announced her support for the Georgian Dream coalition.",
+    "source_url": [
+      "https://www.rferl.org/a/former-georgian-foreign-minister-zurabishvili-endorses-saakashvili-rival/24643311.html",
+      "https://jam-news.net/who-is-salome-zourabichvili-georgias-new-president/",
+      "https://www.sciencespo.fr/en/news/salome-zourabichvili-alumna-and-president/"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Lecturer",
+    "organization": "Sciences Po, Paris",
+    "start_date": "2006",
+    "end_date": "2014",
+    "description": "Taught on the foreign policy of great powers and the post-Soviet space, including at the Paris School of International Affairs.",
+    "source_url": [
+      "https://www.sciencespo.fr/en/news/salome-zourabichvili-alumna-and-president/"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Member of Parliament",
+    "organization": "Parliament of Georgia (საქართველოს პარლამენტი)",
+    "start_date": "2016",
+    "end_date": "2018",
+    "description": "Elected as an independent in a Tbilisi single-member district where Georgian Dream did not field its own candidate and supported her.",
+    "source_url": [
+      "https://www.rferl.org/a/georgian-dream-super-majority-for-common-good-or-selfish-ends/28089134.html",
+      "https://jam-news.net/who-is-salome-zourabichvili-georgias-new-president/"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "President of Georgia (საქართველოს პრეზიდენტი)",
+    "organization": "Presidency of Georgia",
+    "start_date": "2018-12-16",
+    "end_date": "2024-12-29",
+    "description": "Fifth president and the first woman elected to the office, a largely ceremonial post. Her term ended on 29 December 2024, when Mikheil Kavelashvili, chosen by an electoral college, was sworn in. She does not recognise him as legitimate.",
+    "source_url": [
+      "https://www.rferl.org/a/georgia-s-first-woman-president-sworn-into-office/29659171.html",
+      "https://www.rferl.org/a/georgia-tbilisi-kavelashvili-zourabichvili/33256787.html"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "Opposition figure, initiator of the 'platform of resistance'",
+    "organization": "Pro-European opposition to Georgian Dream",
+    "start_date": "2025",
+    "end_date": null,
+    "description": "At a rally in Tbilisi on 31 March 2025 she announced a coordination platform open to pro-European parties that demand new elections and the release of detained protesters. In November 2026 she was still speaking publicly in support of the protests and calling on Europe to back them.",
+    "source_url": [
+      "https://oc-media.org/zourabichvili-announces-creation-of-platform-of-resistance/",
+      "https://georgiatoday.ge/zurabishvili-urges-europe-and-allies-to-stand-firmly-beside-georgians-as-protests-mark-two-years/"
+    ]
+  }
+]

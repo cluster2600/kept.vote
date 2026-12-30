@@ -1,0 +1,36 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Presidential election 2013",
+    "date": "2013-09",
+    "role_sought": "President of Georgia",
+    "result": "Registration refused on 3 September 2013 by the Central Election Commission because of her dual Georgian-French citizenship",
+    "vote_share": null,
+    "source_url": [
+      "https://www.rferl.org/a/georgia-election-commission/25094520.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Parliamentary election 2016 (single-member district in Tbilisi)",
+    "date": "2016-10",
+    "role_sought": "Member of Parliament",
+    "result": "Elected",
+    "vote_share": null,
+    "source_url": [
+      "https://www.rferl.org/a/georgian-dream-super-majority-for-common-good-or-selfish-ends/28089134.html",
+      "https://jam-news.net/who-is-salome-zourabichvili-georgias-new-president/"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Presidential election 2018 (runoff)",
+    "date": "2018-11-28",
+    "role_sought": "President of Georgia",
+    "result": "Elected; the opposition refused to accept the result",
+    "vote_share": "59.5%",
+    "source_url": [
+      "https://www.rferl.org/a/georgia-s-first-woman-president-sworn-into-office/29659171.html"
+    ]
+  }
+]

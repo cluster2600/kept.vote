@@ -1,0 +1,99 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Make Brussels the first foreign visit as president",
+    "description": "The day after the run-off, the president-elect said that after his inauguration he would visit Brussels first, to send a message about Montenegro's European path.",
+    "date_made": "2023-04-03",
+    "category": "Foreign policy",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "He took office on 20 May 2023 and met EU foreign policy chief Josep Borrell in Brussels at the end of that month. Borrell publicly noted that he had chosen Brussels for his first visit abroad.",
+    "key_evidence": [
+      "Statement in an interview with Montenegrin public television on 3 April 2023",
+      "Borrell referred in Brussels to his choice of the city for his first visit abroad"
+    ],
+    "source_url": [
+      "https://www.danas.rs/svet/region/milatovic-obecao-da-ce-posle-inauguracije-prvo-posetiti-brisel-i-zemlje-okruzenja/",
+      "https://www.danas.rs/svet/region/borelj-sa-milatovicem-crna-gora-najnaprednija-zemlja-kandidat/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.danas.rs/svet/region/milatovic-obecao-da-ce-posle-inauguracije-prvo-posetiti-brisel-i-zemlje-okruzenja/",
+      "outcome": "https://www.danas.rs/svet/region/borelj-sa-milatovicem-crna-gora-najnaprednija-zemlja-kandidat/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Lead Montenegro into the European Union within five years",
+    "description": "On election night in April 2023 he told supporters that within the next five years they would lead Montenegro into the European Union.",
+    "date_made": "2023-04-02",
+    "category": "European Union",
+    "status": "in_progress",
+    "confidence_score": 0.85,
+    "reasoning": "Montenegro is not yet a member. After the accession conference of 6 November 2026 it had provisionally closed 23 of 33 negotiating chapters, and three more were expected to be closed on 19 November. In October 2026 the EU enlargement commissioner said an accession treaty could be signed by summer 2027 if reforms are completed and disputes with Croatia are resolved. The government, not the president, runs the negotiations.",
+    "key_evidence": [
+      "23 of 33 chapters provisionally closed after the conference of 6 November 2026",
+      "Commissioner Marta Kos: treaty signature possible by summer 2027, with conditions"
+    ],
+    "source_url": [
+      "https://europeanwesternbalkans.com/2023/04/03/jakov-milatovic-declares-victory-in-montenegro-presidential-elections/",
+      "https://europeanwesternbalkans.com/2026/11/16/montenegro-to-close-three-more-chapters-in-eu-accession-talks/",
+      "https://europeanwesternbalkans.com/2026/10/21/kos-montenegro-could-sign-eu-accession-treaty-by-summer-2027/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://europeanwesternbalkans.com/2023/04/03/jakov-milatovic-declares-victory-in-montenegro-presidential-elections/",
+      "outcome": "https://europeanwesternbalkans.com/2026/11/16/montenegro-to-close-three-more-chapters-in-eu-accession-talks/"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Return 25 EU-related laws to parliament so that MPs read them",
+    "description": "On 3 February 2026 he said he had decided to send 25 laws, adopted the previous day without debate, back to parliament so that MPs could actually read them.",
+    "date_made": "2026-02-03",
+    "category": "Legislation",
+    "status": "broken",
+    "confidence_score": 0.85,
+    "reasoning": "Two days later he proclaimed all 25 laws instead. He said returning them would have no effect because the current parliament would adopt them again without reading or debate. European Affairs Minister Maida Gorčević had accused him of acting as the main brake on the European path; he denied wanting to slow down accession.",
+    "key_evidence": [
+      "Announcement on 3 February 2026 that the laws would be returned",
+      "Laws proclaimed, as reported on 5 February 2026"
+    ],
+    "source_url": [
+      "https://www.vijesti.me/vijesti/politika/794091/milatovic-vratio-sam-juce-usvojene-zakone-da-ih-poslanici-zaista-i-procitaju",
+      "https://europeanwesternbalkans.com/2026/02/05/milatovic-proclaims-25-eu-related-laws-after-all/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.vijesti.me/vijesti/politika/794091/milatovic-vratio-sam-juce-usvojene-zakone-da-ih-poslanici-zaista-i-procitaju",
+      "outcome": "https://europeanwesternbalkans.com/2026/02/05/milatovic-proclaims-25-eu-related-laws-after-all/"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Start the process for a law compensating Goli otok prisoners",
+    "description": "In March 2024 he undertook to initiate meetings with institutions and associations in order to launch the adoption of a law compensating victims of the Goli otok prison camp.",
+    "date_made": "2024-03-31",
+    "category": "Human rights",
+    "status": "kept",
+    "confidence_score": 0.7,
+    "reasoning": "In February 2025 he submitted to parliament a formal initiative, with a model text attached, for a law on the rehabilitation and compensation of political prisoners of Goli otok and other camps, saying he was acting on his public promise of the previous year. The promise was to start the process, not to have the law adopted. The sources checked do not show that parliament has adopted it, and do not report on the meetings he had announced.",
+    "key_evidence": [
+      "Initiative submitted to parliament, reported on 26 February 2025",
+      "No adoption of the law found in the sources checked"
+    ],
+    "source_url": [
+      "https://n1info.rs/region/milatovic-pokrece-proces-donosenja-zakona-za-obestecenje-zrtava-golog-otoka/",
+      "https://www.antenam.net/clanak/357048-milatovic-podnio-skupstini-inicijativu-za-rehabilitaciju-i-obestecenje-politickih-zatvorenika-golog-otoka"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://n1info.rs/region/milatovic-pokrece-proces-donosenja-zakona-za-obestecenje-zrtava-golog-otoka/",
+      "outcome": "https://www.antenam.net/clanak/357048-milatovic-podnio-skupstini-inicijativu-za-rehabilitaciju-i-obestecenje-politickih-zatvorenika-golog-otoka"
+    }
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Parliamentary election 1995 (Milli Majlis, first convocation)",
+    "date": "1995-11",
+    "role_sought": "Member of Parliament",
+    "result": "Elected (foreign observers judged the polling seriously flawed)",
+    "vote_share": "",
+    "source_url": [
+      "https://www.azadliq.org/a/%C9%99li-%C9%99s%C9%99dov-ba%C5%9F-nazir-olur/30205194.html",
+      "http://archive.ipu.org/parline-e/reports/arc/2019_95.htm"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Vote in parliament on his nomination as prime minister (not a popular election)",
+    "date": "2019-10",
+    "role_sought": "Prime Minister",
+    "result": "Approved",
+    "vote_share": "105 votes to 0",
+    "source_url": [
+      "https://www.aljazeera.com/news/2019/10/8/azerbaijan-pm-resigns-president-replaces-him-with-loyalist",
+      "https://www.rferl.org/a/azerbaijan-parliament-approves-asadov-as-pm-hours-after-predecessor-s-surprise-resignation/30205625.html"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Vote in parliament on his renewed nomination as prime minister (not a popular election)",
+    "date": "2024-02",
+    "role_sought": "Prime Minister",
+    "result": "Approved",
+    "vote_share": "",
+    "source_url": [
+      "https://www.rferl.org/a/azerbaijan-president-reappoints-asadov-prime-minister/32822347.html"
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Re-establish the president's people's offices",
+    "description": "At a campaign rally in Kochani she said she would re-establish the people's offices, to stay in constant communication with citizens and pass their concerns on to parliament.",
+    "date_made": "2024-04-07",
+    "category": "Institutions",
+    "status": "compromise",
+    "confidence_score": 0.75,
+    "reasoning": "A People's Office opened in Skopje on 14 May 2026, two years into her term, and the presidency presents it as delivery of a campaign promise. The pledge was for offices in the plural; the presidency's page gives contact details only for the one in Skopje.",
+    "key_evidence": [
+      "7 April 2024: \"I will re-establish the people's offices so that we can be in constant communication\"",
+      "14 May 2026: the People's Office in Skopje opened",
+      "The presidency's page lists one office, in Skopje"
+    ],
+    "source_url": [
+      "https://mia.mk/en/story/siljanovskadavkova-says-will-highlight-citizens-issues-and-interests-veto-parliaments-legislation-if-necessary",
+      "https://pretsedatel.mk/narodn%d0%b0_kancelari%d1%98%d0%b0/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://mia.mk/en/story/siljanovskadavkova-says-will-highlight-citizens-issues-and-interests-veto-parliaments-legislation-if-necessary",
+      "outcome": "https://pretsedatel.mk/narodn%d0%b0_kancelari%d1%98%d0%b0/"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Not use the word \"North\" when naming the country",
+    "description": "During the 2024 campaign she said she would not use the adjective \"North\", while accepting to stand in front of a sign with the constitutional name.",
+    "date_made": "2024",
+    "category": "Foreign policy",
+    "status": "compromise",
+    "confidence_score": 0.7,
+    "reasoning": "She said only \"Macedonia\" when taking the oath on 12 May 2024, while signing the text that carried the constitutional name. Speaking to the UN General Assembly in September 2024, however, she named the state as the Republic of North Macedonia. The pledge was therefore followed at the inauguration but not on every official occasion.",
+    "key_evidence": [
+      "12 May 2024: oath spoken with \"Macedonia\" only, signed with the constitutional name",
+      "September 2024: \"my state, the Republic of North Macedonia\" in her UN speech"
+    ],
+    "source_url": [
+      "https://mia.mk/story/gordana-siljanovskadavkova-%E2%80%93-north-macedonias-first-female-president",
+      "https://sdk.mk/index.php/makedonija/severna-makedonija-e-formalno-pravna-realnost-no-ne-se-ostvari-toa-zaradi-koe-go-smenivme-imeto-kazha-silanovska-davkova-vo-obedinetite-natsii/",
+      "https://sdk.mk/index.php/makedonija/grchkata-ambasadorka-si-zamina-od-inauguratsijata-na-silanovska-davkova-vo-znak-na-protest-oti-taa-ne-reche-severna/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://mia.mk/story/gordana-siljanovskadavkova-%E2%80%93-north-macedonias-first-female-president",
+      "outcome": "https://sdk.mk/index.php/makedonija/severna-makedonija-e-formalno-pravna-realnost-no-ne-se-ostvari-toa-zaradi-koe-go-smenivme-imeto-kazha-silanovska-davkova-vo-obedinetite-natsii/"
+    }
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Reform of the unified public pay system (sistemul unitar de salarizare în sectorul bugetar)",
+    "year": "2026",
+    "area": "Public sector pay",
+    "description": "Approved by the government on 12 November 2026 and by Parliament at second reading in December. It raises basic pay for more than 172,000 posts by 15.7% on average from 1 January 2027, reduces the number of exceptional reference values and limits several bonuses. The cost for 2027 is put at 3.2 billion lei. The reform was begun by the previous government; Tofan's cabinet cut some costs and postponed the increases, first planned for September 2026.",
+    "source_url": [
+      "https://logos-pres.md/en/news/parliament-has-approved-at-second-reading-the-new-rules-for-calculating-public-sector-salaries/",
+      "https://www.europalibera.md/a/guvernul-a-aprobat-reforma-salariilor-la-stat-zeci-de-mii-de-oameni-de-la-premier-la-bucatar-pot-primi-mai-mult/33897010.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Fiscal policy for 2027 (Muncă, investiții, echitate)",
+    "year": "2026",
+    "area": "Taxation",
+    "description": "Government tax bill approved at first reading on 10 September 2026 with 54 PAS votes; RFE/RL reported the new policy as approved in October. The version the government revised in October provided for raising the annual personal allowance from 34,620 to 46,680 lei. The opposition said the measures, including higher diesel excise and a tax on small parcels from abroad, would burden citizens. VAT of 20% on all foreign parcels has been collected since November 2026.",
+    "source_url": [
+      "https://www.europalibera.md/a/va-asumati-voi-de-ce-nu-e-de-acord-opozitia-cu-planul-fiscal-pe-2027-al-guvernului-tofan/33851835.html",
+      "https://www.europalibera.md/a/guvernul-merge-in-parlament-cu-un-plan-fiscal-modificat-care-sunt-principalele-noutati/33878017.html",
+      "https://www.europalibera.md/a/cati-bani-a-adunat-statul-intr-o-luna-din-taxa-temu/33922169.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Administrative-territorial reform (reforma administrativ-teritorială)",
+    "year": "2026",
+    "area": "Local government",
+    "description": "Passed at second reading on 17 December 2026 with the votes of 55 PAS deputies. It provides for 275 local councils instead of 892 and replaces the 32 districts (raioane) with three regions. Present boundaries and local mandates stay unchanged until the 2027 local elections.",
+    "source_url": [
+      "https://www.europalibera.md/a/reforma-administrativ-teritoriala-votata-in-a-doua-lectura-opozitia-a-blocat-tribuna-parlamentului/33922653.html",
+      "https://logos-pres.md/en/news/the-opposition-blocked-the-central-rostrum-of-parliament-in-protest-against-the-territorial-administrative-reform/"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "State budget for 2027 (bugetul de stat pe anul 2027)",
+    "year": "2026",
+    "area": "Public finances",
+    "description": "Adopted by Parliament at second reading on 18 December 2026. It plans revenue up 15% and spending up 8.6% on 2026, with a deficit of 4.7% of GDP, and assumes growth of 2.8%.",
+    "source_url": [
+      "https://www.europalibera.md/a/a-fost-adoptat-bugetul-de-stat-pe-anul-viitor-prevede-incasari-mai-mari-cu-15-iar-cheltuieli-cu-numai-8-5/33923586.html"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Government decision cutting 1,031 state posts",
+    "year": "2026",
+    "area": "Public administration",
+    "description": "Adopted on 28 December 2026 for 26 ministries and subordinate agencies. Most of the posts were vacant and at least 168 people are to be dismissed. The government estimates savings of 106 million lei in 2027. The trade union confederation CNSM called the decision unilateral and said it had not been consulted.",
+    "source_url": [
+      "https://www.europalibera.md/a/guvernul-tofan-taie-peste-o-mie-de-posturi-la-stat-si-pregateste-un-nou-val-de-optimizari-pentru-2027/33929226.html"
+    ]
+  }
+]

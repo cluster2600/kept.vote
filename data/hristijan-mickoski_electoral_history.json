@@ -1,0 +1,49 @@
+[
+  {
+    "id": "elec-1",
+    "election": "VMRO-DPMNE leadership election, 16th congress, 2017",
+    "date": "2017-12-23",
+    "role_sought": "President of the party",
+    "result": "Elected (only candidate): 376 of 438 delegates",
+    "vote_share": "",
+    "source_url": [
+      "https://prizma.mk/hristijan-mitskoski-e-naslednikot-na-gruevski/"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Parliamentary election, 2020",
+    "date": "2020-07-15",
+    "role_sought": "Head of government, as leader of VMRO-DPMNE",
+    "result": "Second place: 44 of 120 seats projected, against 46 for the Social Democrats",
+    "vote_share": "",
+    "source_url": [
+      "https://www.dw.com/en/north-macedonia/a-54172417",
+      "https://www.dw.com/en/opinion-election-nail-biter-in-north-macedonia-ends-in-political-standoff/a-54204035"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Parliamentary election, 2024",
+    "date": "2024-05-08",
+    "role_sought": "Member of the Assembly (first on the list in constituency 1) and head of government",
+    "result": "Elected; his coalition came first with 58 of 120 seats",
+    "vote_share": "43.1% (party list, with 90.4% of votes counted)",
+    "source_url": [
+      "https://meta.mk/mickoski-gi-objavi-iminjata-na-nositelite-na-pratenichkite-listi/",
+      "https://sdk.mk/index.php/makedonija/mitskoski-veli-deka-vmro-dpmne-ima-61-pratenik-vo-sobranieto/",
+      "https://sdk.mk/index.php/izbori-2024/mitskoski-proglasi-golema-pobeda-i-najavi-deka-vo-novata-vlada-nema-da-bide-dui-i-ke-pregovara-so-site-opozitsiski-partii/"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "VMRO-DPMNE leadership election, 18th congress, 2025",
+    "date": "2025-12-06",
+    "role_sought": "President of the party",
+    "result": "Re-elected (only candidate): 804 of 817 delegates present",
+    "vote_share": "",
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/mitskoski-dobi-posleden-tret-mandat-za-lider-na-vmro-dpmne/"
+    ]
+  }
+]

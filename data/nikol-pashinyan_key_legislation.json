@@ -1,0 +1,55 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Introduction of the health insurance system",
+    "year": "2026",
+    "area": "Health",
+    "description": "Health insurance came into effect on 1 January 2026. Those who received services in the first year include people aged 65 and over, children, and people with disabilities or living in poverty. Pashinyan told parliament in December 2026 that more than 1 million people had used it, and that people earning a salary of up to 200,000 drams would join on 1 January 2027. He also said opposition MPs had called the system a scheme for plunder, which he rejected.",
+    "source_url": [
+      "https://www.primeminister.am/en/statements-and-messages/item/2026/04/15/Nikol-Pashinyan-Speech/",
+      "https://www.primeminister.am/en/statements-and-messages/item/2026/12/10/Nikol-Pashinyan-Speech/"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Law on starting Armenia's accession process to the European Union",
+    "year": "2025",
+    "area": "Foreign policy",
+    "description": "A one-sentence law, started by a citizens' petition and backed by the government, passed on 26 March 2025 with 64 votes. The government said it is not a formal membership application. The main opposition alliance boycotted the vote, and Russia warned of economic consequences.",
+    "source_url": [
+      "https://www.azatutyun.am/a/33360980.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Agreement on Establishment of Peace and Inter-State Relations with Azerbaijan (initialled)",
+    "year": "2025",
+    "area": "Foreign policy",
+    "description": "The text was initialled in August 2025 and published by the Armenian foreign ministry. As of December 2026 it had not been formally signed or ratified: Azerbaijan asks that Armenia first change its constitution.",
+    "source_url": [
+      "https://www.mfa.am/en/press-releases/2025/08/11/Initialed%20Arm-Az%20Peace%20Agreement%20text/13394",
+      "https://www.rferl.org/a/armenia-referendum-eu-russia-pashinyan/33917055.html"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Ratification of the Rome Statute of the International Criminal Court",
+    "year": "2023",
+    "area": "Justice",
+    "description": "Parliament ratified the court's founding treaty on 3 October 2023 by 60 votes to 22. Russia called it a wrong decision. Pashinyan said the step was not directed against Russia and served the country's external security.",
+    "source_url": [
+      "https://www.france24.com/en/live-news/20231003-armenia-ratifies-icc-founding-treaty-angering-russia"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Amendments allowing the takeover of Electric Networks of Armenia",
+    "year": "2025",
+    "area": "Energy",
+    "description": "Amendments passed in summer 2025 let the state take over the national power grid operator if it loses its licence, with compensation to its owner, Samvel Karapetyan's Tashir Group. Pashinyan had announced the plan after Karapetyan's arrest. The regulator revoked the licence in November 2025, and Tashir Group began international arbitration.",
+    "source_url": [
+      "https://oc-media.org/armenia-moves-to-nationalise-karapetyans-electric-networks-by-declaring-it-a-public-priority/",
+      "https://www.bbc.com/news/articles/c4gk0nw2nn0o"
+    ]
+  }
+]

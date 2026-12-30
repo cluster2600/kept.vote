@@ -1,0 +1,64 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "State budget for 2027 (2027-ci il dövlət büdcəsi haqqında Qanun)",
+    "year": "2026",
+    "area": "Public finance",
+    "description": "Presented by Asadov's government and adopted by parliament at third reading on 15 December 2026. It forecasts revenue of 39.254 billion manats and spending of 42.457 billion manats.",
+    "source_url": [
+      "https://nk.gov.az/en/xeberler/matbuat-xidmatinin-malumati/2027-ci-ilin-dovlet-budcesi-layihesi-milli-meclisd-3596"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "General Collective Agreement 2026-2028",
+    "year": "2026",
+    "area": "Labour",
+    "description": "Agreement between the government, the Confederation of Trade Unions and the employers' confederation, signed for the government by Asadov. Its stated aims are higher minimum wages, legalising informal employment and wider social protection.",
+    "source_url": [
+      "https://turan.az/en/express-analysis/government-and-trade-unions-sign-new-tripartite-collective-agreement-for-2026-2028-791142"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Cabinet decision limiting visa-free stays of Russian citizens to 90 days a year",
+    "year": "2024",
+    "area": "Migration",
+    "description": "Signed by Asadov on 29 December 2024 and in force from 1 January 2025. It cut the permitted temporary stay from 180 to 90 days in a calendar year. The government cited parity and reciprocity, after a similar change in Russian law.",
+    "source_url": [
+      "https://turan.az/en/politics/azerbaijan-limits-the-period-of-temporary-stay-for-russians-788737",
+      "https://www.azadliq.org/a/rusiya-qalma-muddet/33257632.html"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Order creating the Working Group on inflation and price monitoring",
+    "year": "2023",
+    "area": "Economy",
+    "description": "Signed by Asadov on 17 July 2023, when official inflation for January-June was 12.7%. The group was set up in the Cabinet of Ministers to follow prices and study the causes of inflation.",
+    "source_url": [
+      "https://www.azadliq.org/a/inflyasiya-i%C5%9F%C3%A7i-qrup/32506671.html",
+      "https://nk.gov.az/az/xeberler/matbuat-xidmatinin-malumati/bas-nazir-eli-esedov-milli-meclisin-plenar-iclasin-3024"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Cabinet decision restricting imports of passenger cars more than 10 years old",
+    "year": "2023",
+    "area": "Environment and transport",
+    "description": "Signed by Asadov on 29 March 2023 and in force 30 days after publication. The stated purpose was to cut harmful emissions from vehicles.",
+    "source_url": [
+      "https://www.azadliq.org/a/avtomobil-idxal-qadaga/32343672.html"
+    ]
+  },
+  {
+    "id": "leg-6",
+    "law_name": "Amendment to the trade and catering rules on plastic bags",
+    "year": "2021",
+    "area": "Environment",
+    "description": "Signed by Asadov on 2 February 2021. Lightweight plastic bags 15 to 50 microns thick must be offered as a separate product, with the customer told the price in advance.",
+    "source_url": [
+      "https://www.azadliq.org/a/31087926.html"
+    ]
+  }
+]

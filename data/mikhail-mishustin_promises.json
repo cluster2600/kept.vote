@@ -1,0 +1,55 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Build more than 100 Russian aircraft a year from 2026",
+    "description": "Presenting his government's annual report to the State Duma on 23 March 2023, in a passage on the civil aircraft industry, Mishustin said: \"From 2026 we plan to reach output of more than 100 Russian aircraft of various modifications a year.\" He added that all decisions on the necessary funding had been taken.",
+    "date_made": "2023-03-23",
+    "category": "Industry",
+    "status": "broken",
+    "confidence_score": 0.75,
+    "reasoning": "On 4 December 2026 the Transport Ministry's site relayed Finance Minister Anton Siluanov's statement that 106 new aircraft would be handed to Russian airlines over three years, not in one year. The same page said commercial operators would start receiving Tu-214s only from the next year, the first Il-114-300 was due in December 2026, and the MC-21-310 was still in certification tests. In June 2026 Vedomosti reported that the state aircraft corporation had counted on delivering more than 70 aircraft over 2026 and 2027 together. No source consulted gives a final production count for 2026, and these figures are for airliners only, but they are far below 100 a year.",
+    "key_evidence": [
+      "March 2023: more than 100 aircraft a year planned from 2026.",
+      "June 2026: the state aircraft corporation had counted on delivering more than 70 aircraft over 2026-2027.",
+      "December 2026: 106 aircraft announced for airlines over three years; commercial deliveries of the Tu-214 to start the following year."
+    ],
+    "source_url": [
+      "https://profile.ru/news/society/mishustin-s-2026-goda-rossiya-planiruet-vypuskat-bolee-100-samoletov-v-god-1289985/",
+      "http://government.ru/news/48055/",
+      "https://mintrans.gov.ru/press-center/branch-news/9903",
+      "https://www.vedomosti.ru/analytics/krupnyy_plan/articles/2026/06/30/1209830-hvatit-li-rossii-svoih-samoletov"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://profile.ru/news/society/mishustin-s-2026-goda-rossiya-planiruet-vypuskat-bolee-100-samoletov-v-god-1289985/",
+      "outcome": "https://mintrans.gov.ru/press-center/branch-news/9903"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Lower the VAT threshold for small businesses in steps from 2026 to 2028 instead of at once",
+    "description": "On 6 November 2025, after protests from entrepreneurs, Mishustin said the revenue threshold above which small firms pay VAT would not fall directly from 60 to 10 million roubles in 2026, but in steps: 20 million in 2026, 15 million in 2027 and 10 million in 2028.",
+    "date_made": "2025-11-06",
+    "category": "Taxation",
+    "status": "compromise",
+    "confidence_score": 0.7,
+    "reasoning": "The first step was applied as announced: the threshold was 20 million roubles in 2026, not 10 million. The next two steps were not: in June 2026, after an instruction from President Putin, the State Duma voted to freeze the threshold at 20 million through 2029, which The Moscow Times said would reverse the schedule signed into law in November 2025. The Federal Tax Service now lists 15 million from 2030 and 10 million from 2031. The immediate cut was avoided, but the dates announced for 2027 and 2028 no longer apply; the change favours small firms.",
+    "key_evidence": [
+      "November 2025: law with a year-by-year reduction signed.",
+      "2026: threshold of 20 million roubles in force.",
+      "June 2026: State Duma votes to freeze it through 2029; the 15 and 10 million steps move to 2030 and 2031."
+    ],
+    "source_url": [
+      "https://meduza.io/news/2025/11/06/mishustin-zayavil-chto-porog-uplaty-nds-dlya-biznesa-budut-snizhat-poetapno-do-2028-goda",
+      "https://www.themoscowtimes.com/2026/06/24/state-duma-passes-bill-delaying-vat-tax-hikes-for-small-businesses-a93087",
+      "https://www.nalog.gov.ru/rn77/taxation/taxes/nds/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://meduza.io/news/2025/11/06/mishustin-zayavil-chto-porog-uplaty-nds-dlya-biznesa-budut-snizhat-poetapno-do-2028-goda",
+      "outcome": "https://www.themoscowtimes.com/2026/06/24/state-duma-passes-bill-delaying-vat-tax-hikes-for-small-businesses-a93087"
+    }
+  }
+]

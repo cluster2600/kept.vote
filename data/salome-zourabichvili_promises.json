@@ -1,0 +1,127 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Veto the 'foreign agents' law",
+    "description": "On the day parliament adopted the law on transparency of foreign influence, she told the BBC that she would veto it.",
+    "date_made": "2024-05-14",
+    "category": "Civil society and media",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "She vetoed the law four days later and said the veto would go to parliament the same day. The veto did not stop the law: parliament overrode it on 28 May 2024. The commitment was to use the veto, and she did.",
+    "key_evidence": [
+      "14 May 2024: she told the BBC she would veto the law",
+      "18 May 2024: she confirmed the veto at a press conference in Tbilisi",
+      "28 May 2024: parliament overrode the veto"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-69007465",
+      "https://www.politico.eu/article/georgia-president-zurabishvili-vetoes-foreign-agent-law-russia-eu/",
+      "https://www.bbc.com/news/articles/cxrre3qy2n4o"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.bbc.com/news/world-europe-69007465",
+      "outcome": "https://www.politico.eu/article/georgia-president-zurabishvili-vetoes-foreign-agent-law-russia-eu/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Veto the law restricting tents and structures at protests",
+    "description": "After parliament adopted amendments to the law on assemblies and demonstrations on 5 October 2023, she announced that she would veto them because they restricted freedom of assembly and expression.",
+    "date_made": "2023-10-07",
+    "category": "Civil liberties",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "She vetoed the amendments on the evening of 17 October 2023, ten days after the announcement and hours before parliament debated her impeachment.",
+    "key_evidence": [
+      "7 October 2023: the announcement that the president will veto the law was reported",
+      "17 October 2023: she vetoed the amendments"
+    ],
+    "source_url": [
+      "https://jam-news.net/veto-of-the-law-on-tents/",
+      "https://jam-news.net/the-georgian-president-made-two-decisions-before-the-impeachment-procedure-on-partskhaladze-and-the-law-on-tents/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://jam-news.net/veto-of-the-law-on-tents/",
+      "outcome": "https://jam-news.net/the-georgian-president-made-two-decisions-before-the-impeachment-procedure-on-partskhaladze-and-the-law-on-tents/"
+    }
+  },
+  {
+    "id": "prom-4",
+    "title": "Never pardon former president Mikheil Saakashvili",
+    "description": "On the day of Saakashvili's arrest she said the answer to whether she would pardon him was 'no, and never'.",
+    "date_made": "2021-10-01",
+    "category": "Justice",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "Her term ended in December 2024 without a pardon. In March 2025 Saakashvili was still in prison, and the leader of his party, the United National Movement, criticised her decision not to pardon him.",
+    "key_evidence": [
+      "1 October 2021: she said she would never pardon him",
+      "March 2025: the party's chair called her decision not to pardon him extremely unfair"
+    ],
+    "source_url": [
+      "https://georgiatoday.ge/president-says-she-will-never-pardon-saakashvili/",
+      "https://oc-media.org/unm-criticises-zourabichvili-for-saying-political-unity-is-unattainable/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://georgiatoday.ge/president-says-she-will-never-pardon-saakashvili/",
+      "outcome": "https://oc-media.org/unm-criticises-zourabichvili-for-saying-political-unity-is-unattainable/"
+    }
+  },
+  {
+    "id": "prom-5",
+    "title": "Not pardon opposition media shareholder Giorgi Rurua",
+    "description": "Answering the chairman of the US Senate Foreign Relations Committee, who had asked her to pardon Giorgi Rurua, a shareholder of the opposition-minded channel Mtavari Arkhi, she said that he would not be pardoned.",
+    "date_made": "2020-07-31",
+    "category": "Justice",
+    "status": "broken",
+    "confidence_score": 0.85,
+    "reasoning": "She pardoned him on 27 April 2021. His release was part of the EU-brokered agreement to end the political crisis. On 19 April she had said that she was ready to take what she called a 'scandalous decision' for herself, on condition that it ended the crisis. OC Media prints his first name as Nika in its report of the pardon.",
+    "key_evidence": [
+      "31 July 2020: 'Rurua will not be pardoned'",
+      "April 2021: she announced the pardon for 27 April, after the EU-brokered agreement",
+      "27 April 2021: the pardon was granted"
+    ],
+    "source_url": [
+      "https://jam-news.net/there-are-no-political-prisoners-in-georgia-president-zurabishvili-disagrees-with-us-senator/",
+      "https://oc-media.org/georgian-opposition-leader-nika-melia-released-from-pre-trial-custody/",
+      "https://georgiatoday.ge/president-to-pardon-giorgi-rurua-on-april-27/",
+      "https://georgiatoday.ge/president-ready-to-pardon-giorgi-rurua-under-certain-conditions/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://jam-news.net/there-are-no-political-prisoners-in-georgia-president-zurabishvili-disagrees-with-us-senator/",
+      "outcome": "https://oc-media.org/georgian-opposition-leader-nika-melia-released-from-pre-trial-custody/"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Pardon protester Lazare Grigoriadis",
+    "description": "Hours after Lazare Grigoriadis was sentenced to nine years in prison over the March 2023 protests against the 'foreign agents' bill, she announced that she would pardon him, saying prosecutors had not provided enough evidence.",
+    "date_made": "2024-04-12",
+    "category": "Justice",
+    "status": "kept",
+    "confidence_score": 0.9,
+    "reasoning": "She signed the pardon on 24 April 2024 and he was released shortly afterwards.",
+    "key_evidence": [
+      "12 April 2024: she announced the pardon on television",
+      "24 April 2024: she signed it and he left prison"
+    ],
+    "source_url": [
+      "https://oc-media.org/georgian-president-salome-zourabichvili-to-pardon-lazare-grigoriadis/",
+      "https://www.rfi.fr/fr/europe/20240424-g%C3%A9orgie-un-manifestant-contre-le-projet-de-loi-russe-lib%C3%A9r%C3%A9-apr%C3%A8s-un-an-de-prison"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://oc-media.org/georgian-president-salome-zourabichvili-to-pardon-lazare-grigoriadis/",
+      "outcome": "https://www.rfi.fr/fr/europe/20240424-g%C3%A9orgie-un-manifestant-contre-le-projet-de-loi-russe-lib%C3%A9r%C3%A9-apr%C3%A8s-un-an-de-prison"
+    }
+  }
+]

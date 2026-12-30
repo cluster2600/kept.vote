@@ -1,0 +1,51 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Let party members, not the leadership, choose the candidates for parliament",
+    "description": "Campaigning to take back the Democratic Party, Berisha said members would select the candidates for parliament and that MPs would no longer be chosen by the leader or the leadership.",
+    "date_made": "2021-12-01",
+    "category": "Party democracy",
+    "status": "compromise",
+    "confidence_score": 0.8,
+    "reasoning": "Under his leadership the party held a members' vote in early 2025 to rank candidates for the May parliamentary election, with about 51,000 participants. The party's rules made that ranking only one criterion and left the final lists to its leadership. Berisha said the person with the most votes in the primaries was certain to become an MP. The vote took place, but the leadership kept the final choice.",
+    "key_evidence": [
+      "December 2021: he said candidates for parliament would be selected by members and no longer by the leader or the leadership.",
+      "March 2025: the party announced the results of primaries in all 12 regions.",
+      "The internal rules left the final lists to the party leadership."
+    ],
+    "source_url": [
+      "https://euronews.al/en/berisha-makes-corruption-allegations-and-promises-to-introduce-primaries-to-dp/",
+      "https://www.reporter.al/2025/03/03/pd-mbyll-primaret-fitojne-drejtuesit-lokale-dhe-deputetet/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://euronews.al/en/berisha-makes-corruption-allegations-and-promises-to-introduce-primaries-to-dp/",
+      "outcome": "https://www.reporter.al/2025/03/03/pd-mbyll-primaret-fitojne-drejtuesit-lokale-dhe-deputetet/"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Repay the money lost in the pyramid schemes",
+    "description": "As president, facing the first protests after the pyramid schemes collapsed, Berisha promised that all the money that had been stolen would be repaid quickly and cleanly, according to the research centre CIDOB.",
+    "date_made": "1997-01",
+    "category": "Economy",
+    "status": "broken",
+    "confidence_score": 0.75,
+    "reasoning": "An account published by the International Monetary Fund says the government refused to compensate depositors for their losses, and that this made it easier to stabilise the economy after the crisis. The schemes' liabilities had reached a face value of 1.2 billion dollars. CIDOB adds that the compensation promised by the state was in any case partial.",
+    "key_evidence": [
+      "Early 1997: he promised that all the stolen money would be repaid.",
+      "The IMF's journal reports that the government refused to compensate depositors."
+    ],
+    "source_url": [
+      "https://www.cidob.org/lider-politico/sali-berisha",
+      "https://www.imf.org/external/pubs/ft/fandd/2000/03/jarvis.htm"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.cidob.org/lider-politico/sali-berisha",
+      "outcome": "https://www.imf.org/external/pubs/ft/fandd/2000/03/jarvis.htm"
+    }
+  }
+]

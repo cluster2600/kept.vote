@@ -1,0 +1,76 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Apply for European Union membership by the end of 2022",
+    "description": "After meeting German Chancellor Olaf Scholz in Prishtina, Kurti said Kosovo would formally apply for EU membership before the end of 2022.",
+    "date_made": "2022-06-10",
+    "category": "Foreign policy",
+    "status": "kept",
+    "confidence_score": 0.95,
+    "reasoning": "Kurti handed Kosovo's application to the Czech presidency of the EU in Prague on 15 December 2022, within the deadline he had set. The commitment was to apply; obtaining candidate status was not part of it.",
+    "key_evidence": [
+      "On 10 June 2022 he said Kosovo would apply by the end of 2022.",
+      "On 15 December 2022 he submitted the application in Prague."
+    ],
+    "source_url": [
+      "https://www.rferl.org/a/germany-scholz-priority-western-balkans-joining-eu/31892443.html",
+      "https://www.dw.com/en/kosovo-formally-applies-for-eu-membership/a-64110674"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.rferl.org/a/germany-scholz-priority-western-balkans-joining-eu/31892443.html",
+      "outcome": "https://www.dw.com/en/kosovo-formally-applies-for-eu-membership/a-64110674"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Open 160 kindergartens across the country",
+    "description": "Presenting his second government to the Assembly, Kurti said it was committed to opening 160 kindergartens. His party's 2021 programme set the same number for the mandate.",
+    "date_made": "2021-03-22",
+    "category": "Education",
+    "status": "broken",
+    "confidence_score": 0.9,
+    "reasoning": "Kosovo 2.0 found in January 2025, at the end of the mandate, that the 160 new kindergartens had not been delivered. The education minister had said in March 2024 that four were complete, 18 were under construction and nine were being adapted. The government said municipalities had to submit requests, permits and plans first, while some municipalities said they had done so and work had not started. The 2025 budget still provided money for further kindergartens.",
+    "key_evidence": [
+      "In March 2024 the education minister reported four completed kindergartens and 18 under construction.",
+      "In January 2025 Kosovo 2.0 concluded that the promise had not been fulfilled during the mandate."
+    ],
+    "source_url": [
+      "https://prishtinainsight.com/kurti-elected-prime-minister-for-the-second-time/",
+      "https://archive.kosovotwopointzero.com/en/political-parties-pledges-on-kindergartens/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://prishtinainsight.com/kurti-elected-prime-minister-for-the-second-time/",
+      "outcome": "https://archive.kosovotwopointzero.com/en/political-parties-pledges-on-kindergartens/"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Abolish the 100 per cent tariff on raw materials from Serbia and Bosnia and Herzegovina",
+    "description": "Kurti said his government would decide on 15 March 2020 to abolish the tariff on raw materials. He added that from 1 April the rest would be lifted for 90 days if Serbia met conditions, and that reciprocity measures would otherwise apply.",
+    "date_made": "2020-02-27",
+    "category": "Trade",
+    "status": "kept",
+    "confidence_score": 0.75,
+    "reasoning": "The government voted to remove the tariff on raw materials on 20 March 2020, five days after the date he had given. Kurti apologised for the delay and said he had been unable to convince the ministers of his coalition partner, the LDK. On 31 March he announced that the tariff on all Serbian goods was lifted from 1 April and replaced by documentation rules based on reciprocity. Serbia rejected the announcement and said Kosovo had in fact increased punitive measures.",
+    "key_evidence": [
+      "On 20 March 2020 the government decided to remove the tariff on raw materials.",
+      "Kurti apologised for missing the date of 15 March that he had set.",
+      "On 31 March 2020 he announced that from 1 April goods from Serbia would need only documents, under a principle of reciprocity."
+    ],
+    "source_url": [
+      "https://prishtinainsight.com/kosovo-govt-to-remove-part-of-customs-tariff-with-serbia/",
+      "https://prishtinainsight.com/kosovo-government-removes-tariff-on-raw-materials/",
+      "https://www.rferl.org/a/kosovo-lifts-serbia-tariffs-belgrade/30521305.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://prishtinainsight.com/kosovo-govt-to-remove-part-of-customs-tariff-with-serbia/",
+      "outcome": "https://prishtinainsight.com/kosovo-government-removes-tariff-on-raw-materials/"
+    }
+  }
+]

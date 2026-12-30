@@ -1,0 +1,29 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "Harvard University, Kennedy School",
+    "qualification": "Master's degree in public policy",
+    "years": "2010",
+    "source_url": [
+      "https://presedinte.md/eng/biography"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "Academy of Public Administration, Chișinău",
+    "qualification": "Master's degree in international relations",
+    "years": "1995-1998",
+    "source_url": [
+      "https://presedinte.md/eng/biography"
+    ]
+  },
+  {
+    "id": "edu-3",
+    "institution": "Academy of Economic Studies of Moldova, Faculty of Management",
+    "qualification": "Degree in management",
+    "years": "1994",
+    "source_url": [
+      "https://presedinte.md/eng/biography"
+    ]
+  }
+]

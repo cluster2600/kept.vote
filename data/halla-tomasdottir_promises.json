@@ -1,0 +1,53 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Host a National Assembly as first order of business",
+    "description": "Asked in the 2024 campaign what her first order of business as president would be, she said she would host a National Assembly like the one held in 2009, involving all generations.",
+    "date_made": "2024-05-09",
+    "category": "Democracy",
+    "status": "compromise",
+    "confidence_score": 0.6,
+    "reasoning": "A nationwide public conversation started by the president took place on 10 October 2026 at 23 locations, led by young people with all ages taking part, and its results were to be presented in Harpa the next day. It came more than two years after she took office, not as a first step. It was organised by an association, Samtal, and Vísir's report does not call it a National Assembly; the 2009 assembly she cited brought together 1,500 randomly selected people.",
+    "key_evidence": [
+      "In May 2024 she named a National Assembly \"akin to the one in 2009\" as her first order of business.",
+      "In her address of 17 June 2025 she said she hoped a National Assembly (Þjóðfundur) would be held the following year.",
+      "The conversation (Samtal) was held at 23 locations on 10 October 2026; Vísir reported that she had launched the project."
+    ],
+    "source_url": [
+      "https://grapevine.is/society/politics/2024/05/09/presidential-candidates-halla-tomasdottir/",
+      "https://www.visir.is/g/20262946865d/uppbyggilegra-samtal-en-i-athugasemdum",
+      "https://www.visir.is/g/20252740195d/raeda-hollu-facebookfri-stada-drengja-og-hatromm-heift"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://grapevine.is/society/politics/2024/05/09/presidential-candidates-halla-tomasdottir/",
+      "outcome": "https://www.visir.is/g/20262946865d/uppbyggilegra-samtal-en-i-athugasemdum"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Consult all party leaders before deciding on dissolving parliament",
+    "description": "On 14 October 2024, after the prime minister asked her to dissolve parliament, she said she would speak to the leaders of all parties in the Alþingi before taking a position, and announce her decision later that week.",
+    "date_made": "2024-10-14",
+    "category": "Institutions",
+    "status": "kept",
+    "confidence_score": 0.85,
+    "reasoning": "Vísir's review of her first year reports that she met the leaders of all parties then in parliament and announced her decision the following day. The decision, to accept the request, was made public on 15 October 2024, within the week she had set.",
+    "key_evidence": [
+      "14 October 2024: she said she would take time to speak to the leaders of all parties with seats in the Alþingi.",
+      "15 October 2024: she announced that she accepted the dissolution, after meetings with the party leaders."
+    ],
+    "source_url": [
+      "https://www.visir.is/g/20242634537d/gerir-grein-fyrir-akvordun-sinni-sidar-i-vikunni",
+      "https://www.visir.is/g/20252756841d/annasamt-ar-a-bessastodum-kongafolk-keisari-umtolud-undirskrift-og-brunir-skor",
+      "https://www.visir.is/g/20242635456d/halla-fellst-a-beidni-bjarna-og-rumar-sex-vikur-til-kosninga"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.visir.is/g/20242634537d/gerir-grein-fyrir-akvordun-sinni-sidar-i-vikunni",
+      "outcome": "https://www.visir.is/g/20252756841d/annasamt-ar-a-bessastodum-kongafolk-keisari-umtolud-undirskrift-og-brunir-skor"
+    }
+  }
+]

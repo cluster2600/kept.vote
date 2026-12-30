@@ -1,0 +1,48 @@
+[
+  {
+    "id": "jus-1",
+    "case": "Partizani case",
+    "period": "2023-2026",
+    "type": "Criminal trial (passive corruption)",
+    "description": "The Special Prosecution Office (SPAK) accuses Berisha of having used his position as prime minister to favour his son-in-law in the privatisation of the former Partizani sports club in Tirana, where apartment buildings were later built. Parliament lifted his immunity in December 2023 and he spent almost a year under house arrest. The trial opened in July 2025 with four co-defendants, including his son-in-law, and was still hearing prosecution witnesses in December 2026. Berisha denies the charge and calls it political repression ordered by Prime Minister Edi Rama.",
+    "status": "ongoing",
+    "outcome": "No verdict. The next hearing was set for 11 January 2027.",
+    "court": "Special Court of First Instance against Corruption and Organised Crime (GJKKO), Tirana",
+    "presumption_note": "Berisha has not been convicted and is presumed innocent. He denies the charge.",
+    "key_facts": [
+      "House arrest was imposed after parliament's vote of 21 December 2023, because he had refused to comply with an order to report to prosecutors. The court lifted it on 27 November 2024.",
+      "On 15 January 2026 the Constitutional Court partly accepted his application and declared three 2024 court decisions unconstitutional as far as they concerned him. The trial continued.",
+      "In February 2026 the co-defendants declared themselves not guilty and asked for the case to be dismissed."
+    ],
+    "source_url": [
+      "https://www.reporter.al/2026/12/21/me-presion-e-detyrim-ish-kolonelja-deshmon-per-pronat-e-ish-klubit-partizani/",
+      "https://www.yahoo.com/news/albanian-court-begins-corruption-trial-092112855.html",
+      "https://www.gjykatakushtetuese.gov.al/wp-content/uploads/2026/03/Decision-no.-03-Date-15.01.2026.pdf",
+      "https://www.reporter.al/2026/02/23/jamarber-malltezi-deklarohet-i-pafajshem-ne-ceshtjen-partizani/",
+      "https://www.reporter.al/2024/11/27/gjykata-heq-masen-e-sigurise-per-ish-kryeministrin-sali-berisha/",
+      "https://euronews.al/en/parliament-paves-way-for-the-arrest-of-former-prime-minister-berisha/"
+    ]
+  },
+  {
+    "id": "jus-2",
+    "case": "Investigation into the deaths of 21 January 2011",
+    "period": "2011-2025",
+    "type": "Criminal investigation (complaint by a victim's family)",
+    "description": "Four people were shot dead during an opposition protest outside the prime minister's office on 21 January 2011, when Berisha was prime minister. In March 2024 the High Court ordered the Special Prosecution Office (SPAK) to open proceedings on a complaint by one victim's family, which accuses Berisha, former interior minister Lulzim Basha and a former guard commander of ordering the shooting. SPAK questioned Berisha on 19 November 2025. He said he gave no order and that the guards acted under the law that governs them.",
+    "status": "ongoing",
+    "outcome": "Under investigation; the sources cited, up to November 2025, report no charge against him.",
+    "court": "Special Prosecution Office against Corruption and Organised Crime (SPAK)",
+    "presumption_note": "Berisha is presumed innocent. He is named in a complaint, and the sources cited report no charge against him.",
+    "key_facts": [
+      "In 2011 Berisha said the opposition had attempted a coup.",
+      "In 2013 an appeal court sentenced the former guard commander to one year in prison and a guard to three years for negligent killings.",
+      "In November 2023 the European Court of Human Rights found that the flawed investigation had breached the victims' right to life, BIRN reported."
+    ],
+    "source_url": [
+      "https://www.reporter.al/2025/11/19/sali-berisha-shmang-veten-nga-pergjegjesia-per-21-janarin/",
+      "https://www.reporter.al/2024/03/12/gjykata-e-larte-urdheron-spak-te-hetoje-vrasjet-e-protestuesve-me-21-janar-2011/",
+      "https://www.bbc.co.uk/news/world-europe-12260659",
+      "https://euronews.al/21-janari-berisha-del-nga-spak-audioja-e-falsifikuar-pse-nuk-u-pyeta-deri-me-sot/"
+    ]
+  }
+]

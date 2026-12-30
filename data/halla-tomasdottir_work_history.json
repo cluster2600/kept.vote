@@ -1,0 +1,50 @@
+[
+  {
+    "id": "work-1",
+    "role": "President of Iceland (Forseti Íslands)",
+    "organization": "Office of the President of Iceland (Embætti forseta Íslands)",
+    "start_date": "2024-08",
+    "end_date": null,
+    "description": "Seventh president of the republic and second woman in the office. The National Electoral Commission (Landskjörstjórn) declared her elected for the term from 1 August 2024 to 31 July 2028.",
+    "source_url": [
+      "https://www.forseti.is/en/president/halla-tomasdottir",
+      "https://www.visir.is/g/20242589316d/halla-tomasdottir-rett-kjorin-forseti-islands"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Chief executive",
+    "organization": "The B Team",
+    "start_date": "2018-08",
+    "end_date": "2024",
+    "description": "Led the international organisation of business and civil society leaders, which promotes principled leadership in business. She was on leave of absence during the 2024 presidential campaign.",
+    "source_url": [
+      "https://heimildin.is/88q8q/2018-06-14-halla-verdur-nyr-forstjori-b-team/",
+      "https://www.forseti.is/en/president/halla-tomasdottir",
+      "https://grapevine.is/society/politics/2024/05/09/presidential-candidates-halla-tomasdottir/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Co-founder",
+    "organization": "Auður Capital",
+    "start_date": "2007",
+    "end_date": "2011",
+    "description": "Founded the financial firm with Kristín Pétursdóttir. Most of her stake of about 15% was bought out in 2011, which is the end date used here.",
+    "source_url": [
+      "https://www.visir.is/g/20242579835d/-vidskiptakonan-sem-komst-a-bessastadi-i-annarri-tilraun"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Managing director (framkvæmdastjóri)",
+    "organization": "Iceland Chamber of Commerce (Viðskiptaráð Íslands)",
+    "start_date": "2006-01",
+    "end_date": "2007",
+    "description": "First woman to lead the business organisation. She left after a little over a year to found Auður Capital.",
+    "source_url": [
+      "https://www.visir.is/g/20242579835d/-vidskiptakonan-sem-komst-a-bessastadi-i-annarri-tilraun",
+      "https://heimildin.is/rtn28/island-best-i-heimi-2007/"
+    ]
+  }
+]

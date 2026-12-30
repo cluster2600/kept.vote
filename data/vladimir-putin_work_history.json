@@ -1,0 +1,93 @@
+[
+  {
+    "id": "work-1",
+    "role": "Officer",
+    "organization": "KGB (Soviet state security)",
+    "start_date": "1975",
+    "end_date": "1990",
+    "description": "Joined the KGB after graduating in 1975. Worked in East Germany from 1985 to 1990. The end date shown is that of this posting; the official biography does not say when he left the service.",
+    "source_url": [
+      "http://en.kremlin.ru/structure/president/presidents",
+      "https://www.bbc.com/news/world-europe-15047823"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Chairman of the International Relations Committee; from 1994 also First Deputy Mayor",
+    "organization": "City of St Petersburg",
+    "start_date": "1991-06",
+    "end_date": "1996",
+    "description": "Headed the city's international relations committee from June 1991 and combined the post with that of first deputy chairman of the city government from 1994.",
+    "source_url": [
+      "http://en.kremlin.ru/structure/president/presidents"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Deputy head, Executive Office of the President",
+    "organization": "Presidential Administration of Russia",
+    "start_date": "1997-03",
+    "end_date": "1998-07",
+    "description": "Deputy head of the presidential administration and head of its Central Supervision and Inspections Directorate; first deputy head from May 1998.",
+    "source_url": [
+      "http://en.kremlin.ru/structure/president/presidents"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Director",
+    "organization": "Federal Security Service (FSB)",
+    "start_date": "1998-07",
+    "end_date": "1999-08",
+    "description": "Appointed director in July 1998; from March 1999 he was also Secretary of the Security Council.",
+    "source_url": [
+      "http://en.kremlin.ru/structure/president/presidents"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Prime Minister",
+    "organization": "Government of the Russian Federation",
+    "start_date": "1999-08",
+    "end_date": "2000-05",
+    "description": "Appointed in August 1999. He also became acting president on 31 December 1999, when Boris Yeltsin stepped down.",
+    "source_url": [
+      "http://en.kremlin.ru/structure/president/presidents"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "President of the Russian Federation (first and second terms)",
+    "organization": "Russian Federation",
+    "start_date": "2000-05-07",
+    "end_date": "2008-05",
+    "description": "Elected on 26 March 2000, inaugurated on 7 May 2000 and re-elected on 14 March 2004.",
+    "source_url": [
+      "http://en.kremlin.ru/structure/president/presidents"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Prime Minister",
+    "organization": "Government of the Russian Federation",
+    "start_date": "2008-05-08",
+    "end_date": "2012-05",
+    "description": "Headed the government during the presidency of Dmitry Medvedev, the constitution then barring a third consecutive presidential term.",
+    "source_url": [
+      "http://en.kremlin.ru/structure/president/presidents",
+      "https://www.bbc.com/news/world-europe-15047823"
+    ]
+  },
+  {
+    "id": "work-8",
+    "role": "President of the Russian Federation (third, fourth and fifth terms)",
+    "organization": "Russian Federation",
+    "start_date": "2012-05-07",
+    "end_date": null,
+    "description": "Inaugurated on 7 May 2012, 7 May 2018 and 7 May 2024.",
+    "source_url": [
+      "http://en.kremlin.ru/structure/president/presidents",
+      "https://www.rferl.org/a/putin-inauguration-western-boycott-russia/32936441.html"
+    ]
+  }
+]

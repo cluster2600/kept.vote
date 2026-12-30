@@ -1,0 +1,72 @@
+[
+  {
+    "id": "pol-1",
+    "title": "Pro-government media publish allegations about his property and businesses",
+    "period": "2026",
+    "category": "Integrity",
+    "description": "On 17 April 2026 the pro-government site Qafqazinfo published a list of restaurants, buildings and a hotel in Baku that it said belonged to Asadov. According to the press-freedom group IRFS, the reports also alleged that he used journalists to leak confidential information from meetings. Radio Azadliq (RFE/RL) reported on 21 April that he had not answered the allegations and that the Cabinet of Ministers had not replied to its questions. Some commentators read the articles as a sign that he would be removed, another as a warning to him. A member of the Press Council board said he did not believe the material had been deliberately passed to the media. The sources consulted report no court case, and Asadov remained in office in December 2026.",
+    "status": "political",
+    "key_facts": [
+      "The allegations were first published by Qafqazinfo, which Turan describes as widely seen as aligned with official narratives.",
+      "Radio Azadliq reported that Asadov had not responded as of 21 April 2026.",
+      "The Radio Azadliq and IRFS reports mention no criminal charges against him."
+    ],
+    "source_url": [
+      "https://www.azadliq.org/a/eli-esedov-mulkler-siyahi/33737042.html",
+      "https://turan.az/en/security/media-spotlight-falls-on-prime-minister-790928",
+      "https://www.irfs.org/news-feed/is-prime-minister-ali-asadov-the-next-target-what-is-going-on-behind-the-scenes-with-his-business-empire/"
+    ]
+  },
+  {
+    "id": "pol-2",
+    "title": "Land borders kept closed under a quarantine regime renewed since 2020",
+    "period": "2020-2026",
+    "category": "Freedom of movement",
+    "description": "Azerbaijan closed its land borders to ordinary travel in spring 2020 because of COVID-19 and has kept them closed, with limited exceptions, through repeated Cabinet decisions. On 29 December 2026 Asadov signed an extension to 1 July 2027 that again cites the coronavirus. The World Health Organization declared the pandemic emergency over in May 2023, and opposition figures say the closure serves the authorities' political and economic interests. Asadov told parliament in March 2026 that recent events in the region showed how justified and necessary the closure was.",
+    "status": "ongoing",
+    "key_facts": [
+      "Resolution No. 448, signed by Asadov on 29 December 2026, extends the regime to 6 a.m. on 1 July 2027.",
+      "Officials cite security in speeches, while the decisions themselves cite the coronavirus, according to Radio Azadliq.",
+      "Radio Azadliq reported in December 2026 that only the Baku-Tbilisi passenger train had resumed."
+    ],
+    "source_url": [
+      "https://turan.az/en/express-analysis/azerbaijan-extends-quarantine-until-july-2027-keeping-land-border-restrictions-in-place-793337",
+      "https://www.azadliq.org/a/eli-esedov-parlament-hesabat/33704576.html",
+      "https://www.azadliq.org/a/pandemiya-karantin-uzad%C4%B1ld%C4%B1/33536882.html"
+    ]
+  },
+  {
+    "id": "pol-3",
+    "title": "Söyüdlü gold mine protest and the government commission",
+    "period": "2023",
+    "category": "Environment and policing",
+    "description": "On 20 June 2023 residents of Söyüdlü, in Gadabay district, protested against a second waste reservoir for a gold mine. Police used tear gas, and several residents were detained. The Interior Ministry said protesters had injured officers, which residents denied, and it admitted that police had, in its words as translated by JAMnews, \"committed a grave crime against a woman\". The commission was set up by Asadov's decision after the protests. In July, at the second meeting of the commission examining the case, Asadov criticised the mine operator's conduct, called the lack of monitoring since 2018 a serious failing and said the company's work had been suspended temporarily. The head of the operator, Anglo Asian Mining, had said earlier that it worked to the highest international standards and that the Ecology Ministry had found no violations.",
+    "status": "political",
+    "key_facts": [
+      "The company's activity was suspended temporarily on 13 July 2023.",
+      "Asadov said waste-reservoir works had been carried out three times without agreement with the executive authorities.",
+      "An international company was invited to carry out an environmental and geological audit."
+    ],
+    "source_url": [
+      "https://www.azadliq.org/a/soyudlu-shirket-qerar/32502484.html",
+      "https://jam-news.net/the-fight-against-the-population-of-a-village-with-tear-gas-what-happened-in-soyudlu/"
+    ]
+  },
+  {
+    "id": "pol-4",
+    "title": "Dispute over the causes of 13.9% inflation",
+    "period": "2022-2023",
+    "category": "Economy",
+    "description": "Reporting to parliament on 17 March 2023, Asadov said inflation had reached 13.9% in 2022 and was mainly imported, through higher prices of foreign food and other goods. The economist and opposition politician Natig Jafarli replied that the government had tools it had not used, such as lower VAT on food and medicines, and had failed on this point. Parliament heard the report the same day, and a ruling-party deputy called the government's work satisfactory.",
+    "status": "political",
+    "key_facts": [
+      "Asadov said average inflation in Azerbaijan's trading partners was 20.4% in 2022.",
+      "He told parliament in March 2024 that average annual inflation had been 8.8% in 2023."
+    ],
+    "source_url": [
+      "https://www.azadliq.org/a/hokumet-hesabat/32322766.html",
+      "https://jam-news.net/azerbaijani-government-report-in-parliament/",
+      "https://www.azadliq.org/a/bas-nazir-hesabat/32862903.html"
+    ]
+  }
+]

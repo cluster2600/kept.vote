@@ -1,0 +1,45 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Application for EU membership and accession negotiations",
+    "year": "2022",
+    "area": "Foreign affairs",
+    "description": "Sandu applied for Moldova to join the EU in 2022, after Russia's full-scale invasion of Ukraine. Moldova became a candidate country in June 2022 and formal negotiations began in June 2024. In December 2026 the 27 member states agreed to open the last two of the six negotiating clusters; the Moldovan government's stated aim is to sign an accession treaty in 2028.",
+    "source_url": [
+      "https://www.france24.com/en/live-news/20241104-eu-hails-re-election-of-pro-eu-maia-sandu-in-tense-moldova-vote",
+      "https://newsmaker.md/ru/moldova-otkroet-poslednie-dva-klastera-peregovorov-o-vstuplenii-v-es-vperedi-peregovory-po-vsem-33-glavam"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Constitutional referendum on EU integration",
+    "year": "2024",
+    "area": "Constitution",
+    "description": "On 24 December 2023 Sandu asked parliament to organise a referendum the following autumn on the country's European course. It was held on 20 October 2024, the same day as the first round of the presidential election. The electoral commission counted 749,719 votes for and 739,155 against. The amendments refer to Moldovans' European identity, the irreversibility of the European course and EU integration as a strategic objective.",
+    "source_url": [
+      "https://presedinte.md/rom/discursuri/mesajul-presedintei-maia-sandu-cu-prilejul-celor-3-ani-de-mandat",
+      "https://a.cec.md/ro/cec-a-totalizat-rezultatele-referendumului-republican-constitutional-din-20-2781_111818.html",
+      "https://www.rferl.org/a/moldova-vote-sandu-russia-meddling-european-union-passes/33165749.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Laws on withdrawal from the Commonwealth of Independent States (CIS)",
+    "year": "2026",
+    "area": "Foreign affairs",
+    "description": "In April 2026 Sandu signed into law the bills withdrawing Moldova from the CIS, the Russian-led grouping of former Soviet states set up in 1991.",
+    "source_url": [
+      "https://kyivindependent.com/moldovan-president-approves-withdrawing-from-russian-led-bloc/"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Presidential decree creating the Anticorruption Independent Consultative Committee",
+    "year": "2021",
+    "area": "Anti-corruption",
+    "description": "In June 2021 Sandu signed a decree setting up a six-member committee, co-chaired by US diplomat James Wasserstrom and partly funded by the EU and the United States, to examine major financial and banking corruption cases and the work of state anti-corruption bodies.",
+    "source_url": [
+      "https://www.euronews.com/2021/06/08/president-of-moldova-maia-sandu-launches-committee-to-investigate-grand-corruption"
+    ]
+  }
+]

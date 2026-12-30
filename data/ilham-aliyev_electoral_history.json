@@ -1,0 +1,62 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Presidential election 2003",
+    "date": "2003-10-15",
+    "role_sought": "President of Azerbaijan",
+    "result": "Elected (official result; Human Rights Watch reported fraud and violence against the opposition)",
+    "vote_share": "More than 76% (official)",
+    "source_url": [
+      "https://president.az/en/pages/view/president/biography",
+      "https://www.hrw.org/report/2004/01/22/crushing-dissent/repression-violence-and-azerbaijans-elections"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Presidential election 2008",
+    "date": "2008-10-15",
+    "role_sought": "President of Azerbaijan",
+    "result": "Re-elected (official result; main opposition parties boycotted the vote)",
+    "vote_share": "88.73% (official)",
+    "source_url": [
+      "https://president.az/en/pages/view/president/biography",
+      "https://www.rferl.org/a/Azerbaijan_Opposition_Foul_Aliyev_Reelected/1330385.html"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Presidential election 2013",
+    "date": "2013-10-09",
+    "role_sought": "President of Azerbaijan",
+    "result": "Re-elected (official result; OSCE observers reported indications of ballot box stuffing)",
+    "vote_share": "84.54% (official)",
+    "source_url": [
+      "https://president.az/en/pages/view/president/biography",
+      "https://www.bbc.co.uk/news/world-europe-24474753"
+    ]
+  },
+  {
+    "id": "elec-4",
+    "election": "Early presidential election 2018",
+    "date": "2018-04-11",
+    "role_sought": "President of Azerbaijan",
+    "result": "Re-elected (official result; main opposition parties boycotted the vote)",
+    "vote_share": "86.02% (official)",
+    "source_url": [
+      "https://president.az/en/pages/view/president/biography",
+      "https://www.rferl.org/a/azerbaijan-aliyev-expected-win-reelection-april-11-vote/29158177.html"
+    ]
+  },
+  {
+    "id": "elec-5",
+    "election": "Early presidential election 2024",
+    "date": "2024-02-07",
+    "role_sought": "President of Azerbaijan",
+    "result": "Re-elected (official result; OSCE observers called the election not competitive)",
+    "vote_share": "92.12% (official)",
+    "source_url": [
+      "https://president.az/en/pages/view/president/biography",
+      "https://www.aljazeera.com/news/2024/2/8/poll-observers-say-azerbaijan-presidential-vote-marred-by-irregularities"
+    ]
+  }
+]

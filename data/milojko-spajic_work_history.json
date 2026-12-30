@@ -1,0 +1,50 @@
+[
+  {
+    "id": "work-1",
+    "role": "Prime Minister of Montenegro (Predsjednik Vlade Crne Gore)",
+    "organization": "Government of Montenegro",
+    "start_date": "2023-10",
+    "end_date": null,
+    "description": "Heads the 44th government, elected by parliament on 31 October 2023 with 46 votes for, 19 against and one abstention. On 29 December 2026 he proposed a further reshuffle of the cabinet to parliament.",
+    "source_url": [
+      "https://www.danas.rs/svet/region/izabrana-nova-vlada-crne-gore-2/",
+      "https://rtcg.me/vijesti/politika/918282/predlozena-rekonstrukcija-vlade-butorovic-strujic-harbic-i-krvavac-kandidati-za-ministre.html"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Co-founder and leader",
+    "organization": "Europe Now Movement (Pokret Evropa sad, PES)",
+    "start_date": "2022-06",
+    "end_date": null,
+    "description": "Founded the party with former economy minister Jakov Milatović, who left it in February 2024 after becoming President of Montenegro.",
+    "source_url": [
+      "https://www.slobodnaevropa.org/a/spajic-milatovic-evropa-sad-crna-gora/31916993.html",
+      "https://www.vijesti.me/vijesti/politika/843845/spajic-oteo-mandicu-jednu-fotelju-premijer-predlozio-cetvrtu-rekonstrukciju-vlade",
+      "https://www.slobodnaevropa.org/a/crna-gora-jakov-milatovic-ostavka-pokret-evropa-sad/32833806.html"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Minister of Finance and Social Welfare (ministar finansija i socijalnog staranja)",
+    "organization": "Government of Montenegro (Krivokapić cabinet)",
+    "start_date": "2020-12",
+    "end_date": "2022-04",
+    "description": "Served as a non-party minister after advising Zdravko Krivokapić, the head of the 'For the Future of Montenegro' list in the 2020 election.",
+    "source_url": [
+      "https://www.gov.me/clanak/milojko-spajic-3"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Partner",
+    "organization": "Das Capital SG (venture capital fund, Singapore)",
+    "start_date": "2017",
+    "end_date": "2020",
+    "description": "Joined the fund after working in Tokyo and Singapore for Citibank and Goldman Sachs. He returned to Montenegro in 2020.",
+    "source_url": [
+      "https://www.koreajoongangdaily.com/business/montenegrin-prime-minister-found-to-have-invested-in-do-kowns-cryptocurrency/12225696",
+      "https://www.gov.me/clanak/milojko-spajic-3"
+    ]
+  }
+]

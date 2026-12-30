@@ -1,0 +1,56 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Europe Now programme (Evropa sad)",
+    "year": "2021",
+    "area": "Wages and taxation",
+    "description": "Package of government laws adopted by parliament on 29 December 2021, while Spajić was finance minister. It raised the minimum wage from 250 to 450 euros from January 2022, abolished employees' health insurance contributions, made pay up to 700 euros tax-free and raised the tax on pay above 1,000 euros from 9% to 15%. The opposition of the time said it would create new gaps in the state budget; Spajić and economy minister Jakov Milatović rejected that criticism.",
+    "source_url": [
+      "https://www.slobodnaevropa.org/a/crna-gora-plate/31631825.html",
+      "https://www.slobodnaevropa.org/a/spajic-milatovic-evropa-sad-crna-gora/31916993.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Europe Now 2 programme (Evropa sad 2)",
+    "year": "2024",
+    "area": "Wages and pensions",
+    "description": "Presented by Spajić on 18 July 2024 and applied from October 2024. It set minimum wages of 600 and 800 euros depending on the qualifications a job requires, and cut pension insurance contributions. In November 2025 the International Monetary Fund credited the wage reforms with reducing informal employment, but also warned of a weaker fiscal position and pressure on prices.",
+    "source_url": [
+      "https://www.danas.rs/svet/milojko-spajic-crna-gora-euro-model/",
+      "https://www.slobodnaevropa.org/a/vlada-crne-gore-spajic-plate-penzije/33041500.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Agreements with the United Arab Emirates on economic cooperation and on tourism and real estate",
+    "year": "2025",
+    "area": "Foreign investment",
+    "description": "Two intergovernmental agreements approved by parliament in April 2025. In October 2026 the Constitutional Court opened a review of the law confirming the tourism and real estate agreement; it said this did not mean the law had been found unconstitutional.",
+    "source_url": [
+      "https://www.danas.rs/svet/region/skupstina-crne-gore-usvojila-kontroverzne-sporazume-sa-uae-za-spajica-potencijal-milatovic-trazi-istragu/",
+      "https://www.antenam.net/clanak/ustavni-sud-pokrenuo-postupak-ocjene-ustavnosti-zakona-o-potvrdivanju-sporazuma-sa-emiratima"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "Constitutional amendments on the judiciary",
+    "year": "2026",
+    "area": "Rule of law",
+    "description": "Adopted by parliament on 24 August 2026 with 68 votes and none against, after an agreement between the majority and most of the opposition. They changed the make-up of the Judicial and Prosecutorial Councils, removed the justice minister from the Judicial Council and added guarantees for the central bank's independence.",
+    "source_url": [
+      "https://europeanwesternbalkans.com/2026/08/25/montenegro-adopts-constitutional-amendments-kos-another-major-step/"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Euro Model programme (Euro model)",
+    "year": "2026",
+    "area": "Wages, taxation and pensions",
+    "description": "Changes to six laws adopted by parliament on 22 December 2026. They raise minimum wages to 1,000, 1,250 or 1,400 euros depending on qualifications and abolish pension insurance contributions. The government says the plan brings living standards closer to EU levels; economists and international institutions warned of inflation and risks to public finances. On 24 December President Jakov Milatović signed the laws except the one abolishing pension contributions, which he sent back to parliament.",
+    "source_url": [
+      "https://europeanwesternbalkans.com/2026/12/22/montenegros-parliament-adopts-controversial-euro-model-economic-reform/",
+      "https://www.antenam.net/clanak/spajic-milatovicu-igrate-se-sudbinama-hiljada-gradana"
+    ]
+  }
+]

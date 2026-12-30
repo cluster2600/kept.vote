@@ -1,0 +1,30 @@
+[
+  {
+    "id": "edu-1",
+    "institution": "Moscow Machine Tool Institute (Stankin)",
+    "qualification": "Systems engineer (инженер-системотехник)",
+    "years": "1989",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/",
+      "https://meduza.io/en/feature/2020/01/17/premier-technocrat"
+    ]
+  },
+  {
+    "id": "edu-2",
+    "institution": "Plekhanov Russian Academy of Economics",
+    "qualification": "Candidate of Economic Sciences",
+    "years": "2003",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/"
+    ]
+  },
+  {
+    "id": "edu-3",
+    "institution": "Academy of National Economy under the Government of the Russian Federation",
+    "qualification": "Doctor of Economic Sciences",
+    "years": "2010",
+    "source_url": [
+      "http://government.ru/gov/persons/151/biography/"
+    ]
+  }
+]

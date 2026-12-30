@@ -1,0 +1,24 @@
+[
+  {
+    "id": "elec-1",
+    "election": "2024 Icelandic presidential election",
+    "date": "2024-06-01",
+    "role_sought": "President of Iceland",
+    "result": "Elected",
+    "vote_share": "33.9%",
+    "source_url": [
+      "https://www.visir.is/g/20242589316d/halla-tomasdottir-rett-kjorin-forseti-islands"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2016 Icelandic presidential election",
+    "date": "2016-06-25",
+    "role_sought": "President of Iceland",
+    "result": "Not elected (second)",
+    "vote_share": "27.9%",
+    "source_url": [
+      "https://www.theguardian.com/world/2016/jun/26/history-professor-gudni-johannesson-wins-iceland-presidential-election"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "elec-1",
+    "election": "Parliamentary election 2016",
+    "date": "2016-10",
+    "role_sought": "Member of Parliament, third on the Georgian Dream list",
+    "result": "Elected (party won 115 of 150 seats)",
+    "source_url": [
+      "https://www.radiotavisupleba.ge/a/32798420.html",
+      "https://www.rferl.org/a/georgia-elections-second-round-georgian-dream-super-majority/28085474.html"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "Parliamentary election 2020",
+    "date": "2020-10-31",
+    "role_sought": "Member of Parliament, third on the Georgian Dream list",
+    "result": "Elected (opposition parties disputed the result)",
+    "vote_share": "48.22% (party list, official result)",
+    "source_url": [
+      "https://www.radiotavisupleba.ge/a/32798420.html",
+      "https://www.osce.org/files/f/documents/1/4/480500.pdf",
+      "https://www.euronews.com/2020/10/31/georgia-s-ruling-party-claims-victory-in-parliamentary-vote"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Parliamentary election 2024",
+    "date": "2024-10-26",
+    "role_sought": "Continuation in government as sitting Prime Minister (Georgian Dream)",
+    "result": "Georgian Dream declared the winner with 89 of 150 seats; result disputed by the opposition and the then president",
+    "vote_share": "53.93% (party list, official result)",
+    "source_url": [
+      "https://www.osce.org/files/f/documents/1/6/584029.pdf",
+      "https://www.bbc.com/news/articles/c78ddj25kgvo"
+    ]
+  }
+]

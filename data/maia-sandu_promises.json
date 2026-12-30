@@ -1,0 +1,27 @@
+[
+  {
+    "id": "prom-1",
+    "title": "No governing coalition with the Socialists, the Democratic Party or the Șor Party",
+    "description": "Three days before the February 2019 parliamentary election, the candidates of the ACUM bloc, co-led by Sandu, signed a written pledge not to take part in any governing coalition, formal or informal, with the PD, the PSRM or the Șor Party, and to give up their seats if they broke it.",
+    "date_made": "2019-02-21",
+    "category": "Governance",
+    "status": "broken",
+    "confidence_score": 0.9,
+    "reasoning": "On 8 June 2019 ACUM formed a coalition with the Party of Socialists (PSRM), one of the parties named in the pledge, and Sandu became prime minister of that government. She acknowledged that it was not a natural partnership and said the two sides had united temporarily to fight corruption and restore the rule of law after the Democratic Party's rule.",
+    "key_evidence": [
+      "The pledge of 21 February 2019 names the PSRM among the parties excluded from any coalition",
+      "ACUM and the PSRM formed a coalition on 8 June 2019 and elected a government headed by Sandu"
+    ],
+    "source_url": [
+      "https://alegeri.md/w/Declara%C8%9Biile_ACUM_%C3%AEn_perioada_alegerilor_parlamentare_din_2019",
+      "https://www.rferl.org/a/moldova-s-entire-constitutional-court-resigns/30022221.html",
+      "https://www.everycrsreport.com/reports/IN11137.html"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://alegeri.md/w/Declara%C8%9Biile_ACUM_%C3%AEn_perioada_alegerilor_parlamentare_din_2019",
+      "outcome": "https://www.rferl.org/a/moldova-s-entire-constitutional-court-resigns/30022221.html"
+    }
+  }
+]

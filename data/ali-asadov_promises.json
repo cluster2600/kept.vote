@@ -1,0 +1,27 @@
+[
+  {
+    "id": "prom-2",
+    "title": "Start resettling Lachin district before the end of 2023",
+    "description": "Reporting to parliament on 17 March 2023, Asadov said resettlement of Lachin district would begin before the end of the year with a first group of residents, and that 296 families were due to settle in the villages of Zabukh and Sus.",
+    "date_made": "2023-03-17",
+    "category": "Reconstruction and resettlement",
+    "status": "kept",
+    "confidence_score": 0.7,
+    "reasoning": "Radio Azadliq reported on 24 October 2023 that, according to the State Committee for Refugees and IDPs, former displaced people had returned to the town of Lachin and the village of Zabukh, among other places. The commitment to begin that year was therefore met. The source gives no separate figure for Lachin district and does not mention Sus, so the figure of 296 families is not confirmed. The verdict covers only the start in this district: across all the retaken territories, 40,520 people had returned by 1 October 2026, about 29% of the state programme's target for the end of that year, according to JAMnews.",
+    "key_evidence": [
+      "Commitment in March 2023: resettlement of Lachin district to begin by the end of that year.",
+      "The State Committee listed the town of Lachin and the village of Zabukh among the places where more than 2,700 former displaced people had returned."
+    ],
+    "source_url": [
+      "https://www.azadliq.org/a/qarabag-tikinti-qayidis/32326254.html",
+      "https://www.azadliq.org/a/kockun-odenis/32651851.html",
+      "https://jam-news.net/return-of-azerbaijanis-to-karabakh-3/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.azadliq.org/a/qarabag-tikinti-qayidis/32326254.html",
+      "outcome": "https://www.azadliq.org/a/kockun-odenis/32651851.html"
+    }
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "work-1",
+    "role": "Prime Minister (Kryeministër)",
+    "organization": "Government of Albania",
+    "start_date": "2013-09",
+    "end_date": null,
+    "description": "Took office three months after the June 2013 election and has led four successive governments, the latest formed after the May 2025 election.",
+    "source_url": [
+      "https://www.bbc.com/news/world-europe-17679574",
+      "https://www.france24.com/en/europe/20250514-albania-socialist-parliamentary-elections"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Chairman (Kryetar)",
+    "organization": "Partia Socialiste e Shqipërisë (PS)",
+    "start_date": "2005",
+    "end_date": null,
+    "description": "Elected party chairman in 2005; led the party in opposition until 2013 and in government since.",
+    "source_url": [
+      "https://ps.al/familja-jone/edi-rama/",
+      "https://www.reporter.al/2026/11/24/elisa-spiropali-perjashtohet-nga-grupi-parlamentar-i-ps/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Chairperson-in-Office",
+    "organization": "Organization for Security and Co-operation in Europe (OSCE)",
+    "start_date": "2020",
+    "end_date": "2020",
+    "description": "Held the OSCE chairmanship in 2020. In August 2020 he proposed that the OSCE mediate in the political crisis in Belarus.",
+    "source_url": [
+      "https://www.euronews.com/2020/08/28/give-us-a-chance-albanian-pm-says-osce-must-mediate-belarus-crisis"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Mayor of Tirana (Kryetar i Bashkisë Tiranë)",
+    "organization": "Municipality of Tirana",
+    "start_date": "2000",
+    "end_date": "2011",
+    "description": "Led the capital for 11 years, with re-elections in 2003 and 2007. The city hall removed unauthorised buildings and had communist-era facades painted in bright colours. A Democratic Party opponent told the BBC in 2004 that the change was aesthetic and that the quality of life was the same.",
+    "source_url": [
+      "https://ps.al/familja-jone/edi-rama/",
+      "https://www.theguardian.com/artanddesign/2016/nov/15/meet-edi-rama-albanias-artist-prime-minister-exhibition",
+      "https://news.bbc.co.uk/1/hi/world/europe/3815985.stm"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Minister of Culture, Youth and Sports (Ministër i Kulturës, Rinisë dhe Sporteve)",
+    "organization": "Government of Albania",
+    "start_date": "1998",
+    "end_date": "2000",
+    "description": "His first political office. He ran for mayor of Tirana in 2000.",
+    "source_url": [
+      "https://ps.al/familja-jone/edi-rama/"
+    ]
+  }
+]

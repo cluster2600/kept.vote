@@ -1,0 +1,83 @@
+[
+  {
+    "id": "work-1",
+    "role": "President of the Republic",
+    "organization": "Republic of North Macedonia",
+    "start_date": "2024-05",
+    "end_date": null,
+    "description": "Sworn in before parliament on 12 May 2024 for a five-year term, succeeding Stevo Pendarovski. In office at the end of 2026.",
+    "source_url": [
+      "https://sdk.mk/index.php/makedonija/koga-mozham-jas-da-stanam-pretsedatelka-mozhat-site-zheni-reche-gordana-silanovska-davkova-na-inauguratsijata-vo-sobranieto/",
+      "https://pretsedatel.mk/en/godisno_obrakanje_sobranie2026-3/"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of Parliament",
+    "organization": "Assembly of the Republic of North Macedonia (Собрание)",
+    "start_date": "2020-08",
+    "end_date": "2024-05",
+    "description": "Headed the VMRO-DPMNE coalition list in Electoral District 1 and sat as an independent in its parliamentary group. Chaired the committee on equality between women and men.",
+    "source_url": [
+      "https://mia.mk/story/gordana-siljanovskadavkova-%E2%80%93-north-macedonias-first-female-president",
+      "https://pretsedatel.mk/en/biography-of-the-president/"
+    ]
+  },
+  {
+    "id": "work-3",
+    "role": "Member for the Republic of Macedonia",
+    "organization": "Venice Commission (Council of Europe)",
+    "start_date": "2008",
+    "end_date": "2016",
+    "description": "Represented the country in the Council of Europe's advisory body on constitutional law.",
+    "source_url": [
+      "https://pretsedatel.mk/en/biography-of-the-president/"
+    ]
+  },
+  {
+    "id": "work-4",
+    "role": "Member, later also vice-president",
+    "organization": "Group of Independent Experts on the European Charter of Local Self-Government (Council of Europe)",
+    "start_date": "2002",
+    "end_date": "2023",
+    "description": "Member from 2002 to 2023 and vice-president from 2004 to 2012, according to her official biography.",
+    "source_url": [
+      "https://pretsedatel.mk/en/biography-of-the-president/"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Professor of constitutional law and political systems (retired)",
+    "organization": "Faculty of Law \"Iustinianus Primus\", Ss. Cyril and Methodius University, Skopje",
+    "start_date": "1994",
+    "end_date": null,
+    "description": "Assistant professor from 1994, associate professor from 1999 and full professor from 2004. Her official biography describes her as retired and gives no retirement date.",
+    "source_url": [
+      "https://pretsedatel.mk/en/biography-of-the-president/"
+    ]
+  },
+  {
+    "id": "work-6",
+    "role": "Minister without portfolio",
+    "organization": "Government of the Republic of Macedonia",
+    "start_date": "1992",
+    "end_date": "1994",
+    "description": "Member of the SDSM-led government of Prime Minister Branko Crvenkovski, proposed by the Liberal Party.",
+    "source_url": [
+      "https://www.rferl.org/a/north-macedonia-president-siljanovska-davkova-brussels/32939952.html",
+      "https://pretsedatel.mk/en/biography-of-the-president/"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Member of the Constitutional Commission",
+    "organization": "Assembly of the Republic of Macedonia",
+    "start_date": "1991",
+    "end_date": "1992",
+    "description": "Member of the parliamentary commission on the constitution at the time of independence. Dates are those of her official biography; the news agency MIA gives 1990-1992.",
+    "source_url": [
+      "https://pretsedatel.mk/en/biography-of-the-president/",
+      "https://mia.mk/story/gordana-siljanovskadavkova-%E2%80%93-north-macedonias-first-female-president"
+    ]
+  }
+]

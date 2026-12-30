@@ -1,0 +1,55 @@
+[
+  {
+    "id": "leg-1",
+    "law_name": "Waste import law",
+    "year": "2011",
+    "area": "Environment",
+    "description": "His parliamentary majority passed a law allowing the import of listed categories of waste, over the opposition of the president, the opposition parties and protesters. Berisha said it banned toxic waste and cut the list of permitted items from 400 to 50.",
+    "source_url": [
+      "https://www.rferl.org/a/albania_passes_waste_import_law/24380971.html"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "NATO membership and application to join the European Union",
+    "year": "2009",
+    "area": "Foreign policy",
+    "description": "Under his government Albania signed an association agreement with the European Union in June 2006, joined NATO in April 2009 and applied for EU membership the same month.",
+    "source_url": [
+      "http://archive.ipu.org/parline-e/reports/arc/2001_09.htm",
+      "https://www.rferl.org/a/Albania_Rivals_NeckAndNeck_In_Parliamentary_Vote/1765634.html"
+    ]
+  },
+  {
+    "id": "leg-3",
+    "law_name": "Lustration law on communist-era files",
+    "year": "2008",
+    "area": "Transitional justice",
+    "description": "The Democratic Party and its allies voted a law barring from public office former members of bodies that ordered violence under the communist regime and informers of its secret police. The Socialist opposition said it was meant to remove prosecutors investigating corruption; Berisha called it a measure of respect for the regime's victims. The Constitutional Court later struck it down.",
+    "source_url": [
+      "https://www.rferl.org/a/Albania_Opens_Communist_Files_To_Screen_Officials/1362670.html",
+      "https://www.reporter.al/2023/07/10/ps-terhiqet-nga-draftet-per-lustracionin-pas-shqetesimeve-te-be/"
+    ]
+  },
+  {
+    "id": "leg-4",
+    "law_name": "10 percent flat tax",
+    "year": "2008",
+    "area": "Taxation",
+    "description": "From 1 January 2008 his government applied a single 10 percent rate to the income of companies and individuals.",
+    "source_url": [
+      "https://www.rferl.org/a/1144024.html",
+      "https://www.rferl.org/a/1144047.html"
+    ]
+  },
+  {
+    "id": "leg-5",
+    "law_name": "Laws on communist-era crimes and on the verification of officials",
+    "year": "1995",
+    "area": "Transitional justice",
+    "description": "During his presidency parliament adopted two laws that barred former senior figures of the communist regime from public office until 2002 and led to lists of people excluded from candidacy and state jobs. Most of those excluded were linked to the opposition, according to the research centre CIDOB.",
+    "source_url": [
+      "https://www.cidob.org/lider-politico/sali-berisha"
+    ]
+  }
+]

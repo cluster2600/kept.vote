@@ -1,0 +1,103 @@
+[
+  {
+    "id": "prom-1",
+    "title": "Seek a ban on the main opposition parties after the 2024 election",
+    "description": "Two months before the October 2024 election, Kobakhidze said the government would seek to ban more than half a dozen parties after the vote, arguing that they were all one political force.",
+    "date_made": "2024-08-23",
+    "category": "Institutions",
+    "status": "in_progress",
+    "confidence_score": 0.85,
+    "reasoning": "The case was brought to the Constitutional Court at the request of ruling-party members of parliament and now targets five opposition groups. Hearings ran from 21 October to 17 December 2026. The court has up to nine months to rule, so no party had been banned by that route at the end of December 2026.",
+    "key_evidence": [
+      "August 2024: the prime minister said the government would seek to ban more than half a dozen parties",
+      "The request to the Constitutional Court covers five opposition groups",
+      "25 hearings ended on 17 December 2026; the ruling is pending"
+    ],
+    "source_url": [
+      "https://www.politico.eu/article/georgia-opposition-ban-georgian-dream-party-election-eu-enlargement-irakli-kobakhidze/",
+      "https://jam-news.net/georgias-case-to-ban-opposition-parties-comes-to-end-what-you-need-to-know-about-landmark-proceedings/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.politico.eu/article/georgia-opposition-ban-georgian-dream-party-election-eu-enlargement-irakli-kobakhidze/",
+      "outcome": "https://jam-news.net/georgias-case-to-ban-opposition-parties-comes-to-end-what-you-need-to-know-about-landmark-proceedings/"
+    }
+  },
+  {
+    "id": "prom-2",
+    "title": "Keep EU accession talks off the agenda until the end of 2028",
+    "description": "On 28 November 2024 Kobakhidze said his government had decided not to put the question of joining the European Union on the agenda until the end of 2028, while still seeking membership on its own terms.",
+    "date_made": "2024-11-28",
+    "category": "Foreign policy",
+    "status": "in_progress",
+    "confidence_score": 0.75,
+    "reasoning": "Two years later no accession negotiations have been opened, and the European Commission describes the process as de facto halted. The period runs to the end of 2028. In November 2026 Kobakhidze said the government had not suspended negotiations and would sign at once if the EU decided to open them, so the position has been restated in different terms.",
+    "key_evidence": [
+      "28 November 2024: decision not to raise accession until the end of 2028",
+      "28 November 2026: Kobakhidze says the EU has not opened negotiations and that Georgia would sign immediately",
+      "The Commission's November 2026 report again calls the process de facto halted"
+    ],
+    "source_url": [
+      "https://www.bbc.com/news/articles/c62jp68p315o",
+      "https://georgiatoday.ge/kobakhidze-says-georgia-ready-to-sign-eu-accession-agreement-and-restore-us-strategic-partnership/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.bbc.com/news/articles/c62jp68p315o",
+      "outcome": "https://georgiatoday.ge/kobakhidze-says-georgia-ready-to-sign-eu-accession-agreement-and-restore-us-strategic-partnership/"
+    }
+  },
+  {
+    "id": "prom-3",
+    "title": "Reorganise state universities: one faculty per city, 3+1 degrees, state-order funding",
+    "description": "On 16 October 2025 Kobakhidze presented a reform under which state universities in the same city would no longer duplicate faculties, degrees would follow a 3+1 cycle, and a state-assigned funding model would replace grants.",
+    "date_made": "2025-10-16",
+    "category": "Education",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "Parliament amended the higher education law in December 2025, abolishing the grant-based funding system, and then gave the government powers to reorganise state universities. The government set new admission quotas for 2026-2027. The pages consulted describe the redistribution of faculties as a government plan and do not show it completed; critics said no research had been presented to justify merging universities.",
+    "key_evidence": [
+      "December 2025 amendments abolished the grant-based funding of universities",
+      "Later amendments let the government set the objectives, form and timeline of a reorganisation",
+      "Ilia State University's undergraduate intake was cut to 300 for 2026-2027, from 3,828 a year earlier"
+    ],
+    "source_url": [
+      "https://georgiatoday.ge/georgian-dream-unveils-one-city-one-faculty-higher-education-reform/",
+      "https://oc-media.org/georgian-parliament-approves-controversial-education-amendments/",
+      "https://georgiatoday.ge/ilia-state-university-admission-quota-reduced-to-300-students-for-2026-2027/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://georgiatoday.ge/georgian-dream-unveils-one-city-one-faculty-higher-education-reform/",
+      "outcome": "https://oc-media.org/georgian-parliament-approves-controversial-education-amendments/"
+    }
+  },
+  {
+    "id": "prom-6",
+    "title": "Raise pensions for people under 70 to 415 lari from January 2027",
+    "description": "In October 2026 Kobakhidze announced that pensions for people under 70, except those living in high-mountain settlements, would rise by 45 lari to 415 lari from 1 January 2027, instead of the 20 lari required by indexation.",
+    "date_made": "2026-10-12",
+    "category": "Social policy",
+    "status": "in_progress",
+    "confidence_score": 0.7,
+    "reasoning": "Parliament has approved the 2027 budget, and Kobakhidze said in late December 2026 that it raises pensions by more than indexation requires. The new amount applies from 1 January 2027, so payment could not yet be checked on the date of this review.",
+    "key_evidence": [
+      "12 October 2026: increase of 45 lari announced, to 415 lari a month",
+      "December 2026: Parliament approved the 2027 state budget"
+    ],
+    "source_url": [
+      "https://georgiatoday.ge/georgia-to-raise-pensions-for-people-under-70-to-gel-415-from-january-1/",
+      "https://georgiatoday.ge/kobakhidze-social-spending-to-account-for-more-than-35-of-georgias-2027-budget-a-record-in-independent-history/",
+      "https://georgiatoday.ge/kobakhidze-georgias-gdp-to-reach-gel-131-billion-by-end-of-2027/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://georgiatoday.ge/georgia-to-raise-pensions-for-people-under-70-to-gel-415-from-january-1/",
+      "outcome": "https://georgiatoday.ge/kobakhidze-social-spending-to-account-for-more-than-35-of-georgias-2027-budget-a-record-in-independent-history/"
+    }
+  }
+]
