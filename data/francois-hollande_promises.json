@@ -197,5 +197,34 @@
       "commitment": "https://www.tf1info.fr/politique/conseil-constitutionnel-fabius-rappelle-a-hollande-sa-promesse-sur-les-ex-presidents-1508535.html",
       "outcome": "https://www.conseil-constitutionnel.fr/le-conseil-constitutionnel/les-membres"
     }
+  },
+  {
+    "id": "prom-10",
+    "title": "Pass a law obliging large companies that give up a plant to find or accept a buyer (Florange)",
+    "description": "On 24 February 2012, as a presidential candidate, Hollande spoke from the roof of a van to workers of the ArcelorMittal steelworks in Florange (Moselle). He undertook to propose a law for the case of a large firm that no longer wants a production unit. France 24 reported it as an obligation to find buyers; La Libre and Politis reported it as an obligation to accept a possible buyer or to sell to one.",
+    "date_made": "2012-02-24",
+    "category": "Employment",
+    "status": "compromise",
+    "confidence_score": 0.85,
+    "reasoning": "Parliament adopted a law in February 2014 that obliged companies with at least 1,000 employees, or in groups of that size, to look for a buyer before closing a site and to accept a serious offer, or face a penalty. On 27 March 2014 the Constitutional Council upheld the duty to look for a buyer but struck down the obligation to accept an offer and the penalty. The law exists, but in a less binding form than announced. The two Florange blast furnaces had already been shut down in April 2013, before the law was adopted.",
+    "key_evidence": [
+      "The Constitutional Council ruled that the obligation to accept a serious offer was a manifestly disproportionate infringement of property rights and the freedom to do business (decision 2014-692 DC).",
+      "Hollande said in Florange on 17 October 2016 that the promised law had been passed and that there had been no redundancy plan and no dismissals there.",
+      "France 24 wrote in October 2016 that the unions at the plant still regarded the agreement reached with ArcelorMittal at the end of 2012 as a betrayal; the blast furnaces had closed.",
+      "Sources differ on the furnaces themselves: France 24 wrote that he had avoided explicitly promising to save them, La Libre that he had promised to keep at least one."
+    ],
+    "source_url": [
+      "https://www.france24.com/fr/20130926-francois-hollande-siderurgie-arcelormittal-florange-visite-delicate",
+      "https://www.lalibre.be/international/2016/10/18/la-visite-compliquee-de-francois-hollande-a-florange-HGBZMSWEGFDIZHC4DOXOGSPSYQ/",
+      "https://www.conseil-constitutionnel.fr/decision/2014/2014692DC.htm",
+      "https://www.politis.fr/articles/2016/12/le-renoncement-de-florange-35937/",
+      "https://www.france24.com/fr/20161017-france-francois-hollande-florange-arcelormittal-candidature-presidentielle-gauche"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2026-12-30",
+      "commitment": "https://www.france24.com/fr/20130926-francois-hollande-siderurgie-arcelormittal-florange-visite-delicate",
+      "outcome": "https://www.conseil-constitutionnel.fr/decision/2014/2014692DC.htm"
+    }
   }
 ]
