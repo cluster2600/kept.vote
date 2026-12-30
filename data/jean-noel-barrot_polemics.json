@@ -19,24 +19,26 @@
   {
     "id": 2,
     "title": "Defamation complaint by Xavier Moreau (Stratpol founder) - dismissed",
-    "period": "2024-2025",
+    "period": "2025-2026",
     "category": "Legal complaint (dismissed)",
-    "description": "Barrot had described Xavier Moreau, founder of the Stratpol site, as a 'relay of Kremlin propaganda'. Moreau filed a defamation complaint against the minister before the Cour de justice de la République (the court for ministerial offences). The CJR's commission des requêtes dismissed (classed) the complaint.",
+    "description": "In December 2025, when EU sanctions were announced, Barrot described Xavier Moreau, founder of the Stratpol site, as a 'relay of Kremlin propaganda in Europe'. RT en français, a Russian state outlet, reported that Moreau filed a defamation complaint against the minister before the Cour de justice de la République (the court for ministerial offences), and that its commission des requêtes dismissed (classed) the complaint on 27 May 2026. No other source was found for that decision.",
     "status": "no_charges",
     "confidence_score": 0.85,
     "key_facts": [
       "Barrot publicly characterised Moreau as relaying Kremlin propaganda",
-      "Moreau lodged a defamation complaint with the Cour de justice de la République",
-      "The CJR commission des requêtes dismissed the complaint; no prosecution"
+      "Moreau's lawyers announced a defamation complaint on 24 December 2025, according to RT en français",
+      "The CJR commission des requêtes dismissed the complaint on 27 May 2026, according to RT en français, the only source found; no prosecution reported"
     ],
     "source_url": [
-      "https://francais.rt.com/france/134778-diffamation-quai-dorsay-justice-moreau"
+      "https://francais.rt.com/france/134778-diffamation-quai-dorsay-justice-moreau",
+      "https://francais.rt.com/france/128790-xavier-moreau-engage-poursuites-contre-jean-noel-barrot-apres-ses-accusations-jugees-diffamatoires",
+      "https://factuel.afp.com/doc.afp.com.88AF8WE"
     ]
   },
   {
     "id": 3,
     "title": "Heated exchange with La France insoumise over Lebanon ('you spit in the faces of French soldiers')",
-    "period": "2024",
+    "period": "June 2026",
     "category": "Parliamentary controversy",
     "description": "Responding in the National Assembly to LFI deputy Arnaud Le Gall on France's policy toward the war in Lebanon, Barrot told the Insoumis they were 'spitting in the faces of French soldiers' standing alongside the Lebanese population. LFI deputies left the chamber in protest.",
     "status": "resolved",
@@ -53,18 +55,20 @@
   {
     "id": 4,
     "title": "Quotation of Golda Meir on Israel framed as 'humanist and universalist ethics'",
-    "period": "2024-2025",
+    "period": "April 2026",
     "category": "Diplomatic / political controversy",
-    "description": "In the Senate, Barrot quoted a well-known formula attributed to former Israeli PM Golda Meir ('We can forgive the Arabs for killing our children. We cannot forgive them for forcing us to kill their children'), presenting it as illustrating Israel's 'humanist and universalist ethics'. The remarks drew sharp criticism from pro-Palestinian voices and parts of the left.",
+    "description": "In the Senate on 8 April 2026, answering a question about an Israeli law widening the use of the death penalty, which he condemned as applying exclusively to Palestinians, Barrot said France saw in Israel 'a humanist, universalist ethic' that rejects the arbitrariness of the death penalty, and quoted a sentence he attributed to former Israeli PM Golda Meir. The official record gives it as: 'We can forgive them for having killed our children. But we will never forgive them for having forced our children to kill theirs.' The quotation drew criticism: LFI deputy Aymeric Caron called the sentence 'racist and supremacist', and social media users recalled that the original formula speaks of 'the Arabs'.",
     "status": "political",
     "confidence_score": 0.7,
     "key_facts": [
-      "Quote delivered in the Senate in the context of the Israel-Gaza/Lebanon conflict",
-      "Criticised as one-sided framing of the conflict",
-      "Political and diplomatic controversy; no legal proceedings"
+      "Said in the Senate on 8 April 2026, in an answer condemning an Israeli law on the death penalty",
+      "Official record: « Nous pouvons leur pardonner d’avoir tué nos enfants. Mais nous ne leur pardonnerons jamais d’avoir forcé nos enfants à tuer les leurs. »",
+      "Criticised by LFI deputy Aymeric Caron, who called the sentence 'racist and supremacist'",
+      "Political and diplomatic controversy; no legal proceedings reported"
     ],
     "source_url": [
-      "https://orientxxi.info/Lettre-ouverte-a-Jean-Noel-Barrot"
+      "https://www.senat.fr/seances/s202604/s20260408/s20260408_mono.html",
+      "https://www.tsa-algerie.com/france-palestine-barrot-suscite-un-tolle-en-citant-lisraelienne-golda-meir/"
     ]
   },
   {
@@ -72,17 +76,19 @@
     "title": "Opposition to UN Special Rapporteur Francesca Albanese; call for her resignation",
     "period": "2025-2026",
     "category": "Diplomatic controversy",
-    "description": "Barrot wrote to the UN human-rights commissioner in April 2025 to oppose the automatic renewal of Francesca Albanese as UN Special Rapporteur on the Palestinian territories, and in February 2026 called for her resignation. UN staff associations publicly backed Albanese and condemned attacks by European ministers, generating controversy.",
-    "status": "ongoing",
+    "description": "Barrot wrote to the UN human-rights commissioner in April 2025 to oppose the automatic renewal of Francesca Albanese as UN Special Rapporteur on the Palestinian territories, and on 11 February 2026 called for her resignation over remarks of 7 February in which she was accused of calling Israel 'the common enemy of humanity'. RFI and Al Jazeera reported that her words had been distorted; Barrot told the National Assembly on 18 February that he had neither distorted nor truncated them, and maintained his call. United Staff for Gaza, a group of current and former UN staff that is not an official UN body, condemned the accusations made by European ministers. Mediapart reported on 14 March 2026 that Barrot had finally backed down.",
+    "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
       "April 2025 letter opposing Albanese's renewal",
-      "11 February 2026: Barrot called for Albanese's resignation",
-      "UN staff bodies publicly criticised the European ministers' stance"
+      "11 February 2026: Barrot called for Albanese's resignation; 18 February: he denied distorting her words and maintained the call",
+      "United Staff for Gaza, a group of current and former UN staff, criticised the European ministers' stance",
+      "14 March 2026: Mediapart reported that he had backed down"
     ],
     "source_url": [
       "https://www.aljazeera.com/news/2026/2/16/un-staffers-back-francesca-albanese-condemn-european-ministers-for-attacks",
-      "https://en.wikipedia.org/wiki/Jean-No%C3%ABl_Barrot"
+      "https://www.rfi.fr/fr/moyen-orient/20260223-rapporteuse-de-l-onu-tax%C3%A9e-d-antis%C3%A9mitisme-la-d%C3%A9mission-%C3%A9pilogue-peu-probable-de-l-affaire-albanese",
+      "https://www.mediapart.fr/journal/politique/140326/affaire-francesca-albanese-retour-sur-un-fiasco-diplomatique-francais"
     ]
   },
   {
@@ -90,7 +96,7 @@
     "title": "Inclusion among wealthiest ministers in HATVP patrimoine publication",
     "period": "2026",
     "category": "Transparency / wealth scrutiny",
-    "description": "When the HATVP published the Lecornu government's wealth declarations (22 April 2026), press coverage flagged Barrot as one of the wealthiest ministers (real estate, life insurance over EUR 1.6m, large cash balances). Barrot himself has publicly defended wealth-transparency for politicians 'so they do not enrich themselves while in office.' Not an allegation of wrongdoing.",
+    "description": "When the HATVP published the Lecornu government's wealth declarations (22 April 2026), press coverage flagged Barrot as one of the wealthiest ministers (shares in real estate, life insurance worth EUR 1.6m). Barrot himself has publicly defended wealth-transparency for politicians 'so they do not enrich themselves while in office.' Not an allegation of wrongdoing.",
     "status": "no_charges",
     "confidence_score": 0.75,
     "key_facts": [

@@ -4,16 +4,23 @@
     "title": "Inaccurate master's degree on official CV",
     "period": "2016–2025",
     "category": "political",
-    "description": "For years Lecornu's official biography described him as holding a master's degree in public law from Panthéon-Assas. In September 2025, after his appointment as Prime Minister, it emerged that he had only completed a maîtrise (first year of master, M1) and never validated the master's diploma. He acknowledged the inaccuracy and his official CV was amended to refer to 'law studies at Panthéon-Assas'. No legal proceedings are associated with this; it is a reputational/political controversy.",
-    "status": "resolved",
+    "description": "For years Lecornu's official biography described him as holding a master's degree in public law from Panthéon-Assas. In September 2025, after his appointment as Prime Minister, it emerged that he had only completed a maîtrise (first year of master, M1) and never validated the master's diploma. The biography on the ministry website had by then been changed to refer to 'law studies at Panthéon-Assas', and his office acknowledged to Mediapart that he did not hold the degree; Lecornu said he had validated his maîtrise, 'so a master 1'. On 29 September 2025 the education staff union Snapen announced a complaint against him to the Cour de justice de la République, accusing him of having led people to believe he held the degree. He contested the accusation, deplored an 'artificial' controversy and filed a complaint against the union the same day for false accusation (dénonciation calomnieuse). On 10 February 2026 the court's commission des requêtes declared the union's complaint inadmissible: it held that the alleged facts, 'supposing them established', did not harm the interests the union defends. That decision cannot be appealed. No outcome of Lecornu's own complaint was found in the sources consulted.",
+    "status": "political",
     "confidence_score": 0.85,
     "key_facts": [
-      "Official bios from c. 2016 described him as holding a master's in public law from Panthéon-Assas",
+      "Profiles published since 2016, his page on the Armed Forces ministry website and his LinkedIn page described him as holding a master's in public law from Panthéon-Assas",
       "He in fact completed only a maîtrise/M1 and did not validate the full master's",
-      "Lecornu acknowledged the inaccuracy in September 2025 and his CV was corrected",
-      "No judicial proceedings reported"
+      "The ministry website had been changed before his office acknowledged the inaccuracy in September 2025",
+      "29 September 2025: the union Snapen announced a complaint to the Cour de justice de la République; Lecornu filed a complaint against the union for false accusation",
+      "10 February 2026: the commission des requêtes of the Cour de justice de la République declared the union's complaint inadmissible, without deciding whether the facts were established",
+      "No outcome of Lecornu's complaint against the union found in the sources consulted"
     ],
-    "source_url": ["https://actu.orange.fr/politique/sebastien-lecornu-reconnait-avoir-menti-sur-son-cv-magic-CNT000002kMHGZ.html", "https://en.wikipedia.org/wiki/S%C3%A9bastien_Lecornu"]
+    "source_url": [
+      "https://actu.orange.fr/politique/sebastien-lecornu-reconnait-avoir-menti-sur-son-cv-magic-CNT000002kMHGZ.html",
+      "https://www.liberation.fr/politique/sebastien-lecornu-nest-pas-diplome-dun-master-de-droit-contrairement-a-ce-quil-pretendait-20250919_MZKT26CCBJAMBDRSSBSWHVW2DQ/",
+      "https://www.liberation.fr/societe/police-justice/une-plainte-a-ete-deposee-contre-sebastien-lecornu-accuse-davoir-fait-croire-quil-avait-un-master-de-droit-20250929_UYTZOBY75RAI3KZVS4TDG4KE5M/",
+      "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/la-plainte-contre-sebastien-lecornu-accuse-d-avoir-menti-sur-son-cursus-universitaire-jugee-irrecevable-par-la-cour-de-justice-de-la-republique_7803665.html"
+    ]
   },
   {
     "id": 2,
@@ -28,7 +35,11 @@
       "LR objections, including from Bruno Retailleau, over portfolios and Bruno Le Maire",
       "Reappointed Prime Minister on 10 October 2025; second government named 12 October 2025"
     ],
-    "source_url": ["https://www.vie-publique.fr/en-bref/300354-demission-du-gouvernement-de-sebastien-lecornu", "https://www.france24.com/fr/france/20251010-apr%C3%A8s-cinq-jours-crise-s%C3%A9bastien-lecornu-finalement-reconduit-comme-premier-ministre", "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"]
+    "source_url": [
+      "https://www.vie-publique.fr/en-bref/300354-demission-du-gouvernement-de-sebastien-lecornu",
+      "https://www.france24.com/fr/france/20251010-apr%C3%A8s-cinq-jours-crise-s%C3%A9bastien-lecornu-finalement-reconduit-comme-premier-ministre",
+      "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+    ]
   },
   {
     "id": 3,
@@ -44,7 +55,10 @@
       "Government survived associated motions of no confidence",
       "Described the decision as taken 'with regret and bitterness'"
     ],
-    "source_url": ["https://www.franceinfo.fr/economie/budget/budget-2026-le-premier-ministre-sebastien-lecornu-confirme-avoir-decide-avec-regret-et-amertume-le-recours-au-49-3_7751851.html", "https://www.publicsenat.fr/actualites/politique/budget-sebastien-lecornu-declenche-un-nouveau-49-3-apres-avoir-surmonte-deux-motions-de-censure"]
+    "source_url": [
+      "https://www.franceinfo.fr/economie/budget/budget-2026-le-premier-ministre-sebastien-lecornu-confirme-avoir-decide-avec-regret-et-amertume-le-recours-au-49-3_7751851.html",
+      "https://www.publicsenat.fr/actualites/politique/budget-sebastien-lecornu-declenche-un-nouveau-49-3-apres-avoir-surmonte-deux-motions-de-censure"
+    ]
   },
   {
     "id": 4,
@@ -60,6 +74,9 @@
       "Lecornu ordered an administrative inquiry and proposed tougher sentencing and faster investigations",
       "Policy/government controversy; no allegation against Lecornu personally"
     ],
-    "source_url": ["https://www.franceinfo.fr/faits-divers/disparition-de-lyhanna-dans-le-gers/sebastien-lecornu-se-dit-choque-par-l-affaire-lyhanna-et-attend-les-premieres-conclusions-de-l-enquete-administrative-sous-15-jours_8046911.html", "https://www.publicsenat.fr/actualites/politique/affaire-lyhanna-perpetuite-pour-les-viols-en-serie-3-mois-denquete-maximum-les-premieres-reponses-de-sebastien-lecornu"]
+    "source_url": [
+      "https://www.franceinfo.fr/faits-divers/disparition-de-lyhanna-dans-le-gers/sebastien-lecornu-se-dit-choque-par-l-affaire-lyhanna-et-attend-les-premieres-conclusions-de-l-enquete-administrative-sous-15-jours_8046911.html",
+      "https://www.publicsenat.fr/actualites/politique/affaire-lyhanna-perpetuite-pour-les-viols-en-serie-3-mois-denquete-maximum-les-premieres-reponses-de-sebastien-lecornu"
+    ]
   }
 ]

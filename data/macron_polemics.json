@@ -9,13 +9,14 @@
     "confidence_score": 0.95,
     "key_facts": [
       "Benalla was an Élysée employee, not a serving police officer, when he was filmed striking demonstrators on May Day 2018.",
-      "He was convicted; the Paris Court of Appeal upheld a three-year sentence (one year firm, the rest suspended) for offences including violence, unlawful use of police insignia and fraudulent use of diplomatic passports.",
+      "He was convicted; on 29 September 2023 the Paris Court of Appeal upheld a three-year sentence (one year firm, the rest suspended) for offences including violence, unlawful use of police insignia and fraudulent use of diplomatic passports, and on 26 June 2024 the Cour de cassation rejected his appeal, making the conviction final.",
       "Parliamentary inquiries examined the Élysée's chain of command and its delayed disciplinary response.",
       "Macron was not personally prosecuted; criticism focused on the presidency's management of the case."
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Benalla_affair",
-      "https://www.politiquematin.fr/cour-appel-condamnation-alexandre-benalla-3ans"
+      "https://www.politiquematin.fr/cour-appel-condamnation-alexandre-benalla-3ans",
+      "https://www.lefigaro.fr/politique/affaire-benalla-l-ancien-garde-du-corps-definitivement-condamne-a-un-an-de-prison-ferme-20240626",
+      "https://www.franceinfo.fr/economie/emploi/metiers/droit-et-justice/interview-perquisition-refusee-a-l-elysee-en-quoi-consiste-l-article-67-de-la-constitution-invoque-pour-refuser-l-acces-aux-enqueteurs_7940507.html"
     ]
   },
   {
@@ -23,18 +24,22 @@
     "title": "McKinsey / consulting-firms affair",
     "period": "2022-present",
     "category": "governance",
-    "description": "A March 2022 Senate report criticised the French state's growing reliance on private consulting firms, highlighting McKinsey and noting it paid little or no corporate income tax in France for several years. Prosecutors subsequently opened investigations into the firm's tax arrangements, the award of public contracts, and the role of consultants in Macron's 2017 and 2022 campaigns. As of late 2025 the judicial investigations remain open.",
+    "description": "A March 2022 Senate report criticised the French state's growing reliance on private consulting firms, highlighting McKinsey and pointing to a possible tax arrangement that would have allowed its French entities to pay no corporate income tax between 2011 and 2020. Prosecutors subsequently opened investigations into the firm's tax arrangements, the award of public contracts, and the role of consultants in Macron's 2017 and 2022 campaigns. On 4 September 2026 the Parquet national financier (PNF) announced, with the Brussels prosecutor, the seizure of about 65 million euros in the tax investigation; McKinsey contests any wrongdoing and said the seizure is not a court decision. The investigation into the campaigns was still open at the last report found on it, in November 2025.",
     "status": "ongoing",
     "confidence_score": 0.85,
     "key_facts": [
-      "A Senate commission described the use of consulting firms as a 'tentacular phenomenon' and flagged McKinsey's low tax payments in France.",
+      "A Senate commission described the use of consulting firms as a 'tentacular phenomenon' and flagged a possible tax arrangement that would have allowed McKinsey's French entities to pay no corporate income tax between 2011 and 2020.",
       "The Parquet national financier (PNF) opened probes into aggravated tax-fraud laundering, favouritism in public-procurement awards, and campaign-accounting irregularities.",
-      "Searches of McKinsey continued into November 2025 under investigating magistrates.",
+      "McKinsey was searched again on 6 November 2025, in the investigation led by the Paris investigating judge Serge Tournaire into the role of consulting firms in Macron's campaigns.",
+      "The PNF said that 65,244,757.07 euros had been seized on 19 August 2026 in the preliminary investigation opened in March 2022 against McKinsey for aggravated laundering of tax fraud, an amount it put at 96% of its estimate of the tax loss. McKinsey answered that the seizure 'ne constitue pas une décision de justice' (is not a court decision) and that it contests any wrongdoing.",
       "Macron has not been charged; as sitting president he benefits from immunity under Article 67 of the Constitution. The investigations target processes and the firm, not a proven offence by Macron."
     ],
     "source_url": [
       "https://www.publicsenat.fr/actualites/institutions/une-nouvelle-enquete-sur-le-cabinet-mckinsey-et-ses-liens-avec-emmanuel-macron-en-echo-aux-travaux-du-senat",
-      "https://www.france24.com/fr/france/20221125-%C3%A9lections-pr%C3%A9sidentielles-des-juges-d-instruction-enqu%C3%AAtent-sur-le-r%C3%B4le-des-cabinets-de-conseil"
+      "https://www.france24.com/fr/france/20221125-%C3%A9lections-pr%C3%A9sidentielles-des-juges-d-instruction-enqu%C3%AAtent-sur-le-r%C3%B4le-des-cabinets-de-conseil",
+      "https://www.lefigaro.fr/societes/campagnes-de-macron-le-cabinet-de-conseil-mckinsey-a-de-nouveau-ete-perquisitionne-debut-novembre-20251117",
+      "https://www.lefigaro.fr/societes/enquete-pour-fraude-fiscale-autour-de-mckinsey-le-pnf-annonce-avoir-saisi-65-millions-d-euros-avec-la-justice-belge-20260904",
+      "https://www.publicsenat.fr/actualites/politique/cabinet-de-conseils-le-parquet-national-financier-annonce-une-saisie-de-65-millions-deuros-dans-lenquete-pour-fraude-fiscale-autour-de-mckinsey"
     ]
   },
   {
@@ -59,20 +64,25 @@
   {
     "id": "pension-reform-49-3",
     "title": "2023 pension reform and use of Article 49.3",
-    "period": "2023",
+    "period": "2023-2026",
     "category": "governance",
-    "description": "Macron's government raised the legal retirement age from 62 to 64. Facing no assured majority, Prime Minister Élisabeth Borne pushed the bill through without a final National Assembly vote by invoking Article 49.3 of the Constitution. The move was legal but politically explosive, triggering months of mass strikes and protests and motions of no confidence that the government narrowly survived.",
-    "status": "resolved",
+    "description": "Macron's government passed a law raising the legal retirement age from 62 to 64. Facing no assured majority, Prime Minister Élisabeth Borne pushed the bill through without a final National Assembly vote by invoking Article 49.3 of the Constitution. The move was legal but politically explosive: it came after two months of mass strikes and protests, which continued afterwards, and led to motions of no confidence that the government survived, one of them by nine votes. The reform was later suspended: the National Assembly approved the suspension, conceded by Prime Minister Sébastien Lecornu, on 12 November 2025, and it was in effect in 2026.",
+    "status": "political",
     "confidence_score": 0.95,
     "key_facts": [
-      "The reform raised the minimum retirement age from 62 to 64.",
+      "The reform provided for the minimum retirement age to rise from 62 to 64.",
       "The government used Article 49.3 to adopt the law without a final Assembly vote, a constitutional but contested tool.",
       "A no-confidence motion failed by only nine votes in March 2023.",
-      "The Conseil constitutionnel validated the core of the law; critics argued the process damaged democratic legitimacy."
+      "The Conseil constitutionnel validated the core of the law; critics argued the process damaged democratic legitimacy.",
+      "The National Assembly approved the suspension of the reform on 12 November 2025 by 255 votes to 146, with 104 abstentions; in 2026 the suspension allowed many employees to retire earlier."
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/2023_French_pension_reform_strikes",
-      "https://www.britannica.com/biography/Emmanuel-Macron"
+      "https://www.conseil-constitutionnel.fr/decision/2023/2023849DC.htm",
+      "https://www.linternaute.com/actualite/politique/2716651-manifestations-du-19-janvier-du-monde-a-paris-plus-d-un-million-de-manifestants-en-france/",
+      "https://www.bbc.com/news/world-europe-65014336",
+      "https://www.france24.com/fr/france/20230323-les-syndicats-appellent-%C3%A0-une-9e-journ%C3%A9e-de-mobilisation-contre-la-r%C3%A9forme-des-retraites",
+      "https://lcp.fr/actualites/reforme-des-retraites-la-gauche-se-divise-sur-la-suspension-le-ps-et-lfi-se-dechirent",
+      "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/les-dossiers-de-departs-a-la-retraite-s-accumulent_8296734.html"
     ]
   },
   {
@@ -80,18 +90,18 @@
     "title": "2024 dissolution of the National Assembly",
     "period": "2024",
     "category": "governance",
-    "description": "After his alliance was heavily defeated by the far-right Rassemblement National in the June 2024 European elections, Macron unexpectedly dissolved the National Assembly and called snap legislative elections. The 30 June and 7 July votes produced a hung parliament with no majority - a first under the Fifth Republic - leaving Macron's camp second behind a left-wing alliance and forcing a period of unstable, shifting governments.",
+    "description": "After his alliance was heavily defeated by the far-right Rassemblement National in the June 2024 European elections, Macron unexpectedly dissolved the National Assembly and called snap legislative elections. The 30 June and 7 July votes produced, as in 2022, a parliament with no absolute majority, leaving Macron's camp second behind a left-wing alliance and forcing a period of unstable, shifting governments.",
     "status": "political",
     "confidence_score": 0.95,
     "key_facts": [
       "Macron announced the dissolution on 9 June 2024, the evening of the European-election results.",
-      "The snap elections (30 June, 7 July 2024) gave the Nouveau Front populaire 178 seats, Macron's camp around 150 and the Rassemblement National 141, with no absolute majority.",
+      "The snap elections (30 June, 7 July 2024) gave the Nouveau Front populaire 182 seats, Macron's camp 168 and the Rassemblement National 143, with no absolute majority (counts vary slightly with the way candidates are classified).",
       "Turnout reached 66.6%, the highest for legislative elections since 1997.",
       "The result is widely characterised as a political gamble that weakened the presidential camp and ushered in governmental instability."
     ],
     "source_url": [
-      "https://www.info.gouv.fr/actualite/dissolution-de-lassemblee-nationale",
-      "https://www.ina.fr/ina-eclaire-actu/9-juin-2024-emmanuel-macron-dissolution-assemblee-nationale"
+      "https://www.ina.fr/ina-eclaire-actu/9-juin-2024-emmanuel-macron-dissolution-assemblee-nationale",
+      "https://www.france24.com/en/france/20220619-live-france-votes-in-parliamentary-election-second-round"
     ]
   },
   {
@@ -116,20 +126,24 @@
   {
     "id": "alstom-general-electric-sale",
     "title": "Sale of Alstom's energy division to General Electric",
-    "period": "2014-2015",
+    "period": "2014-2015 (judicial investigation opened in December 2022)",
     "category": "governance",
-    "description": "In 2014 the French industrial group Alstom agreed to sell its energy business to America's General Electric. The deal was begun under Economy Minister Arnaud Montebourg, who opposed it, and was finalised after Macron succeeded him in August 2014. Critics, including Montebourg and some lawmakers, later argued the sale weakened French industrial and nuclear sovereignty; defenders said it secured the company. The matter has been the subject of parliamentary scrutiny.",
-    "status": "political",
+    "description": "In 2014 the French industrial group Alstom agreed to sell its energy business to America's General Electric. The deal was begun under Economy Minister Arnaud Montebourg, who opposed it, and was finalised after Macron succeeded him in August 2014. Critics, including Montebourg and some lawmakers, later argued the sale weakened French industrial and nuclear sovereignty; defenders said it secured the company. The matter has been the subject of parliamentary scrutiny and, since December 2022, of a judicial investigation (information judiciaire) into the conditions of the sale. The reports found do not name Macron, or anyone else, as a target of that investigation, and one of 3 March 2026 said that no one had publicly been placed under formal investigation (mis en examen). The presumption of innocence applies.",
+    "status": "ongoing",
     "confidence_score": 0.8,
     "key_facts": [
       "GE's acquisition of Alstom Energy, announced in 2014, transferred assets including the Belfort-built Arabelle turbines used in French nuclear plants.",
       "Montebourg had explored a Siemens alternative and temporary nationalisation before leaving the government in August 2014.",
-      "Macron finalised the transaction as Economy Minister; he later expressed regret about aspects of how French interests were protected.",
-      "The deal has been examined by parliamentary inquiries over sovereignty concerns; characterisations of responsibility remain politically contested."
+      "Macron finalised the transaction as Economy Minister.",
+      "The deal has been examined by parliamentary inquiries over sovereignty concerns; characterisations of responsibility remain politically contested.",
+      "In January 2019 Olivier Marleix, the Les Républicains deputy who had chaired the parliamentary inquiry, referred the sale to the Paris prosecutor and called Macron's role into question: he said that people with an interest in such sales appearing among the donors or fundraisers of Macron's campaign would, if verified, be a system that 'could be interpreted as a corruption pact' ('pacte de corruption'); a source close to the President replied that these questions had already been raised before the inquiry.",
+      "The judicial investigation covers suspected corruption, influence peddling, unlawful taking of interests and abuse of authority; the anti-corruption association Anticor, which says the case raises questions about Macron's role as minister, joined it as a civil party on 20 February 2026."
     ],
     "source_url": [
-      "https://fr.wikipedia.org/wiki/Affaire_Alstom",
-      "https://lcp.fr/la-politique-en-video/affaire-alstom-montebourg-degaine-tout-va-et-cible-macron"
+      "https://lcp.fr/la-politique-en-video/affaire-alstom-montebourg-degaine-tout-va-et-cible-macron",
+      "https://www.boursorama.com/bourse/actualites/france-un-depute-vise-macron-dans-un-signalement-sur-alstom-ae973946bea80ef2864b14deaf11044a",
+      "https://www.parlons-politique.fr/actualite-nationale/anticor-se-porte-partie-civile-dans-lenquete-du-pnf-sur-la-vente-de-la-branche-energie-dalstom-a-general-electric-et-le-role-demmanuel-macron_8955/",
+      "https://www.anticor.org/2026/03/03/affaire-alstom-cession-branche-energie/"
     ]
   },
   {

@@ -49,20 +49,19 @@
     "id": "sebastien-lecornu-outre-mer-achat-livres-dubois",
     "case": "Commande de livres à Max Dubois (ministère des Outre-mer)",
     "period": "2021-2025",
-    "type": "investigation",
-    "description": "Dans le cadre du même volet d'enquête sur sa période au ministère des Outre-mer, la presse a rapporté que M. Lecornu aurait commandé sans mise en concurrence un ouvrage / stock de livres sur le service militaire adapté à Max Dubois, ancien membre de l'équipe de campagne d'Emmanuel Macron, pour un montant évoqué d'environ 100 000 euros.",
-    "status": "ongoing",
+    "type": "other",
+    "description": "En juillet 2025, Mediapart a rapporté que, lorsque M. Lecornu était ministre des Outre-mer, le ministère avait acheté un stock de livres sur les 60 ans du service militaire adapté à Max Dubois, ancien membre de l'équipe de campagne d'Emmanuel Macron, pour un montant évoqué d'environ 100 000 euros. Les articles consultés présentent cet achat comme distinct des faits visés par l'enquête pour favoritisme, qui porte sur deux expositions, et ne font état d'aucune procédure judiciaire sur ces livres.",
+    "status": "other",
     "outcome": null,
-    "court": "Parquet national financier (PNF)",
-    "presumption_note": "Élément rapporté par la presse (Mediapart, Anticor) comme une allégation s'inscrivant dans l'enquête pour favoritisme en cours ; aucune mise en examen ni décision judiciaire. M. Lecornu bénéficie de la présomption d'innocence.",
+    "court": "Aucune juridiction saisie selon les sources consultées",
+    "presumption_note": "Allégation de presse (Mediapart, reprise par Imaz Press) ; aucune enquête portant sur ces livres, aucune mise en examen ni décision judiciaire n'est rapportée par les sources consultées. M. Lecornu bénéficie de la présomption d'innocence.",
     "key_facts": [
-      "Selon Mediapart et l'Observatoire Anticor (juillet-septembre 2025), une commande de livres aurait été passée à Max Dubois, proche d'Emmanuel Macron, pour un montant évoqué d'environ 100 000 euros.",
-      "La commande aurait été passée sans appel d'offres ; une partie seulement des exemplaires aurait été livrée plusieurs années après.",
-      "Ces faits sont rattachés au champ de l'enquête du PNF sur la période de M. Lecornu au ministère des Outre-mer.",
-      "Aucune décision judiciaire documentée à la date de juin 2026."
+      "Selon Mediapart (9 juillet 2025), repris par Imaz Press, Max Dubois aurait vendu au ministère des Outre-mer, en 2021, 3 500 exemplaires, dont 1 000 pour le seul cabinet, pour environ 100 000 euros.",
+      "Max Dubois reconnaît les montants et dit s'être toujours engagé dans les outre-mer à titre bénévole.",
+      "Les sources consultées ne rattachent pas cet achat à l'enquête du Parquet national financier sur les expositions confiées à Jean-Claude Narcy."
     ],
     "source_url": [
-      "https://observatoire.anticor.org/2025/07/09/le-gros-cheque-de-sebastien-lecornu-a-lancien-referent-outre-mer-de-macron/",
+      "https://www.mediapart.fr/journal/france/090725/le-gros-cheque-de-sebastien-lecornu-l-ancien-referent-outre-mer-de-macron",
       "https://imazpress.com/actus-reunion/lecornu"
     ]
   }
