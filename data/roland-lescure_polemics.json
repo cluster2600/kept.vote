@@ -19,15 +19,15 @@
   {
     "id": 2,
     "title": "Criticism over optimistic economic messaging vs INSEE data",
-    "period": "early-mid 2026",
+    "period": "May 2026",
     "category": "political",
-    "description": "Lescure's statements that the French economy 'resists' drew criticism for being out of step with published indicators, as INSEE reported inflation rising to around 2.2% year-on-year in April 2026 and unemployment near 8.1%. Commentators and opposition voices accused him of downplaying economic difficulties.",
+    "description": "Lescure's statements that the French economy 'resists' drew criticism from Contrepoints, a self-described liberal ('libéral') outlet, for being out of step with published indicators, as INSEE reported inflation rising to around 2.2% year-on-year in April 2026 and unemployment near 8.1%. Its column of 21 May 2026 said the interview gave the impression of a message that seeks to play down the warning signs. In that BFM Business interview he had invited people to 'look at the facts' and said there was 'neither recession nor stagflation in France'.",
     "status": "political",
     "confidence_score": 0.7,
     "key_facts": [
-      "Repeated public framing that the economy 'resists'.",
+      "Statement in a BFM Business interview that the economy 'resists'.",
       "INSEE figures cited inflation ~2.2% (April 2026) and unemployment ~8.1%.",
-      "Criticism centred on tone/messaging rather than any wrongdoing."
+      "The criticism comes from an opinion column of 21 May 2026 and concerns the message, not any wrongdoing."
     ],
     "source_url": [
       "https://contrepoints.org/leconomie-francaise-resiste-selon-roland-lescure-a-quand-la-fin-des-mensonges/",
@@ -39,12 +39,12 @@
     "title": "Public clash with Michel-Edouard Leclerc over inflation forecasts",
     "period": "May 2026",
     "category": "political",
-    "description": "Lescure responded sharply to retailer Michel-Edouard Leclerc's pessimistic inflation forecasts, characterising him as a 'prophete du malheur' (prophet of doom) and saying he was 'not in the right country', pointing to higher inflation in Spain and parts of the eurozone.",
+    "description": "Lescure responded sharply to retailer Michel-Edouard Leclerc's pessimistic inflation forecasts, saying he was 'a bit fed up' with 'prophets of doom' ('Les prophètes du malheur, j'en ai un peu marre') and had trouble understanding those 'who forecast inflation at 3 or 4%', the range Leclerc had given for the summer. He said Leclerc was 'not in the right country', pointing to inflation of 3.5% in Spain and 3% in the eurozone, against 2.2% in France.",
     "status": "resolved",
     "confidence_score": 0.7,
     "key_facts": [
       "Public war of words over France's inflation outlook.",
-      "Lescure used the phrase 'prophete du malheur'.",
+      "Lescure used the phrase 'prophètes du malheur' on France 2 on 21 May 2026.",
       "No legal or ethical dimension; a media/political exchange."
     ],
     "source_url": [
