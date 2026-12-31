@@ -7,7 +7,10 @@
     "end_date": "1996",
     "description": "Worked as a doctor before specialising in internal medicine and in prevention and public health (FMH specialist titles obtained in 1998).",
     "category": "medical",
-    "source_url": ["https://www.admin.ch/en/federal-councillor-ignazio-cassis", "https://en.wikipedia.org/wiki/Ignazio_Cassis"]
+    "source_url": [
+      "https://www.admin.ch/en/federal-councillor-ignazio-cassis",
+      "https://en.wikipedia.org/wiki/Ignazio_Cassis"
+    ]
   },
   {
     "id": "cantonal-doctor-ticino",
@@ -17,7 +20,10 @@
     "end_date": "2008",
     "description": "Served as Cantonal Doctor for the canton of Ticino, responsible for public health functions in the cantonal administration.",
     "category": "public-health",
-    "source_url": ["https://en.wikipedia.org/wiki/Ignazio_Cassis", "https://www.admin.ch/en/federal-councillor-ignazio-cassis"]
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ignazio_Cassis",
+      "https://www.admin.ch/en/federal-councillor-ignazio-cassis"
+    ]
   },
   {
     "id": "fmh-vice-president",
@@ -27,7 +33,10 @@
     "end_date": "2012",
     "description": "Vice-president of the Swiss Medical Association, the professional body of Swiss physicians.",
     "category": "medical-association",
-    "source_url": ["https://en.wikipedia.org/wiki/Ignazio_Cassis", "https://www.admin.ch/en/federal-councillor-ignazio-cassis"]
+    "source_url": [
+      "https://en.wikipedia.org/wiki/Ignazio_Cassis",
+      "https://www.admin.ch/en/federal-councillor-ignazio-cassis"
+    ]
   },
   {
     "id": "national-councillor",
@@ -37,7 +46,10 @@
     "end_date": "2017-10-30",
     "description": "Member of the National Council for the canton of Ticino (FDP). From 2015 chaired the National Council's Social Security and Health Committee; previously FDP parliamentary group leader.",
     "category": "politics",
-    "source_url": ["https://www.parlament.ch/en/biografie?CouncillorId=3828", "https://en.wikipedia.org/wiki/Ignazio_Cassis"]
+    "source_url": [
+      "https://www.parlament.ch/en/biografie?CouncillorId=3828",
+      "https://en.wikipedia.org/wiki/Ignazio_Cassis"
+    ]
   },
   {
     "id": "municipal-legislature-collina-doro",
@@ -47,7 +59,9 @@
     "end_date": "2007",
     "description": "Began his political career in the legislative authority of the Ticino municipality of Collina d'Oro.",
     "category": "politics",
-    "source_url": ["https://www.admin.ch/en/federal-councillor-ignazio-cassis"]
+    "source_url": [
+      "https://www.admin.ch/en/federal-councillor-ignazio-cassis"
+    ]
   },
   {
     "id": "federal-councillor-fdfa",
@@ -57,6 +71,20 @@
     "end_date": "present",
     "description": "Elected to the Federal Council on 20 September 2017; heads the Federal Department of Foreign Affairs since 1 November 2017. President of the Swiss Confederation in 2022; Vice-President in 2021 and 2026.",
     "category": "politics",
-    "source_url": ["https://www.admin.ch/en/federal-councillor-ignazio-cassis", "https://www.eda.admin.ch/en/head-of-department-ignazio-cassis"]
+    "source_url": [
+      "https://www.admin.ch/en/federal-councillor-ignazio-cassis",
+      "https://www.eda.admin.ch/en/head-of-department-ignazio-cassis"
+    ]
+  },
+  {
+    "id": "president-confederation-2027",
+    "role": "President of the Swiss Confederation",
+    "organization": "Swiss Confederation",
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "description": "One-year term, his second after 2022; elected by the Federal Assembly on 9 December 2026 with 155 of 201 valid votes.",
+    "source_url": [
+      "https://www.parlament.ch/de/services/news/Seiten/2026/20261209124752735194158159026_bsd134.aspx"
+    ]
   }
 ]
