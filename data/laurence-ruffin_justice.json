@@ -5,21 +5,23 @@
     "period": "2026",
     "type": "Contentieux électoral (recours en annulation devant le tribunal administratif)",
     "description": "Le 30 mars 2026, la liste d'opposition de droite 'Réconcilier Grenoble' (candidat Alain Carignon), par l'intermédiaire de l'avocat Bernard Boulloud, a annoncé le dépôt d'un recours devant le tribunal administratif de Grenoble visant à faire annuler les résultats du second tour des municipales remporté par Laurence Ruffin. Le recours invoque des faits présumés de diffamation, d'injures et de 'harcèlement', des rappels répétés de la condamnation pour corruption (1995, réhabilitée) d'Alain Carignon, ainsi qu'une 'propagande déguisée' pendant la période de silence électoral (manifestation contre le racisme la veille du scrutin, tracts). Laurence Ruffin n'est pas mise en cause pénalement par ce recours, qui porte sur la sincérité du scrutin.",
-    "status": "ongoing",
-    "outcome": "Pendant. Le tribunal administratif de Grenoble dispose d'environ deux mois pour déterminer si les faits invoqués sont de nature à altérer la sincérité du scrutin. L'écart de voix au second tour était de 6 774 voix (plus de 13 points d'avance pour Laurence Ruffin).",
+    "status": "dismissed",
+    "outcome": "Recours rejeté par jugement du 1er octobre 2026. Le tribunal a relevé des attaques « massives et systématiques » contre la probité d'Alain Carignon, mais a jugé qu'elles n'avaient pas dépassé les limites admissibles de la polémique électorale. Il a écarté l'existence d'une manœuvre électorale prohibée à propos de la manifestation contre le racisme du 21 mars 2026. Compte tenu de l'écart de voix (6 774 voix, soit plus de 13 points d'avance pour Laurence Ruffin), il a jugé sans incidence sur le résultat l'envoi de SMS pendant la période de réserve et la publication, le jour du vote, de messages de M. Brunon, tête de liste de La France insoumise ; ces messages constituaient, selon lui, de la propagande électorale en période interdite. Un appel devant le Conseil d'État était possible dans le mois suivant la notification ; les sources consultées n'en signalent pas.",
     "court": "Tribunal administratif de Grenoble",
-    "presumption_note": "Recours électoral en cours d'instruction ; aucune décision rendue à la date de référence. Il s'agit d'un contentieux administratif sur la régularité du scrutin et non d'une procédure pénale visant Laurence Ruffin personnellement.",
+    "presumption_note": "Recours électoral rejeté en première instance. Il s'agit d'un contentieux administratif sur la régularité du scrutin et non d'une procédure pénale visant Laurence Ruffin personnellement.",
     "key_facts": [
       "Recours annoncé le 30 mars 2026 par la liste 'Réconcilier Grenoble' (Alain Carignon).",
       "Avocat requérant : Bernard Boulloud.",
       "Motifs invoqués : diffamation/injures/'harcèlement', rappels de la condamnation réhabilitée de Carignon, 'propagande déguisée' pendant le silence électoral.",
-      "Le tribunal administratif de Grenoble a environ deux mois pour statuer.",
+      "Recours rejeté par le tribunal administratif de Grenoble par jugement du 1er octobre 2026.",
       "Écart au second tour : 6 774 voix ; Laurence Ruffin élue avec 56,59 % des suffrages exprimés.",
-      "Une éventuelle annulation pourrait conduire à un nouveau scrutin."
+      "Jugement susceptible d'appel devant le Conseil d'État dans le mois suivant sa notification ; en cas d'appel, les élus restent en fonctions jusqu'à la décision définitive."
     ],
     "source_url": [
       "https://tgplus.fr/article/municipales-2026-un-recours-depose-pour-demander-lannulation-des-elections-a-grenoble/",
-      "https://www.francebleu.fr/auvergne-rhone-alpes/isere-38/grenoble/municipales-a-grenoble-la-droite-a-depose-un-recours-pour-annuler-l-election-de-laurence-ruffin-8198020"
+      "https://www.francebleu.fr/auvergne-rhone-alpes/isere-38/grenoble/municipales-a-grenoble-la-droite-a-depose-un-recours-pour-annuler-l-election-de-laurence-ruffin-8198020",
+      "https://grenoble.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/le-tribunal-rejette-les-recours-deposes-contre-les-elections-municipales-de-grenoble-et-annecy",
+      "https://www.placegrenet.fr/2026/10/05/elections-municipales-2026-le-tribunal-administratif-a-rejete-les-recours-deposes-a-grenoble-echirolles-bourgoin-jallieu-lisle-dabeau-et-charvieu-chavagneux/690941"
     ]
   },
   {

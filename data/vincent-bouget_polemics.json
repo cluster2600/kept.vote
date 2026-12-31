@@ -1,9 +1,15 @@
 [
   {
     "id": "vincent-bouget-pol-1",
-    "title": "Exclusion de La France insoumise de l'union de la gauche",
-    "description": "En constituant sa liste d'union de la gauche pour les municipales 2026, Vincent Bouget a choisi de ne pas y associer La France insoumise, ce qui a suscité des critiques de LFI Nîmes. Le mouvement a indiqué avoir proposé une rencontre, refusée par le camp Bouget. Bouget a déclaré avoir invité toute la gauche, ralliant la plupart des forces de gauche sauf LFI.",
+    "title": "Absence de La France insoumise de l'union de la gauche aux municipales de 2026 à Nîmes",
+    "description": "La liste d'union de la gauche conduite par Vincent Bouget (PCF) aux municipales de 2026 à Nîmes ne comprenait pas La France insoumise, qui a présenté sa propre liste (4,46 % au premier tour). En février 2025, avant d'être candidat, Vincent Bouget disait espérer un rassemblement et rapportait que LFI estimait « que le moment n'était pas encore venu ». En mai 2025, LFI a annoncé localement ses chefs de file pour les municipales. À l'automne 2025, LFI Nîmes a dit avoir proposé une rencontre aux communistes et aux écologistes, sans le Parti socialiste, auquel elle reprochait de ne pas avoir censuré le budget du gouvernement Lecornu. Selon le communiqué de LFI, le responsable nîmois du PCF a refusé : « nous ne pouvons accepter une réunion dont une des composantes serait exclue ». LFI a reproché aux communistes et aux écologistes nîmois de s'allier au PS.",
     "date": "2025",
-    "source_url": "https://www.objectifgard.com/politique/nimes-municipales-la-france-insoumise-propose-a-vincent-bouget-une-rencontre-sans-le-parti-socialiste-154864.php"
+    "source_url": [
+      "https://www.objectifgard.com/politique/nimes-municipales-la-france-insoumise-propose-a-vincent-bouget-une-rencontre-sans-le-parti-socialiste-154864.php",
+      "https://www.lereveildumidi.fr/politique/vincent-bouget-%C2%AB-ne-pas-%C3%AAtre-candidat-ne-m%E2%80%99emp%C3%AAche-pas-de-travailler-%C2%BB",
+      "https://www.midilibre.fr/2025/05/22/ils-sont-mal-places-pour-donner-des-lecons-suspendus-par-lfi-francois-seguy-et-jo-menut-reagissent-12714188.php",
+      "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/resultats-municipales-a-nimes-la-droite-fracturee-pourrait-perdre-l-un-de-ses-derniers-bastions-le-rn-et-la-gauche-prets-a-en-profiter-3315861.html"
+    ],
+    "status": "political"
   }
 ]

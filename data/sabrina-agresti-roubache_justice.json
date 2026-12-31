@@ -4,23 +4,22 @@
     "case": "Déclaration d'intérêts HATVP - écart de revenus (2018-2022)",
     "period": "2018-2023",
     "type": "administrative_matter",
-    "description": "Discrepance administrative dans les déclarations d'intérêts déposées auprès de la Haute Autorité pour la transparence de la vie publique (HATVP). En décembre 2023, l'hebdomadaire Marianne a relevé qu'environ 91 000 euros apparaissaient pour la période 2018-2022 dans la dernière déclaration d'intérêts d'Agresti-Roubache (publiée le 21 décembre 2023) par rapport à la précédente déposée en 2022, laissant penser à une sous-évaluation initiale. Il s'agit d'une déclaration d'intérêts (et non d'une déclaration de patrimoine). La déclaration a été rectifiée; aucune procédure judiciaire de condamnation documentée n'en a résulté.",
-    "status": "settled",
-    "outcome": "Déclaration corrigée/rectifiée dans la fiche HATVP publiée le 21 décembre 2023. Selon l'intéressée, l'écart s'expliquait par un oubli de déclaration de droits d'auteur et par le recours à un dispositif de sursis d'imposition de plus-value lors de la vente de parts de société. Aucune condamnation documentée.",
+    "description": "Écart relevé entre des déclarations d'intérêts déposées auprès de la Haute Autorité pour la transparence de la vie publique (HATVP). En décembre 2023, l'hebdomadaire Marianne a relevé qu'environ 91 000 euros apparaissaient pour la période 2018-2022 dans la dernière déclaration d'intérêts d'Agresti-Roubache (publiée le 21 décembre 2023) par rapport à la précédente déposée en 2022, laissant penser à une sous-évaluation initiale. Il s'agit d'une déclaration d'intérêts (et non d'une déclaration de patrimoine). Celle publiée en décembre 2023 est une déclaration distincte, faite après sa nomination au gouvernement; aucune procédure judiciaire documentée n'en a résulté.",
+    "status": "no_charges",
+    "outcome": "Selon Libération, cité par France 3, le président de la HATVP a validé la déclaration d'intérêts de la secrétaire d'État à une réserve près: un décret de déport concernant deux sociétés qu'elle présidait jusqu'à sa nomination. Selon l'intéressée, l'écart s'expliquait par un oubli de déclaration de droits d'auteur et par le recours à un dispositif de sursis d'imposition de plus-value lors de la vente de parts de société. Aucune condamnation documentée.",
     "court": "Haute Autorité pour la transparence de la vie publique (HATVP) - autorité administrative, pas une juridiction",
-    "presumption_note": "Matière administrative, non pénale. La sous-évaluation d'une déclaration peut en théorie être sanctionnée par la loi, mais aucune procédure ni condamnation à l'encontre de Mme Agresti-Roubache n'est documentée; la déclaration a été corrigée. L'intéressée est présumée de bonne foi et a fourni une explication publique.",
+    "presumption_note": "Matière administrative, non pénale. La sous-évaluation d'une déclaration peut en théorie être sanctionnée par la loi, mais aucune procédure ni condamnation à l'encontre de Mme Agresti-Roubache n'est documentée. L'intéressée est présumée de bonne foi et a fourni une explication publique.",
     "key_facts": [
       "Révélé par Marianne le 22 décembre 2023, repris par Marsactu le 27 décembre 2023.",
       "Environ 91 000 euros (cité parfois comme près de 100 000 euros) apparaissaient pour 2018-2022 dans la déclaration la plus récente comparée à celle de 2022.",
       "Il s'agit d'une déclaration d'intérêts auprès de la HATVP, pas d'une déclaration de patrimoine (correction publiée par Marsactu).",
       "Explication de l'intéressée: oubli de déclaration de droits d'auteur et recours à un dispositif de sursis d'imposition de plus-value sur la vente de parts.",
-      "La fiche a été rectifiée; aucune poursuite ni condamnation documentée."
+      "Déclaration validée par le président de la HATVP à une réserve près, selon Libération cité par France 3; aucune poursuite ni condamnation documentée."
     ],
     "source_url": [
       "https://marsactu.fr/bref/sabrina-agresti-roubache-pointee-pour-sa-declaration-dinterets/",
-      "https://observatoire.anticor.org/2023/12/22/pres-de-100-000-euros-manquants-la-declaration-dinterets-sous-evaluee-de-la-ministre-sabrina-agresti-roubache/",
       "https://www.marianne.net/politique/lrem/pres-de-100-000-euros-manquants-la-declaration-dinterets-sous-evaluee-de-la-ministre-sabrina-agresti-roubache",
-      "https://www.hatvp.fr/pages_nominatives/agresti-roubache-sabrina-24196"
+      "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/on-vous-explique-pourquoi-la-declaration-d-interet-de-sabrina-agresti-roubache-fait-polemique-2896877.html"
     ]
   },
   {

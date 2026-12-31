@@ -1,19 +1,22 @@
 [
   {
     "id": "chalutage-fond-aires-marines-protegees-2026",
-    "title": "Limitation du chalutage de fond dans les aires marines protégées jugée insuffisante par des ONG",
-    "period": "2026",
+    "title": "Débat sur le chalutage de fond et la « protection forte » des aires marines protégées",
+    "period": "2025-2026",
     "category": "Débat de politique publique / environnement",
-    "description": "En juin 2026, le gouvernement, dont Catherine Chabaud comme ministre déléguée chargée de la Mer et de la Pêche, annonce le renforcement de la protection de zones marines : à fin 2026, les zones de protection forte des fonds marins doivent représenter environ 4 % des eaux de la France hexagonale (contre environ 0,1 %), avec interdiction des activités à fort impact sur les fonds, dont le chalutage de fond. Plusieurs ONG (Oceana, WWF) jugent l'approche insuffisante et demandent une interdiction totale de la pêche dans les zones de protection forte, tandis que le Comité national des pêches (CNPMEM) salue la prise en compte des intérêts des pêcheurs et la logique de décision au cas par cas. Catherine Chabaud défend l'équilibre retenu, expliquant que la protection forte passe selon les zones soit par l'interdiction soit par une régulation stricte des activités.",
-    "status": "Débat public en cours ; aucune procédure judiciaire ni faute personnelle reprochée à la ministre. Désaccord d'orientation politique entre acteurs.",
+    "description": "Le 8 juin 2025, Agnès Pannier-Runacher, alors ministre de la Transition écologique, annonce qu'à fin 2026 les zones de protection forte des fonds marins représenteront 4 % des eaux de la France hexagonale (contre 0,1 %), avec interdiction des activités ayant un impact sensible sur les fonds, dont le chalutage de fond. Greenpeace, Oceana et le WWF jugent l'annonce insuffisante, tandis que le Comité national des pêches (CNPMEM) salue la prise en compte des enjeux des pêcheurs et défend des décisions au cas par cas. Ces réactions visaient l'annonce de 2025, et non Catherine Chabaud. Le 8 juin 2026, devenue ministre déléguée chargée de la Mer et de la Pêche, celle-ci défend sur France Inter le renforcement de la protection de trois aires marines (Terres australes et antarctiques françaises, Guadeloupe, baie d'Audierne). Interrogée sur la portée de la protection forte, elle la décrit comme une « démarche » et un « label » : selon les zones, une activité est interdite ou encadrée plus strictement.",
+    "status": "political",
     "confidence_score": "medium",
     "key_facts": [
-      "Annonce gouvernementale de renforcement de la protection de fonds marins (objectif ~4 % des eaux hexagonales fin 2026, contre ~0,1 %).",
-      "Interdiction prévue des activités à fort impact sur les fonds, dont le chalutage de fond, dans ces zones.",
-      "ONG (Oceana, WWF) estiment la mesure insuffisante et réclament une interdiction totale de la pêche en zone de protection forte.",
-      "Le CNPMEM (comité des pêches) soutient l'approche au cas par cas du gouvernement.",
-      "Catherine Chabaud défend publiquement l'intérêt des aires marines protégées et l'équilibre entre interdiction et régulation."
+      "8 juin 2025 : annonce par Agnès Pannier-Runacher d'un objectif de 4 % des eaux hexagonales en protection forte à fin 2026, contre 0,1 %.",
+      "Interdiction prévue, dans ces zones, des activités ayant un impact sensible sur les fonds marins, dont le chalutage de fond.",
+      "Juin 2025 : Greenpeace, Oceana et le WWF jugent l'annonce insuffisante ; le CNPMEM défend des décisions au cas par cas.",
+      "8 juin 2026 : Catherine Chabaud défend sur France Inter le renforcement de trois aires marines et l'équilibre entre interdiction et régulation."
     ],
-    "source_url": ["https://www.banquedesterritoires.fr/aires-marines-protegees-la-france-veut-limiter-le-chalutage-de-fond-sans-convaincre-les-ong", "https://la1ere.franceinfo.fr/a-certains-endroits-on-interdit-a-d-autres-on-regule-la-ministre-de-la-mer-defend-l-interet-des-aires-marines-protegees-1708489.html", "https://marine-oceans.com/actualites/la-france-limite-le-chalutage-de-fond-sans-convaincre-les-ong/"]
+    "source_url": [
+      "https://www.banquedesterritoires.fr/aires-marines-protegees-la-france-veut-limiter-le-chalutage-de-fond-sans-convaincre-les-ong",
+      "https://la1ere.franceinfo.fr/a-certains-endroits-on-interdit-a-d-autres-on-regule-la-ministre-de-la-mer-defend-l-interet-des-aires-marines-protegees-1708489.html",
+      "https://marine-oceans.com/actualites/la-france-limite-le-chalutage-de-fond-sans-convaincre-les-ong/"
+    ]
   }
 ]

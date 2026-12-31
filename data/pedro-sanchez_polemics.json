@@ -4,7 +4,7 @@
     "title": "Amnesty law agreed with Catalan pro-independence parties in exchange for investiture support",
     "period": "2023–2026",
     "category": "Territorial politics / rule of law",
-    "description": "To secure re-election as President in November 2023 after finishing second in the July 2023 election, Sánchez agreed with ERC (2 November 2023) and Junts (9 November 2023) to pass an amnesty for acts linked to the Catalan independence process. The deals prompted nightly protests outside PSOE headquarters in Madrid's Calle Ferraz and a mass rally on 18 November 2023 (170,000 people according to the government delegation; about one million according to organisers); the PP and Vox opposed it as a breach of equality before the law, while the government presented it as a step towards normalisation in Catalonia. Ley Orgánica 1/2024 was upheld in its essentials by the Constitutional Court in June 2025 and, according to Spanish press reports, by the Court of Justice of the EU in July 2026; on 6 October 2026, after a Constitutional Court ruling that the amnesty covers malversación, Supreme Court judge Pablo Llarena lifted the arrest warrants against Carles Puigdemont and other former Catalan leaders.",
+    "description": "To secure re-election as President in November 2023 after finishing second in the July 2023 election, Sánchez agreed with ERC (2 November 2023) and Junts (9 November 2023) to pass an amnesty for acts linked to the Catalan independence process. The deals prompted nightly protests outside PSOE headquarters in Madrid's Calle Ferraz and a mass rally on 18 November 2023 (170,000 people according to the government delegation; about one million according to organisers); the PP and Vox opposed it as a breach of equality before the law, while the government presented it as a step towards normalisation in Catalonia. Ley Orgánica 1/2024 was upheld in its essentials by the Constitutional Court in June 2025 and, according to Spanish press reports, by the Court of Justice of the EU in July 2026; on 6 October 2026, after a Constitutional Court ruling that the amnesty covers malversación, Supreme Court judge Pablo Llarena lifted the arrest warrants against Carles Puigdemont and two former members of his government, and on 23 November 2026 the Supreme Court granted them the amnesty and closed the case.",
     "status": "political",
     "confidence_score": 0.9,
     "key_facts": [
@@ -12,14 +12,18 @@
       "30 May 2024: final approval in Congress (177–172); in force on 11 June 2024.",
       "26 June 2025: Constitutional Court ruling STC 137/2025 upheld the law by 6 votes to 4.",
       "16 July 2026: CJEU found the law largely compatible with EU law (press reports).",
-      "6 October 2026: arrest warrants against Puigdemont lifted after a Constitutional Court ruling on embezzlement."
+      "6 October 2026: arrest warrants against Puigdemont lifted after a Constitutional Court ruling on embezzlement; on 23 November 2026 the Supreme Court applied the amnesty to him and closed the case."
     ],
     "source_url": [
       "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx",
       "https://www.boe.es/eli/es/lo/2024/06/10/1",
       "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2025_061/NOTA%20INFORMATIVA%20N%C2%BA%2061-2025.pdf",
       "https://www.infolibre.es/politica/justicia-europea-respalda-mayor-parte-ley-amnistia_1_2226069.html",
-      "https://www.eldiario.es/catalunya/juez-llarena-levanta-orden-detencion-puigdemont-sentencia-constitucional_1_13565825.html"
+      "https://www.eldiario.es/catalunya/juez-llarena-levanta-orden-detencion-puigdemont-sentencia-constitucional_1_13565825.html",
+      "https://www.eldiario.es/catalunya/amnistia-puigdemont-cierra-causa-proces-supremo-llevaba-anos-rebelion-ley_1_13599616.html",
+      "https://www.rtve.es/noticias/20231118/decenas-miles-personas-protestan-contra-amnistia-cibeles-no-nombre/2461244.shtml",
+      "https://www.rtve.es/noticias/20240530/gobierno-aprueba-amnistia-definitiva-congreso/16125844.shtml",
+      "https://www.lavanguardia.com/politica/20250627/10831408/tc-cree-amnistia-soluciona-crisis-constitucional.html"
     ]
   },
   {
@@ -27,7 +31,7 @@
     "title": "Five-day pause to consider resigning after the investigation of his wife became public",
     "period": "April 2024",
     "category": "Institutional / political",
-    "description": "On 24 April 2024, the day it became public that a Madrid court had opened an investigation into his wife Begoña Gómez following a complaint by Manos Limpias, Sánchez published a letter to citizens announcing that he was cancelling his public agenda to consider whether to remain in office, describing the case as part of a campaign of harassment. After a PSOE rally in his support on 27 April, he announced in an institutional statement on 29 April 2024 that he would stay on. Supporters saw a defence against 'lawfare'; opposition parties described the episode as a political manoeuvre and as pressure on the judiciary.",
+    "description": "On 24 April 2024, the day it became public that a Madrid court had opened an investigation into his wife Begoña Gómez following a complaint by Manos Limpias, Sánchez published a letter to citizens announcing that he was cancelling his public agenda to consider whether to remain in office, describing the case as part of a campaign of harassment. After a PSOE rally in his support on 27 April, he announced in an institutional statement on 29 April 2024 that he would stay on. At the PSOE meeting, First Deputy Prime Minister María Jesús Montero blamed a mud-slinging strategy ('estrategia del barro') by the right and far right; the PP leader, Alberto Núñez Feijóo, accused Sánchez of attacking the judiciary and the press, and the PP said he should have given explanations rather than disappear for five days.",
     "status": "resolved",
     "confidence_score": 0.9,
     "key_facts": [
@@ -37,7 +41,8 @@
     ],
     "source_url": [
       "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2024/20240429-declaracion-institucional.aspx",
-      "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez"
+      "https://www.theguardian.com/world/2024/apr/24/spanish-prime-minister-pedro-sanchez-resigning-wife-investigation",
+      "https://elpais.com/espana/2024-04-27/reacciones-a-la-carta-de-pedro-sanchez-en-directo.html"
     ]
   },
   {
@@ -45,20 +50,24 @@
     "title": "Corruption cases involving two successive PSOE Secretaries of Organisation",
     "period": "2024–2026",
     "category": "Corruption / party",
-    "description": "José Luis Ábalos, Sánchez's Transport Minister and PSOE Secretary of Organisation until 2021, and Santos Cerdán, who held the same party post until June 2025, became the subject of criminal proceedings (see justice records). After a Guardia Civil report on Cerdán was made public on 12 June 2025, Sánchez apologised publicly and said he had been wrong to trust him; on 9 July 2025 he told Congress he had considered but rejected resigning or calling an election, and presented a 15-point State anti-corruption plan, including an independent public-integrity agency and random checks on senior officials' assets. On 22 June 2026 the Supreme Court sentenced Ábalos to 24 years and 3 months in prison. Opposition parties called for his resignation and early elections; Sánchez denied any irregular financing of the PSOE before the Senate inquiry committee on 30 October 2025.",
+    "description": "José Luis Ábalos, Sánchez's Transport Minister and PSOE Secretary of Organisation until 2021, and Santos Cerdán, who held the same party post until June 2025, became the subject of criminal proceedings (see justice records). After a Guardia Civil report on Cerdán was made public on 12 June 2025, Sánchez apologised publicly and said he had been wrong to trust him; on 9 July 2025 he told Congress he had considered but rejected resigning or calling an election, and presented a 15-point State anti-corruption plan, including an independent public-integrity agency and random checks on senior officials' assets. On 22 June 2026 the Supreme Court sentenced Ábalos to 24 years and 3 months in prison. Opposition parties called for his resignation and early elections; before the Senate inquiry committee on 30 October 2025 Sánchez said that the PSOE is legally financed and acknowledged having occasionally been reimbursed for expenses in cash, against invoices and never above 1,000 euros.",
     "status": "judicial",
     "confidence_score": 0.85,
     "key_facts": [
       "12 June 2025: Cerdán resigned his party posts after the UCO report; Sánchez apologised.",
       "9 July 2025: appearance in Congress and presentation of a 15-measure anti-corruption plan.",
       "30 October 2025: appearance before the Senate committee of inquiry on the Koldo case.",
-      "22 June 2026: Supreme Court convicted Ábalos and Koldo García; Sánchez himself is not investigated."
+      "22 June 2026: Supreme Court convicted Ábalos and Koldo García; Sánchez was not a defendant. In the separate Leire Díez case, about an alleged effort to obstruct court cases and police investigations affecting the PSOE and Sánchez's circle, in which Cerdán is under investigation, the Guardia Civil asked in December 2026 that Sánchez be investigated; he denied having discussed or authorised the group's activities, and on 10 December 2026 the judge, following the Anti-Corruption Prosecution, declined for the time being. He was not formally under investigation as of late December 2026."
     ],
     "source_url": [
       "https://www.lanacion.com.ar/el-mundo/sanchez-apuesta-a-un-ambicioso-plan-anticorrupcion-con-la-esperanza-de-despejar-los-pedidos-de-nid09072025/",
       "https://theobjective.com/espana/politica/2025-07-09/medidas-plan-sanchez-combatir-corrupcion/",
       "https://maldita.es/malditateexplica/20251030/senado-pedro-sanchez-comision-koldo/",
-      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-al-exministro-Jose-Luis-Abalos-y-a-su-exasesor-Koldo-Garcia-a-24-anos-y-19-anos-de-prision--respectivamente--por-delitos-de-organizacion-criminal--cohecho--malversacion-y-trafico-de-influencias"
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-al-exministro-Jose-Luis-Abalos-y-a-su-exasesor-Koldo-Garcia-a-24-anos-y-19-anos-de-prision--respectivamente--por-delitos-de-organizacion-criminal--cohecho--malversacion-y-trafico-de-influencias",
+      "https://www.eldiario.es/politica/juez-pedraz-sigue-criterio-anticorrupcion-rechaza-investigar-pedro-sanchez_1_13716587.html",
+      "https://www.eldiario.es/politica/derechas-aprovechan-informe-uco-redoblar-ataques-sanchez_1_13714655.html",
+      "https://www.infobae.com/espana/2026/12/29/el-psoe-encara-un-2027-decisivo-en-los-tribunales-las-causas-que-amenazan-a-pedro-sanchez-el-juicio-de-begona-gomez-y-las-nuevas-explicaciones-de-zapatero/",
+      "https://www.elindependiente.com/espana/2025/10/30/junts-lleva-su-ruptura-con-sanchez-a-la-comision-koldo-preside-un-gobierno-incumplidor-y-trilero/"
     ]
   },
   {
@@ -66,13 +75,13 @@
     "title": "Governing without new General State Budgets for the whole 2023–2026 term",
     "period": "2024–2026",
     "category": "Fiscal / governance",
-    "description": "No new General State Budget (Presupuestos Generales del Estado) was approved during Sánchez's third term: the 2023 budget (Ley 31/2022) was rolled over for 2024, 2025 and 2026. The 2024 budget was abandoned in March 2024 when the Catalan election was called, Congress rejected the deficit and spending targets in July 2024 and again in December 2025, and the 2026 budget was shelved in March 2026. Article 134.3 of the Constitution requires the government to present a budget each year; opposition parties argued that governing without budgets showed the lack of a parliamentary majority, while the government relied on extended budgets and decree-laws.",
+    "description": "No new General State Budget (Presupuestos Generales del Estado) was approved during Sánchez's third term: the 2023 budget (Ley 31/2022) was rolled over for 2024, 2025 and 2026. The 2024 budget was abandoned in March 2024 when the Catalan election was called, Congress rejected the deficit and spending targets in July 2024, twice in late 2025 (27 November and 11 December) and twice in July 2026 (for a planned 2027 budget), and the 2026 budget was shelved in March 2026. Article 134.3 of the Constitution requires the government to present a budget each year, but no draft was presented to parliament during the term; opposition parties argued that governing without budgets showed the lack of a parliamentary majority, while the government relied on extended budgets and decree-laws.",
     "status": "political",
     "confidence_score": 0.85,
     "key_facts": [
       "Last approved budget: Ley 31/2022 for 2023 (BOE 24 December 2022).",
       "13 March 2024: the 2024 budget was dropped after the Catalan snap election was called.",
-      "July 2024 and 11 December 2025: Congress rejected the stability targets / spending ceiling.",
+      "July 2024, 27 November and 11 December 2025, and July 2026 (twice): Congress rejected the stability targets / spending ceiling.",
       "2 January 2026: third consecutive rollover of the 2023 budget.",
       "18 March 2026: the 2026 budget was shelved again."
     ],
@@ -80,7 +89,10 @@
       "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-22128",
       "https://www.rtve.es/noticias/20241231/2025-sin-presupuestos-segunda-vez/16391120.shtml",
       "https://efe.com/economia/2026-01-02/tercera-prorroga-consecutiva-presupuestos-e/",
-      "https://www.eldiario.es/politica/gobierno-vuelve-aparcar-presupuestos-vuelca-plan-anticrisis-guerra_1_13079514.html"
+      "https://www.eldiario.es/politica/gobierno-vuelve-aparcar-presupuestos-vuelca-plan-anticrisis-guerra_1_13079514.html",
+      "https://www.europapress.es/economia/macroeconomia-00338/noticia-legislatura-cierra-nuevos-presupuestos-primera-vez-historia-20261005100119.html",
+      "https://www.lavanguardia.com/economia/20260714/11591419/congreso-tumba-senda-deficit-presupuestos-rechazo-pp-junts-vox.html",
+      "https://www.elindependiente.com/espana/2025/12/11/junts-vuelve-a-tumbar-con-pp-y-vox-la-senda-de-estabilidad-del-gobierno-en-el-ultimo-pleno-del-ano-sin-sanchez/amp/"
     ]
   },
   {
@@ -114,10 +126,17 @@
     "key_facts": [
       "6 October 2026: press conference after the Council of Ministers.",
       "15 October 2026: the Junta Electoral Central partly upheld complaints by the PP and SALF and opened a sanction proceeding.",
-      "No sanction had been imposed as of 20 October 2026."
+      "29 October 2026: after another PP complaint, the Board opened another sanction proceeding against Sánchez over a video recorded at the Museo Reina Sofía and published on 24 October 2026, and ordered its removal; he denied any breach of the electoral law.",
+      "The Board dismissed other complaints against him, over statements made on 15, 16 and 19 October 2026 and a video of 25 October 2026.",
+      "No decision closing either proceeding was found in the Board's published list of agreements up to its session of 17 December 2026."
     ],
     "source_url": [
-      "https://www.eldiario.es/politica/junta-electoral-expedienta-sanchez-manifestaciones-valorativas-rueda-prensa-moncloa_1_13588771.html"
+      "https://www.eldiario.es/politica/junta-electoral-expedienta-sanchez-manifestaciones-valorativas-rueda-prensa-moncloa_1_13588771.html",
+      "https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos",
+      "https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2026&esinstruccion=false&idacuerdoinstruccion=155261&idsesion=1119&template=Doctrina/JEC_Detalle",
+      "https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2026&esinstruccion=false&idacuerdoinstruccion=154804&idsesion=1117&template=Doctrina/JEC_Detalle",
+      "https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2026&esinstruccion=false&idacuerdoinstruccion=155273&idsesion=1119&template=Doctrina/JEC_Detalle",
+      "https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2026&esinstruccion=false&idacuerdoinstruccion=155558&idsesion=1120&template=Doctrina/JEC_Detalle"
     ]
   },
   {
@@ -179,7 +198,7 @@
     "title": "Refusal of NATO's 5% of GDP defence-spending target",
     "period": "June 2025 – 2026",
     "category": "Defence / foreign policy",
-    "description": "Ahead of NATO's summit in The Hague on 24–25 June 2025, Sánchez announced that Spain would not commit to spending 5% of GDP on defence and security, saying about 2.1% was sufficient to meet its capability targets, and cited a letter from Secretary General Mark Rutte of 22 June 2025 giving Spain 'flexibility'. The summit declaration does not mention any exemption, and whether Spain obtained one was disputed. US President Donald Trump repeatedly criticised Spain's position, including suggesting in October 2025 that Spain should be expelled from NATO.",
+    "description": "Ahead of NATO's summit in The Hague on 24–25 June 2025, Sánchez announced that Spain would not commit to spending 5% of GDP on defence and security, saying about 2.1% was sufficient to meet its capability targets, and cited a letter from Secretary General Mark Rutte of 22 June 2025 giving Spain 'flexibility'. The summit declaration does not mention any exemption. Rutte said that NATO has no opt-outs, that each ally may decide how to meet its targets, and that Spain would have to spend 3.5% on defence like the other allies; Sánchez maintained that 2.1% was enough. US President Donald Trump repeatedly criticised Spain's position, including suggesting in October 2025 that Spain should be expelled from NATO.",
     "status": "political",
     "confidence_score": 0.75,
     "key_facts": [
@@ -190,7 +209,7 @@
     "source_url": [
       "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
       "https://maldita.es/malditateexplica/20250624/espana-gasto-otan-defensa/",
-      "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez"
+      "https://www.euronews.com/2025/10/10/trump-suggests-spain-should-be-thrown-out-of-nato-over-defence-expenditure-disagreements"
     ]
   },
   {
@@ -198,19 +217,21 @@
     "title": "David Sánchez / Diputación de Badajoz case: administrative prevaricación (Audiencia Provincial de Badajoz)",
     "period": "2024–2026",
     "category": "judicial",
-    "description": "Criminal case over the hiring and later change of post of David Sánchez, the President's brother, as head of the performing-arts office (Oficina de Artes Escénicas) of the Badajoz Provincial Council (Diputación de Badajoz), brought by popular accusations including Manos Limpias, HazteOír, the PP and Vox; the public prosecutor did not accuse him. Co-defendants included Miguel Ángel Gallardo, former president of the provincial council and former PSOE leader in Extremadura. On 14 July 2026 the Audiencia Provincial de Badajoz convicted David Sánchez at first instance of administrative prevaricación as a necessary cooperator and acquitted him of influence peddling. Pedro Sánchez is not a party to the case. Outcome so far: First-instance judgment of 14 July 2026: nine years of special disqualification from public employment or office (inhabilitación especial) for David Sánchez, with no prison sentence, and acquittal on the influence-peddling charge; Gallardo received two nine-year disqualifications (for creating the post and for later converting it into head of the performing-arts office). David Sánchez and Gallardo appealed in October 2026 to the High Court of Justice of Extremadura. The judgment is not final. The conviction is not final and is under appeal; David Sánchez and the other defendants remain presumed innocent until a final judgment and deny wrongdoing. The court found no proof that David Sánchez exerted pressure or used his family tie to influence anyone. Pedro Sánchez is not investigated in this case.",
+    "description": "Criminal case over the hiring and later change of post of David Sánchez, the President's brother, as head of the performing-arts office (Oficina de Artes Escénicas) of the Badajoz Provincial Council (Diputación de Badajoz), brought by popular accusations including Manos Limpias, HazteOír, the PP and Vox; the public prosecutor did not accuse him. Co-defendants included Miguel Ángel Gallardo, former president of the provincial council and former PSOE leader in Extremadura. On 14 July 2026 the Audiencia Provincial de Badajoz convicted David Sánchez at first instance of administrative prevaricación as a necessary cooperator and acquitted him of influence peddling. Pedro Sánchez is not a party to the case. Outcome so far: First-instance judgment of 14 July 2026: nine years of special disqualification from public employment or office (inhabilitación especial) for David Sánchez, with no prison sentence, and acquittal on the influence-peddling charge; Gallardo received two nine-year disqualifications (for creating the post and for later converting it into head of the performing-arts office). HazteOír appealed to the High Court of Justice of Extremadura in September 2026, seeking a conviction for influence peddling as well and six years in prison for David Sánchez; David Sánchez and Gallardo appealed to the same court in October 2026, seeking acquittal. The judgment is not final. The conviction is not final and is under appeal; David Sánchez and the other defendants remain presumed innocent until a final judgment and deny wrongdoing. The court found no proof that David Sánchez exerted pressure or used his family tie to influence anyone. Pedro Sánchez is not investigated in this case.",
     "status": "judicial",
     "key_facts": [
       "The public prosecutor sought acquittal of all defendants; the charges were maintained by popular accusations.",
       "Trial held from 28 May to 9 June 2026 after a postponement from February 2026.",
       "14 July 2026: conviction for administrative prevaricación (nine years' disqualification), linked by the court to the 2022 change to his post; acquittal for influence peddling.",
       "Gallardo received two nine-year disqualifications and nine other defendants nine years each.",
-      "October 2026: appeals filed before the TSJ de Extremadura."
+      "September–October 2026: appeals filed before the TSJ de Extremadura by HazteOír, seeking a heavier sentence, and by David Sánchez and Gallardo, seeking acquittal."
     ],
     "source_url": [
       "https://www.elindependiente.com/espana/2026/07/14/david-sanchez-condenado-inhabilitacion-prevaricacion-contratacion-badajoz/",
       "https://www.eldiario.es/extremadura/consulta-integra-sentencia-caso-david-sanchez-hermano-presidente_1_13378172.html",
-      "https://www.eldiario.es/extremadura/politica/gallardo-recurre-condena-18-anos-inhabilitacion-niega-plan-trazado-contratar-hermano-sanchez_1_13582875.html"
+      "https://www.eldiario.es/extremadura/politica/gallardo-recurre-condena-18-anos-inhabilitacion-niega-plan-trazado-contratar-hermano-sanchez_1_13582875.html",
+      "https://www.eldiario.es/extremadura/politica/hazteoir-recurre-sentencia-caso-david-sanchez-pide-seis-anos-carcel-hermano-pedro-sanchez_1_13518386.html",
+      "https://www.eldiario.es/extremadura/politica/hermano-pedro-sanchez-recurre-condena-inhabilitacion-persiguen-libro-familia_1_13571448.html"
     ]
   },
   {
@@ -218,19 +239,21 @@
     "title": "Koldo case, face-mask contracts: José Luis Ábalos, Koldo García and Víctor de Aldama (Tribunal Supremo)",
     "period": "2024–2026",
     "category": "judicial",
-    "description": "Supreme Court case against José Luis Ábalos, Sánchez's Minister of Transport (2018–2021) and former PSOE Secretary of Organisation, his former adviser Koldo García and businessman Víctor de Aldama over contracts for face masks during the COVID-19 pandemic and related payments. After his indictment in November 2025, Ábalos was remanded in custody on 27 November 2025. On 22 June 2026 the Supreme Court convicted Ábalos and García of criminal organisation, bribery (cohecho), misuse of public funds and influence peddling. Pedro Sánchez is not a party to the case. Outcome so far: Unanimous Supreme Court judgment notified on 22 June 2026: Ábalos 24 years and 3 months in prison; Koldo García 19 years, 8 months and 1 day; Aldama 4 years and 6 months, suspended in view of his cooperation with the justice system. On 14 October 2026 the Supreme Court rejected the defendants' requests to annul the judgment; an appeal for constitutional protection (amparo) before the Constitutional Court remains possible. Ábalos and Koldo García have been convicted by the Supreme Court, Spain's highest ordinary court; they deny the offences and may seek amparo before the Constitutional Court. Pedro Sánchez is not investigated in this case.",
+    "description": "Supreme Court case against José Luis Ábalos, Sánchez's Minister of Transport (2018–2021) and former PSOE Secretary of Organisation, his former adviser Koldo García and businessman Víctor de Aldama over contracts for face masks during the COVID-19 pandemic and related payments. After his indictment in November 2025, Ábalos was remanded in custody on 27 November 2025. On 22 June 2026 the Supreme Court convicted Ábalos and García of criminal organisation, bribery (cohecho), misuse of public funds and influence peddling. Pedro Sánchez is not a party to the case. Outcome so far: Unanimous Supreme Court judgment notified on 22 June 2026: Ábalos 24 years and 3 months in prison; Koldo García 19 years, 8 months and 1 day; Aldama 4 years and 6 months, suspended in view of his cooperation with the justice system. On 14 October 2026 the Supreme Court rejected Ábalos's and García's requests to annul the judgment; by 11 November 2026 both had filed appeals for constitutional protection (amparo) asking the Constitutional Court to annul it. Ábalos and Koldo García have been convicted by the Supreme Court, Spain's highest ordinary court; they deny the offences and have sought amparo before the Constitutional Court. Pedro Sánchez is not investigated in this case.",
     "status": "judicial",
     "key_facts": [
       "3 November 2025: Ábalos, García and Aldama formally indicted (procesamiento).",
       "27 November 2025: Ábalos and García remanded in custody without bail for flight risk.",
       "7 April – 6 May 2026: trial before seven judges of the Supreme Court.",
       "22 June 2026: unanimous conviction (ECLI:ES:TS:2026:2553).",
-      "14 October 2026: requests to annul the judgment rejected."
+      "14 October 2026: requests to annul the judgment rejected; by 11 November 2026 Ábalos and García had filed amparo appeals before the Constitutional Court."
     ],
     "source_url": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-al-exministro-Jose-Luis-Abalos-y-a-su-exasesor-Koldo-Garcia-a-24-anos-y-19-anos-de-prision--respectivamente--por-delitos-de-organizacion-criminal--cohecho--malversacion-y-trafico-de-influencias",
       "https://www.eldiario.es/politica/supremo-rechaza-pretension-abalos-koldo-garcia-anular-condena_1_13584717.html",
-      "https://www.elindependiente.com/espana/2026/04/28/caso-koldo-en-directo-hoy-ultima-hora-juicio-abalos-koldo-aldama-supremo/"
+      "https://www.elindependiente.com/espana/2026/04/28/caso-koldo-en-directo-hoy-ultima-hora-juicio-abalos-koldo-aldama-supremo/",
+      "https://alicanteplaza.es/alicanteplaza/espana/abalos-pide-al-constitucional-que-anule-su-condena-y-alega-que-se-le-vulneraron-ocho-derechos-fundamentales",
+      "https://www.esdiario.com/nacional/261111/202658/koldo-constitucional-anular-condena-corrupcion-salir-prision.html"
     ]
   },
   {
@@ -238,7 +261,7 @@
     "title": "Public-works contracts investigation: Santos Cerdán, Ábalos, Koldo García and others (Audiencia Nacional)",
     "period": "2025–2026",
     "category": "judicial",
-    "description": "Investigation into alleged kickbacks on public-works contracts, based on a Guardia Civil (UCO) report made public on 12 June 2025, involving Santos Cerdán, PSOE Secretary of Organisation until June 2025, as well as Ábalos, Koldo García, Aldama and former executives of the construction group Acciona. Cerdán resigned his party posts and his seat in June 2025, was remanded in custody from 30 June to 19 November 2025 and released with precautionary measures. After Ábalos gave up his parliamentary seat, the Supreme Court transferred the investigation to the Audiencia Nacional on 2 February 2026. Pedro Sánchez is not investigated. Investigation stage: Santos Cerdán and the other suspects have not been tried or convicted and are presumed innocent; they deny the allegations. Pedro Sánchez is not under investigation.",
+    "description": "Investigation into alleged kickbacks on public-works contracts, based on a Guardia Civil (UCO) report made public on 12 June 2025, involving Santos Cerdán, PSOE Secretary of Organisation until June 2025, as well as Ábalos, Koldo García, Aldama and former executives of the construction group Acciona. Cerdán resigned his party posts and his seat in June 2025, was remanded in custody from 30 June to 19 November 2025 and released with precautionary measures. After Ábalos gave up his parliamentary seat, the Supreme Court transferred the investigation to the Audiencia Nacional on 2 February 2026. Pedro Sánchez is not investigated. Investigation stage: Santos Cerdán and the other suspects have not been tried or convicted in this case and are presumed innocent; Ábalos, García and Aldama have been convicted in the separate face-mask case. Cerdán denies the allegations, and Ábalos denied before the Supreme Court in June 2025 having received commissions for public-works contracts. At the Supreme Court's face-mask trial in 2026 Aldama testified that he acted as a kind of collector of money from construction companies, at García's request, while García said that the cash he handled came from PSOE expense refunds and not from alleged kickbacks; the Audiencia Nacional judge asked for both testimonies to be added to his investigation. Pedro Sánchez is not under investigation.",
     "status": "judicial",
     "key_facts": [
       "12 June 2025: UCO report made public; Sánchez publicly apologised and Cerdán resigned his PSOE posts.",
@@ -249,7 +272,10 @@
     "source_url": [
       "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Judicial-News/El-instructor-del-Tribunal-Supremo-declara-la-perdida-de-competencia-en-la-pieza-separada-contra-el-exministro-Jose-Luis-Abalos-por-las-adjudicaciones-de-obras-publicas-y-la-remite-a-la-Audiencia-Nacional",
       "https://www.elespanol.com/espana/tribunales/20260202/supremo-deriva-audiencia-causa-amanos-obra-publica-renuncia-abalos-acta-diputado/1003744112875_0.html",
-      "https://en.ara.cat/politics/the-judge-releases-santos-cerdan_1_5566496.html"
+      "https://en.ara.cat/politics/the-judge-releases-santos-cerdan_1_5566496.html",
+      "https://www.eldiario.es/politica/audiencia-nacional-incorpora-confesion-aldama-koldo-garcia-supremo-causas-amano-obras-financiacion-psoe_1_13207236.html",
+      "https://www.3cat.cat/3catinfo/abalos-i-koldo-declaren-al-suprem-despres-de-les-ultimes-revelacions-que-impliquen-santos-cerdan/noticia/3358285/",
+      "https://www.eldiario.es/politica/anticorrupcion-pide-pardo-vera-koldo-aldama-sean-llevados-juicio_1_13645330.html"
     ]
   },
   {
@@ -276,17 +302,27 @@
     "title": "Leire Díez case: alleged efforts to obstruct investigations, and SEPI contracts (Audiencia Nacional)",
     "period": "2025–2026",
     "category": "judicial",
-    "description": "Investigation into Leire Díez, a PSOE member described in the press as the party's 'fontanera' (plumber), after recordings published in May 2025 suggested attempts to gather compromising information on Guardia Civil investigators and prosecutors working on cases affecting the PSOE, and into alleged kickbacks on contracts at the state holding company SEPI. Santos Cerdán and PSOE manager Ana Fuentes were among those named as suspects in May 2026. Since August 2026 the case has been handled by Audiencia Nacional judge Santiago Pedraz, who on 9 October 2026 refused 'for now' the PP's request to investigate the PSOE as a legal entity. Pedro Sánchez is not investigated. Investigation stage: Leire Díez and the other suspects have not been charged for trial or convicted and are presumed innocent. The PSOE is not under investigation as an organisation and Pedro Sánchez is not a suspect.",
+    "description": "Investigation into Leire Díez, a former PSOE member described in the press as the party's 'fontanera' (plumber), after recordings published in May 2025 suggested attempts to gather compromising information on Guardia Civil investigators and prosecutors working on cases affecting the PSOE, and into alleged kickbacks on contracts at the state holding company SEPI. Santos Cerdán and PSOE manager Ana Fuentes were among those named as suspects in May 2026. The case is handled by Audiencia Nacional judge Santiago Pedraz, who later also took over the file opened by a Madrid court. On 9 October 2026 he refused 'for now' the PP's request to investigate the PSOE as a legal entity. On 2 December 2026 the Guardia Civil's UCO asked him to investigate Pedro Sánchez, alleging that he knew of the group's activity and took part in its decisions; Sánchez denied any contact with Díez and denied having approved or supervised any such activity. The Anti-Corruption Prosecution opposed the request for the time being. On 4 December 2026 the Supreme Court refused outright to process a complaint by Vox against Sánchez based on the same report. On 9 December 2026 the judge split the case in two, separating the contracts from the alleged obstruction of proceedings; several suspects appealed, arguing that he is not competent for the second part. On 10 December 2026 he declined the UCO's request for now, until Cerdán, Díez and businessman Javier Pérez Dolset have been questioned in January 2027. Investigation stage: Leire Díez and the other suspects have not been charged for trial or convicted and are presumed innocent. Cerdán has denied any involvement. As of December 2026 the PSOE is not under investigation as an organisation and Pedro Sánchez has not been named as a suspect.",
     "status": "judicial",
     "key_facts": [
       "July 2025: a Madrid court opened an inquiry for alleged influence peddling, bribery and obstruction of justice.",
       "December 2025: Díez arrested together with a former SEPI president and a businessman in the SEPI contracts investigation.",
       "27 May 2026: Cerdán, Ana Fuentes and Gaspar Zarrías named as suspects.",
-      "9 October 2026: Judge Pedraz rejected, for now, the PP's request to investigate the PSOE as a legal person."
+      "9 October 2026: Judge Pedraz rejected, for now, the PP's request to investigate the PSOE as a legal person.",
+      "2 December 2026: the UCO asked the judge to investigate Pedro Sánchez, who denies any contact with Díez.",
+      "4 December 2026: the Supreme Court refused to process a complaint by Vox against Sánchez based on the UCO report.",
+      "9 December 2026: the judge split the case in two (contracts; alleged obstruction of proceedings).",
+      "10 December 2026: following the Anti-Corruption Prosecution, the judge declined for now to act against Sánchez and summoned Pérez Dolset, Díez and Cerdán for 13, 18 and 20 January 2027."
     ],
     "source_url": [
       "https://www.eldiario.es/politica/juez-pedraz-rechaza-imputar-momento-psoe-caso-leire-diez_1_13574529.html",
-      "https://www.eldiario.es/politica/audiencia-nacional-imputa-exjuez-saenz-tejada-caso-leire-diez_1_13582804.html"
+      "https://www.eldiario.es/politica/audiencia-nacional-imputa-exjuez-saenz-tejada-caso-leire-diez_1_13582804.html",
+      "https://www.eldiario.es/politica/juez-pedraz-sigue-criterio-anticorrupcion-rechaza-investigar-pedro-sanchez_1_13716587.html",
+      "https://www.eldiario.es/politica/uco-pide-investigar-pedro-sanchez-supuesta-relacion-trama-leire-diez_1_13711256.html",
+      "https://www.eldiario.es/politica/vox-querella-supremo-sanchez-bolanos-informe-uco_1_13713557.html",
+      "https://www.eldiario.es/politica/juez-pedraz-prolonga-sospecha-pedro-sanchez-deja-futuro-manos-santos-cerdan_1_13728522.html",
+      "https://www.eldiario.es/politica/supremo-rechaza-plano-peticion-vox-imputar-sanchez-bolanos-informe-uco_1_13717204.html",
+      "https://www.eldiario.es/politica/defensas-caso-leire-diez-inician-ofensiva-juez-pedraz-apartarle-causa_1_13735541.html"
     ]
   },
   {
@@ -294,18 +330,22 @@
     "title": "Former Attorney General Álvaro García Ortiz: revelation of confidential information (Tribunal Supremo)",
     "period": "2024–2026",
     "category": "judicial",
-    "description": "Trial of Álvaro García Ortiz, Attorney General (Fiscal General del Estado) appointed on the proposal of Sánchez's government, over the leak of confidential information concerning Alberto González Amador, the partner of Madrid regional president Isabel Díaz Ayuso, who was under investigation for tax fraud. On 20 November 2025 the Supreme Court convicted him by five votes to two. Pedro Sánchez is not a party to the case. Outcome so far: Supreme Court judgment (verdict 20 November 2025, full text 9 December 2025): two years' disqualification from the office of Attorney General, a fine of 7,200 euros and 10,000 euros in compensation. García Ortiz left office and was replaced by Teresa Peramato in December 2025. In April 2026 the public prosecution service and García Ortiz filed amparo appeals before the Constitutional Court, pending as of October 2026; on 11 June 2026 the Supreme Court reported against a pardon. García Ortiz has been convicted by the Supreme Court; he maintains his innocence and has sought amparo before the Constitutional Court. Pedro Sánchez is not a party to this case.",
+    "description": "Trial of Álvaro García Ortiz, Attorney General (Fiscal General del Estado) appointed on the proposal of Sánchez's government, over the leak of confidential information concerning Alberto González Amador, then the partner of Madrid regional president Isabel Díaz Ayuso, who was under investigation for tax fraud. On 20 November 2025 the Supreme Court convicted him by five votes to two. Pedro Sánchez is not a party to the case. Outcome so far: Supreme Court judgment (verdict 20 November 2025, full text 9 December 2025): two years' disqualification from the office of Attorney General, a fine of 7,200 euros and 10,000 euros in compensation. García Ortiz left office and was replaced by Teresa Peramato in December 2025. In April 2026 the public prosecution service and García Ortiz filed amparo appeals before the Constitutional Court, still pending in December 2026. On 21 December 2026 Sánchez's caretaker government granted García Ortiz a partial pardon, calling the sentence disproportionate and cutting what remained of the two-year disqualification to one month; the conviction, the fine and the compensation stand. The public prosecution service had supported a partial pardon, while the Supreme Court had reported against one on 11 June 2026 and the PP had objected to it. González Amador is to challenge the pardon before the Supreme Court, according to legal sources quoted by Europa Press. García Ortiz has been convicted by the Supreme Court; he maintains his innocence and has sought amparo before the Constitutional Court. Pedro Sánchez is not a party to this case.",
     "status": "judicial",
     "key_facts": [
       "16 October 2024: the Supreme Court opened proceedings against the Attorney General.",
       "3–13 November 2025: trial.",
       "20 November 2025: conviction by 5 votes to 2 for revelation of confidential information.",
-      "April 2026: amparo appeals filed with the Constitutional Court."
+      "April 2026: amparo appeals filed with the Constitutional Court (still pending in December 2026).",
+      "21 December 2026: partial pardon granted by Sánchez's caretaker government, against the Supreme Court's opinion."
     ],
     "source_url": [
       "https://www.eldiario.es/politica/fiscalia-recurre-constitucional-condena-ex-fiscal-general-acusa-supremo-vulnerar-cinco-derechos-fundamentales_1_13129214.html",
       "https://www.eldiario.es/politica/supremo-rechaza-ex-fiscal-general-deba-indultado_1_13294161.html",
-      "https://apnews.com/article/spain-attorney-general-guilty-trial-0baa0c0d9dc5949fcec73106d9678045"
+      "https://apnews.com/article/spain-attorney-general-guilty-trial-0baa0c0d9dc5949fcec73106d9678045",
+      "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
+      "https://www.eldiario.es/politica/ex-fiscal-general-agradece-indulto-gobierno-reparacion-simbolica-fallo-profundamente-injusto_1_13750240.html",
+      "https://www.eldiario.es/politica/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo_1_13750381.html"
     ]
   }
 ]

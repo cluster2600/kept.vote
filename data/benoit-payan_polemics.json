@@ -2,19 +2,27 @@
   {
     "id": "plan-ecoles-enquete-judiciaire",
     "title": "Enquête judiciaire sur le Plan Écoles de Marseille",
-    "description": "Le parquet de Marseille a ouvert une enquête préliminaire à la suite d'un signalement de l'ancien préfet Georges-François Leclerc dénonçant des faits « potentiellement constitutifs de violations de la loi pénale et notamment de délits de favoritisme » concernant la Société publique des écoles marseillaises (SPEM), dont Benoît Payan préside le conseil d'administration. L'enquête porte notamment sur l'acquisition litigieuse d'un bâtiment scolaire provisoire. Le directeur de cabinet de l'Élysée a également transmis les faits au parquet. À la date de rédaction, aucune mise en examen de Benoît Payan n'a été prononcée ; la présomption d'innocence s'applique pleinement.",
-    "date": "2026-01",
+    "description": "Le parquet de Marseille a ouvert une enquête préliminaire à la suite d'un signalement de l'ancien préfet Georges-François Leclerc dénonçant des faits « susceptibles d’être constitutifs d’infractions à la loi pénale et notamment de délits de favoritisme » concernant la Société publique des écoles marseillaises (SPEM), dont Benoît Payan préside le conseil d'administration. L'enquête porte notamment sur l'acquisition litigieuse d'un bâtiment scolaire provisoire. Georges-François Leclerc est devenu depuis directeur de cabinet d'Emmanuel Macron. La Ville répond que la décision a été approuvée à l'unanimité par le conseil d'administration de la SPEM, préfet compris, et que le maire a signalé au procureur l'article de Blast qui a révélé l'affaire. En avril 2026, l'enquête était toujours en cours. À la date de rédaction, aucune mise en examen de Benoît Payan n'a été prononcée ; la présomption d'innocence s'applique pleinement.",
+    "date": "2026-02",
     "category": "Affaire judiciaire",
-    "status": "enquête préliminaire en cours",
-    "source_url": "https://madeinmarseille.net/politique/195866-a-marseille-la-justice-ouvre-une-enquete-sur-le-plan-ecoles/"
+    "status": "ongoing",
+    "source_url": [
+      "https://madeinmarseille.net/politique/195866-a-marseille-la-justice-ouvre-une-enquete-sur-le-plan-ecoles/",
+      "https://marsactu.fr/comment-le-chantier-de-lecole-la-castellane-se-retrouve-au-coeur-dune-enquete-judicaire/",
+      "https://madeinmarseille.net/actualite/201578-enquete-plan-ecoles-prefet-rassure-poursuite-des-chantiers/"
+    ]
   },
   {
     "id": "retard-plan-ecoles",
     "title": "Retards importants dans la rénovation des écoles",
-    "description": "Des opposants, dont le collectif « Une Génération pour Marseille », ont dénoncé la lenteur d'exécution du Plan Écoles : selon eux, seules 15 écoles auraient été rénovées sur les 188 prévues cinq ans après le lancement, soit un rythme qui nécessiterait 70 ans pour achever le plan. La Chambre régionale des comptes PACA a qualifié la gouvernance du plan d'« indigente ». Payan conteste ce bilan et avance le chiffre de 27 écoles neuves ou reconstruites livrées en mandat.",
+    "description": "Des opposants, dont le collectif « Une Génération pour Marseille », ont dénoncé la lenteur d'exécution du Plan Écoles : selon eux, seules 15 écoles auraient été rénovées sur les 188 prévues cinq ans après le lancement, soit un rythme qui nécessiterait 70 ans pour achever le plan. Dans un rapport d'octobre 2024 sur l'ensemble du plan « Marseille en grand », dont les écoles sont un volet, la Cour des comptes a qualifié d'« indigents » les moyens consacrés au suivi et jugé insuffisante la gouvernance entre l'État, la Ville et la métropole. De son côté, Payan défend son bilan : à la rentrée de septembre 2025, il mettait en avant 27 nouveaux établissements livrés depuis le début du mandat.",
     "date": "2025",
     "category": "Gestion publique",
-    "status": "contesté",
-    "source_url": "https://gomet.net/une-generation-marseille-denonce-la-gestion-du-plan-de-renovation-des-ecoles-par-payan/"
+    "status": "political",
+    "source_url": [
+      "https://gomet.net/une-generation-marseille-denonce-la-gestion-du-plan-de-renovation-des-ecoles-par-payan/",
+      "https://www.weka.fr/actualite/administration/article/la-cour-des-comptes-etrille-marseille-en-grand-186023/",
+      "https://madeinmarseille.net/societe/186450-kits-scolaires-renovations-ecoles-marseille-rentree-avant-municipales/"
+    ]
   }
 ]

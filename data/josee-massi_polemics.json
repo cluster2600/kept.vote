@@ -1,11 +1,14 @@
 [
   {
     "id": "polemic-exclusion-rn-metropole",
-    "title": "Exclusion du RN de l'exécutif de la Métropole TPM",
-    "description": "Après son élection à la présidence de la Métropole Toulon Provence Méditerranée en avril 2026, Josée Massi a refusé d'accorder des vice-présidences aux maires RN de La Seyne-sur-Mer, Six-Fours-les-Plages et La Valette-du-Var, déclarant : « J'assume le choix clair que le Rassemblement national ne prendra pas part à l'exécutif. » Cette décision a suscité des critiques de la part des élus RN concernés et de Laure Lavalette, qui ont dénoncé une mise à l'écart d'un tiers du conseil et de leurs administrés. Josée Massi maintient que cette position relève d'une cohérence politique, non d'une exclusion anticonstitutionnelle.",
+    "title": "Exclusion du RN et de l'UDR de l'exécutif de la Métropole TPM",
+    "description": "Après son élection à la présidence de la Métropole Toulon Provence Méditerranée en avril 2026, Josée Massi a refusé d'accorder des vice-présidences aux maires de La Seyne-sur-Mer et de Six-Fours-les-Plages (RN) et de La Valette-du-Var (UDR), déclarant : « J'assume le choix clair que le Rassemblement national ne prendra pas part à l'exécutif. » Cette décision a suscité des critiques de la part des trois maires concernés et de Laure Lavalette (RN), qui ont dénoncé une mise à l'écart d'un tiers du conseil et de leurs administrés. Josée Massi a répondu : « Il y a une majorité et une opposition. J'ai proposé à ces trois maires de siéger à la conférence des maires. »",
     "date": "2026-04",
     "category": "Gouvernance / Positionnement politique",
-    "status": "Débat politique en cours, position assumée par la maire",
-    "source_url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/le-rassemblement-national-ne-prendra-pas-part-a-l-executif-josee-massi-maire-de-toulon-elue-a-la-tete-de-la-metropole-3332507.html"
+    "status": "political",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/le-rassemblement-national-ne-prendra-pas-part-a-l-executif-josee-massi-maire-de-toulon-elue-a-la-tete-de-la-metropole-3332507.html",
+      "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/toulon/la-maire-de-toulon-josee-massi-elue-presidente-de-la-metropole-le-rn-et-l-udr-prives-de-vice-presidence-6975958"
+    ]
   }
 ]

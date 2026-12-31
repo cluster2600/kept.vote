@@ -1,38 +1,53 @@
 [
   {
     "id": "2026-election-result-appeal",
-    "title": "Résultat de l'élection municipale 2026 contesté — recours de Jean-Michel Aulas",
-    "description": "Grégory Doucet a été déclaré vainqueur du second tour des élections municipales de Lyon le 22 mars 2026 avec environ 50,67 % des suffrages exprimés (104 702 voix) contre 49,33 % pour Jean-Michel Aulas (101 940 voix). Jean-Michel Aulas a annoncé et déposé un recours devant le tribunal administratif en invoquant de 'nombreuses irrégularités'. Au moment de la publication de ce profil, le recours est en instance ; Grégory Doucet demeure maire de Lyon dans l'attente de la décision de justice. Le résultat n'a pas été annulé.",
+    "title": "Résultat de l'élection municipale 2026 contesté — recours de Jean-Michel Aulas rejeté en première instance",
+    "description": "Grégory Doucet a été déclaré vainqueur du second tour des élections municipales de Lyon le 22 mars 2026 avec environ 50,67 % des suffrages exprimés (104 702 voix) contre 49,33 % pour Jean-Michel Aulas (101 940 voix). Jean-Michel Aulas a annoncé et déposé un recours devant le tribunal administratif en invoquant de 'nombreuses irrégularités'. Le tribunal administratif de Lyon a rejeté ce recours le 29 septembre 2026 : il a reconnu certaines irrégularités, sans les estimer suffisamment importantes « pour altérer la sincérité du scrutin ». Au 30 septembre 2026, Jean-Michel Aulas n'avait pas annoncé s'il ferait appel. Grégory Doucet demeure maire de Lyon.",
     "date": "2026-03-22",
     "category": "election",
-    "status": "pending",
-    "source_url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/carte-resultats-municipales-2026-a-lyon-retrouvez-les-scores-par-liste-et-par-arrondissement-en-temps-reel-3319266.html"
+    "status": "judicial",
+    "source_url": [
+      "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/carte-resultats-municipales-2026-a-lyon-retrouvez-les-scores-par-liste-et-par-arrondissement-en-temps-reel-3319266.html",
+      "https://www.lyoncapitale.fr/actualite/municipales-a-lyon-le-recours-electoral-de-jean-michel-aulas-rejete-par-le-tribunal-administratif",
+      "https://www.leprogres.fr/politique/2026/09/29/elections-municipales-a-lyon-la-justice-valide-le-scrutin-remporte-par-gregory-doucet"
+    ]
   },
   {
     "id": "garde-a-vue-detournement-fonds-2025",
     "title": "Garde à vue pour soupçons de détournement de fonds publics (avril 2025)",
-    "description": "Le 9 avril 2025, Grégory Doucet a été placé en garde à vue pendant environ dix heures dans le cadre d'une enquête préliminaire pour soupçons de détournement de fonds publics. L'affaire portait sur le recrutement irrégulier allégué de 24 agents de mission entre 2016 et 2023, qui auraient rempli des fonctions de collaborateurs de cabinet alors que la réglementation en limite le nombre à 12 par collectivité. L'enquête judiciaire avait été ouverte en février 2024 après un rapport de la chambre régionale des comptes, lui-même consécutif à une saisine de l'opposition. À l'issue de sa garde à vue, Doucet a déclaré se 'féliciter d'avoir une justice solide'. Présomption d'innocence applicable.",
+    "description": "Le 9 avril 2025, Grégory Doucet a été placé en garde à vue pendant un peu plus de neuf heures dans le cadre d'une information judiciaire ouverte pour soupçons de détournement de fonds publics. L'affaire portait sur le recrutement irrégulier allégué de 24 agents de mission entre 2016 et 2023, qui auraient rempli des fonctions de collaborateurs de cabinet alors que la réglementation en limite le nombre à 12 pour la Ville de Lyon. L'enquête judiciaire avait été ouverte en février 2024 après un rapport de la chambre régionale des comptes, lui-même consécutif à une saisine de l'opposition. À l'issue de sa garde à vue, Doucet a défendu que ces emplois « sont bien des agents administratifs » et a déclaré se 'féliciter d'avoir une justice solide'. En novembre 2025, aucune mise en examen n'avait été rapportée. Présomption d'innocence applicable.",
     "date": "2025-04-09",
     "category": "judiciaire",
-    "status": "enquête en cours",
-    "source_url": "https://tribunedelyon.fr/justice/soupcons-de-detournement-de-fonds-publics-gregory-doucet-est-sorti-de-garde-a-vue/"
+    "status": "ongoing",
+    "source_url": [
+      "https://tribunedelyon.fr/justice/soupcons-de-detournement-de-fonds-publics-gregory-doucet-est-sorti-de-garde-a-vue/",
+      "https://www.lyonmag.com/article/143183/9h-de-garde-a-vue-chrono-le-maire-de-lyon-gregory-doucet-en-sursis",
+      "https://www.lyoncapitale.fr/politique/charges-de-mission-de-la-ville-de-lyon-le-maire-ecologiste-gregory-doucet-en-garde-a-vue-dans-lecadre-d-une-enquete-financiere",
+      "https://www.lyonmag.com/article/148531/affaire-des-charges-de-mission-de-la-ville-de-lyon-la-loi-est-la-meme-pour-tous-previent-le-procureur-de-la-republique"
+    ]
   },
   {
     "id": "refus-voeu-echevins-2020",
     "title": "Refus de participer au Vœu des Échevins (cérémonie catholique traditionnelle)",
-    "description": "Le 8 septembre 2020, Grégory Doucet a refusé de participer au Vœu des Échevins, une cérémonie traditionnelle lyonnaise se déroulant dans la cathédrale Saint-Jean, au motif qu'il ne souhaitait pas pénétrer dans un édifice religieux en tant que représentant laïc de la République. La décision a suscité un débat sur la laïcité et les traditions locales.",
+    "description": "Le 8 septembre 2020, Grégory Doucet a refusé de participer au Vœu des Échevins, une cérémonie traditionnelle lyonnaise se déroulant à la basilique de Fourvière, au motif que « le maire de Lyon n'a pas à participer ou à se soumettre à une cérémonie religieuse ». Il avait prévu de prendre la parole à l'issue de la célébration, sur l'esplanade de la basilique. Mgr Dubost, alors en charge du diocèse de Lyon, a dit respecter cette décision tout en regrettant « une petite confusion ». La décision a suscité un débat sur la laïcité et les traditions locales.",
     "date": "2020-09-08",
     "category": "vie publique",
-    "status": "clos",
-    "source_url": "https://www.lyonpeople.com/actualites-lyon/actualites-politiques/top-20-des-polemiques-les-plus-ridicules-des-ecologistes-le-caprice-du-voeu-des-echevins-je-ne-veux-pas-aller-a-leglise-2026-02-21.html"
+    "status": "resolved",
+    "source_url": [
+      "https://www.lyonpeople.com/actualites-lyon/actualites-politiques/top-20-des-polemiques-les-plus-ridicules-des-ecologistes-le-caprice-du-voeu-des-echevins-je-ne-veux-pas-aller-a-leglise-2026-02-21.html",
+      "https://www.bfmtv.com/lyon/voeu-des-echevins-gregory-doucet-n-assistera-pas-a-la-ceremonie-mais-prononcera-un-discours_AV-202009070096.html"
+    ]
   },
   {
     "id": "menus-cantines-viande",
-    "title": "Menus végétariens dans les cantines et suppression du foie gras",
-    "description": "L'administration Doucet a introduit un menu végétarien hebdomadaire dans les cantines scolaires de Lyon et a décidé de ne plus servir de foie gras lors des réceptions officielles à l'Hôtel de Ville, tout en encourageant les restaurateurs à en limiter le service. Ces mesures ont provoqué des critiques de la part de professionnels de la gastronomie et des élus d'opposition.",
-    "date": "2020",
+    "title": "Menu unique sans viande dans les cantines (2021) et retrait du foie gras des réceptions",
+    "description": "En février 2021, la Ville de Lyon a servi dans ses cantines scolaires un menu unique sans viande, mais incluant œufs ou poisson, en invoquant le protocole sanitaire ; elle a annoncé le 13 avril 2021 un retour partiel de la viande à partir du 26 avril. L'opposition locale, relayée par des membres du gouvernement dont Gérald Darmanin, a accusé l'exécutif écologiste de vouloir imposer une « idéologie » végétarienne, et des agriculteurs ont manifesté devant l'Hôtel de ville. En décembre 2021, selon Lyon People, Grégory Doucet ne souhaitait plus servir de foie gras lors des réceptions officielles à l'Hôtel de Ville, au nom du bien-être animal, et a conseillé aux restaurateurs de ne plus en servir, ce qui a suscité la colère de restaurateurs.",
+    "date": "2021-02-22",
     "category": "politique municipale",
-    "status": "clos",
-    "source_url": "https://www.lyonpeople.com/actualites-lyon/actualites-politiques/171198-2026-02-24.html"
+    "status": "resolved",
+    "source_url": [
+      "https://www.lyonpeople.com/actualites-lyon/actualites-politiques/171198-2026-02-24.html",
+      "https://www.20minutes.fr/societe/3020303-20210413-menus-viande-lyon-mairie-ecologiste-annonce-retour-partiel-viande-cantines-scolaires"
+    ]
   }
 ]

@@ -2,19 +2,26 @@
   {
     "id": "periscolaire-violences-sexuelles",
     "title": "Violences sexuelles dans le périscolaire parisien",
-    "description": "Lors de la campagne municipale de 2026, Rachida Dati a mis en cause Emmanuel Grégoire en sa qualité d'ancien premier adjoint en charge des ressources humaines (2014-2018), lui reprochant notamment d'avoir présidé au recrutement de 14 000 animateurs périscolaires sans diplôme d'État et sans contrôles suffisants. Grégoire a démenti ces accusations, affirmant que les élus ne recrutent pas directement les fonctionnaires, et son équipe a dénoncé une instrumentalisation politique d'un dossier ancien à quelques jours du scrutin. La controverse a enflammé la campagne, sans mise en cause judiciaire de Grégoire à titre personnel.",
-    "date": "2026-03-01",
+    "description": "Lors de la campagne municipale de 2026, Rachida Dati (LR) a mis en cause Emmanuel Grégoire, adjoint aux ressources humaines de la Ville de Paris de 2014 à 2017 puis premier adjoint de 2018 à 2024, dans le dossier des violences sexuelles dans le périscolaire, l'accusant d'une responsabilité politique dans les dysfonctionnements du recrutement. Il a répondu le 11 mars 2026 qu'il n'était « nullement concerné » et qu'il n'était pas chargé des recrutements ; son équipe a dénoncé une récupération politique. Devenu maire en mars 2026, il a été visé, avec Anne Hidalgo et Patrick Bloche, par une plainte de familles annoncée le 4 septembre 2026, notamment pour non-assistance à personne en danger. Le 10 septembre, la procureure de Paris a annoncé l'ouverture d'enquêtes après trois plaintes, dont une de Rachida Dati ; selon France 24 et franceinfo, ces investigations visent Emmanuel Grégoire et Anne Hidalgo, mais une avocate de familles a jugé l'annonce « pas claire » sur les plaintes concernées. Son entourage a dit « prendre acte » et se tenir à la disposition de la justice. Devant le Sénat, le 16 septembre, il a reconnu « des dysfonctionnements et des failles », exprimé ses « profonds regrets » et nié toute tentative de dissimulation par des agents de la Ville. Une plainte et une enquête ne préjugent pas d'une culpabilité : il est présumé innocent.",
+    "date": "2026-03-10",
     "category": "gestion municipale",
-    "status": "contested",
-    "source_url": "https://www.franceinfo.fr/elections/municipales/violences-sexuelles-dans-le-periscolaire-je-ne-suis-nullement-concerne-assure-emmanuel-gregoire-qui-renvoie-la-balle-a-rachida-dati_7860275.html"
+    "status": "judicial",
+    "source_url": [
+      "https://www.franceinfo.fr/elections/municipales/violences-sexuelles-dans-le-periscolaire-je-ne-suis-nullement-concerne-assure-emmanuel-gregoire-qui-renvoie-la-balle-a-rachida-dati_7860275.html",
+      "https://www.france24.com/fr/france/20260910-scandale-du-p%C3%A9riscolaire-%C3%A0-paris-gr%C3%A9goire-et-hidalgo-dans-le-viseur-de-la-justice",
+      "https://www.publicsenat.fr/actualites/education/violences-dans-le-periscolaire-a-paris-deux-plaintes-deposees-contre-anne-hidalgo-et-emmanuel-gregoire",
+      "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-sexuelles-dans-le-periscolaire-le-maire-de-paris-emmanuel-gregoire-reconnait-des-dysfonctionnements-et-des-failles-et-exprime-ses-profonds-regrets_8195102.html",
+      "https://www.lagazettefrance.fr/article/periscolaire-a-paris-le-maire-emmanuel-gregoire-exprime-ses-profonds-regrets-devant-le-senat",
+      "https://www.publicsenat.fr/actualites/politique/violences-sexuelles-dans-le-periscolaire-a-paris-la-crise-enflamme-la-campagne-municipale-a-paris"
+    ]
   },
   {
     "id": "accusations-macron-knafo",
-    "title": "Accusation de manipulation présidentielle (affaire Knafo-Macron)",
-    "description": "En mars 2026, Emmanuel Grégoire a publiquement accusé Emmanuel Macron d'être intervenu pour obtenir le retrait de la liste de Sarah Knafo (Reconquête) au profit de Rachida Dati. Grégoire n'a cité aucun nom explicitement ni fourni de preuves. La présidence de la République a vigoureusement démenti, estimant que le candidat se déshonoraient par ces déclarations. La polémique a duré plusieurs jours dans la presse nationale.",
+    "title": "Accusation d'une intervention d'Emmanuel Macron dans le retrait de Sarah Knafo",
+    "description": "Le 19 mars 2026, entre les deux tours des municipales à Paris, Emmanuel Grégoire a publiquement accusé Emmanuel Macron d'être « personnellement intervenu » pour obtenir le retrait de la liste de Sarah Knafo (Reconquête) au profit de Rachida Dati, sans citer de nom ni apporter de preuve. L'entourage du président a parlé de « mensonge indigne et calomnieux » et Emmanuel Macron a déclaré que ces propos étaient « strictement faux » et « déshonorent un peu la personne qui les dit ». Rachida Dati et Sarah Knafo ont aussi démenti. Le 20 mars, Emmanuel Grégoire a maintenu ses propos, disant l'avoir appris par des journalistes. Le même jour, Le Monde a rapporté, selon ses sources, que le président aurait fait passer un message en ce sens à l'homme d'affaires Vincent Bolloré ; l'Élysée a également démenti cette information.",
     "date": "2026-03-19",
     "category": "polémique électorale",
-    "status": "contested",
+    "status": "political",
     "source_url": "https://www.franceinfo.fr/elections/municipales/municipales-a-paris-on-vous-resume-la-polemique-autour-des-accusations-d-emmanuel-gregoire-sur-le-role-d-emmanuel-macron-dans-le-retrait-de-sarah-knafo_7881938.html"
   }
 ]

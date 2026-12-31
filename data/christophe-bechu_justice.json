@@ -2,22 +2,24 @@
   {
     "id": "terra-botanica-marches-publics",
     "case": "Terra Botanica – marchés publics du Conseil général de Maine-et-Loire",
-    "period": "2004-2010 (faits); révélations 2022",
+    "period": "2012-2013 (paiements) ; rapport de la Cour des comptes 2016 ; enquête de Blast 2022",
     "type": "Soupçons d'irrégularités dans des marchés publics (parc à thème Terra Botanica)",
-    "description": "Selon une enquête du média Blast (juillet 2022), le Conseil général de Maine-et-Loire, présidé par Christophe Béchu de 2004 à 2014, aurait payé plus de 3 millions d'euros pour des travaux liés au lancement du parc Terra Botanica en infraction avec les règles des marchés publics, situation pointée par la Cour des comptes. Une plainte aurait été déposée, soutenue par la procureure générale du tribunal d'Angers, mais selon Blast l'affaire n'a jamais été instruite.",
+    "description": "Dans son rapport public annuel 2016, la Cour des comptes a relevé que le département de Maine-et-Loire, dont Christophe Béchu a présidé le Conseil général de 2004 à 2014, avait demandé à la société d'économie mixte SODEMEL de financer en 2012 et 2013, pour 3,1 millions d'euros, des compensations accordées à l'exploitant du parc Terra Botanica, alors qu'il s'agissait principalement de charges d'exploitation ou de dépenses d'équipement « conclues souvent en dehors de toute procédure de commande publique ». Dans la réponse du maire d'Angers jointe au rapport, fonction qu'il occupait depuis 2014, il est affirmé qu'« aucune facture n'a d'ailleurs été honorée hors mandat » et que la SODEMEL a pris en charge des factures liées à des défauts de conception et à la continuité de service du parc. Selon une enquête du média Blast (juillet 2022), une plainte a été déposée, soutenue par la procureure générale du tribunal d'Angers, mais l'affaire n'a jamais été instruite.",
     "status": "no_charges",
-    "outcome": "Selon les éléments publiés, malgré le dépôt d'une plainte, l'affaire n'a jamais été instruite. Aucune mise en examen ni poursuite connue de Christophe Béchu n'est documentée.",
+    "outcome": "Selon Blast, malgré le dépôt d'une plainte, l'affaire n'a jamais été instruite. Aucune mise en examen ni poursuite connue de Christophe Béchu n'est documentée.",
     "court": "Ressort du tribunal judiciaire d'Angers (parquet)",
     "presumption_note": "Christophe Béchu bénéficie de la présomption d'innocence. Aucune charge ni condamnation n'est établie ; l'affaire n'aurait pas été instruite.",
     "key_facts": [
-      "Faits situés entre 2004 et 2010, lors de la présidence de Béchu au Conseil général de Maine-et-Loire.",
-      "Critique de la Cour des comptes sur plus de 3 millions d'euros de travaux non conformes aux règles des marchés publics.",
-      "Une plainte aurait été déposée, soutenue par la procureure générale du tribunal d'Angers.",
+      "Paiements de 3,1 millions d'euros en 2012 et 2013, lors de la présidence de Béchu au Conseil général de Maine-et-Loire.",
+      "Cour des comptes (rapport public annuel 2016) : charges d'exploitation ou dépenses d'équipement « conclues souvent en dehors de toute procédure de commande publique ».",
+      "Réponse du maire d'Angers jointe au rapport : « Aucune facture n'a d'ailleurs été honorée hors mandat. »",
+      "Selon Blast, une plainte a été déposée, soutenue par la procureure générale du tribunal d'Angers.",
       "Selon Blast, l'affaire n'a jamais été instruite.",
       "Aucune mise en examen ni poursuite personnelle documentée contre Christophe Béchu."
     ],
     "source_url": [
-      "https://www.blast-info.fr/articles/2022/christophe-bechu-et-largent-public-arrosage-suspect-a-angers-lmrxifW5SdOqbqJ5dR-JTA"
+      "https://www.blast-info.fr/articles/2022/christophe-bechu-et-largent-public-arrosage-suspect-a-angers-lmrxifW5SdOqbqJ5dR-JTA",
+      "https://www.ccomptes.fr/sites/default/files/EzPublish/18-Parc-vegetal-Terra-Botanica-RPA2016-Tome-1.pdf"
     ]
   }
 ]

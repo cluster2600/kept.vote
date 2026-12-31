@@ -13,22 +13,30 @@
       "Déclarations HATVP conformes ; aucune procédure ni sanction.",
       "Couverture par LSA, CNews, So Busy Girls et autres médias en avril 2026."
     ],
-    "source_url": ["https://www.lsa-conso.fr/ex-patron-de-cooperative-u-le-ministre-du-commerce-serge-papin-capitalise-sur-une-holding-a-7-m,465454", "https://www.hatvp.fr/fiche-nominative/?declarant=papin-serge-29744"]
+    "source_url": [
+      "https://www.lsa-conso.fr/ex-patron-de-cooperative-u-le-ministre-du-commerce-serge-papin-capitalise-sur-une-holding-a-7-m,465454",
+      "https://www.hatvp.fr/fiche-nominative/?declarant=papin-serge-29744"
+    ]
   },
   {
     "id": "deport-auchan-conflit-interets-2026",
     "title": "Déport obligatoire sur les dossiers Auchan",
-    "period": "2026",
+    "period": "décembre 2025",
     "category": "Prévention des conflits d'intérêts",
-    "description": "En raison de ses fonctions récentes d'administrateur puis de président non exécutif d'Auchan (jusqu'en mai 2025), Serge Papin figure parmi les quatorze ministres du gouvernement Lecornu visés par un décret de déport publié sur recommandation de la HATVP. Il ne peut traiter aucun dossier concernant les sociétés du groupe Auchan. Il s'agit d'une mesure préventive de droit commun, et non d'une mise en cause personnelle.",
-    "status": "Mesure administrative préventive (décret de déport) ; aucune faute ni procédure ; relevé par la HATVP et la presse",
+    "description": "En raison de ses fonctions récentes d'administrateur puis de président non exécutif d'Auchan (jusqu'en mai 2025), Serge Papin est visé par un décret de déport publié au Journal officiel le 6 décembre 2025. Il ne peut traiter aucun dossier concernant les sociétés du groupe Auchan, ni ceux des clients de son activité de conseil durant les cinq années précédant sa nomination ; ces dossiers sont confiés au Premier ministre. Quatorze membres du gouvernement Lecornu ont fait l'objet de décrets de déport, selon la HATVP en avril 2026. Il s'agit d'une mesure préventive de droit commun, et non d'une mise en cause personnelle.",
+    "status": "political",
     "confidence_score": "0.95",
     "key_facts": [
-      "Décret de déport visant 14 ministres, dont Serge Papin.",
-      "Objet du déport : tous les dossiers relatifs au groupe Auchan.",
+      "Décret de déport publié au Journal officiel le 6 décembre 2025 ; 14 membres du gouvernement ont fait l'objet de tels décrets.",
+      "Objet du déport : tous les dossiers relatifs au groupe Auchan et aux clients de son activité de conseil des cinq années précédant sa nomination.",
       "Motif : mandats d'administrateur/président non exécutif d'Auchan jusqu'en mai 2025.",
       "Mesure de prévention, sans constat d'irrégularité."
     ],
-    "source_url": ["https://lcp.fr/actualites/declarations-d-interets-des-ministres-14-ministres-sommes-de-se-deporter-de-certains", "https://www.hatvp.fr/fiche-nominative/?declarant=papin-serge-29744"]
+    "source_url": [
+      "https://lcp.fr/actualites/declarations-d-interets-des-ministres-14-ministres-sommes-de-se-deporter-de-certains",
+      "https://www.hatvp.fr/fiche-nominative/?declarant=papin-serge-29744",
+      "https://www.lefigaro.fr/societes/le-ministre-du-commerce-serge-papin-ecarte-des-dossiers-lies-a-auchan-pour-eviter-tout-conflit-d-interets-20251206",
+      "https://www.hatvp.fr/presse/publication-des-declarations-de-30-membres-du-gouvernement-de-m-sebastien-lecornu/"
+    ]
   }
 ]

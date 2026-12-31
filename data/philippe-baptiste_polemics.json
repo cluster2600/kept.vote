@@ -1,32 +1,42 @@
 [
   {
     "id": "propos-bande-incompetents-erc",
-    "title": "Propos sur les universités et organismes \"en retard\" sur les financements européens (ERC)",
+    "title": "Propos sur les universités et organismes de recherche dans la course aux financements européens (ERC)",
     "period": "2025",
     "category": "Controverse politique / propos publics",
-    "description": "Comme ministre, Philippe Baptiste a suscité la critique d'une partie de la communauté scientifique en estimant que les universités et organismes de recherche français étaient \"en retard\" dans la compétition pour les financements européens, notamment du Conseil européen de la recherche (ERC), des propos perçus comme dévalorisants par des organisations syndicales et universitaires.",
-    "status": "Polémique politique, aucune procédure judiciaire",
+    "description": "Lors des débats sur le budget 2026 de l'enseignement supérieur et de la recherche, Philippe Baptiste a suscité la critique de syndicats au sujet de la compétition pour les financements européens, notamment du Conseil européen de la recherche (ERC). Selon le SNIRS CFE-CGC, il a dit que les universités et les organismes de recherche étaient des \"bandes de nuls\" dans cette course et que les universités étaient \"à la ramasse\" pour les financements ERC ; le SNESUP-FSU écrit aussi qu'il a qualifié les universités et les universitaires de \"bande de nuls\". Selon le compte rendu officiel de son audition au Sénat du 29 octobre 2025, il a déclaré que les derniers résultats de l'ERC \"ne sont pas bons\", que les organismes de recherche \"s'en sortent bien, mais les universités sont à la traîne\" et qu'elles \"doivent se mobiliser\". Le SNIRS CFE-CGC juge les critiques du ministre \"totalement déconnectées de la réalité\" et invoque le manque de moyens des établissements.",
+    "status": "political",
     "confidence_score": "0.7",
     "key_facts": [
-      "Critiques émanant d'organisations syndicales du secteur de la recherche et de l'enseignement supérieur.",
+      "Critiques des syndicats SNESUP-FSU (4 novembre 2025) et SNIRS CFE-CGC (7 novembre 2025) ; les mots \"bande de nuls\" et \"à la ramasse\" sont cités d'après ces syndicats.",
       "Aucune procédure administrative ou judiciaire associée.",
       "S'inscrit dans un contexte de tensions budgétaires sur le financement des universités."
     ],
-    "source_url": ["https://snirs-cfecgc.fr/?p=4589", "https://www.campusmatin.com/vie-campus/strategies/cas-pensions-autonomie-propos-illegaux-les-chantiers-de-rentree-en-sursis-de-philippe-baptiste.html"]
+    "source_url": [
+      "https://snirs-cfecgc.fr/?p=4589",
+      "https://www.campusmatin.com/vie-campus/strategies/cas-pensions-autonomie-propos-illegaux-les-chantiers-de-rentree-en-sursis-de-philippe-baptiste.html",
+      "https://www.senat.fr/compte-rendu-commissions/20251027/cult.html",
+      "https://www.snesup.fr/sites/default/files/2025-11/lettre_flash_122.pdf"
+    ]
   },
   {
     "id": "propos-pas-zola-senat-2025",
     "title": "Propos \"Ce n'est pas Zola\" sur la situation des universités",
     "period": "2025-10",
     "category": "Controverse politique / propos publics",
-    "description": "Lors d'une audition au Sénat en octobre 2025, le ministre a affirmé que la situation globale des universités françaises n'était pas \"systématiquement catastrophique\", ajoutant \"Ce n'est pas Zola non plus\", déclenchant de nombreuses critiques alors que la colère montait dans les établissements face aux difficultés budgétaires.",
-    "status": "Polémique politique, aucune procédure judiciaire",
+    "description": "Lors d'une audition au Sénat le 29 octobre 2025, le ministre a affirmé que la situation globale des universités françaises n'était pas \"systématiquement dramatique\", ajoutant \"Ce n'est pas Zola non plus\", déclenchant de nombreuses critiques alors que la colère montait dans les établissements face aux difficultés budgétaires.",
+    "status": "political",
     "confidence_score": "0.7",
     "key_facts": [
       "Propos tenus lors d'une audition parlementaire au Sénat.",
-      "Critiques de présidents d'université et d'organisations du secteur.",
+      "Propos qui lui ont valu \"de nombreuses critiques\", selon Public Sénat ; le syndicat SNESUP-FSU a parlé d'une \"comparaison indécente\".",
       "Le ministre a ensuite annoncé l'organisation d'assises sur le financement des universités à partir de janvier 2026."
     ],
-    "source_url": ["https://www.campusmatin.com/vie-campus/strategies/cas-pensions-autonomie-propos-illegaux-les-chantiers-de-rentree-en-sursis-de-philippe-baptiste.html", "https://www.publicsenat.fr/actualites/education/enseignement-superieur-le-ministre-annonce-des-assises-en-janvier-sur-le-financement-des-universites"]
+    "source_url": [
+      "https://www.campusmatin.com/vie-campus/strategies/cas-pensions-autonomie-propos-illegaux-les-chantiers-de-rentree-en-sursis-de-philippe-baptiste.html",
+      "https://www.publicsenat.fr/actualites/education/enseignement-superieur-le-ministre-annonce-des-assises-en-janvier-sur-le-financement-des-universites",
+      "https://www.senat.fr/compte-rendu-commissions/20251027/cult.html",
+      "https://www.snesup.fr/sites/default/files/2025-11/lettre_flash_122.pdf"
+    ]
   }
 ]

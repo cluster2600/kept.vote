@@ -1,17 +1,17 @@
 [
   {
     "id": "portefeuille-actions-conflit-interets-2026",
-    "title": "Portefeuille d'actions dans des entreprises au lourd bilan écologique (déclaration HATVP)",
+    "title": "Portefeuille d'actions dans 27 grandes entreprises (déclaration HATVP)",
     "period": "avril 2026",
     "category": "conflict_of_interest",
-    "description": "Pas de procédure judiciaire ni de sanction ; situation jugée « conforme aux exigences applicables » par la HATVP selon le cabinet ; critiques d'ordre déontologique et politique. Après la publication par la HATVP, le 20 avril 2026, des déclarations de patrimoine et d'intérêts des ministres du gouvernement Lecornu II, le média Vert a révélé que la ministre de la Transition écologique détenait plus de 153 000 € d'actions dans 27 grandes entreprises (Airbus, BNP Paribas, LVMH, Thales, Dassault Systèmes, Sanofi, Inditex/Zara, Pernod Ricard, etc.), dont plusieurs au lourd bilan environnemental. Le portefeuille est logé dans un PEA confié à la banque sous mandat de gestion sans droit de regard. Des déontologues (Probitas) et l'ONG Reclaim Finance ont questionné l'apparence de conflit d'intérêts pour une ministre de l'écologie ; le cabinet a indiqué que la HATVP n'avait pas demandé de mesure de déport.",
+    "description": "Pas de procédure judiciaire ni de sanction ; situation jugée « conforme aux exigences applicables » par la HATVP selon le cabinet ; critiques d'ordre déontologique et politique. Après la publication par la HATVP, le 20 avril 2026, des déclarations de patrimoine et d'intérêts des ministres du gouvernement Lecornu II, le média Vert a révélé que la ministre de la Transition écologique détenait plus de 153 000 € d'actions dans 27 grandes entreprises (Airbus, BNP Paribas, LVMH, Thales, Dassault Systèmes, Sanofi, Inditex/Zara, Pernod Ricard, etc.), dont certaines, selon Vert, « au lourd bilan écologique ». Le portefeuille est logé dans un PEA confié à la banque sous mandat de gestion sans droit de regard. La déontologue Farah Zaoui (Probitas) et l'ONG Reclaim Finance ont questionné l'apparence de conflit d'intérêts pour une ministre de l'écologie ; le cabinet a indiqué que la HATVP n'avait pas demandé de mesure de déport.",
     "status": "political",
     "confidence_score": 0.9,
     "key_facts": [
       "Déclaration HATVP publiée le 20 avril 2026 (chiffres arrêtés au 12 octobre 2025).",
       "≈ 153 362 € d'actions dans 27 sociétés cotées, selon les calculs de Vert.",
       "Détention via un PEA sous mandat de gestion sans droit de regard pendant le mandat.",
-      "La HATVP n'a pas exigé de mesure de déport ; le cabinet n'en a pas mis en place.",
+      "Selon le cabinet, la HATVP n'a pas demandé de mesure de déport ; le cabinet n'en a pas mis en place.",
       "Critiques de la déontologue Farah Zaoui (Probitas) et de Lucie Pinson (Reclaim Finance)."
     ],
     "source_url": [
@@ -23,16 +23,16 @@
   {
     "id": "actions-totalenergies-disparues-2026",
     "title": "Disparition des actions TotalEnergies entre deux versions de la déclaration HATVP",
-    "period": "novembre 2025 – mars 2026",
+    "period": "novembre 2025 – avril 2026",
     "category": "transparency_conflict_of_interest",
-    "description": "Aucune procédure ouverte ; interrogations journalistiques restées sans réponse officielle détaillée à ce jour. La déclaration initiale déposée en novembre 2025 mentionnait 40 actions TotalEnergies (≈ 2 134 €). Ces titres ont disparu de la version modifiée publiée en mars 2026. Ni la ministre ni la HATVP n'ont précisé si ces actions avaient été revendues, ni si la cession était intervenue avant ou après l'interdiction applicable aux ministres. Interrogée, la ministre a répondu sèchement : « Je n'ai rien à déclarer, demandez à la HATVP. »",
+    "description": "Aucune procédure connue ; interrogations journalistiques restées sans réponse officielle détaillée au 24 avril 2026. La déclaration initiale déposée en novembre 2025 mentionnait 40 actions TotalEnergies (≈ 2 134 €). Ces titres ont disparu de la version modifiée déposée le 22 mars 2026 et publiée le 20 avril 2026. Ni la ministre ni la HATVP n'ont précisé si ces actions avaient été revendues, ni si la cession était intervenue avant ou après l'interdiction applicable aux ministres. La HATVP a confirmé à Vert qu'un contrôle avait « mis en évidence des erreurs dans la déclaration initiale », sans préciser les suites données. Le total des actions déclarées étant passé de 76 883 € à 153 362 € entre les deux versions, le cabinet a répondu qu'il s'agissait « juste d'éléments qui manquaient dans la déclaration initiale et qui ont été complétés ». Interrogée sur les actions disparues, la ministre a répondu : « Je n'ai rien à déclarer, posez la question à la HATVP. »",
     "status": "political",
     "confidence_score": 0.75,
     "key_facts": [
       "40 actions TotalEnergies (≈ 2 134 €) dans la déclaration de novembre 2025.",
       "Ligne absente de la version modifiée de mars 2026.",
-      "Aucune clarification publique de la ministre ou de la HATVP sur la date/nature de la cession.",
-      "Réponse de la ministre : « Je n'ai rien à déclarer, demandez à la HATVP. »"
+      "Aucune clarification publique de la ministre ou de la HATVP sur le sort de ces actions.",
+      "Réponse de la ministre : « Je n'ai rien à déclarer, posez la question à la HATVP. »"
     ],
     "source_url": [
       "https://vert.eco/rapports-de-force/ou-sont-passees-les-actions-totalenergies-de-monique-barbut-la-ministre-de-lecologie/"

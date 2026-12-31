@@ -1,22 +1,23 @@
 [
   {
     "id": "pol-management-dgris-2022",
-    "title": "Accusations de management toxique à la DGRIS (fin 2022)",
-    "period": "2022",
+    "title": "Accusations sur le management de la cellule diplomatique de l'Élysée (2020)",
+    "period": "2020",
     "category": "Conditions de travail / management",
-    "description": "En décembre 2022, peu après sa nomination à la tête de la DGRIS, des accusations de management toxique sont rapportées par la presse (notamment le magazine Elle, repris par Gala). Des collaborateurs auraient dénoncé des conditions de travail difficiles et un climat décrit comme délétère. Selon ces articles, la présidence de la République aurait demandé un audit pour faire la lumière sur ces accusations ; Alice Rufo a conservé ses fonctions. Il s'agit d'allégations relayées par voie de presse ; aucune procédure judiciaire ni sanction n'a été rapportée, et la présomption d'innocence s'applique. Aucune décision officielle défavorable n'a été rendue publique.",
-    "status": "closed",
+    "description": "En 2020, alors qu'Alice Rufo était adjointe du conseiller diplomatique du président de la République, la presse (Elle, puis Le Monde et Politico) a rapporté des accusations de management brutal à la cellule diplomatique de l'Élysée, visant le conseiller diplomatique Emmanuel Bonne et elle-même. Selon Politico, deux conseillers avaient été placés en arrêt maladie de longue durée et l'Élysée avait chargé des consultants extérieurs d'une enquête, qu'il appelait un « audit » ; le rapport final restait à rendre fin octobre 2020. Des responsables de l'Élysée ont indiqué à Politico qu'Emmanuel Bonne et Alice Rufo rejetaient en bloc ces accusations. Les articles cités ne donnent pas la conclusion de l'audit et ne font état d'aucune procédure judiciaire ni sanction. Ces faits sont antérieurs à sa nomination à la tête de la DGRIS, le 1er novembre 2022.",
+    "status": "no_charges",
     "confidence_score": "medium",
     "key_facts": [
-      "Accusations rapportées fin décembre 2022, peu après sa nomination comme DGRIS (effective le 1er novembre 2022).",
-      "Sources : magazine Elle (à l'origine des révélations), repris par Gala (28 décembre 2022).",
-      "Un audit aurait été demandé par la présidence de la République selon ces articles.",
-      "Alice Rufo a conservé ses fonctions à la DGRIS puis a été nommée ministre déléguée en octobre 2025.",
-      "Aucune procédure judiciaire ni sanction publique connue ; présomption d'innocence."
+      "26 octobre 2020 : Gala, citant Le Monde, rapporte la mise en cause d'Emmanuel Bonne et de son adjointe Alice Rufo pour leur management à la cellule diplomatique de l'Élysée.",
+      "28 octobre 2020 : Politico rapporte que deux conseillers de la cellule ont été placés en arrêt maladie de longue durée.",
+      "L'Élysée a chargé des consultants extérieurs d'un « audit » ; les articles cités n'en donnent pas la conclusion.",
+      "Selon des responsables de l'Élysée cités par Politico, Emmanuel Bonne et Alice Rufo rejettent ces accusations.",
+      "Aucune procédure judiciaire ni sanction n'est rapportée par ces articles."
     ],
     "source_url": [
       "https://www.gala.fr/l_actu/news_de_stars/emmanuel-macron-mauvais-drh-la-fille-de-marcel-rufo-dans-la-tourmente_457017",
-      "https://en.wikipedia.org/wiki/Alice_Rufo"
+      "https://en.wikipedia.org/wiki/Alice_Rufo",
+      "https://www.politico.eu/article/emmanuel-macron-diplomacy-tension-turf-wars-burnouts/"
     ]
   }
 ]
