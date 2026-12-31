@@ -9,9 +9,9 @@
     "confidence_score": 0.9,
     "key_facts": [
       "Arrested 19 January 2025, released and repatriated 21 January 2025",
-      "Meloni and three members of her government were investigated; her position was archived on 4 August 2025",
+      "Meloni and three members of her government were investigated; she was notified on 4 August 2025 that her position had been archived",
       "The Chamber refused authorisation to prosecute Nordio, Piantedosi and Mantovano on 9 October 2025",
-      "ICC non-compliance finding against Italy and referral to the Assembly of States Parties, made public on 2 April 2026",
+      "ICC finding of non-compliance against Italy on 17 October 2025; decision of 26 January 2026 to refer it to the Assembly of States Parties, made public on 2 April 2026",
       "Almasri was later sentenced in Libya (June 2026) for violence against migrants"
     ],
     "source_url": [
@@ -26,13 +26,13 @@
     "title": "Italy–Albania migrant centres: court rulings, costs and low use",
     "period": "November 2023 – 2026",
     "category": "migration",
-    "description": "The protocol Meloni signed with Albanian Prime Minister Edi Rama in November 2023 created Italian-run centres at Shëngjin and Gjadër, opened in October 2024 to hold migrants rescued at sea from 'safe' countries. Rome judges repeatedly declined to validate detentions, a dispute that escalated into a public clash between the government and the judiciary; on 1 August 2025 the EU Court of Justice ruled that national safe-country designations must be subject to effective judicial review, a decision Palazzo Chigi criticised. Opposition parties and NGOs criticise the cost of the project and detention conditions; in June 2026 the Shëngjin centre was unused and about seventy people were held in Gjadër's repatriation section. Meloni has maintained that 'the Albania model will work'.",
+    "description": "The protocol Meloni signed with Albanian Prime Minister Edi Rama in November 2023 created Italian-run centres at Shëngjin and Gjadër, opened in October 2024 to hold migrants rescued at sea from 'safe' countries. Rome judges repeatedly declined to validate detentions, a dispute that escalated into a public clash between the government and the judiciary; on 1 August 2025 the EU Court of Justice ruled that national safe-country designations must be subject to effective judicial review, a decision Palazzo Chigi criticised. In April and June 2026 two Advocates General of that court, in opinions that do not bind it, found the protocol compatible in principle with EU law provided migrants' rights are protected; the second added that several guarantees for detainees were not adequately covered by the protocol or its implementing rules. Opposition parties and NGOs criticise the cost of the project and detention conditions; in June 2026 the Shëngjin centre was unused and about seventy people were held in Gjadër's repatriation section. Meloni has maintained that 'the Albania model will work'.",
     "status": "ongoing",
     "confidence_score": 0.85,
     "key_facts": [
       "Protocol signed in November 2023; centres operational from October 2024",
       "March 2025 decree turned part of Gjadër into a repatriation centre (CPR)",
-      "CJEU ruling of 1 August 2025 on safe countries of origin",
+      "CJEU ruling of 1 August 2025 on safe countries of origin; non-binding opinions of two Advocates General on the protocol, 23 April and 11 June 2026",
       "About 70 detainees in Gjadër in June 2026; Shëngjin unused (Il Post)",
       "The EU Pact on Migration and Asylum applies from June 2026 and may facilitate use of the centres"
     ],
@@ -40,7 +40,9 @@
       "https://www.ilpost.it/2023/11/07/accordo-migranti-italia-albania/",
       "https://en.ilsole24ore.com/art/protocol-italy-albania-eu-court-country-is-safe-if-whole-population-protected-AHn1sL0B",
       "https://www.ilpost.it/2026/06/11/centri-migranti-albania-nuove-regole-europee/",
-      "https://www.ilpost.it/2025/12/31/meloni-promesse-mancate-accise-ponte-tasse-pensioni/"
+      "https://www.ilpost.it/2025/12/31/meloni-promesse-mancate-accise-ponte-tasse-pensioni/",
+      "https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/cp260064en.pdf",
+      "https://www.avvenire.it/attualita/la-corte-ue-ok-ai-centri-in-albania-ma-rispettare-garanzie_109573"
     ]
   },
   {
@@ -48,21 +50,23 @@
     "title": "Paragon 'Graphite' spyware used against activists; Fanpage editor targeted",
     "period": "January 2025 – 2026",
     "category": "civil_liberties",
-    "description": "On 31 January 2025 WhatsApp notified about 90 users worldwide, seven with Italian numbers, that they had been targeted with Graphite, a spyware sold by the Israeli company Paragon Solutions only to government clients. They included Francesco Cancellato, editor of Fanpage (which had published undercover investigations into FdI's youth wing), and migrant-rescue activists of Mediterranea. The government initially denied that the intelligence services had spied on journalists and gave what Il Post called partial and contradictory explanations; Paragon ended its contracts with Italy. In June 2025 the parliamentary intelligence committee COPASIR reported that the services had used Graphite, with authorisation, on activists Luca Casarini, Giuseppe Caccia and David Yambio over irregular-immigration concerns, but found no evidence that Cancellato had been intercepted by Italian intelligence; who targeted him remained unclear.",
+    "description": "On 31 January 2025 WhatsApp notified about 90 users worldwide, seven with Italian numbers, that they had been targeted with Graphite, a spyware sold by the Israeli company Paragon Solutions only to government clients. They included Francesco Cancellato, editor of Fanpage (which had published undercover investigations into FdI's youth wing), and migrant-rescue activists of Mediterranea. The government denied that the intelligence services had spied on journalists and gave what Il Post called partial and contradictory explanations; Paragon ended its contracts with Italy. In June 2025 the parliamentary intelligence committee COPASIR reported that the services had used Graphite, with authorisation, on activists Luca Casarini and Giuseppe Caccia over irregular-immigration concerns, and had intercepted a third, David Yambio, by other means, but found no evidence that Cancellato had been intercepted by Italian intelligence; who targeted him remained unclear. In March 2026 the Rome and Naples prosecutors, who are proceeding against unknown persons, said a technical report had found traces compatible with Graphite on the phones of Cancellato, Casarini and Caccia, dating from the early hours of 14 December 2024; data from the Graphite server of the domestic intelligence agency AISI showed the operations on the two activists but none on Cancellato. The investigation was still open in November 2026.",
     "status": "ongoing",
     "confidence_score": 0.8,
     "key_facts": [
       "WhatsApp alert of 31 January 2025: about 90 targets, 7 Italian numbers",
       "5 February 2025 government note excluded spying on journalists by the intelligence services",
       "Paragon terminated its contracts with Italian clients in February 2025",
-      "COPASIR report approved unanimously on 4 June 2025: Graphite used on Casarini, Caccia and Yambio from September 2024; no evidence that Cancellato was intercepted by the services",
-      "Citizen Lab (June 2025) forensically confirmed Graphite infections of journalists in Europe"
+      "COPASIR report approved unanimously on 4 June 2025: Graphite used on Casarini (from September 2024) and Caccia; no evidence that Cancellato was intercepted by the services",
+      "Citizen Lab (June 2025) reported forensic evidence that two journalists, one of them Fanpage's Ciro Pellegrino, were targeted with Graphite; the prosecutors' technical report (March 2026) found compatible traces on three of the Android phones analysed, those of Cancellato, Casarini and Caccia"
     ],
     "source_url": [
       "https://www.ilpost.it/2025/02/13/paragon-mantovano-cancellato-casarini-graphite-spionaggio-whatsapp/",
       "https://www.ilpost.it/2025/06/06/paragon-copasir-cancellato-casarini-servizi-segreti/",
       "https://techcrunch.com/2025/02/06/spyware-maker-paragon-terminates-contract-with-italian-government-media-reports/",
-      "https://citizenlab.ca/2025/06/first-forensic-confirmation-of-paragons-ios-mercenary-spyware-finds-journalists-targeted/"
+      "https://citizenlab.ca/2025/06/first-forensic-confirmation-of-paragons-ios-mercenary-spyware-finds-journalists-targeted/",
+      "https://tg24.sky.it/cronaca/2026/03/05/caso-paragon-news",
+      "https://www.ilpost.it/2026/11/25/sea-watch-spyware-paragon/"
     ]
   },
   {
@@ -92,39 +96,43 @@
     "title": "Questions over the party's post-fascist heritage (1996 Mussolini remark, tricolour flame)",
     "period": "1996 – 2022",
     "category": "political",
-    "description": "Critics and some foreign media have questioned Meloni's relationship with the legacy of the neo-fascist MSI, in whose youth wing she began her political activity. A 1996 clip resurfaced during the 2022 campaign in which, aged 19, she told France 3 that Mussolini had been 'a good politician'. In 2006 she said she had a 'serene relationship' with fascism as a chapter of national history, while naming the racial laws, the entry into the war and authoritarianism as Mussolini's mistakes. Fratelli d'Italia has kept the MSI's tricolour flame in its logo despite calls, including from life senator and Holocaust survivor Liliana Segre, to drop it. Meloni rejects the label of fascist.",
+    "description": "Critics and some foreign media have questioned Meloni's relationship with the legacy of the neo-fascist MSI, in whose youth wing she began her political activity. A 1996 clip resurfaced during the 2022 campaign in which, aged 19, she told France 3 that Mussolini had been 'a good politician', the best of the last 50 years. In 2006 she said she had a 'serene relationship' with fascism as a chapter of national history, while naming the racial laws and the entry into the war among Mussolini's mistakes and calling his system authoritarian; she added that historically he had 'also produced a lot', but that this did not redeem him. During the 2022 campaign she said the Italian right 'has handed fascism over to history for decades now', condemning the suppression of democracy and the anti-Jewish laws. Fratelli d'Italia has kept the MSI's tricolour flame in its logo despite calls, including from life senator and Holocaust survivor Liliana Segre, to drop it. Meloni rejects the label of fascist and said in August 2022 that the flame has nothing to do with fascism.",
     "status": "political",
     "confidence_score": 0.7,
     "key_facts": [
       "1996 France 3 interview resurfaced in August 2022",
-      "2006 interview: 'rapporto sereno' with fascism, criticising the racial laws",
+      "2006 interview: 'rapporto sereno' with fascism, criticising the racial laws; 2022 campaign statement: the Italian right 'has handed fascism over to history for decades now'",
       "Tricolour flame retained in the FdI logo"
     ],
     "source_url": [
       "https://www.lastampa.it/speciale/politica/elezioni-politiche-2022/2022/08/16/video/giorgia_meloni_nel_1996_a_19_anni_mussolini_e_stato_un_buon_politico_il_migliore_degli_ultimi_50_anni-6583305/",
-      "https://it.wikipedia.org/wiki/Giorgia_Meloni",
-      "https://en.wikipedia.org/wiki/Giorgia_Meloni"
+      "https://www.liberoquotidiano.it/news/politica/32717918/giorgia-meloni-non-sono-fascista-ecco-quante-volte-lo-ha-detto/",
+      "https://www.pbs.org/newshour/world/how-a-right-wing-party-of-neo-fascist-roots-became-poised-to-lead-italy",
+      "https://www.ilfattoquotidiano.it/2022/08/12/liliana-segre-e-pd-chiedono-a-meloni-di-togliere-la-fiamma-tricolore-dal-simbolo-di-fdi-partiamo-dai-fatti-non-dalle-parole/6760622/",
+      "https://www.ansa.it/sito/notizie/politica/2022/08/18/meloni-orgogliosi-della-fiamma-ma-io-non-sono-fascista_5b858ee0-6344-4266-8770-398d7e91a2f8.html"
     ]
   },
   {
     "id": "giorgia-meloni-judiciary-referendum",
     "title": "Clashes with the judiciary and defeat in the March 2026 justice referendum",
-    "period": "2023 – October 2026",
+    "period": "2023 – December 2026",
     "category": "rule_of_law",
-    "description": "Meloni and her ministers have repeatedly accused some magistrates of political bias, notably over rulings on migrant detentions and the Almasri case, while the magistrates' association (ANM) opposed the government's constitutional reform separating judges' and prosecutors' careers and backed the No committees. Meloni campaigned for the reform, which voters rejected on 22–23 March 2026 (53.24% No); she said she respected popular sovereignty but would carry on, and did not resign. In October 2026 a new dispute arose after Meloni declined to sign a decree on magistrates' pay increases, prompting an insulting social-media attack on her by a prosecutor.",
+    "description": "Meloni and her ministers have repeatedly accused some magistrates of political bias, notably over rulings on migrant detentions and the Almasri case, while the magistrates' association (ANM) opposed the government's constitutional reform separating judges' and prosecutors' careers and backed the No committees. Meloni campaigned for the reform, which voters rejected on 22–23 March 2026 (53.24% No); she said she respected popular sovereignty but would carry on, and did not resign. In October 2026 a new dispute arose when Meloni declined to sign a decree on pay arrears and increases due to magistrates under two 2025 rulings of the Council of State, saying she could not in conscience allocate almost one billion euros to their pay increases; the ANM replied that the sums are provided for by law. An insulting post about her then appeared on the Facebook profile of a magistrate at the Rome prosecutor's office, who denied writing it and said his account had been hacked. In November the Council of State gave her until 31 January 2027 to sign; on 22 December 2026 the government approved a decree postponing payment of the arrears to December 2027.",
     "status": "political",
     "confidence_score": 0.85,
     "key_facts": [
       "Referendum of 22–23 March 2026: No 53.24%, Yes 46.76%",
       "Meloni (23 March 2026): 'Rispetto la sovranità popolare ma vado avanti'",
-      "Pay-decree dispute with magistrates in October 2026"
+      "Pay-decree dispute with magistrates from October 2026; payment of the arrears postponed to December 2027 by a decree approved on 22 December 2026"
     ],
     "source_url": [
       "https://www.ansa.it/sito/notizie/politica/2026/03/23/referendum-netta-vittoria-del-no-bloccata-la-riforma-della-giustizia_bf120edc-fbc0-4d82-88a6-581ab82f4317.html",
       "https://elezioni.interno.gov.it/risultati/20260322/referendum/scrutini/incomplesso/01",
       "https://www.ilpost.it/2026/03/11/meloni-campagna-referendum-magistratura/",
       "https://www.ilpost.it/2026/03/14/comitati-no-riforma-referendum-anm/",
-      "https://tg24.sky.it/politica/2026/10/19/magistrato-attacca-meloni"
+      "https://tg24.sky.it/politica/2026/10/19/magistrato-attacca-meloni",
+      "https://www.ilpost.it/2026/11/28/governo-aumento-stipendio-magistrati-meloni-non-firma-decreto-nordio-rate/",
+      "https://www.ilpost.it/2026/12/23/governo-rinvio-pagamento-arretrati-stipendi-magistrati-milleproroghe/"
     ]
   },
   {
@@ -132,7 +140,7 @@
     "title": "Resignations of Delmastro, Bartolozzi and Santanchè after the referendum",
     "period": "March 2026",
     "category": "government",
-    "description": "The day after the referendum defeat, Justice Undersecretary Andrea Delmastro Delle Vedove (FdI) resigned after it emerged that until recently he had co-owned a restaurant in Rome with the daughter of a person definitively convicted of mafia offences, and Justice Ministry chief of staff Giusi Bartolozzi resigned after describing magistrates as 'firing squads' during the campaign; according to Il Post both resignations were in fact demanded by Meloni. The same evening Meloni said in a public note that she hoped Tourism Minister Daniela Santanchè, who faces judicial proceedings linked to Visibilia Editore, the company she founded, would also step down; Santanchè, who had refused when asked privately, resigned on 25 March 2026. Il Post noted that the Prime Minister has no power to dismiss ministers directly.",
+    "description": "The day after the referendum defeat, Justice Undersecretary Andrea Delmastro Delle Vedove (FdI) resigned after it emerged that until recently he had co-owned a restaurant in Rome with the daughter of a person definitively convicted of mafia offences, and Justice Ministry chief of staff Giusi Bartolozzi resigned after describing magistrates as 'firing squads' during the campaign; according to Il Post both resignations were in fact demanded by Meloni, while Delmastro said publicly that he had not been pushed and that, although he had done nothing improper, he had been careless ('una leggerezza') and had put it right as soon as he became aware of it. The same evening Meloni said in a public note that she hoped Tourism Minister Daniela Santanchè, who faces judicial proceedings linked to Visibilia Editore, the company she founded, would also step down; Santanchè, who had refused when asked privately, resigned on 25 March 2026. Il Post noted that the Prime Minister has no power to dismiss ministers directly.",
     "status": "resolved",
     "confidence_score": 0.85,
     "key_facts": [
@@ -149,22 +157,23 @@
   {
     "id": "giorgia-meloni-stabilicum-criticism",
     "title": "Opposition criticism of the 2026 electoral law ('Stabilicum')",
-    "period": "February – October 2026",
+    "period": "February – December 2026",
     "category": "institutions",
-    "description": "The majority approved a new electoral law a few months before the 2027 general election, using confidence votes in the Chamber in early October 2026 before the final secret-ballot approval on 8 October (227 to 164). The law gives 70 additional deputies and 35 additional senators to a list or coalition reaching 42%. Opposition parties, which dubbed it the 'Melonellum', voted against it and some denounced it as a 'legge truffa'; experts quoted by Il Post and Corriere della Sera questioned whether it would ensure stable governments and whether some provisions are constitutional. President Mattarella promulgated it on 9 October 2026.",
+    "description": "The majority approved a new electoral law a few months before the 2027 general election, using confidence votes in the Chamber in early October 2026 before the final secret-ballot approval on 8 October (227 to 164). The law gives 70 additional deputies and 35 additional senators to the winning list or coalition if it reaches 42% in both chambers, up to a cap of 220 of 400 deputies and 113 of 200 senators; the government's stated aim is to ensure a stable majority after the vote. Opposition parties, which dubbed it the 'Melonellum', voted against it and some denounced it as a 'legge truffa'; experts quoted by Il Post and Corriere della Sera questioned whether it would ensure stable governments and whether some provisions are constitutional. President Mattarella promulgated it on 9 October 2026. In December 2026 the Turin court, ruling on one of 25 challenges filed across Italy, asked the Constitutional Court to assess four aspects of the law, including the majority bonus and the obligation to name a prime-ministerial candidate.",
     "status": "political",
     "confidence_score": 0.75,
     "key_facts": [
       "Final approval on 8 October 2026: 227 in favour, 164 against",
       "Majority bonus for 42% of the vote",
       "Coalitions must name their prime-ministerial candidate",
-      "Promulgated by President Mattarella on 9 October 2026"
+      "Promulgated by President Mattarella on 9 October 2026; referred to the Constitutional Court by the Turin court in December 2026"
     ],
     "source_url": [
       "https://www.ilpost.it/2026/10/08/approvata-riforma-elettorale-camera/",
       "https://www.ilpost.it/2026/10/07/camera-articoli-legge-elettorale-fiducia/",
       "https://www.ilpost.it/2026/10/09/legge-elettorale-come-si-vota-stabilicum-melonellum-elezioni-politiche-2027/",
-      "https://roma.corriere.it/notizie/politica/26_ottobre_09/legge-elettorale-mattarella-ha-promulgato-lo-stabilicum-68d61a63-bfa4-4286-8b46-7e2f80cccxlk.shtml"
+      "https://roma.corriere.it/notizie/politica/26_ottobre_09/legge-elettorale-mattarella-ha-promulgato-lo-stabilicum-68d61a63-bfa4-4286-8b46-7e2f80cccxlk.shtml",
+      "https://www.ilpost.it/2026/12/21/corte-costituzionale-stabilicum/"
     ]
   }
 ]

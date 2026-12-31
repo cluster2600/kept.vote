@@ -21,42 +21,48 @@
   },
   {
     "id": "bart-de-wever-jus-terror-plot-2023",
-    "case": "Trial of a jihadist group that planned to assassinate De Wever (Antwerp, 2023–2024)",
-    "period": "2023–2024",
+    "case": "Trial of a jihadist group that prepared an attack on De Wever (Antwerp, 2023–2025)",
+    "period": "2023–2025",
     "type": "criminal trial (De Wever as the intended victim and civil party)",
-    "description": "On 27 March 2023 police searches across Belgium led to the arrest of five men and a woman charged with terrorist offences. According to the Antwerp criminal court, the 21-year-old main defendant had advanced plans, with a date set for April 2023, to attack De Wever, then Mayor of Antwerp and N-VA chairman, and an unspecified police station; an undercover agent had made contact with one of the suspects via Telegram (VRT). De Wever did not initially claim damages, but in December 2024 his spokesman confirmed that he had asked his lawyer to claim 7,500 euros from the convicted defendants as \"a signal\" to those who wish to disrupt the country, adding that he would not keep the money for himself.",
+    "description": "On 27 March 2023 police searches across Belgium led to the arrest of five men and a woman charged with terrorist offences. According to the June 2024 first-instance judgment of the Antwerp criminal court, the 21-year-old main defendant had advanced plans, with a date set for April 2023, to attack De Wever, then Mayor of Antwerp and N-VA chairman, and an unspecified police station; an undercover agent had made contact with one of the suspects via Telegram (VRT). De Wever did not initially claim damages, but in December 2024 his spokesman confirmed that he had asked his lawyer to claim 7,500 euros from the convicted defendants as \"a signal\" to those who wish to disrupt the country, adding that he would not keep the money for himself.",
     "status": "other",
-    "outcome": "On 5 June 2024 the Antwerp criminal court convicted five of the six defendants of attempted murder in a terrorist context and membership or leadership of a terrorist group, with prison sentences of 7 to 13 years; the sixth was acquitted. The ruling on De Wever's civil damages claim, filed in December 2024, was not found in the sources consulted.",
-    "court": "Criminal court of Antwerp (correctionele rechtbank Antwerpen)",
+    "outcome": "On 5 June 2024 the Antwerp criminal court convicted five of the six defendants of attempted murder in a terrorist context and membership or leadership of a terrorist group, with prison sentences of 7 to 13 years; the sixth was acquitted. On 24 April 2025 the Antwerp Court of Appeal acquitted the five of attempted terrorist murder, finding no indication that the attack would actually have been carried out (BRF), convicted them of preparing a terrorist attack and reduced the sentences to between three and six years. VRT describes these convictions as final. On 9 December 2025 the Antwerp criminal court awarded De Wever 5,000 euros for moral damage suffered as a private person; one of the convicted had already paid 1,500 euros.",
+    "court": "Criminal court of Antwerp (correctionele rechtbank Antwerpen); Antwerp Court of Appeal (hof van beroep Antwerpen)",
     "presumption_note": "Bart De Wever is the intended victim and a civil party in this case, not a defendant. The convictions concern the defendants only.",
     "key_facts": [
-      "Arrests on 27 March 2023; attack planned for April 2023, after Ramadan",
-      "5 June 2024: five defendants sentenced to 7–13 years, one acquitted",
-      "December 2024: De Wever claimed 7,500 euros in damages"
+      "Arrests on 27 March 2023; attack planned for April 2023, after Ramadan, according to the first-instance judgment",
+      "5 June 2024: five defendants sentenced to 7–13 years at first instance, one acquitted",
+      "24 April 2025: on appeal the five were acquitted of attempted terrorist murder, convicted of preparing a terrorist attack and sentenced to three to six years",
+      "December 2024: De Wever claimed 7,500 euros in damages; 9 December 2025: the Antwerp criminal court awarded 5,000 euros"
     ],
     "source_url": [
       "https://www.vrt.be/vrtnws/en/2024/06/05/prison-sentences-of-up-to-13-years-for-members-of-terror-group-t/",
-      "https://www.vrt.be/vrtnws/en/2024/12/10/mayor-of-antwerp-demands-compensation-from-terrorist-that-planne/"
+      "https://www.vrt.be/vrtnws/en/2024/12/10/mayor-of-antwerp-demands-compensation-from-terrorist-that-planne/",
+      "https://www.brusselstimes.com/1548825/up-to-6-years-in-prison-for-plotting-to-kill-bart-de-wever",
+      "https://brf.be/national/1964077/",
+      "https://www.vrt.be/vrtnws/nl/2025/12/09/schadevergoeding-bart-de-wever-verijdelde-aanslag-antwerpen/"
     ]
   },
   {
     "id": "bart-de-wever-jus-drone-plot-2025",
-    "case": "Investigation into an alleged jihadist drone-attack plot against politicians including De Wever (Antwerp, 2025)",
+    "case": "Criminal case over an alleged jihadist drone-attack plot against politicians including De Wever (Antwerp, 2025)",
     "period": "2025–",
-    "type": "criminal investigation (De Wever as an alleged target)",
+    "type": "criminal case awaiting trial (De Wever as an alleged target and civil party)",
     "description": "On 9 October 2025 searches by the federal judicial police in Deurne (Antwerp) led to the arrest of three young adults in an investigation by the federal prosecutor's office into attempted terrorist murder and participation in the activities of a terrorist group. Federal prosecutor Ann Fransen spoke of a \"jihadist-inspired attack on politicians\"; according to VRT, the targets included Prime Minister De Wever, and later reporting also named the Dutch politician Geert Wilders. A home-made explosive resembling an IED was found at one suspect's home and a 3D printer at another's, and investigators found indications that the suspects intended to attach the charge to a drone. Two suspects were brought before the investigating judge; the third was released.",
     "status": "other",
-    "outcome": "On 15 October 2025 the two charged suspects, aged 23 and 18, were remanded in custody for a further month (VRT). No indictment or trial date had been reported in the sources consulted as of October 2026.",
-    "court": "Federal prosecutor's office; Antwerp investigating judge specialised in terrorism cases",
-    "presumption_note": "Bart De Wever is an alleged target in this investigation, not a suspect. The suspects are presumed innocent; no court has ruled on the charges.",
+    "outcome": "On 15 October 2025 the two charged suspects, aged 23 and 18, were remanded in custody for a further month (VRT). The pre-trial chamber (chambre du conseil) later referred both to the Antwerp criminal court for attempted terrorist murder, leading a terrorist group and participation in the activities of a terrorist group. The case was introduced there on 8 December 2026 and is to be heard on 27 January 2027; De Wever has joined it as a civil party. During the investigation both suspects denied that they intended to carry out an attack (RTBF).",
+    "court": "Criminal court of Antwerp (correctionele rechtbank Antwerpen); federal prosecutor's office",
+    "presumption_note": "Bart De Wever is an alleged target and a civil party in this case, not a suspect. The two defendants, who denied during the investigation that they intended to carry out an attack, are presumed innocent; no court has ruled on their guilt.",
     "key_facts": [
       "9 October 2025: four searches in Deurne, three arrests; one suspect released",
-      "Charges: attempted terrorist murder, participation in the activities of a terrorist group (VRT, 15 October 2025: also preparing a terrorist offence)",
+      "Two suspects referred to the Antwerp criminal court for attempted terrorist murder, leading a terrorist group and participation in the activities of a terrorist group; during the investigation both denied intending to carry out an attack",
+      "8 December 2026: case introduced before the court; hearing set for 27 January 2027; De Wever is a civil party",
       "Reported targets included De Wever and Geert Wilders"
     ],
     "source_url": [
       "https://www.vrt.be/vrtnws/nl/2025/10/09/sint-rochusstraat-in-deurne-afgezet-en-paar-buurtbewoners-geevac/",
-      "https://www.vrt.be/vrtnws/en/2025/10/15/antwerp-terror-plot-suspects-remanded-in-custody-for-a-further-m/"
+      "https://www.vrt.be/vrtnws/en/2025/10/15/antwerp-terror-plot-suspects-remanded-in-custody-for-a-further-m/",
+      "https://www.rtbf.be/article/bart-de-wever-vise-par-un-attentat-deux-hommes-seront-juges-pour-tentative-d-assassinat-terroriste-11826952"
     ]
   }
 ]

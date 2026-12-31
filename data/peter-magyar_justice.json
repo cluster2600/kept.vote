@@ -3,43 +3,49 @@
     "id": "peter-magyar-jus-otkert-phone-theft",
     "case": "Investigation into the alleged theft of a mobile phone at the Ötkert club (21 June 2024)",
     "period": "2024–2026",
-    "type": "criminal investigation (suspected theft, lopás)",
-    "description": "Prosecutors are investigating an incident in the early hours of 21 June 2024 at the Ötkert club in Budapest, in which, according to the Prosecutor General's Office, Magyar took the mobile phone of a man who was filming him and deliberately dropped it into the Danube; in September 2024 the prosecution said this conduct could constitute theft. Because Magyar had become an MEP, the Hungarian authorities asked the European Parliament to waive his immunity. The Legal Affairs Committee (JURI) recommended keeping it (18 votes to 7, 23 September 2025) and the plenary rejected the waiver on 7 October 2025. After his EP mandate ended in May 2026 the investigation was resumed, and the Prosecutor General's Office asked the National Assembly to suspend his immunity as an MP. Magyar asked parliament to do so, saying he takes responsibility for his actions and had acted to protect young people he said were being attacked; he has called the case an attempt at political character assassination.",
-    "status": "ongoing",
-    "outcome": "On 28 September 2026 the National Assembly suspended Magyar's parliamentary immunity in this case by 139 votes to 0 (Fidesz–KDNP MPs did not vote), against the recommendation of its immunity committee. As of October 2026 the case is at the investigation stage; no charge had been reported in the sources consulted.",
-    "court": "Prosecution Service of Hungary (Legfőbb Ügyészség); European Parliament (immunity, 2024–2025); National Assembly (immunity, 2026)",
-    "presumption_note": "Investigation only: Magyar has not been charged or tried and is presumed innocent. The European Parliament's 2025 decision concerned only his immunity, not the merits of the case.",
+    "type": "criminal investigation (suspected theft, lopás; closed with a reprimand for attempted criminal damage, rongálás)",
+    "description": "Prosecutors investigated an incident in the early hours of 21 June 2024 at the Ötkert club in Budapest, in which, according to the Prosecutor General's Office, Magyar took the mobile phone of a man who was filming him and deliberately dropped it into the Danube; the police first investigated criminal damage and disorderly conduct, and in September 2024 the prosecution said this conduct could constitute theft. Because Magyar had become an MEP, the Hungarian authorities asked the European Parliament to waive his immunity. The Legal Affairs Committee (JURI) recommended keeping it (18 votes to 7, 23 September 2025) and the plenary rejected the waiver on 7 October 2025. After his EP mandate ended in May 2026 the investigation was resumed, and the Prosecutor General's Office asked the National Assembly to suspend his immunity as an MP. Magyar asked parliament to do so, saying he takes responsibility for his actions and had acted to protect young people he said were being attacked; he has called the case an attempt at political character assassination. He was questioned as a suspect on 7 October 2026 and did not admit the offence. On 9 December 2026 Magyar announced that the prosecutors had closed the proceedings without charges, with a reprimand (megrovás) for attempted criminal damage, a misdemeanour (rongálás vétségének kísérlete); the prosecutors told HVG they had concluded that the phone had not been taken with intent to keep it unlawfully.",
+    "status": "other",
+    "outcome": "Closed without charges, as announced on 9 December 2026, with a reprimand (megrovás) from the prosecutors for attempted criminal damage, a misdemeanour. The prosecution told HVG that the act now posed only a slight danger to society, that the phone had been recovered, that the owner's own conduct had contributed to the events, and that the phone had not been taken with intent to keep it unlawfully, so that the act was not classed as theft. The National Assembly had suspended Magyar's immunity on 28 September 2026 by 139 votes to 0 (the Fidesz group boycotted the sitting), against the recommendation of its immunity committee. The sources consulted report no challenge to the closing decision.",
+    "court": "Prosecution Service of Hungary (Legfőbb Ügyészség; Központi Nyomozó Főügyészség); European Parliament (immunity, 2024–2025); National Assembly (immunity, 2026)",
+    "presumption_note": "No charge was brought and no court ruled on the case; Magyar did not admit the offence when questioned. The reprimand is a measure under the Criminal Code applied by the prosecutors, not a conviction by a court. The European Parliament's 2025 decision concerned only his immunity, not the merits of the case.",
     "key_facts": [
       "Incident on 21 June 2024; prosecutors said in September 2024 that taking the phone could amount to theft",
       "European Parliament refused to lift his immunity on 7 October 2025, following a JURI vote of 18 to 7",
-      "Investigation resumed after his EP mandate ended; Hungarian parliament lifted his immunity on 28 September 2026 (139–0) at his own request"
+      "Investigation resumed after his EP mandate ended; Hungarian parliament lifted his immunity on 28 September 2026 (139–0) at his own request",
+      "Questioned as a suspect on 7 October 2026; he did not admit the offence",
+      "Case closed without charges, as announced on 9 December 2026, with a reprimand for attempted criminal damage, not theft"
     ],
     "source_url": [
       "https://nepszava.hu/3333749_magyar-peter-orszaggyules-mentelmi-jog-felfuggesztes-telefonlopas-legfobb-ugyeszseg",
       "https://infostart.hu/kulfold/2025/09/23/dontott-az-ep-jogi-bizottsaga-magyar-peter-es-dobrev-klara-ugyeben-jon-a-kovetkezo-lepes",
-      "https://balkaninsight.com/2025/10/10/magyar-saved-by-european-parliament-but-hungarys-govt-might-still-prosecute-him/",
-      "https://index.hu/belfold/2026/09/28/mentelmi-jog-mentelmi-bizottsag-orszaggyules-parlament-magyar-peter-hanko-balazs-sesztak-miklos/"
+      "https://index.hu/belfold/2026/09/28/mentelmi-jog-mentelmi-bizottsag-orszaggyules-parlament-magyar-peter-hanko-balazs-sesztak-miklos/",
+      "https://hvg.hu/itthon/20261210_megszuntet-magyar-peter-eljaras-megrovas-ugyeszseg",
+      "https://444.hu/2026/12/09/magyar-peter-az-ugyeszseg-vademeles-nelkul-megszuntette-a-telefonos-ugyben-inditott-eljarast",
+      "https://telex.hu/belfold/2026/10/07/magyar-petert-kihallgatta-az-ugyeszseg-a-telefonlopasos-ugy-miatt",
+      "https://444.hu/2025/10/07/magyar-peter-dobrev-klara-es-ilaria-salis-mentelmi-jogat-sem-fuggesztette-fel-az-europai-parlament"
     ]
   },
   {
     "id": "peter-magyar-jus-defamation-immunity-requests",
     "case": "Defamation (becsületsértés) proceedings and related European Parliament immunity requests (2024–2025)",
-    "period": "2024–2025",
+    "period": "2024–2026",
     "type": "private prosecutions for defamation / immunity waiver requests",
-    "description": "Besides the phone case, the European Parliament received two further requests in November 2024 and May 2025 to waive Magyar's immunity in defamation proceedings over remarks he made about other politicians, which Infostart describes as defamation cases brought by private (substitute private) prosecutors rather than by the state prosecution. According to EUrologus, cited by Telex, one was brought by former Fidesz MP György Simonka. The third request was not officially identified; Mi Hazánk leader László Toroczkai had announced in April 2025 that a defamation complaint had been filed against Magyar over his statements about the party, and that the proceedings had been suspended because of his immunity. The Prosecutor General's Office said it had filed only the phone-case request.",
+    "description": "Besides the phone case, the European Parliament received two further requests in November 2024 and May 2025 to waive Magyar's immunity in defamation proceedings over remarks he made about other politicians, which Infostart describes as defamation cases brought by private (substitute private) prosecutors rather than by the state prosecution. According to 444, one was brought by former Fidesz MP György Simonka, whom Magyar had called a criminal, and the other by the party Mi Hazánk, because he had called it a satellite party of Fidesz and said that its politician Dóra Dúró regularly consulted Fidesz group leader Máté Kocsis. Mi Hazánk leader László Toroczkai had announced in April 2025 that the proceedings had been suspended because of Magyar's immunity. The Prosecutor General's Office said it had filed only the phone-case request. Magyar regarded all three proceedings as political.",
     "status": "other",
-    "outcome": "The European Parliament's Legal Affairs Committee recommended rejecting the requests (23 September 2025) and the plenary upheld Magyar's immunity in all cases on 7 October 2025. The sources consulted do not report that these defamation proceedings resumed after Magyar left the European Parliament and became an MP in May 2026.",
+    "outcome": "The European Parliament's Legal Affairs Committee recommended rejecting the requests (23 September 2025) and the plenary upheld Magyar's immunity in all cases on 7 October 2025. On 14 December 2026 the Parliament's president announced that the committee was closing its files on Magyar's immunity; he is no longer a member. The sources consulted do not report that these defamation proceedings resumed after Magyar left the European Parliament and became an MP in May 2026.",
     "court": "Hungarian courts (private defamation prosecutions); European Parliament (immunity decisions)",
     "presumption_note": "No judgment has been given on the merits; the European Parliament ruled only on immunity. Magyar is presumed innocent of the alleged defamation.",
     "key_facts": [
       "Three immunity waiver requests concerning Magyar reached the European Parliament between October 2024 and May 2025",
-      "Two concerned defamation proceedings brought by private parties",
+      "Two concerned defamation proceedings brought by private parties: former Fidesz MP György Simonka and the party Mi Hazánk, according to 444",
       "The European Parliament upheld his immunity in all three cases on 7 October 2025"
     ],
     "source_url": [
       "https://telex.hu/kulfold/2025/06/24/eu-europai-parlament-magyar-mentelmi-jog-meghallgatas-juri",
       "https://infostart.hu/kulfold/2025/09/23/dontott-az-ep-jogi-bizottsaga-magyar-peter-es-dobrev-klara-ugyeben-jon-a-kovetkezo-lepes",
-      "https://balkaninsight.com/2025/10/10/magyar-saved-by-european-parliament-but-hungarys-govt-might-still-prosecute-him/"
+      "https://444.hu/2025/10/07/magyar-peter-dobrev-klara-es-ilaria-salis-mentelmi-jogat-sem-fuggesztette-fel-az-europai-parlament",
+      "https://telex.hu/kulfold/2026/12/14/eu-europai-parlament-mentelmi-jog-magyar-peter-deutsch-tamas"
     ]
   },
   {
@@ -47,14 +53,14 @@
     "case": "Insider-trading allegations concerning OPUS Global shares bought in 2023",
     "period": "2025–2026",
     "type": "market-supervision proceeding (Magyar Nemzeti Bank) and criminal investigation",
-    "description": "Press reports in early 2025 alleged that on 21 July 2023, shortly before the stock-market close, Magyar sold other shares and bought tens of millions of forints' worth of OPUS Global shares, hours before the company announced a share buyback that raised their price, and sold them after the market opened on 24 July. The Hungarian National Bank (MNB), which had opened a market-supervision procedure in September 2023 against several people over OPUS trading, extended it on 28 November 2024 to the OPUS shares bought by Magyar, and closed the procedure concerning him in November 2025. Prosecutors opened a criminal investigation into suspected insider trading (bennfentes kereskedelem) in early 2025 after a complaint by István Tényi; Fidesz MP Gyula Budai filed a further complaint on 26 November 2025. According to HVG, no suspect had been named a year into the investigation. Magyar denied any wrongdoing throughout.",
+    "description": "Press reports in early 2025 alleged that on 21 July 2023, shortly before the stock-market close, Magyar sold other shares and bought tens of millions of forints' worth of OPUS Global shares, hours before the company announced a share buyback that raised their price, and sold them after the market opened on 24 July. According to a question by Fidesz MP Gyula Budai to the Prosecutor General, quoted by Economx, the Hungarian National Bank (MNB) opened a market-supervision procedure in September 2023 against six people and extended it on 28 November 2024 to the OPUS shares bought by Magyar; the MNB closed the procedure concerning him in November 2025. Prosecutors opened a criminal investigation into suspected insider trading (bennfentes kereskedelem) in early 2025 after a complaint by István Tényi; Fidesz MP Gyula Budai filed a further complaint on 26 November 2025. According to HVG, no suspect had been named a year into the investigation. Magyar denied any wrongdoing throughout; he told HVG that he had bought OPUS shares several days after the measure that raised their price was officially announced.",
     "status": "dismissed",
     "outcome": "The MNB ended its procedure concerning Magyar in November 2025. The Central Chief Prosecutor's Investigation Office (Központi Nyomozó Főügyészség) discontinued the criminal proceedings on 23 March 2026 because, on the available data and evidence, no criminal offence could be established; the decision was made public only after the April 2026 election.",
     "court": "Magyar Nemzeti Bank (market supervision); Központi Nyomozó Főügyészség (Central Chief Prosecutor's Investigation Office)",
     "presumption_note": "Magyar was never charged or formally named a suspect; both the MNB procedure concerning him and the criminal proceedings were closed without any finding against him.",
     "key_facts": [
       "Alleged OPUS Global share purchases on 21 July 2023, before a buyback announcement",
-      "MNB extended its market-supervision procedure to Magyar's OPUS purchases on 28 November 2024 and closed it concerning him in November 2025",
+      "MNB market-supervision procedure extended to Magyar's OPUS purchases on 28 November 2024, according to Fidesz MP Gyula Budai; closed concerning him in November 2025",
       "Criminal investigation opened in early 2025 after a complaint; no suspect named according to HVG (February 2026)",
       "Criminal proceedings discontinued on 23 March 2026: no offence established"
     ],
@@ -66,40 +72,48 @@
   },
   {
     "id": "peter-magyar-jus-witness-schadl-volner",
-    "case": "Witness testimony in the Schadl–Völner bribery investigation (March 2024)",
-    "period": "2024-03",
+    "case": "Witness testimony on his statements about the Schadl–Völner bribery case (March 2024)",
+    "period": "2024",
     "type": "witness (tanú) in a criminal case",
-    "description": "Magyar was summoned as a witness by the Budapest Investigating Prosecutor's Office (Fővárosi Nyomozó Ügyészség) in the corruption case involving György Schadl, former head of the court bailiffs' chamber, and Pál Völner, former state secretary for justice. He testified for about four hours on 20 March 2024, accompanied by two lawyers, about statements he had made on Facebook, and was called back for a continued hearing on 26 March 2024, the day he published his recording of Judit Varga discussing the case files.",
+    "description": "Magyar was summoned as a witness by the Budapest Investigating Prosecutor's Office (Fővárosi Nyomozó Ügyészség) in an investigation opened on a criminal complaint after his Facebook posts about the corruption case involving György Schadl, former head of the court bailiffs' chamber, and Pál Völner, former state secretary for justice. He testified for about four hours on 20 March 2024, accompanied by two lawyers, about statements he had made on Facebook, and was called back for a continued hearing on 26 March 2024, the day he published his recording of Judit Varga discussing the case files. On 20 June 2024 prosecutors announced that they had closed this investigation, saying that nobody had tampered with the case files. In August 2024 Magyar announced a motion for review; Varga told a parliamentary committee in November 2026 that a court had rejected it.",
     "status": "other",
-    "outcome": "Witness only; Magyar is not a suspect or defendant in the Schadl–Völner case.",
+    "outcome": "Witness only; Magyar is not a suspect or defendant in the Schadl–Völner case. The investigation in which he testified was closed, as prosecutors announced on 20 June 2024.",
     "court": "Fővárosi Nyomozó Ügyészség (Budapest Investigating Prosecutor's Office)",
     "presumption_note": "Magyar appeared solely as a witness; no allegation of wrongdoing against him is involved in this proceeding.",
     "key_facts": [
       "Witness hearing on 20 March 2024, recorded on video and audio",
-      "Continued hearing scheduled for 26 March 2024"
+      "Continued hearing scheduled for 26 March 2024",
+      "Investigation closed, as announced on 20 June 2024; prosecutors said nobody had tampered with the files"
     ],
     "source_url": [
       "https://telex.hu/belfold/2024/03/20/magyar-peter-fovarosi-nyomozo-ugyeszseg-meghallgatas-sajtotajekoztato",
-      "https://444.hu/2024/03/26/magyar-peter-ledobta-a-hangfelvetelt"
+      "https://444.hu/2024/03/26/magyar-peter-ledobta-a-hangfelvetelt",
+      "https://444.hu/2024/06/20/ugyeszseg-magyar-peter-hangfelvetel",
+      "https://444.hu/2024/08/26/ugyeszseg-nem-magyar-peter-tett-feljelentest-a-volt-igazsagugyi-miniszter-hangfelvetelet-erinto-ugyben",
+      "https://telex.hu/belfold/2026/11/11/magyar-peter-reakcio-varga-judit-vegrehajtoi-visszaeleseket-feltaro-vizsgalobizottsag-meghallgatas"
     ]
   },
   {
     "id": "peter-magyar-jus-otkert-press-corrections",
     "case": "Press-correction lawsuits (helyreigazítási perek) against pro-government media over reporting on the Ötkert incident",
-    "period": "2024",
+    "period": "2024–2025",
     "type": "civil press-correction suits (Magyar as plaintiff)",
     "description": "After pro-government outlets reported that Magyar had harassed women at the Ötkert club in June 2024, he brought press-correction suits against several of them. By 9 September 2024 he reported his eighth favourable judgment, against Mandiner, which was ordered to publish that it had falsely spread the claim that he had harassed women at the club and to pay 2,000 euros in costs; HVG reported that he had won every such case against government-aligned media up to then.",
     "status": "other",
-    "outcome": "Courts ruled in Magyar's favour in the reported cases and ordered corrections (eight judgments by September 2024, according to Magyar's statement reported by HVG). Later appeals were not tracked in the sources consulted.",
+    "outcome": "Courts ruled in Magyar's favour in the reported cases and ordered corrections (eight judgments by September 2024, according to Magyar's statement reported by HVG; more than eight by April 2025, according to HVG). At least one of them, against Mediaworks on 30 August 2024, was a first-instance judgment open to appeal. Corrections were later published, among others by the Mediaworks outlet DUOL on 19 December 2024 and by HírTV, as reported on 2 April 2025. The sources consulted do not give the result of any appeal.",
     "court": "Hungarian civil courts (press-correction proceedings)",
     "presumption_note": "Civil proceedings in which Magyar is the plaintiff; they involve no accusation against him.",
     "key_facts": [
       "Eight favourable judgments reported by September 2024",
-      "Mandiner ordered to publish a correction and pay 2,000 euros in costs"
+      "Mandiner ordered to publish a correction and pay 2,000 euros in costs",
+      "Corrections published by DUOL (Mediaworks) on 19 December 2024 and by HírTV, as reported on 2 April 2025"
     ],
     "source_url": [
       "https://hvg.hu/itthon/20240909_Ujabb-helyreigazitasi-pert-nyert-Magyar-Peter-ez-mar-a-nyolcadik-itelet-az-Otkert-nevu-szorakozohelyen-tortentekkel-kapcsolatban",
-      "https://hvg.hu/itthon/20240904_Magyar-Peter-pert-nyert"
+      "https://hvg.hu/itthon/20240904_Magyar-Peter-pert-nyert",
+      "https://telex.hu/belfold/2024/09/04/sajtohelyreigazitas-mediaworks-zaol-magyar-peter-tisza-part-otkert-zalaegerszegi-torvenyszek-itelet",
+      "https://hvg.hu/itthon/20241224_Magyar-Peter-karacsonya-nem-is-alazta-perverz-beszolasokkal-a-tinilanyokat-az-Otkertben-ujabb-uzenet-Gulyas-Gergelynek",
+      "https://hvg.hu/itthon/20250402_Helyreigazitas-HirTV-Magyar-Peter"
     ]
   }
 ]

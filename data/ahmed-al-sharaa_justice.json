@@ -64,21 +64,28 @@
   {
     "id": "ahmed-al-sharaa-jus-iraq-warrant",
     "case": "Reported Iraqi arrest warrant on terrorism charges",
-    "period": "reported April 2025 – present",
-    "type": "arrest warrant (al-Sharaa as suspect); reported, not executed",
-    "description": "In April 2025, when Iraq invited al-Sharaa to the Arab League summit in Baghdad, Mustafa Sand, an MP from the Iran-aligned Coordination Framework, said the Supreme Judicial Council had confirmed to the foreign ministry that a valid arrest warrant had been issued against him, and an Iraqi security official confirmed the existence of the warrant to the Associated Press. According to AP, it concerns terrorism charges linked to his time with al-Qaeda insurgents fighting US forces in Iraq after 2003. The issuing court, the date and the precise charges have not been made public.",
-    "status": "ongoing",
-    "outcome": "No arrest attempt or court proceeding has been reported. Al-Sharaa did not attend the 17 May 2025 summit, sending Foreign Minister Asaad al-Shaibani, after objections from Iraqi Shiite factions; Iraqi security sources said the warrant remained in place but might not be enforced. No public update on the warrant's status had been found as of October 2026.",
-    "court": "Iraqi judiciary (existence confirmed by the Supreme Judicial Council according to an Iraqi MP; issuing court not publicly identified)",
-    "presumption_note": "Al-Sharaa has not been charged before or tried by any court in Iraq; the warrant's existence rests on statements by an MP and an anonymous security official, and he is presumed innocent.",
+    "period": "reported since December 2024",
+    "type": "reported arrest warrant (al-Sharaa as suspect); legal status unclear, not executed",
+    "description": "On 21 December 2024 Shafaq News, citing unnamed sources, reported that an Iraqi arrest warrant had been issued against al-Sharaa 'years ago' after detainees' confessions, and that no court verdict had been rendered; it noted that he had denied involvement in Iraq's past sectarian conflicts. On 26 February 2025 Iraq's Supreme Judicial Council denied that Iraqi courts had issued arrest warrants against him, Donald Trump and a US congressman, calling the documents circulating on social media 'fabricated and entirely false'. In April 2025, when Iraq invited al-Sharaa to the Arab League summit in Baghdad, Mustafa Sand, an MP from the Iran-aligned Coordination Framework, said the council had confirmed to the foreign ministry that a valid arrest warrant existed, and an Iraqi security official, speaking anonymously, confirmed the existence of the warrant to the Associated Press. According to AP, it concerns terrorism charges linked to his time with al-Qaeda insurgents fighting US forces in Iraq after 2003. The issuing court, the date and the precise charges have not been made public.",
+    "status": "other",
+    "outcome": "The warrant's legal status is unclear. Al-Sharaa did not attend the 17 May 2025 summit, sending Foreign Minister Asaad al-Shaibani, after objections from Iraqi Shiite factions; the Syrian side cited threats to his life (The Media Line). On 29 April 2025 an Iraqi MP, Alaa al-Haidari, said he had filed a complaint against him with the Public Prosecution Office; no result was found. In December 2025 Shafaq News wrote that the Supreme Judicial Council had dismissed documents about new warrants as forgeries but had not clarified the status of the original order. On 13 August 2026 al-Sharaa discussed judicial and legal cooperation with the council's president, Faiq Zidan, in Damascus. No arrest attempt, hearing or verdict had been found as of December 2026.",
+    "court": "Iraqi judiciary (issuing court not publicly identified; the Supreme Judicial Council confirmed the warrant according to an Iraqi MP, but publicly denied warrants against al-Sharaa on 26 February 2025)",
+    "presumption_note": "No Iraqi court verdict against al-Sharaa has been reported; the warrant's existence rests on statements by an MP, an anonymous security official and unnamed sources, and the Supreme Judicial Council denied warrants against him in February 2025. He is presumed innocent.",
     "key_facts": [
-      "April 2025: warrant's existence reported by AP from an Iraqi MP and a security official",
-      "May 2025: al-Sharaa skipped the Baghdad Arab League summit",
-      "No enforcement or proceeding reported as of October 2026"
+      "December 2024: an older Iraqi warrant reported by Shafaq News from unnamed sources",
+      "26 February 2025: the Supreme Judicial Council denies warrants against him, calling circulating documents fabricated",
+      "April 2025: an Iraqi MP and an anonymous security official say a warrant exists (AP)",
+      "May 2025: al-Sharaa does not attend the Baghdad Arab League summit",
+      "No arrest attempt, hearing or verdict found as of December 2026"
     ],
     "source_url": [
-      "https://english.ahram.org.eg/News/545125.aspx",
-      "https://www.jpost.com/middle-east/article-853728"
+      "https://www.jpost.com/middle-east/article-853728",
+      "https://www.yahoo.com/news/baghdad-invites-syrian-president-summit-060932050.html",
+      "https://www.shafaq.com/en/Iraq/Sources-Iraq-issues-arrest-warrant-for-HTS-leader-Ahmed-al-Sharaa",
+      "https://shafaq.com/en/Iraq/Iraq-s-Judiciary-denies-arrest-warrants-against-foreign-leaders",
+      "https://shafaq.com/en/Iraq/Iraqi-MP-sues-Syrian-president-Al-Sharaa-is-a-terrorist",
+      "https://www.shafaq.com/en/Iraq/Iraq-adopts-UN-update-for-Syrian-transitional-President-on-sanctions-list",
+      "https://shafaq.com/en/Iraq/Baghdad-and-Damascus-advance-judicial-legal-cooperation"
     ]
   },
   {
