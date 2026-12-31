@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "elec-1",
+    "election": "2022 Knesset election (25th Knesset)",
+    "date": "2022-11-01",
+    "role_sought": "Member of the Knesset, National Unity list (third place)",
+    "result": "Elected",
+    "vote_share": "National Unity: 9.08%, 12 seats",
+    "source_url": [
+      "https://votes25.bechirot.gov.il/nationalresults?lang=en",
+      "https://www.jpost.com/israel-election-2026/article-911464"
+    ]
+  },
+  {
+    "id": "elec-2",
+    "election": "2026 Knesset election (26th Knesset)",
+    "date": "2026-10-27",
+    "role_sought": "Member of the Knesset and candidate for prime minister, head of the Yashar list",
+    "result": "Elected (Yashar second behind Likud)",
+    "vote_share": "Yashar: 16.05%, 21 seats",
+    "source_url": [
+      "https://votes26.bechirot.gov.il/nationalresults?lang=en"
+    ]
+  },
+  {
+    "id": "elec-3",
+    "election": "Knesset confidence vote on the 38th government",
+    "date": "2026-12-10",
+    "role_sought": "Prime Minister of Israel",
+    "result": "Approved",
+    "vote_share": "58 votes to 50",
+    "source_url": [
+      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786",
+      "https://www.ynetnews.com/article/sy9fswug7e"
+    ]
+  }
+]

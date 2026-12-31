@@ -42,5 +42,52 @@
     "source_url": [
       "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
     ]
+  },
+  {
+    "id": "work-8",
+    "role": "Minister of the Interior and Minister of Religious Services",
+    "organization": "Government of Israel (38th government)",
+    "start_date": "2026-12-10",
+    "end_date": null,
+    "description": "Holds both portfolios alongside the office of prime minister under the coalition agreements, the Jerusalem Post reported when the government was sworn in.",
+    "source_url": [
+      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786"
+    ]
+  },
+  {
+    "id": "work-2",
+    "role": "Member of the Knesset (26th Knesset)",
+    "organization": "Knesset (Yashar)",
+    "start_date": "2026-11",
+    "end_date": null,
+    "description": "Returned to parliament at the head of the Yashar list, which won 21 seats on 27 October 2026. President Isaac Herzog chose him in November 2026 to try to form a government.",
+    "source_url": [
+      "https://www.jpost.com/israel-news/article-917692",
+      "https://www.theguardian.com/world/2026/nov/07/israel-president-gadi-eisenkot-form-government"
+    ]
+  },
+  {
+    "id": "work-5",
+    "role": "Member of the Knesset (25th Knesset)",
+    "organization": "Knesset (National Unity, המחנה הממלכתי)",
+    "start_date": "2022-11",
+    "end_date": "2025-07",
+    "description": "Entered politics in August 2022 in third place on the National Unity list led by Benny Gantz. He left the party and gave up his seat in mid-2025, saying its planned leadership vote did not meet the democratic principles he considered necessary for a ruling party.",
+    "source_url": [
+      "https://www.jpost.com/israel-election-2026/article-911464",
+      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-859541"
+    ]
+  },
+  {
+    "id": "work-7",
+    "role": "Career officer",
+    "organization": "Israel Defense Forces",
+    "start_date": "1978",
+    "end_date": "2015-02",
+    "description": "Enlisted in the Golani Brigade in 1978 and later commanded it. He was military secretary to Prime Minister Ehud Barak, commander of the Judea and Samaria Division in the West Bank, head of the Operations Directorate, head of the Northern Command and deputy chief of staff.",
+    "source_url": [
+      "https://www.ynetnews.com/articles/0,7340,L-4597460,00.html",
+      "https://www.globes.co.il/news/article.aspx?did=1001309058"
+    ]
   }
 ]

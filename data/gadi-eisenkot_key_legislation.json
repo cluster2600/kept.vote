@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "leg-1",
+    "law_name": "Cabinet decision to establish a state commission of inquiry into the 7 October attack",
+    "year": "2026",
+    "area": "Accountability and security",
+    "description": "On 14 December 2026 his cabinet unanimously approved a five-member state commission of inquiry under the 1968 Commissions of Inquiry Law, with members to be appointed by Supreme Court President Isaac Amit. The proposal covers the period from 26 August 2014 to 26 January 2026, which includes Eisenkot's entire term as chief of staff, and provides for an interim report after a year. Benjamin Netanyahu's outgoing coalition had repeatedly blocked such a commission, and he opposed having judicial officials oversee the investigation.",
+    "source_url": [
+      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918093"
+    ]
+  },
+  {
+    "id": "leg-2",
+    "law_name": "Return of administrative detention for Israeli settlers suspected of violence",
+    "year": "2026",
+    "area": "West Bank and security",
+    "description": "CNN reported that one of the government's first moves was to reinstate administrative detention against extremist Jewish settlers in the occupied West Bank; the BBC reported on 17 December 2026 that Defence Minister Avigdor Lieberman had said he would resume it. The measure had been suspended for settlers for two years. It allows people to be held indefinitely without charge on the basis of secret evidence they cannot see.",
+    "source_url": [
+      "https://edition.cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl",
+      "https://www.bbc.com/news/articles/c5gm3327y983o"
+    ]
+  }
+]
