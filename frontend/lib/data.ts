@@ -65,13 +65,19 @@ function assemble(rows: DocRow[], lang: string): Map<string, string> {
   return merged;
 }
 
-/** Every document of one politician, in a single query per request. */
+/**
+ * Every document of one politician, in a single query per request.
+ *
+ * Order by `seq` alone, which is all assemble() needs. With `ORDER BY path`,
+ * SQLite walks the primary key to avoid a sort and reads (and D1 bills) every
+ * row of the version instead of using docs_by_politician.
+ */
 const politicianDocs = cache(async (slug: string, lang: string) => {
   const { results } = await env.DB.prepare(
     `SELECT path, seq, lang, body FROM docs
      WHERE version = ${CURRENT_VERSION} AND politician = ?
        AND lang IN (?, '${SOURCE_LANG}')
-     ORDER BY path, seq`,
+     ORDER BY seq`,
   )
     .bind(slug, lang)
     .all<DocRow>();
@@ -157,12 +163,17 @@ export const getPromiseVerification = (id: string, lang: string) =>
  * Pages use this to show the "machine-translated" notice only when the reader
  * is actually looking at machine output — a locale with no published
  * translations falls back to the source text, which needs no disclaimer.
+ *
+ * The list of politicians stands for the whole locale: it holds text from every
+ * profile, so a published locale always has a translated copy. Looking for any
+ * row by `lang` alone reads the whole version when the locale has none.
  */
 export const hasTranslations = cache(async (lang: string) => {
   if (lang === SOURCE_LANG) return false;
   const row = await env.DB.prepare(
     `SELECT 1 AS present FROM docs
-     WHERE version = ${CURRENT_VERSION} AND lang = ? LIMIT 1`,
+     WHERE version = ${CURRENT_VERSION} AND path = '/api/politicians'
+       AND lang = ? LIMIT 1`,
   )
     .bind(lang)
     .first<{ present: number }>();
