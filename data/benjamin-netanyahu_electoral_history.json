@@ -250,13 +250,15 @@
     "election": "2026 Knesset election (26th Knesset)",
     "date": "2026-10-27",
     "role_sought": "Member of the Knesset; Likud leader and candidate for Prime Minister",
-    "result": "Pending: the vote is scheduled for 27 October 2026",
-    "vote_share": "",
+    "result": "Elected; Likud remained the largest party but he did not form the next government",
+    "vote_share": "Likud: 20.51% (1,167,591 votes), 27 seats",
     "opponent": "Main challengers: Gadi Eisenkot (Yashar) and Naftali Bennett (Together)",
-    "detail": "The first Knesset election held on its legally scheduled date since 1988. Polls reported by the Times of Israel in July 2026 showed Netanyahu and his allies well short of a majority. Official results are due to be confirmed on 4 November 2026.",
+    "detail": "The first Knesset election held on its legally scheduled date since 1988. Likud remained the largest party, but on 10 December 2026 the Knesset voted confidence, by 58 votes to 50, in a government led by Gadi Eisenkot (Yashar).",
     "source_url": [
       "https://www.timesofisrael.com/knesset-election-set-for-october-27-with-government-set-to-complete-full-term/",
-      "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      "https://edition.cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl",
+      "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
+      "https://votes26.bechirot.gov.il/nationalresults?lang=en"
     ]
   }
 ]
