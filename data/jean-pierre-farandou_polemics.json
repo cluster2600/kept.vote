@@ -1,24 +1,5 @@
 [
   {
-    "id": "remuneration-pdg-sncf-greves",
-    "title": "Polémiques sur la rémunération du PDG de la SNCF en période de grèves et de hausse des prix des billets",
-    "period": "2019-2025",
-    "category": "Rémunération de dirigeant public / perception publique",
-    "description": "En tant que président de la SNCF, entreprise publique, la rémunération de Jean-Pierre Farandou (plafonnée par l'État, autour de 450 000 à 500 000 € brut/an selon les années) a régulièrement été critiquée dans les médias et par certains syndicats, notamment lors de mouvements de grève et de hausses tarifaires. Il s'agit d'un débat d'opinion sur l'opportunité du montant, et non d'une irrégularité juridique : cette rémunération était légale et encadrée par l'État actionnaire.",
-    "status": "Aucune procédure judiciaire connue. Controverse médiatique et politique, sans dimension légale.",
-    "confidence_score": "0.6",
-    "key_facts": [
-      "Rémunération de PDG de la SNCF encadrée et plafonnée par l'État actionnaire.",
-      "Montants cités par la presse : de l'ordre de 450 000 à 500 000 € brut/an, ≈ 380 000 € net.",
-      "Critiques récurrentes des syndicats et de certains médias en contexte de grèves et de hausses tarifaires.",
-      "Aucune illégalité : la rémunération relevait d'une décision de l'État."
-    ],
-    "source_url": [
-      "https://www.moneyvox.fr/votre-argent/actualites/105492/jean-pierre-farandou-pourquoi-le-salaire-du-nouveau-ministre-du-travail-va-etre-divise-par-trois",
-      "https://www.takethecapital.net/salaire-du-pdg-de-la-sncf-ce-que-lon-sait-vraiment/"
-    ]
-  },
-  {
     "id": "deport-sncf-la-poste-conflits",
     "title": "Risque de conflits d'intérêts et déport à l'entrée au gouvernement",
     "period": "2025-2026",
