@@ -1,18 +1,22 @@
 [
   {
     "id": "bjornar-skjaeran-pol-covid-afterparty-2021",
-    "title": "COVID-19 restriction breach at hotel after-party (2021)",
-    "period": "2021-03",
+    "title": "After-party at a Bodø hotel during COVID-19 restrictions (2021)",
+    "period": "2021-03 – 2021-04",
     "category": "COVID-19 restrictions",
-    "description": "In March 2021, following a dinner with the Nordland Labour Party in Bodø, Skjæran and seven others gathered in a hotel room for an after-party, breaking local COVID-19 restrictions. After revelations came to light on 15 March 2021, Skjæran issued an apology.",
-    "status": "resolved",
+    "description": "In March 2021, following a dinner with the Nordland Labour Party in Bodø, Skjæran and seven others gathered in a hotel room for an after-party. When it became public on 15 March 2021 it was reported as a breach of local COVID-19 rules; Skjæran apologised, and party leader Jonas Gahr Støre called it a clear breach. Police opened a case and soon dropped it. The public prosecutor sent it back to the police for more information; on 24 March it was reported that Skjæran had been questioned. On 9 April 2021 the prosecutor upheld the dismissal, concluding that the gathering had broken neither national nor local rules. Skjæran said they still should not have gathered in that way and that his apology stood.",
+    "status": "no_charges",
     "confidence_score": 0.8,
     "key_facts": [
-      "March 2021 — hotel after-party in Bodø breaches local COVID-19 restrictions",
-      "15 March 2021 — Skjæran apologises after the incident becomes public"
+      "March 2021 — after-party with eight people in a Bodø hotel room, reported as a breach of local COVID-19 rules",
+      "15 March 2021 — Skjæran apologises after the gathering becomes public; police open a case",
+      "9 April 2021 — public prosecutor upholds the dismissal of the case: no breach of national or local rules"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Bj%C3%B8rnar_Skj%C3%A6ran"
+      "https://www.aftenposten.no/norge/politikk/i/eKq34M/ap-topper-broet-koronaregler-i-bodoe-samlet-seg-paa-hotellrom",
+      "https://www.aftenposten.no/norge/politikk/i/vA20QL/saken-om-ap-nachspiel-i-bodoe-henlagt-paa-nytt",
+      "https://www.vg.no/nyheter/innenriks/i/dleyEO/henlegger-igjen-sak-mot-ap-topper-paa-bodoe-nachspiel",
+      "https://www.vg.no/nyheter/innenriks/i/pAKraj/ap-nestleder-bjoernar-skjaeran-avhoert-etter-nachspiel"
     ]
   }
 ]

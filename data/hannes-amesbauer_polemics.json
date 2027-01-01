@@ -1,18 +1,20 @@
 [
   {
     "id": "hannes-amesbauer-pol-doew-2023",
-    "title": "Clash with Documentation Centre of Austrian Resistance (2023-2025)",
-    "period": "2023-08",
+    "title": "Dispute over his remark on the Documentation Centre of Austrian Resistance (2023-2026)",
+    "period": "2023-08 to 2026-07",
     "category": "Historical institutions dispute",
-    "description": "Amesbauer has been accused of having ties to the far right and to neo-Nazis (Der Standard). In August 2023 he referred to the Documentation Centre of Austrian Resistance (DÖW) as a 'pseudo-scientific ideological institution'; in January 2025 Vienna's commercial court (Handelsgericht Wien) ruled in proceedings over the remark (ORF reported the FPÖ may call the DÖW 'pseudowissenschaftlich').",
-    "status": "political",
+    "description": "In August 2023 Amesbauer, then the FPÖ's security spokesman, called the Documentation Centre of Austrian Resistance (DÖW) an 'ideologically shaped pseudo-scientific institution' in a press release criticising the government's choice of the DÖW to write its report on right-wing extremism. The DÖW sued the FPÖ for an injunction and a retraction. Vienna's commercial court (Handelsgericht Wien) dismissed the suit in early 2025, and the Vienna higher regional court (Oberlandesgericht) dismissed the appeal. The Supreme Court (Oberster Gerichtshof) then ruled for the DÖW: in a decision of 30 June 2026, reported in July 2026, it held that the claim had no factual basis and was not justified by freedom of expression. The FPÖ must refrain from such statements, publish a retraction and reimburse the DÖW's legal costs.",
+    "status": "resolved",
     "confidence_score": 0.75,
     "key_facts": [
-      "August 2023 — calls the Documentation Centre of Austrian Resistance a 'pseudo-scientific ideological institution'",
-      "January 2025 — Handelsgericht Wien ruling in the ensuing dispute reported by ORF"
+      "August 2023 — calls the Documentation Centre of Austrian Resistance an 'ideologically shaped pseudo-scientific institution'",
+      "Early 2025 — Handelsgericht Wien dismisses the DÖW's suit against the FPÖ; the Oberlandesgericht later dismisses the appeal",
+      "30 June 2026 — Supreme Court rules for the DÖW: the FPÖ must refrain from such statements, publish a retraction and pay the costs"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Hannes_Amesbauer"
+      "https://orf.at/stories/3437095/",
+      "https://orf.at/stories/3383567/"
     ]
   }
 ]

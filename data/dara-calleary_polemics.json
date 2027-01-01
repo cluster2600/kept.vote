@@ -2,17 +2,21 @@
   {
     "id": "dara-calleary-pol-golf-society-2020",
     "title": "Oireachtas Golf Society dinner and resignation as agriculture minister (2020)",
-    "period": "2020-08",
+    "period": "2020-2022",
     "category": "COVID-19 guidelines breach / resignation",
-    "description": "On 20 August 2020 Calleary was implicated in the Oireachtas Golf Society scandal when news broke that he and 81 others had attended an Oireachtas Golf Society dinner the previous day in apparent breach of government COVID-19 guidelines. He resigned as Minister for Agriculture, Food and the Marine the following morning, about five weeks after his appointment. He returned to government as a minister of state in August 2022.",
+    "description": "On 20 August 2020 Calleary was implicated in the Oireachtas Golf Society scandal when news broke that he was among more than 80 people who had attended an Oireachtas Golf Society dinner the previous day in apparent breach of government COVID-19 guidelines. Calleary apologised and said he should not have attended. He resigned as Minister for Agriculture, Food and the Marine the following morning, about five weeks after his appointment. In February 2022 a judge at Galway District Court dismissed the charges against four men accused of organising the dinner in breach of pandemic regulations, saying she was satisfied that the organisers had done everything to comply. Calleary was not one of the four; he gave evidence at the trial. He returned to government as a minister of state in August 2022.",
     "status": "resolved",
     "confidence_score": 0.85,
     "key_facts": [
       "19 August 2020 — attends Oireachtas Golf Society dinner in apparent breach of COVID-19 guidelines",
-      "21 August 2020 — resigns as agriculture minister, five weeks after appointment"
+      "21 August 2020 — resigns as agriculture minister, five weeks after appointment",
+      "3 February 2022 — court dismisses the charges against the four men accused of organising the dinner; Calleary was a witness, not a defendant"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Dara_Calleary"
+      "https://www.irishexaminer.com/news/arid-40035389.html",
+      "https://www.rte.ie/news/politics/2020/0821/1160425-politics-dara-calleary/",
+      "https://www.irishtimes.com/news/crime-and-law/courts/district-court/golfgate-trial-charges-against-all-four-defendants-dismissed-by-judge-1.4792814",
+      "https://www.rte.ie/news/politics/2022/0831/1319758-junior-minister/"
     ]
   }
 ]

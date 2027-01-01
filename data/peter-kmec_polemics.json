@@ -2,17 +2,23 @@
   {
     "id": "peter-kmec-pol-resignation-2025",
     "title": "Resignation as deputy PM amid Fico dismissal motion over public funds (2025)",
-    "period": "2025-11",
+    "period": "2025-11 – 2026-02",
     "category": "Recovery plan / public funds",
-    "description": "In November 2025 Prime Minister Robert Fico publicly announced he would submit a motion to the President of Slovakia to dismiss Kmec as Deputy Prime Minister for the Recovery Plan, citing 'doubts about the handling of public funds'. Shortly afterwards Kmec submitted his resignation, effective 19 November 2025, and was succeeded by Tomáš Drucker.",
-    "status": "resolved",
+    "description": "On 14 November 2025 Prime Minister Robert Fico announced a motion to the President of Slovakia to dismiss Kmec as Deputy Prime Minister for the Recovery Plan, saying he would not allow the government to be associated with 'doubts about the handling of public funds'. The same day opposition parties announced criminal complaints over research and development grant calls run by Kmec's office. Kmec submitted his resignation on 15 November, saying he wanted to protect the reputation of his party Hlas-SD, Slovakia and its industry; he admitted mistakes but rejected responsibility for major errors. The president accepted it on 19 November 2025 and temporarily put Education Minister Tomáš Drucker in charge of the office. In December 2025 Drucker said audits had found administrative errors and ethical breaches but no serious flaws; the opposition objected that an internal audit is not an independent one. In February 2026 the news site Startitup reported that the Office for Combating Organised Crime was examining the grants. The cited reports mention no charge against Kmec.",
+    "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
-      "November 2025 — Fico announces dismissal motion citing doubts about handling of public funds",
-      "19 November 2025 — Kmec resigns as deputy prime minister for the recovery plan"
+      "14 November 2025 — Fico announces dismissal motion citing doubts about handling of public funds; opposition announces criminal complaints over research grants",
+      "15 November 2025 — Kmec submits his resignation; the president accepts it on 19 November",
+      "December 2025 — acting head Drucker says audits found no serious flaws; opposition disputes the audit's independence"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Peter_Kmec"
+      "https://www.tasr.sk/tasr-clanok/TASR:2025111400000451",
+      "https://enrsi.stvr.sk/articles/news/421837/deputy-pm-peter-kmec-resigns-over-controversial-research-funding-results",
+      "https://www.pravda.sk/spravy/domace/clanok/774961-kmec-sa-rozhodol-vyvodit-zodpovednost-aby-ochranil-meno-strany-hlas-a-meno-slovenskeho-priemyslu",
+      "https://www.teraz.sk/najnovsie/prezident-demisia-p-kmeca-je-prispevo/921737-clanok.html",
+      "https://www.tasr.sk/tasr-clanok/TASR:2025121000000453",
+      "https://www.startitup.sk/ostra-vymena-medzi-remisovou-a-druckerom-poslankyna-hovori-o-kryti-kmecovej-schemy-podla-ministra-zavadza/"
     ]
   }
 ]

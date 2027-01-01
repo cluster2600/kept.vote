@@ -2,32 +2,39 @@
   {
     "id": "robert-kalinak-pol-resignation-2018",
     "title": "Resignation after the murder of Ján Kuciak; earlier share-purchase criticism",
-    "period": "2018-03-22",
+    "period": "2016 – March 2018",
     "category": "Ministerial accountability",
-    "description": "While interior minister, Kaliňák faced opposition criticism over his purchase of shares from a shareholder who was later investigated for tax fraud. On 22 March 2018 he resigned as interior minister and deputy prime minister after mass protests following the murder of investigative journalist Ján Kuciak.",
+    "description": "While interior minister, Kaliňák faced opposition criticism over his 2013 purchase of shares in the company B. A. Haus, linked to businessman Ladislav Bašternák, who was later investigated and convicted for tax offences. Kaliňák denied any involvement in illegal dealings, and on 24 November 2016 parliament's conflict-of-interest committee declined to open proceedings against him over the related asset declarations, a decision the news agency SITA reported as the governing coalition backing him. On 12 March 2018 he announced his resignation as interior minister and deputy prime minister, after mass protests over the murder of investigative journalist Ján Kuciak and his fiancée and under pressure from the coalition party Most-Híd. Critics had said that, as the minister overseeing the police, he could not ensure an impartial investigation.",
     "status": "political",
     "confidence_score": 0.85,
     "key_facts": [
-      "Criticised by the opposition for buying shares from a shareholder later investigated for tax fraud",
-      "22 March 2018 — resigns as interior minister and deputy PM after protests at Kuciak's murder"
+      "Criticised by the opposition for buying shares in B. A. Haus, linked to a businessman later convicted for tax offences; Kaliňák denied wrongdoing",
+      "24 November 2016 — parliament's conflict-of-interest committee declines to open proceedings against him",
+      "12 March 2018 — announces his resignation as interior minister and deputy PM after protests over Kuciak's murder"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+      "https://www.bbc.com/news/world-europe-43371821",
+      "https://www.aktuality.sk/clanok/346640/kalinakov-ucet-a-basternakove-miliony-9-najdolezitejsich-informacii-o-danovej-megakauze/",
+      "https://sita.sk/koalicia-podrzala-ministra-kalinaka-pokutu-nedostal/",
+      "https://www.postoj.sk/87572/ladislav-basternak-vyhlasil-ze-je-vinny-v-pripade-danoveho-podvodu"
     ]
   },
   {
     "id": "robert-kalinak-pol-pag-villa-2025",
-    "title": "Fine for omitting Croatian villa from asset disclosure (2025)",
-    "period": "2025-09",
+    "title": "Fine for omitting his wife's Croatian villa from asset declaration (2025)",
+    "period": "2025-03 – 2025-12",
     "category": "Conflicts of interest",
-    "description": "In September 2025 Kaliňák was fined by the parliamentary conflict-of-interest committee for deliberately omitting his family's vacation villa on the island of Pag, Croatia, from his asset disclosure. He was criticised for defending the concealment and for the perceived double standard.",
-    "status": "political",
+    "description": "On 16 September 2025 parliament's conflict-of-interest committee fined Kaliňák three times the average monthly wage (EUR 3,912) for not listing his wife's villa in Croatia, on the island of Pag, in his asset declaration. Kaliňák acknowledged leaving it out and said he had done so to protect his children and his family's privacy, that his income covered its value and that he would pay a fine if one was imposed. His lawyer said the omission was not serious enough to amount to a breach of the law. Opposition politicians criticised his justification. In December 2025 the foundation Zastavme korupciu, one of the complainants, reported that the committee's decision was final.",
+    "status": "resolved",
     "confidence_score": 0.8,
     "key_facts": [
-      "September 2025 — fined by parliament's conflict-of-interest committee for omitting the Pag villa from his asset declaration"
+      "16 September 2025 — fined three average monthly wages by parliament's conflict-of-interest committee for omitting his wife's villa on Pag from his asset declaration",
+      "December 2025 — the decision is final; the fine is EUR 3,912"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Robert_Kali%C5%88%C3%A1k"
+      "https://www.teraz.sk/slovensko/kalinakovi-dal-vybor-pokutu-vo-vysk/906525-clanok.html",
+      "https://www.startitup.sk/minister-kalinak-dostal-niekolkotisicovu-pokutu-kauza-nepriznanej-vily-v-chorvatsku-ma-dohru/",
+      "https://www.pravda.sk/spravy/domace/clanok/744664-kalinak-o-zatajenej-vile-riziko-ze-zaplatim-pokutu-tu-je-nevylucil-ze-nehnutelnost-preda-a-kupi-si-druhu"
     ]
   }
 ]

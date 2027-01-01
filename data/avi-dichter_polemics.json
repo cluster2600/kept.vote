@@ -1,18 +1,23 @@
 [
   {
     "id": "avi-dichter-pol-gaza-displacement-2023",
-    "title": "Endorsement of forced displacement in northern Gaza interview (2023)",
+    "title": "'Gaza Nakba 2023' remark on the evacuation of northern Gaza (2023)",
     "period": "2023-11",
     "category": "Gaza war remarks",
-    "description": "During a Channel 12 interview in November 2023, Agriculture Minister Dichter endorsed the forced displacement of civilians from the northern Gaza Strip while discussing the Gaza war, comparing suggested images of displacement to the 1948 Nakba. In November 2012, during Operation Pillar of Defense, he had similarly said Israel must carry out a 'reformatting of Gaza' as in Judea and Samaria during Operation Defensive Shield.",
+    "description": "In a Channel 12 interview on 11 November 2023, Agriculture Minister Dichter was asked whether images of northern Gaza residents evacuating south on the Israeli army's orders were comparable to images of the 1948 Nakba. He answered 'We are now rolling out the Gaza Nakba', saying that a war could not be waged 'with masses between the tanks and the soldiers', and when asked again said 'Gaza Nakba 2023. That's how it'll end.' Asked whether Gaza City residents would be allowed to return, he said he did not know how it would end up. The remark drew widespread backlash. The next day Prime Minister Netanyahu told ministers to be careful with their public statements, and a senior Israeli official later told NBC News that 'Israel has no such policy'. South Africa's application to the ICJ of December 2023, which accuses Israel of genocide, lists the remark among what it describes as expressions of genocidal intent. On 11 November 2012, as Home Front Defense Minister and three days before Operation Pillar of Defense, Dichter had said Israel must carry out a 'reformatting of Gaza', as in Judea and Samaria during Operation Defensive Shield.",
     "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
-      "November 2012 — 'reformatting of Gaza' remark during Operation Pillar of Defense",
-      "November 2023 — Channel 12 interview endorses forced displacement of northern Gaza civilians"
+      "11 November 2012 — 'reformatting of Gaza' remark, three days before Operation Pillar of Defense",
+      "11 November 2023 — says on Channel 12 'We are now rolling out the Gaza Nakba' when asked about the evacuation of northern Gaza",
+      "12 November 2023 — Netanyahu tells ministers to be careful with public statements"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Avi_Dichter"
+      "https://www.haaretz.com/israel-news/2023-11-12/ty-article/israeli-security-cabinet-member-calls-north-gaza-evacuation-nakba-2023/0000018b-c2be-dea2-a9bf-d2be7b670000",
+      "https://www.nbcnews.com/news/world/gaza-nakba-israels-far-right-palestinian-fears-hamas-war-rcna123909",
+      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-772923",
+      "https://www.ynetnews.com/articles/0,7340,L-4304074,00.html",
+      "https://www.icj-cij.org/node/203394"
     ]
   }
 ]

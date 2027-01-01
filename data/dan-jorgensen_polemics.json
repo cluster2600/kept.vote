@@ -4,31 +4,33 @@
     "title": "Formal parliamentary criticism ('nose') for delaying biofuel negotiations",
     "period": "2020-06",
     "category": "Parliamentary oversight",
-    "description": "In June 2020 Jørgensen received a 'nose' (næse), a formal criticism voted by a majority in the Folketing, for delaying negotiations with other political parties on biofuels.",
+    "description": "In June 2020 Jørgensen received a 'nose' (næse), a formal criticism from a majority in the Folketing, made up of the opposition parties and the Social Liberals (Radikale Venstre), a support party of his government, for not having called negotiations on the biofuel blending requirement. The government's two other support parties did not join the criticism. In February a majority including the Social Democrats had decided that the talks should open before the summer recess. Jørgensen said they had been postponed because of the coronavirus crisis, and shortly before the committee hearing he invited the parties to a first meeting the next morning.",
     "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
       "June 2020 — Folketing majority issues formal criticism of the climate minister over delayed biofuel negotiations"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+      "https://www.dr.dk/nyheder/politik/dan-joergensen-faar-naese-klima-noel-ministeren-har-ikke-taget-folketinget-serioest"
     ]
   },
   {
     "id": "dan-jorgensen-pol-gas-pipeline",
     "title": "Criticism over continued fossil fuel infrastructure build-out (gas pipeline)",
-    "period": "2019-2022",
+    "period": "2020-2021",
     "category": "Climate policy",
-    "description": "Despite Denmark's green-transition agreements, Jørgensen was criticised for allowing companies to continue building fossil fuel infrastructure, including a 115 km natural gas pipeline costing about $113 million. In a formal answer to parliament he confirmed the pipeline would not reduce carbon emissions in the short term nor add jobs in Denmark. Critics, including the National Climate Council, argued the pace of emissions reductions was not fast enough.",
+    "description": "In February 2021 the government decided to build a 115 km gas pipeline from southern Zealand to Falster and Lolland, to be built by the state-owned operator Energinet at a price of 792 million kroner and to carry mainly natural gas at first, notably for the area's sugar factories. Local councillors of the Red-Green Alliance (Enhedslisten) criticised it as a fossil solution and called for electrification; the two local mayors and the producer Nordic Sugar welcomed it. In November 2020 the engineering news outlet Ingeniøren had reported that, according to an answer by Jørgensen, then climate minister, such a pipeline would bring no direct CO2 saving; Energinet stood by its own way of calculating. When the project was announced, Jørgensen said the end goal was a 100% green solution with biogas. Separately, in its 2021 status report the Danish Council on Climate Change (Klimarådet) said the government had taken important steps but needed to present more concrete plans for the remaining reductions to reach the 2030 target.",
     "status": "political",
     "confidence_score": 0.75,
     "key_facts": [
-      "Criticised for permitting continued fossil fuel infrastructure such as a 115 km natural gas pipeline",
-      "Confirmed to parliament the pipeline would not cut emissions short-term or add Danish jobs",
-      "National Climate Council called for further political steps to speed reductions"
+      "November 2020 — Ingeniøren reports an answer by Jørgensen that the pipeline would bring no direct CO2 saving",
+      "February 2021 — government decides to build the 115 km pipeline, criticised locally as a fossil solution; Jørgensen says the end goal is a 100% green solution with biogas",
+      "2021 — Council on Climate Change says more concrete plans are needed to reach the 2030 target"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Dan_J%C3%B8rgensen"
+      "https://www.tv2east.dk/guldborgsund/naturgasloesning-til-sukkerfabrikker-moeder-kritik-er-naturgas-pludselig-blevet-groen-energi",
+      "https://ing.dk/artikel/minister-korrekser-energinet-co2-reduktioner-ved-en-gasledning-maa-ikke-medregnes",
+      "https://klimaraadet.dk/da/rapport/statusrapport-2021"
     ]
   }
 ]

@@ -2,31 +2,34 @@
   {
     "id": "denisa-sakova-pol-expat-voting-2020",
     "title": "Criticism of expatriate voting ahead of 2020 election (2020)",
-    "period": "2020",
+    "period": "2020-02",
     "category": "Elections / voting rights",
-    "description": "Before the 2020 Slovak parliamentary election, Interior Minister Saková criticised the participation of Slovaks living abroad, sparking fears that she might use her office to complicate voting from abroad.",
+    "description": "On 8 February 2020, before the Slovak parliamentary election, a recording of part of a speech by Interior Minister Saková, then a Smer-SD candidate, appeared online. In it she spoke of about 60,000 people living abroad who had asked to vote by post and said 'let us not allow such people, who live abroad all the time and who learn about the image of Slovakia…'; the published clip broke off before the end of the sentence. In a reply to Aktuality.sk she said that in her view most people who wanted to vote from abroad were mobilised by the opposition, and that as a candidate she wanted to mobilise her party's voters in the regions. The initiative Srdcom doma asked her to explain whom she was calling on to prevent what, and politicians of Za ľudí and Progressive Slovakia questioned whether her ministry would handle the votes from abroad fairly.",
     "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
-      "February 2020 — criticises participation of Slovaks living abroad in the election, sparking fears of official obstruction"
+      "8 February 2020 — recording appears in which Saková warns about postal voters living abroad",
+      "Saková replied that most of them were, in her view, mobilised by the opposition",
+      "Srdcom doma, Za ľudí and Progressive Slovakia questioned the ministry's impartiality"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Denisa_Sakov%C3%A1"
+      "https://www.aktuality.sk/clanok/762708/volby-2020-sakova-brojila-proti-volicom-zo-zahranicia-su-vraj-mobilizovani-opoziciou/"
     ]
   },
   {
     "id": "denisa-sakova-pol-ukraine-2022",
-    "title": "Remarks questioning Ukraine's ability to retake occupied territory (2022)",
-    "period": "2022-10",
+    "title": "Remarks on Ukraine's occupied territory and peace talks (2023)",
+    "period": "2023-10",
     "category": "Foreign policy / Russian invasion of Ukraine",
-    "description": "In October 2022 Slovak press reported that Saková, then a Hlas MP, questioned Ukraine's ability to retake occupied territory; she claimed Ukraine should give up territory to end the Russian invasion.",
+    "description": "In an interview with Czech Television the day after the 2023 Slovak parliamentary election, reported on 2 October 2023, Saková, a former interior minister just elected for Hlas, said that Ukraine's territorial integrity as it was before 2014 would probably not be preserved and that peace negotiations should begin. Aktuality.sk reported that, in her view, talks could not succeed without Ukraine giving up part of the territory Russia occupies. Asked whether she could imagine someone forcing Slovakia to give up land, she said she did not want to force anyone into anything and saw giving up territory as a hypothetical third or fourth step. She also recalled that her side had been against the illegal annexation of Crimea in 2014.",
     "status": "political",
     "confidence_score": 0.75,
     "key_facts": [
-      "2 October 2022 — press reports Saková questioning Ukraine's ability to recover occupied territory and urging territorial concessions to end the invasion"
+      "2 October 2023 — press reports Saková saying that Ukraine's pre-2014 territorial integrity would probably not be preserved and that peace talks should begin",
+      "In the same interview she said she did not want to force anyone into anything and called giving up territory a hypothetical later step"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Denisa_Sakov%C3%A1"
+      "https://www.aktuality.sk/clanok/kNJhRkG/denisa-sakova-z-hlasu-spochybnuje-schopnost-ukrajiny-dobyt-okupovane-uzemie/"
     ]
   }
 ]

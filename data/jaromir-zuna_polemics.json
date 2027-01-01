@@ -2,17 +2,19 @@
   {
     "id": "jaromir-zuna-pol-ksc-past-2025",
     "title": "Scrutiny of Communist Party past after ministerial nomination (2025)",
-    "period": "2025-11",
+    "period": "2025-11 to 2026-02",
     "category": "Communist-era past",
-    "description": "Following his nomination as defence minister in November 2025, Zůna's past was scrutinised in Czech media: he had been a Communist Party of Czechoslovakia (KSČ) candidate member from December 1979 and a member from December 1981 to 1989, serving as a political-affairs deputy commander among students, and had reportedly wished to work in communist intelligence. He is the son of a Czechoslovak People's Army officer whose unit was largely dismissed after August 1968.",
+    "description": "After his nomination as defence minister in November 2025, Zůna's past was scrutinised in Czech media. Party files cited by Aktuálně.cz show that he became a candidate member of the Communist Party of Czechoslovakia (KSČ) in December 1979 and a member in December 1981, and that he served as deputy commander for political affairs among the students of his year at military college. In early 2026 the same outlet published files from 1988 showing that he had expressed interest in joining an intelligence course of the army's general staff; it said the archives do not mention that he ever joined it. Zůna said the political post was a rotating one that students had to take. Asked about the intelligence files, he called the idea confused and said that 'the world worked differently then': had it been as the reporter described, he would not have passed the later vetting and security clearance.",
     "status": "political",
     "confidence_score": 0.75,
     "key_facts": [
-      "December 1979/1981 — KSČ candidate then member (to 1989), political-affairs deputy among military students",
-      "November 2025 — media scrutiny of his communist-era past and reported intelligence ambitions as defence minister-designate"
+      "December 1979/1981 — KSČ candidate then member, political-affairs deputy among military students",
+      "November 2025 to early 2026 — media scrutiny of his communist-era past and of his 1988 interest in a military intelligence course, which the archives do not show him joining",
+      "He said the political post was a rotating one and that he later passed vetting and security clearance"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Jarom%C3%ADr_Z%C5%AFna"
+      "https://zpravy.aktualne.cz/domaci/soudruh-zuna-je-velmi-dobre-pripraven-babisuv-ministr-byl-politruk-uz-jako-student/r~aaa293b053ec57d1b262fbdb50832c8d/",
+      "https://zpravy.aktualne.cz/domaci/svet-tehdy-fungoval-jinak-ministr-zuna-se-chystal-na-praci-v-totalitni-rozvedce/r~aaa2912496e09cb24a5ebf3905769863/"
     ]
   }
 ]

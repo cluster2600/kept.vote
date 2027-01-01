@@ -2,9 +2,9 @@
   {
     "id": 1,
     "title": "Speech on Gaza conflict",
-    "period": "21 July 2025",
+    "period": "20 July 2025",
     "category": "political",
-    "description": "In a speech on the eve of the national day, King Philippe described the war in Gaza as a disgrace to humanity and called for an immediate end to the crisis.",
+    "description": "In his address of 20 July 2025, on the eve of the national day, King Philippe described the situation in Gaza as a disgrace for all humanity and supported the UN Secretary-General's call for an immediate end to the crisis. The Forum of Jewish Organisations in Flanders criticised the speech for saying nothing about the attack of October 2023 on Israel and the hostages held in the Gaza Strip since then.",
     "status": "political",
     "confidence_score": 0.95,
     "key_facts": [
@@ -12,10 +12,9 @@
       "He expressed support for the UN Secretary General's call for an immediate end to the crisis."
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
       "https://www.rtbf.be/article/la-situation-a-gaza-est-une-honte-pour-l-humanite-tout-entiere-le-roi-philippe-prononce-un-discours-de-paix-a-la-veille-du-21-juillet-11578419",
-      "https://www.telegraph.co.uk/world-news/2025/07/21/israelis-questioned-war-crimes-idf-flags-belgium-festival/",
-      "https://www.middleeasteye.net/news/two-israeli-soldiers-arrested-belgium-after-war-crimes-complaint-rights-groups"
+      "https://www.middleeasteye.net/news/two-israeli-soldiers-arrested-belgium-after-war-crimes-complaint-rights-groups",
+      "https://nos.nl/collectie/13959/artikel/2575796-belgische-koning-filip-noemt-situatie-in-gaza-schande-voor-de-mensheid"
     ]
   }
 ]

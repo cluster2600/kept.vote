@@ -2,33 +2,44 @@
   {
     "id": "amichai-chikli-pol-yamina-defection-2021",
     "title": "Voted against own coalition; declared a 'retiree' by Knesset committee (2021–2022)",
-    "period": "2021-06 to 2022-04",
+    "period": "2021-06 to 2022-10",
     "category": "Parliamentary conduct",
-    "description": "Chikli was the only Yamina MK to vote against the Bennett–Lapid coalition's investiture on 13 June 2021, and in July 2021 his vote against the Citizenship and Entry into Israel Law caused its failure in a 59–59 tie. He voted against his party 754 times in total, regularly assisting the opposition. On 25 April 2022 a Knesset committee voted 7–0 to declare him a 'retiree' (only the third MK so declared, meaning he could run again only for a new party), after which he moved to Likud.",
+    "description": "Chikli was the only Yamina MK to vote against the Bennett–Lapid coalition's investiture on 13 June 2021. In July 2021 he cast the deciding vote against extending the Citizenship and Entry into Israel Law, which failed in a 59–59 tie as two MKs of the coalition party Ra'am abstained; the Knesset passed the law in March 2022 with opposition support. On 25 April 2022 a Knesset committee voted 7–0, at Yamina's request, to declare him a 'retiree' (only the third MK so declared), which barred him from running with an existing party unless he resigned. Minister Matan Kahana told the committee that Chikli had voted 754 times against the party's position; Chikli told the Jerusalem Post that 'the person who defected for the most senior post in the state is not me but Naftali Bennett', the prime minister. Chikli resigned from the Knesset in July 2022 and was given a place on the Likud list. The chair of the Central Election Committee disqualified him on 28 September 2022, and in October 2022 the Supreme Court overturned that decision by 8 to 1 and allowed him to run.",
     "status": "political",
     "confidence_score": 0.85,
     "key_facts": [
       "13 June 2021 — sole Yamina MK to vote against his coalition's formation",
-      "July 2021 — Citizenship Law fails 59–59 on his vote; 754 votes against his party overall",
-      "25 April 2022 — declared a Knesset 'retiree' by 7–0 committee vote"
+      "July 2021 — extension of the Citizenship Law fails 59–59 after his vote against and two Ra'am abstentions; the law is passed in March 2022",
+      "25 April 2022 — declared a Knesset 'retiree' by 7–0 committee vote; Yamina counts 754 votes against the party's position",
+      "October 2022 — Supreme Court overturns his disqualification and allows him to run on the Likud list"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Amichai_Chikli"
+      "https://en.wikipedia.org/wiki/Amichai_Chikli",
+      "https://www.ynet.co.il/articles/0,7340,L-59612260,00.html",
+      "https://www.ynet.co.il/articles/0,7340,L-60920670,00.html",
+      "https://www.ynet.co.il/articles/0,7340,L-61141680,00.html",
+      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-708384",
+      "https://www.jpost.com/breaking-news/article-718373",
+      "https://www.ynet.co.il/articles/0,7340,L-62022960,00.html"
     ]
   },
   {
     "id": "amichai-chikli-pol-hostage-deal-2025",
-    "title": "Vowed to resign over Israel–Hamas hostage deal (January 2025)",
-    "period": "2025-01-16",
+    "title": "Conditional threat to resign over the Israel–Hamas hostage deal (January 2025)",
+    "period": "2025-01",
     "category": "Gaza war / government coalition",
-    "description": "On 16 January 2025 Chikli vowed to resign from the government over a deal between Israel and Hamas to end the hostage crisis, insisting Israel maintain a presence on the Philadelphi Corridor on the Gaza–Egypt border or return to fight to achieve the war's goals.",
+    "description": "On 16 January 2025 Chikli said he would resign as a minister if the deal between Israel and Hamas on the release of hostages led to an Israeli withdrawal from the Philadelphi Corridor on the Gaza–Egypt border before the war's goals were achieved, or if Israel did not return to fighting to complete those goals. The Jerusalem Post called him the first Likud minister to threaten to resign over the deal. He voted against the deal, which the government approved on 18 January 2025 by 24 votes to 8. He was still Diaspora Affairs Minister in November 2026.",
     "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
-      "16 January 2025 — vows to resign over the Israel–Hamas hostage deal, insisting on retention of the Philadelphi Corridor"
+      "16 January 2025 — says he will resign if Israel withdraws from the Philadelphi Corridor before achieving the war's goals or does not return to fighting",
+      "18 January 2025 — votes against the deal, which the government approves by 24 votes to 8",
+      "November 2026 — still in office as Diaspora Affairs Minister"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Amichai_Chikli"
+      "https://www.jpost.com/israel-news/article-837897",
+      "https://www.jpost.com/israel-news/article-914492",
+      "https://www.jpost.com/breaking-news/article-838033"
     ]
   }
 ]

@@ -145,7 +145,7 @@
     "period": "2010s–present",
     "category": "ideological_controversy",
     "description": "Zemmour is one of France's most prominent promoters of Renaud Camus's 'great replacement' theory — the claim that the native French/European population is being deliberately replaced by non-European, largely Muslim immigration. It is widely characterised by scholars and mainstream media as a conspiracy theory without demographic basis, and was a central narrative of his 2022 campaign. There is no standalone criminal conviction for using the phrase itself; advocacy of the theory is political speech, while specific phrasings led to the separate hate-speech cases above.",
-    "status": "ongoing",
+    "status": "political",
     "confidence_score": 0.95,
     "key_facts": [
       "Central theme of his books and 2022 campaign",
@@ -154,7 +154,8 @@
       "Distinct from the specific remarks that produced hate-speech convictions"
     ],
     "source_url": [
-      "https://www.publicsenat.fr/actualites/non-classe/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme"
+      "https://www.publicsenat.fr/actualites/non-classe/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme",
+      "https://www.lalibre.be/international/europe/elections-france/2022/04/06/presidentielle-comment-zemmour-a-decroche-dans-les-sondages-2AMBHI35RJHMLDMM4B4LWMXSQQ/"
     ]
   },
   {
@@ -162,16 +163,17 @@
     "title": "Historical thesis that Vichy/Pétain 'saved' French Jews",
     "period": "2014–present",
     "category": "ideological_controversy",
-    "description": "The claim that Pétain's Vichy regime protected French Jews while sacrificing foreign Jews is a recurring Zemmour thesis (notably in 'Le Suicide français', 2014). Historians, including Jacques Sémelin, and the academic consensus reject it: Jewish survival in France happened despite Vichy, which enacted antisemitic laws and actively deported foreign Jews. The on-air version of this thesis (Oct 2019) became the criminal case 'conviction-2019-petain-contestation'.",
-    "status": "ongoing",
+    "description": "The claim that Pétain's Vichy regime protected French Jews while sacrificing foreign Jews is a recurring Zemmour thesis (notably in 'Le Suicide français', 2014). Historians, including Jacques Sémelin, and the academic consensus reject it: Jewish survival in France happened despite Vichy, which enacted antisemitic laws and actively deported foreign Jews. The on-air version of this thesis (Oct 2019) became the criminal case 'conviction-2019-petain-contestation': he was acquitted at first instance and on appeal, the Cour de cassation overturned the acquittal, he was convicted in April 2025, and the conviction became final when the Cour de cassation rejected his appeal on 24 November 2026.",
+    "status": "political",
     "confidence_score": 0.93,
     "key_facts": [
       "Thesis in 'Le Suicide français' (2014)",
       "Rejected by historians (e.g. Jacques Sémelin) and academic consensus",
-      "The 2019 broadcast version led to a criminal conviction on appeal (2025)"
+      "The 2019 broadcast version led to a criminal conviction on appeal (April 2025), final since 24 November 2026"
     ],
     "source_url": [
-      "https://www.publicsenat.fr/actualites/societe/propos-de-zemmour-sur-petain-si-tant-de-juifs-ont-survecu-a-loccupation-ce-nest-pas-grace-au-regime-de-vichy-rappelle-lhistorien-jacques-semelin"
+      "https://www.publicsenat.fr/actualites/societe/propos-de-zemmour-sur-petain-si-tant-de-juifs-ont-survecu-a-loccupation-ce-nest-pas-grace-au-regime-de-vichy-rappelle-lhistorien-jacques-semelin",
+      "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite-apres-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_8297988.html"
     ]
   },
   {
@@ -198,17 +200,18 @@
     "title": "Controversy over Ukrainian refugees (2022)",
     "period": "2022",
     "category": "political_controversy",
-    "description": "In late February 2022, as Russia invaded Ukraine, Zemmour said welcoming Ukrainian refugees risked 'destabilising France', suggested they should remain in Poland, and distinguished 'European and Christian brothers' from 'African migrants'. The remarks drew cross-party condemnation (including from the RN's Jordan Bardella and from Les Républicains) as inhumane and ideological; he cancelled a scheduled franceinfo appearance amid the backlash. No legal consequence.",
+    "description": "In late February 2022, as Russia invaded Ukraine, Zemmour said welcoming Ukrainian refugees risked 'destabilising France' and suggested they should remain in Poland. The remarks drew cross-party condemnation (including from the RN's Jordan Bardella and from Les Républicains) as inhumane and ideological; he cancelled a scheduled franceinfo appearance amid the backlash. He qualified his remarks, saying of refugees that 'if some arrive, I am not going to send them back', and in March said that Ukrainians with family ties to France should be given visas, while Arab or Muslim immigrants were 'too unlike us' and 'we are closer to Christian Europeans'. No legal consequence.",
     "status": "resolved",
     "confidence_score": 0.9,
     "key_facts": [
       "Late February 2022, during the Russian invasion of Ukraine",
-      "Suggested refugees stay in Poland; drew a Christian/African distinction",
+      "Suggested refugees stay in Poland; in March 2022 accepted visas for Ukrainians with family ties to France",
       "Condemned across the political spectrum; no legal consequence"
     ],
     "source_url": [
       "https://www.franceinfo.fr/politique/eric-zemmour/presidentielle-eric-zemmour-trebuche-sur-l-accueil-des-refugies-ukrainiens_4990370.html",
-      "https://www.europe1.fr/politique/refugies-ukrainiens-les-partis-rn-et-lr-critiquent-zemmour-ideologue-et-inhumain-4097193"
+      "https://www.europe1.fr/politique/refugies-ukrainiens-les-partis-rn-et-lr-critiquent-zemmour-ideologue-et-inhumain-4097193",
+      "https://www.euronews.com/2022/03/09/us-ukraine-crisis-france-refugees"
     ]
   },
   {
@@ -216,17 +219,20 @@
     "title": "Regulatory action against CNews over Zemmour's airtime",
     "period": "2021–2024",
     "category": "regulatory",
-    "description": "On 17 March 2021 the CSA (now Arcom) fined CNews €200,000 over Zemmour's 'Face à l'info' remarks about unaccompanied foreign minors. The regulator also repeatedly intervened over CNews's failure to respect speaking-time pluralism; after a February 2024 Conseil d'État decision (RSF case), Arcom issued CNews a 'mise en garde' in July 2024 regarding 2021. These are regulatory actions against the broadcaster, distinct from Zemmour's own criminal cases; per reporting, Arcom has not formally sanctioned CNews specifically for internal pluralism breaches.",
+    "description": "On 17 March 2021 the CSA (now Arcom) fined CNews €200,000 over Zemmour's 'Face à l'info' remarks about unaccompanied foreign minors; the Conseil d'État dismissed the appeals of CNews and of Zemmour on 12 July 2022. The regulator also repeatedly intervened over CNews's failure to respect speaking-time pluralism; after a February 2024 Conseil d'État decision (RSF case), Arcom issued CNews a 'mise en garde' in July 2024 regarding 2021. These are regulatory actions against the broadcaster, distinct from Zemmour's own criminal cases; as of December 2025, per reporting, Arcom had never sanctioned CNews for breaching the pluralism rules. On 15 June 2026 it announced a formal notice (mise en demeure) to CNews on pluralism, based on programmes of March 2025; a formal notice precedes any sanction, and Arcom's statement does not mention Zemmour. CNews contested the findings and announced an appeal to the Conseil d'État.",
     "status": "resolved",
     "confidence_score": 0.85,
     "key_facts": [
-      "CSA fined CNews €200,000 on 17 March 2021 (minors remarks)",
-      "July 2024: Arcom 'mise en garde' to CNews on 2021 pluralism, after Conseil d'État ruling",
+      "CSA fined CNews €200,000 on 17 March 2021 (minors remarks); appeals dismissed by the Conseil d'État on 12 July 2022",
+      "July 2024: Arcom 'mise en garde' to CNews on 2021 pluralism, after Conseil d'État ruling. Later, in June 2026: formal notice on March 2025 programmes, contested by CNews; Arcom's statement does not mention Zemmour",
       "Regulatory action on the broadcaster, not on Zemmour personally"
     ],
     "source_url": [
       "https://www.franceinfo.fr/economie/medias/l-arcom-adresse-une-mise-en-garde-a-cnews-au-sujet-du-pluralisme-sur-son-antenne-apres-une-decision-du-conseil-d-etat_6698478.html",
-      "https://theconversation.com/pourquoi-larcom-na-jamais-sanctionne-cnews-pour-manquement-au-pluralisme-271139"
+      "https://theconversation.com/pourquoi-larcom-na-jamais-sanctionne-cnews-pour-manquement-au-pluralisme-271139",
+      "https://www.franceinfo.fr/politique/eric-zemmour/le-conseil-d-etat-confirme-une-amende-de-200-000-euros-infligee-a-cnews-apres-des-propos-d-eric-zemmour_5254564.html",
+      "https://www.arcom.fr/en/press/plurality-thought-and-opinion-formal-notice-served-cnews",
+      "https://www.leclubdesjuristes.com/en-bref/larcom-met-en-demeure-cnews-de-respecter-le-pluralisme-16392/"
     ]
   },
   {

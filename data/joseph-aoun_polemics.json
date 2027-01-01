@@ -17,19 +17,25 @@
   },
   {
     "id": "joseph-aoun-pol-disarmament-2026-war",
-    "title": "State monopoly on arms drive and condemnation of Hezbollah's March 2026 attacks",
+    "title": "State monopoly on arms drive and response to the March 2026 attacks",
     "period": "2025-2026",
     "category": "Security / foreign policy",
-    "description": "Aoun aimed to make 2025 the year of a state monopoly on arms, tasking the Lebanese Army with confiscating weapons and dismantling unauthorised facilities in the south under the post-2024 ceasefire, and emphasised direct talks with Hezbollah on transferring weapons to state control contingent on Israeli withdrawal. When Hezbollah attacked Israel on 2 March 2026 — triggering Israeli strikes and the 2026 Lebanon war — he condemned the attacks, stated a cabinet decision gives the Lebanese state sole authority over war and peace, and tasked the army and security forces with enforcing it nationwide. In a June 2026 CNN interview he said he would do whatever it takes to stop Iran using Lebanon as a bargaining chip: 'It's not your country, it's our country.'",
+    "description": "Aoun aimed to make 2025 the year of a state monopoly on arms, tasking the Lebanese Army with confiscating weapons and dismantling unauthorised facilities in the south under the post-2024 ceasefire, and emphasised direct talks with Hezbollah on transferring weapons to state control contingent on Israeli withdrawal. When Hezbollah attacked Israel on 2 March 2026 — triggering Israeli strikes and the 2026 Lebanon war — he condemned the Israeli strikes and said the rocket fire from Lebanese soil targeted the state's efforts to keep the country out of the war. The same day Prime Minister Nawaf Salam announced a ban on Hezbollah's military activities, which Hezbollah called unjustified; Aoun later said that the decision gives the state sole authority over war and peace and that the army and security forces are to enforce it. In a June 2026 CNN interview he accused Iran of using Lebanon as a bargaining chip ('It's not your country, it's our country'), which Iran's foreign minister Abbas Araghchi rejected, and said he would do 'whatever it takes' to save his country from conflict. In December 2026 Hezbollah supporters protested for weeks after the cabinet referred a seizure of Hezbollah explosives to the Judicial Council. Hezbollah alleged that the authorities were 'under American tutelage'; Aoun said there was 'no going back' on the decision and that he had never acted on instructions from any foreign party.",
     "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
       "2025 — army tasked with confiscating weapons and dismantling unauthorised facilities in southern Lebanon",
-      "2 March 2026 — condemns Hezbollah's attacks on Israel; cabinet asserts sole state authority over war and peace",
-      "June 2026 — tells CNN Lebanon is 'not your country, it's our country' addressing Iran's IRGC"
+      "2 March 2026 — condemns the Israeli strikes and criticises the rocket fire from Lebanon; Prime Minister Salam announces a ban on Hezbollah's military activities",
+      "June 2026 — tells CNN, addressing Iran's IRGC: 'It's not your country, it's our country'",
+      "December 2026 — signs the decree referring the Hezbollah explosives case to the Judicial Council; Hezbollah supporters protest for weeks"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Joseph_Aoun"
+      "https://en.wikipedia.org/wiki/Joseph_Aoun",
+      "https://www.anews.com.tr/world/2026/03/02/lebanese-president-condemns-israeli-strikes-warns-against-being-drawn-into-conflict",
+      "https://www.aljazeera.com/news/2026/3/2/lebanese-pm-nawaf-salam-announces-ban-on-hezbollah-military-activities",
+      "https://www.cnn.com/2026/06/05/middleeast/lebanon-israel-hezbollah-peace-intl",
+      "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
+      "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office"
     ]
   }
 ]

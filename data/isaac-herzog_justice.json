@@ -1,21 +1,22 @@
 [
   {
     "id": "isaac-herzog-jus-amutot-barak-1999",
-    "case": "'Amutot Barak' party-funding investigation (1999) — case closed",
-    "period": "1999",
+    "case": "'Amutot Barak' party-funding investigation (1999 election campaign) — case closed in 2003",
+    "period": "2000-2003",
     "type": "Party-funding law investigation",
-    "description": "In 1999 Herzog was investigated in the 'Amutot Barak' scandal, involving allegations that the party-funding law had been violated in connection with organisations supporting Ehud Barak. He maintained his right to silence, and the Attorney General closed the case against him due to lack of evidence.",
-    "status": "dismissed",
-    "outcome": "Case closed by the Attorney General for lack of evidence; no charge was brought.",
+    "description": "Herzog was investigated in the 'Amutot Barak' affair, over suspicions that non-profit associations supporting Ehud Barak's 1999 election campaign had broken the party-funding law. First questioned by police on 6 December 2000, when he was cabinet secretary, he declined to answer the investigators' questions, arguing that an earlier legal opinion of the Attorney General meant such funding was not an offence. At the end of the investigation the police recommended indicting him and three other Barak aides. On 22 October 2003 Attorney General Elyakim Rubinstein closed the case against him for lack of evidence. Herzog said the public now knew what he had argued all along, that he had committed no offence.",
+    "status": "no_charges",
+    "outcome": "Case closed by the Attorney General on 22 October 2003 for lack of evidence; no charge was brought.",
     "court": "Attorney General of Israel (investigation closed without charge)",
     "presumption_note": "Herzog was investigated but never charged; the Attorney General closed the case for lack of evidence, and he is presumed innocent of the allegations.",
     "key_facts": [
-      "1999 — investigated over alleged party-funding violations in the 'Amutot Barak' affair",
-      "Maintained silence during investigation",
-      "Attorney General closed the case for lack of evidence"
+      "6 December 2000 — first questioned by police over the financing of associations that supported Ehud Barak's 1999 campaign; he used his right to silence",
+      "The police recommended indicting Herzog and three other Barak aides",
+      "22 October 2003 — Attorney General closes the case against Herzog for lack of evidence; Herzog says he committed no offence"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Isaac_Herzog"
+      "https://www.ynet.co.il/articles/0,7340,L-2801996,00.html",
+      "https://www.globes.co.il/news/article.aspx?did=455553"
     ]
   }
 ]

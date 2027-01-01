@@ -1,17 +1,20 @@
 [
   {
     "id": "owen-bonnici-pol-galizia-protesters-2020",
-    "title": "Constitutional Court ruling on rights of Caruana Galizia justice protesters (2020)",
+    "title": "Court ruling on freedom of expression of Caruana Galizia justice protesters (2020)",
     "period": "2020-01-30",
     "category": "Human rights / rule of law",
-    "description": "On 30 January 2020 the Constitutional Court of Malta ruled that Minister of Justice Bonnici had breached the human rights of protesters seeking justice for Daphne Caruana Galizia, following the clearing at the foot of the Great Siege Monument throughout the evenings of 2018 and 2019.",
-    "status": "political",
+    "description": "On 30 January 2020 the First Hall of the Civil Court of Malta, in its constitutional jurisdiction, ruled in a case brought by activist Manuel Delia that the orders given by Bonnici as justice minister to clear candles, flowers and messages from the protest memorial to Daphne Caruana Galizia at the Great Siege Monument in Valletta had breached protesters' freedom of expression. The authorities had argued that the items were rubbish and that the monument needed restoration; the court rejected this. It ordered the State to pay Delia EUR 1,000. The government did not appeal. Bonnici, by then education minister, did not resign; he said the judgment showed that the courts decide independently of the executive.",
+    "status": "judicial",
     "confidence_score": 0.85,
     "key_facts": [
-      "30 January 2020 — Constitutional Court rules Bonnici, as justice minister, breached protesters' human rights over the 2018-2019 Great Siege Monument clearings"
+      "30 January 2020 — First Hall of the Civil Court (constitutional jurisdiction) rules that Bonnici's orders as justice minister breached protesters' freedom of expression",
+      "State ordered to pay EUR 1,000 to the plaintiff; the government did not appeal"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Owen_Bonnici"
+      "https://globalfreedomofexpression.columbia.edu/cases/delia-v-minister-for-justice-of-malta-owen-bonnici/",
+      "https://theshiftnews.com/2020/01/30/justice-ministers-orders-to-clear-protest-memorial-a-breach-of-freedom-of-expression/",
+      "https://theshiftnews.com/2020/02/03/owen-bonnici-refuses-to-budge-as-calls-for-his-resignation-increase/"
     ]
   }
 ]

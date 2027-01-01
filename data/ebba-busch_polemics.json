@@ -1,34 +1,39 @@
 [
   {
     "id": "ebba-busch-pol-israel-2025",
-    "title": "Statement that Israel was 'doing the entire world a service' in Gaza",
-    "period": "2025-08",
+    "title": "Statement that Israel was 'doing the entire world a service' by trying to neutralise Hamas",
+    "period": "2025-08 to 2026-06",
     "category": "Foreign policy",
-    "description": "In August 2025, commenting on Israel's war in Gaza, Busch said that 'Israel is doing the entire world a service in trying to neutralize Hamas and in trying to disband Hamas,' according to Aftonbladet (5 August 2025). The remarks drew international coverage and criticism.",
+    "description": "In August 2025, commenting on the government's decision to seek a freeze of the EU's trade agreement with Israel, Busch said that 'Israel is doing the entire world a service in trying to neutralize Hamas and in trying to disband Hamas,' according to Aftonbladet (5 August 2025). A Green Party MP reported her to the Riksdag's Committee on the Constitution (TV4, 8 August 2025), saying her statements stood 'in sharp contrast' to the prime minister's statements on Gaza. Busch answered that media and celebrities had cut the quote beyond recognition and that she and the rest of the government fundamentally pursued the same line. In June 2026 the committee found that she had made the statements as party leader and that its review therefore gave no reason for a statement by the committee; it added that every minister, not least one with the title of deputy prime minister, should check against the government's official position before speaking on foreign policy.",
     "status": "political",
     "confidence_score": 0.85,
     "key_facts": [
       "5 August 2025 — Aftonbladet reports Busch's statement on Israel and Hamas in Gaza",
+      "8 August 2025 — TV4 reports that a Green Party MP has reported her to the Committee on the Constitution",
+      "June 2026 — the committee closes its review without a statement: she had spoken as party leader",
       "Statement made while she was Minister for Energy and Deputy Prime Minister, before her move to the Foreign Ministry in December 2026"
     ],
     "source_url": [
       "https://www.aftonbladet.se/nyheter/a/pPq0qW/busch-israel-gora-hela-varlden-en-tjanst",
-      "https://en.wikipedia.org/wiki/Ebba_Busch"
+      "https://www.tv4.se/artikel/7byO0xjxeJOCjQGkx8yoaL/ebba-busch-ku-anmaels",
+      "https://data.riksdagen.se/dokument/HD01KU20",
+      "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/granskningsbetankande_hd01ku20/"
     ]
   },
   {
     "id": "ebba-busch-pol-barbarians-2025",
-    "title": "Calling pro-Palestinian activists 'barbarians' after harassment of a minister",
+    "title": "Saying pro-Palestinian activists were 'behaving like barbarians' after harassment of a minister",
     "period": "2025-09",
     "category": "Foreign policy / public order",
-    "description": "On 10 September 2025, after pro-Palestine activists harassed Civil Defence Minister Carl-Oskar Bohlin in Stockholm, Busch referred to the activists as 'barbarians' on X (Politico Europe, 10 September 2025).",
+    "description": "On 10 September 2025, two days after pro-Palestinian activists followed and shouted at Civil Defence Minister Carl-Oskar Bohlin in Stockholm, Busch wrote on X: 'Activists are now behaving like barbarians when they restrict other people's freedom of speech' (Politico Europe, 10 September 2025). She said she expected the police to act and proposed stronger legislation to protect politicians.",
     "status": "political",
     "confidence_score": 0.75,
     "key_facts": [
-      "10 September 2025 — 'barbarians' post on X following harassment of Minister Carl-Oskar Bohlin by pro-Palestine activists in Stockholm"
+      "10 September 2025 — 'behaving like barbarians' post on X following the harassment on 8 September of Minister Carl-Oskar Bohlin by pro-Palestine activists in Stockholm"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Ebba_Busch"
+      "https://www.politico.eu/article/sweden-minister-ebba-busch-pro-palestinian-protestors-barbarians-harassment-cabinet-member/",
+      "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister"
     ]
   }
 ]

@@ -4,7 +4,7 @@
     "title": "Televised address during the Catalan independence crisis (2017)",
     "period": "2017-10-03",
     "category": "Constitutional crisis",
-    "description": "On 3 October 2017, following the Catalan independence referendum deemed illegal by Spanish authorities, Felipe delivered an unusually strongly worded televised address watched by more than 12 million people, condemning the referendum organisers for acting 'outside the law', accusing them of 'unacceptable disloyalty' and eroding harmony within Catalan society, and ordering the legitimate powers of the State to ensure constitutional order. The PP, PSOE and Ciudadanos applauded his commitment to legality; Unidos Podemos and Catalunya en Comú criticised the speech as paving the way for harsh intervention, and some PSOE leaders were upset he made no call to dialogue. The government then applied Article 155, dismissed the Catalan authorities, dissolved the regional parliament and called elections.",
+    "description": "On 3 October 2017, following the Catalan independence referendum deemed illegal by Spanish authorities, Felipe delivered an unusually strongly worded televised address watched by more than 12 million people, saying that the Catalan authorities had placed themselves outside the law and democracy, accusing them of 'unacceptable disloyalty' and eroding harmony within Catalan society, and saying it was the responsibility of the legitimate powers of the State to ensure constitutional order. The PP, PSOE and Ciudadanos applauded his commitment to legality; Unidos Podemos and Catalunya en Comú criticised the speech as paving the way for harsh intervention, and sources in the PSOE leadership said they missed a call for dialogue. The government then applied Article 155, dismissed the Catalan authorities, dissolved the regional parliament and called elections.",
     "status": "political",
     "confidence_score": 0.85,
     "key_facts": [
@@ -12,7 +12,13 @@
       "Speech watched by more than 12 million people; government then applied Article 155 direct rule"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+      "https://www.theguardian.com/world/2017/oct/03/king-felipe-catalan-authorities-have-scorned-all-spaniards-with-referendum",
+      "https://edition.cnn.com/2017/10/03/europe/catalonia-general-strike-protests-barcelona/index.html",
+      "https://cincodias.elpais.com/cincodias/2017/10/04/companias/1507101961_684758.html",
+      "https://elpais.com/politica/2017/10/03/actualidad/1507060364_044634.html",
+      "https://www.eldiario.es/politica/discurso-rey-enciende-unidos-podemos-comunes_1_3149327.html",
+      "https://www.europapress.es/nacional/noticia-psoe-echa-falta-discurso-rey-llamada-dialogo-20171003213411.html",
+      "https://www.theguardian.com/world/2017/oct/27/spanish-pm-mariano-rajoy-asks-senate-powers-dismiss-catalonia-president"
     ]
   },
   {
@@ -20,15 +26,20 @@
     "title": "Lucum Foundation revelations and renunciation of paternal inheritance (2020)",
     "period": "2020-03",
     "category": "Royal finances",
-    "description": "On 15 March 2020, following The Daily Telegraph's revelation that Felipe appeared as second beneficiary (after his father) of the Lucum Foundation, recipient of a €65 million donation by King Abdullah of Saudi Arabia, the Royal Household stated Felipe would renounce any inheritance from his father and that Juan Carlos would lose his public stipend from the Royal Household budget. The household implied Felipe had known of the foundation and his beneficiary status since April 2019. In April 2022 the Household was placed fully under the Transparency Act with Court of Auditors oversight, and Felipe published his assets (EUR 2.6 million) for the first time.",
+    "description": "On 15 March 2020, following The Daily Telegraph's report that Felipe appeared as second beneficiary (after his father) of the Lucum Foundation, recipient of an alleged $100 million donation from King Abdullah of Saudi Arabia, the Royal Household stated Felipe would renounce any inheritance from his father and that Juan Carlos would lose his public stipend from the Royal Household budget. Under the Spanish Civil Code an inheritance can only be renounced after the death of the person who leaves it. The household said that a law firm had informed Felipe of the alleged designation in a letter of 5 March 2019, that he had had no knowledge of it, and that on 12 April 2019 he had declared before a notary that he would accept no benefit from the foundation. In April 2022 a royal decree reformed the Household's transparency rules and made its accounts subject to audit by the Court of Auditors, and Felipe published his assets (EUR 2.6 million) for the first time.",
     "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
-      "March 2020 — revealed as second beneficiary of Lucum Foundation (€65m Saudi donation); renounces paternal inheritance, father loses public stipend",
-      "April 2022 — Household placed under Transparency Act; king publishes EUR 2.6m assets for first time"
+      "March 2020 — reported as second beneficiary of Lucum Foundation (alleged $100m Saudi donation); renounces paternal inheritance, father loses public stipend",
+      "April 2022 — royal decree makes the Household's accounts subject to Court of Auditors audit; king publishes EUR 2.6m assets for first time"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Felipe_VI_of_Spain"
+      "https://www.eldiario.es/politica/felipe-vi-aparece-beneficiario-offshore_1_1024442.html",
+      "https://www.bbc.com/news/world-europe-51902673",
+      "https://www.abc.es/espana/casa-real/abci-renuncia-herencia-juan-carlos-202003151948_noticia.html",
+      "https://www.eldiario.es/escolar/hijo-padre-intentar-salvar-corona_132_1001700.html",
+      "https://www.eldiario.es/politica/tribunal-cuentas-fiscalizara-casa-real_1_8943610.html",
+      "https://www.euronews.com/2022/04/26/spain-s-king-felipe-vi-unveils-2-6m-assets-amid-push-for-more-transparency"
     ]
   }
 ]

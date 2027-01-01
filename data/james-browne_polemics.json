@@ -1,18 +1,21 @@
 [
   {
     "id": "james-browne-pol-eighth-amendment-2018",
-    "title": "Opposition to repealing the Eighth Amendment (2018)",
-    "period": "2018",
+    "title": "Opposition to repealing the Eighth Amendment (2018) and later position on abortion law",
+    "period": "2018-2026",
     "category": "Abortion referendum",
-    "description": "Browne opposed the repeal of the Eighth Amendment in the 2018 referendum campaign, which removed the constitutional ban on abortion in Ireland. In January 2018 he claimed that repeal would increase abortions involving Down syndrome, a claim that drew press attention during the campaign.",
-    "status": "resolved",
+    "description": "Browne opposed the repeal of the Eighth Amendment in the 2018 referendum campaign, which removed the constitutional ban on abortion in Ireland. In January 2018, as Fianna Fáil's mental health spokesman, he told the Irish Examiner that he was 'against repeal' and 'not in favour of 12 weeks', but that a referendum had to be held. After the vote in May 2018 he was among the Fianna Fáil TDs who told The Irish Times that they would now support the abortion legislation. On 17 June 2026, as Minister for Housing, he voted in a free vote against a Sinn Féin bill to end the three-day wait before an abortion in early pregnancy, which passed second stage in the Dáil by 86 votes to 70.",
+    "status": "political",
     "confidence_score": 0.75,
     "key_facts": [
-      "2018 — opposed repeal of the Eighth Amendment in the referendum campaign",
-      "January 2018 — claim that repeal would increase Down syndrome abortions reported by the Irish Examiner"
+      "January 2018 — tells the Irish Examiner he is against repeal of the Eighth Amendment but that a referendum has to be held",
+      "May 2018 — after the referendum, indicates that he will support the abortion legislation",
+      "17 June 2026 — votes against a bill to end the three-day wait, at second stage"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/James_Browne_(Fianna_F%C3%A1il_politician)"
+      "https://www.irishexaminer.com/news/arid-30822428.html",
+      "https://www.irishtimes.com/news/politics/many-anti-repeal-tds-now-set-to-back-abortion-legislation-1.3510570",
+      "https://www.irishtimes.com/politics/2026/06/17/sinn-fein-bill-on-abortion-services-passes-crucial-dail-vote-with-help-of-ministers/"
     ]
   }
 ]

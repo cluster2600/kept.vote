@@ -2,16 +2,21 @@
   {
     "id": "zakia-khattabi-pol-constitutional-court-2020",
     "title": "Failed Constitutional Court judgeship candidacy (2020)",
-    "period": "2020-01",
+    "period": "2020-01 to 2020-06",
     "category": "Judicial appointment vote",
-    "description": "In January 2020 Khattabi failed to gain sufficient support from Belgian senators to become a judge at the Constitutional Court, receiving only 38 of 60 senators' votes where a two-thirds supermajority was required.",
+    "description": "Ecolo put forward its former co-president Khattabi as a judge at the Constitutional Court, an appointment that needs a two-thirds majority in the Senate. On 17 January 2020 she received 37 and then 38 votes, short of the 40 required. Ecolo proposed her again; on 15 May 2020 she received 28 votes in each of two rounds and withdrew during the voting. The N-VA and Vlaams Belang campaigned against her, citing what they called her 'open-borders activism' and her lack of a law degree; before the May vote the MR president also announced that his party would vote no. Former members of parliament with at least five years in office can be appointed without a law degree, which was her case. After the January vote, Ecolo said that she had all the qualities required and that the court had been 'instrumentalised'. On 12 June 2020 the Senate approved another Ecolo candidate, Thierry Detienne.",
     "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
-      "January 2020 — Constitutional Court candidacy wins 38 of 60 Senate votes, short of the required two-thirds"
+      "17 January 2020 — Constitutional Court candidacy wins 37 then 38 Senate votes, short of the 40 required",
+      "15 May 2020 — proposed again, she receives 28 votes in each of two rounds and withdraws",
+      "12 June 2020 — the Senate approves Thierry Detienne, also of Ecolo"
     ],
     "source_url": [
-      "https://en.wikipedia.org/wiki/Zakia_Khattabi"
+      "https://www.vrt.be/vrtnws/en/2020/01/17/former-co-leader-of-francophone-greens-candidature-for-constitut/",
+      "https://www.rtbf.be/article/1er-vote-au-senat-zakia-khattabi-recalee-a-la-cour-constitutionnelle-10409771",
+      "https://www.vrt.be/vrtnws/nl/2020/05/15/khattabi-senaat/",
+      "https://www.vrt.be/vrtnws/nl/2020/06/12/thierry-detienne-ecolo-verkozen-tot-rechter-grondwettelijk-hof/"
     ]
   }
 ]
