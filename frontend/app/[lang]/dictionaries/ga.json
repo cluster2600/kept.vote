@@ -326,5 +326,10 @@
       "housing": "Tithíocht",
       "society": "Sochaí"
     }
+  },
+  "town": {
+    "title": "Vevey: gealltanais, airgeadas agus vótaí baile",
+    "homeCta": "Féach an sainchomhad",
+    "languages": "Níl an leathanach seo ar fáil ach i mBéarla agus i bhFraincis. Tá an leagan Béarla á léamh agat."
   }
 }

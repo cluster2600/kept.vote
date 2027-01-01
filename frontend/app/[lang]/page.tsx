@@ -122,15 +122,18 @@ export default async function HomePage({ params, searchParams }: Props) {
           </dl>
         )}
 
-        <Link
-          href={localePath(lang, "/elections/france-2027")}
-          className="mt-8 block max-w-2xl rounded-xl border border-blue-200 bg-blue-50 px-5 py-4 transition hover:border-blue-300"
-        >
-          <span className="block font-semibold text-slate-900">{dict.election.title}</span>
-          <span className="mt-0.5 block text-sm font-medium text-blue-700">
-            {dict.election.homeCta} →
-          </span>
-        </Link>
+        <div className="mt-8 grid max-w-4xl gap-4 sm:grid-cols-2">
+          <FeatureCard
+            href={localePath(lang, "/elections/france-2027")}
+            title={dict.election.title}
+            cta={dict.election.homeCta}
+          />
+          <FeatureCard
+            href={localePath(lang, "/cities/vevey")}
+            title={dict.town.title}
+            cta={dict.town.homeCta}
+          />
+        </div>
       </section>
 
       {/* Politicians */}
@@ -172,6 +175,16 @@ export default async function HomePage({ params, searchParams }: Props) {
                         {plural(t.politicianCount, g.politicians.length, lang)}
                       </span>
                     </h3>
+                    {g.code === "CH" && (
+                      <p className="mb-3 text-sm">
+                        <Link
+                          href={localePath(lang, "/cities/vevey")}
+                          className="font-medium text-blue-600 hover:text-blue-700"
+                        >
+                          {dict.town.title} →
+                        </Link>
+                      </p>
+                    )}
                     <ul className="grid gap-4 sm:grid-cols-2">
                       {g.politicians.map((p) => (
                         <li key={p.id}>
@@ -187,6 +200,19 @@ export default async function HomePage({ params, searchParams }: Props) {
         )}
       </section>
     </div>
+  );
+}
+
+/** Link to a special page: an election or a town dossier. */
+function FeatureCard({ href, title, cta }: { href: string; title: string; cta: string }) {
+  return (
+    <Link
+      href={href}
+      className="block rounded-xl border border-blue-200 bg-blue-50 px-5 py-4 transition hover:border-blue-300"
+    >
+      <span className="block font-semibold text-slate-900">{title}</span>
+      <span className="mt-0.5 block text-sm font-medium text-blue-700">{cta} →</span>
+    </Link>
   );
 }
 

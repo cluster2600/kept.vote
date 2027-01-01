@@ -305,5 +305,10 @@
       "housing": "Housing",
       "society": "Society"
     }
+  },
+  "town": {
+    "title": "Vevey: a town's promises, money and votes",
+    "homeCta": "See the dossier",
+    "languages": "This page is available in English and French only. You are reading the English version."
   }
 }

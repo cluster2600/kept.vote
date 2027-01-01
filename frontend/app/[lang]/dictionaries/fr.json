@@ -312,5 +312,10 @@
       "housing": "Logement",
       "society": "Société"
     }
+  },
+  "town": {
+    "title": "Vevey : promesses, finances et votations d'une ville",
+    "homeCta": "Voir le dossier",
+    "languages": "Cette page existe en français et en anglais."
   }
 }
