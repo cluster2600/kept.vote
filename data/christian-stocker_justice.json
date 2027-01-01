@@ -20,20 +20,24 @@
   },
   {
     "id": "christian-stocker-jus-wn-council-housing-complaint",
-    "case": "Complaint over the billing of Wiener Neustadt council flats (from 2015)",
-    "period": "2015 –",
+    "case": "Complaint over the billing of Wiener Neustadt council flats (2015–2018)",
+    "period": "2015 – 2018",
     "type": "criminal complaint filed by Stocker and Michael Schnedlitz (Stocker as complainant)",
-    "description": "According to profil, a few months after the ÖVP and FPÖ took over the Wiener Neustadt city government in 2015, vice-mayor Stocker (ÖVP) and FPÖ city politician Michael Schnedlitz reported irregularities in the billing of municipal flats dating from the period of SPÖ rule. They filed a criminal complaint; the public prosecutor investigated and brought charges.",
+    "description": "In May 2015, a few months after the ÖVP and FPÖ took over the Wiener Neustadt city government, vice-mayor Stocker (ÖVP) and FPÖ city councillor Michael Schnedlitz said at a press conference that tenants of municipal flats had apparently for years been given incorrect certificates for the tax office and the provincial housing-subsidy office, and that they had submitted a statement of facts (Sachverhaltsdarstellung) to the public prosecutor (MeinBezirk). The matter dated from the period of SPÖ rule; the public prosecutor investigated and brought charges (profil).",
     "status": "other",
-    "outcome": "According to profil (January 2025), the case ended with a diversion, a settlement without a finding of guilt. The names of the accused and the court were not given in the report consulted.",
-    "court": "Public prosecutor's office and criminal court competent for Wiener Neustadt (not named in the report consulted)",
+    "outcome": "According to a July 2018 question in the Lower Austrian parliament, three accused were granted a diversion, a settlement without a finding of guilt, against payments of €5,500 to €20,000, and the public prosecutor reserved the right to appeal. No source that names the case reports what happened between 2018 and its end. profil reported in January 2025 that the case had ended with a diversion.",
+    "court": "Landesgericht Wiener Neustadt (Wiener Neustadt Regional Court)",
     "presumption_note": "Stocker was a complainant, not an accused. A diversion is not a conviction: the persons concerned are not considered guilty and remain presumed innocent.",
     "key_facts": [
-      "Complaint filed jointly by Stocker and Schnedlitz after the 2015 change of city government (profil)",
-      "Charges were brought; the case ended with a diversion (profil)"
+      "May 2015: Stocker and Schnedlitz announced the submission to the public prosecutor (MeinBezirk)",
+      "July 2018: diversion for three accused, with payments of €5,500 to €20,000 (question in the Lower Austrian parliament)",
+      "The case ended with a diversion (profil, January 2025)"
     ],
     "source_url": [
-      "https://www.profil.at/die-schwarz-blaupause-wiener-neustadt/402996827"
+      "https://www.profil.at/die-schwarz-blaupause-wiener-neustadt/402996827",
+      "https://www.meinbezirk.at/wiener-neustadt/c-politik/ungereimtheiten-bei-bestaetigungen-fuer-gemeindewohnungen_a1353306",
+      "https://noe-landtag.gv.at/fileadmin/gegenstaende/19/03/313/313A.pdf",
+      "https://noe-landtag.gv.at/fileadmin/gegenstaende/19/03/313/313B.pdf"
     ]
   }
 ]

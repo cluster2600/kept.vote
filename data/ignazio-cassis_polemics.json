@@ -4,54 +4,96 @@
     "title": "Membership of gun-rights lobby ProTell before election",
     "period": "2017",
     "category": "lobbying / conflict of interest",
-    "description": "Nine days before his Federal Council election, Cassis addressed the gun-rights group ProTell, and his membership was confirmed still active. Critics argued this could complicate his role as Foreign Minister given EU discussions on firearms policy. He renounced his membership in ProTell and the Ticino group Libertà e Valori shortly after his election.",
+    "description": "Nine days before his Federal Council election, Cassis reportedly addressed and joined the gun-rights group ProTell, and his membership was confirmed still active. Critics argued this could complicate his role as Foreign Minister given EU discussions on firearms policy. He renounced his membership in ProTell and the Ticino group Libertà e Valori shortly after his election.",
     "status": "resolved",
     "confidence_score": "high",
-    "key_facts": ["Addressed ProTell on 11 September 2017", "Membership active at time of 20 September 2017 election", "Renounced ProTell and Libertà e Valori memberships shortly afterwards"],
-    "source_url": ["https://www.swissinfo.ch/eng/business/gun-control_future-swiss-foreign-minister-reviews-his-membership-of-arms-lobby/43598196", "https://en.wikipedia.org/wiki/Ignazio_Cassis"]
+    "key_facts": [
+      "Addressed ProTell on 11 September 2017 and reportedly joined it then",
+      "Membership active at time of 20 September 2017 election",
+      "Renounced ProTell and Libertà e Valori memberships shortly afterwards"
+    ],
+    "source_url": [
+      "https://www.swissinfo.ch/eng/business/gun-control_future-swiss-foreign-minister-reviews-his-membership-of-arms-lobby/43598196",
+      "https://en.wikipedia.org/wiki/Ignazio_Cassis"
+    ]
   },
   {
     "id": "health-lobby-mandates-2017",
     "title": "Ties to the health-insurance lobby on entering office",
     "period": "2013-2017",
     "category": "lobbying / conflict of interest",
-    "description": "As a National Councillor Cassis was president of the health-insurers' association curafutura (reported remuneration around CHF 180,000 per year) and of CURAVIVA, and was widely characterised in the press as a figure of the 'health lobby'. He relinquished these mandates on joining the Federal Council, in line with the rules for Federal Council members.",
+    "description": "As a National Councillor Cassis was president of the health-insurers' association curafutura (reported remuneration around CHF 180,000 per year) and of CURAVIVA, and was widely characterised in the press as a figure of the 'health lobby'. Cassis said in 2015 that his professional income was private and that in case of doubt he followed the party line, not the association. He relinquished these mandates on joining the Federal Council, in line with the rules for Federal Council members.",
     "status": "resolved",
     "confidence_score": "high",
-    "key_facts": ["Founding president of curafutura from 2013", "Reported annual remuneration around CHF 180,000", "Mandates relinquished on entering Federal Council in November 2017"],
-    "source_url": ["https://www.tagblatt.ch/schweiz/lukratives-krankenkassenmandat-ld.707548", "https://www.presseportal.ch/de/pm/100061838/100807062"]
+    "key_facts": [
+      "Founding president of curafutura from 2013",
+      "Reported annual remuneration around CHF 180,000",
+      "On his election in September 2017 curafutura announced that he would leave it in October, before he took office on 1 November 2017"
+    ],
+    "source_url": [
+      "https://www.tagblatt.ch/schweiz/lukratives-krankenkassenmandat-ld.707548",
+      "https://www.presseportal.ch/de/pm/100061838/100807062",
+      "https://www.rts.ch/info/suisse/8933904-ignazio-cassis-a-la-fois-lobbyiste-des-assureurs-et-partisan-du-cannabis.html"
+    ]
   },
   {
     "id": "insta-framework-handling-2021",
     "title": "Handling of the EU framework agreement collapse",
     "period": "2017-2021",
     "category": "foreign policy",
-    "description": "Cassis's management of the Switzerland-EU Institutional Framework Agreement dossier drew sustained criticism. After taking office he restructured the EU negotiating team, and the eventual decision to break off talks on 26 May 2021 was criticised by pro-European voices for leaving Switzerland without a clear strategy, while others supported the withdrawal.",
+    "description": "Cassis's management of the Switzerland-EU Institutional Framework Agreement dossier drew sustained criticism. After taking office he restructured the EU negotiating team, and the Federal Council's decision to end the talks on 26 May 2021, which it justified by substantial differences in key areas, was criticised by pro-European voices for leaving Switzerland without a clear strategy, while others supported the withdrawal.",
     "status": "resolved",
     "confidence_score": "medium",
-    "key_facts": ["Negotiations broke off on 26 May 2021", "Switzerland lost full association to Horizon Europe and Erasmus+", "Debate later reopened, leading to Bilaterals III"],
-    "source_url": ["https://www.swissinfo.ch/eng/politics/swiss-blame-eu-for-lack-of-progress-in-framework-deal/46567132", "https://onlinelibrary.wiley.com/doi/full/10.1111/spsr.12623"]
+    "key_facts": [
+      "The Federal Council decided on 26 May 2021 not to sign the agreement and ended the negotiations",
+      "The EU then downgraded Switzerland's status in the Horizon Europe research programme; negotiations on a new association were concluded in December 2024",
+      "Debate later reopened, leading to Bilaterals III"
+    ],
+    "source_url": [
+      "https://www.swissinfo.ch/eng/politics/swiss-blame-eu-for-lack-of-progress-in-framework-deal/46567132",
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/spsr.12623",
+      "https://www.admin.ch/de/nsb?id=83705",
+      "https://www.swissinfo.ch/eng/politics/eu-wants-swiss-roadmap-in-place-early-next-year/47112536",
+      "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-and-switzerland-successfully-conclude-negotiations-horizon-europe-and-euratom-2024-12-20_en"
+    ]
   },
   {
     "id": "unrwa-criticism-2018-2019",
     "title": "Criticism of UNRWA and suspension of Swiss funding",
     "period": "2018-2019",
     "category": "foreign policy",
-    "description": "Cassis publicly questioned the role of the UN agency for Palestinian refugees (UNRWA), reportedly describing it as 'part of the problem' in the Middle East, comments that drew criticism. In 2019 Switzerland temporarily suspended payments to UNRWA following an internal ethics report alleging management misconduct.",
+    "description": "Cassis publicly questioned the role of the UN agency for Palestinian refugees (UNRWA), reportedly describing it as 'part of the problem' in the Middle East, comments that drew criticism. President Alain Berset then said Swiss policy on the agency had not changed, and that as a donor Switzerland could legitimately join the debate on its future. In July 2019 the Swiss foreign ministry, which had already paid its annual contribution of CHF 22.3 million, suspended any additional contributions to UNRWA pending a UN investigation into an internal ethics report alleging management misconduct.",
     "status": "resolved",
     "confidence_score": "medium",
-    "key_facts": ["Cassis described UNRWA as 'part of the problem'", "Switzerland suspended UNRWA payments in 2019 amid an ethics report", "Comments drew accusations of departing from Swiss neutrality"],
-    "source_url": ["https://www.swissinfo.ch/eng/politics/unrwa_swiss-suspend-payments-to-palestinian-refugee-agency/45129342", "https://www.timesofisrael.com/swiss-fm-questions-unrwas-role-in-aiding-palestinians/"]
+    "key_facts": [
+      "Cassis described UNRWA as 'part of the problem'",
+      "Switzerland suspended additional contributions to UNRWA in July 2019 amid an ethics report; the annual contribution of CHF 22.3 million had already been paid",
+      "A former UNRWA director and Swiss diplomat called the comments 'anything but neutral'"
+    ],
+    "source_url": [
+      "https://www.swissinfo.ch/eng/politics/unrwa_swiss-suspend-payments-to-palestinian-refugee-agency/45129342",
+      "https://www.timesofisrael.com/swiss-fm-questions-unrwas-role-in-aiding-palestinians/",
+      "https://www.swissinfo.ch/eng/politics/palestinian-refugees_foreign-minister-s-un-agency-comments-cause-outcry/44128512",
+      "https://www.aljazeera.com/news/2019/7/31/netherlands-switzerland-suspend-unrwa-funding-over-ethics-report"
+    ]
   },
   {
     "id": "cooperative-neutrality-2022",
     "title": "Debate over 'cooperative neutrality'",
     "period": "2022",
     "category": "neutrality / foreign policy",
-    "description": "As President of the Confederation in 2022, Cassis promoted a concept of 'cooperative neutrality', arguing Switzerland should align more closely with like-minded states. The concept was criticised across the political spectrum and was ultimately not adopted by the Federal Council, which the press interpreted as a setback for Cassis.",
+    "description": "As President of the Confederation in 2022, Cassis promoted a concept of 'cooperative neutrality', arguing Switzerland should align more closely with like-minded states. The Federal Council did not adopt the concept, deciding on 7 September 2022 to keep its existing neutrality policy, which the press interpreted as a setback for Cassis.",
     "status": "resolved",
     "confidence_score": "medium",
-    "key_facts": ["Cassis advanced 'cooperative neutrality' in 2022", "Concept not endorsed by the Federal Council", "Linked to debate over alignment with EU sanctions on Russia"],
-    "source_url": ["https://css.ethz.ch/en/center/CSS-news/2024/10/swiss-neutrality-debate-an-overview.html", "https://neutralitystudies.com/2022/12/cooperation-before-neutrality-switzerlands-new-security-doctrine-an-analysis/"]
+    "key_facts": [
+      "Cassis advanced 'cooperative neutrality' in 2022",
+      "Concept not endorsed by the Federal Council",
+      "Linked to debate over alignment with EU sanctions on Russia"
+    ],
+    "source_url": [
+      "https://css.ethz.ch/en/center/CSS-news/2024/10/swiss-neutrality-debate-an-overview.html",
+      "https://neutralitystudies.com/2022/12/cooperation-before-neutrality-switzerlands-new-security-doctrine-an-analysis/",
+      "https://www.nzz.ch/meinung/die-schweiz-duckt-sich-weg-ld.1701588"
+    ]
   }
 ]

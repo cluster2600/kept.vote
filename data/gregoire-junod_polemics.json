@@ -2,34 +2,54 @@
   {
     "id": "pol-police-racisme-2025",
     "title": "Crise des messages racistes au sein de la police lausannoise",
-    "period": "2025",
+    "period": "2025-2026",
     "category": "governance_institutional",
-    "description": "En août 2025, la Municipalité de Lausanne révèle la découverte de messages et images à caractère raciste, antisémite, islamophobe et sexiste échangés depuis 2016 dans des groupes WhatsApp de policiers (près de 10'000 pages de conversations et 6'000 photos/vidéos analysées). Plusieurs policiers sont suspendus, le total atteignant huit en septembre 2025. Le syndic Grégoire Junod, en tant qu'autorité communale, déclare qu'il faut être 'intransigeant' et reconnaît 'un problème de discrimination systémique à traiter', appelant à un 'changement de culture'. Le syndicat de police conteste la gestion de l'affaire et demande la récusation de la Ville; un agent suspendu a été réintégré.",
+    "description": "En août 2025, la Municipalité de Lausanne révèle que des messages et images à caractère raciste, antisémite, islamophobe et sexiste ont été échangés depuis 2016 dans deux groupes WhatsApp de policiers (près de 10'000 pages de conversations et 6'000 photos et vidéos analysées), découverts par le Ministère public. Huit policiers sont suspendus en août et septembre 2025. Le syndic Grégoire Junod parle de «racisme systémique», en précisant que ce n'est «pas mettre tous les policiers dans le même bateau», déclare qu'on doit être «absolument intransigeant» et appelle à «changer la culture policière». En octobre 2025, l'Association des fonctionnaires de police de Lausanne (AFPL) juge certaines décisions «disproportionnées», met en doute l'impartialité de la Municipalité et demande son retrait du dossier; un agent, qui selon la RTS aurait eu un rôle passif, est réintégré. La Municipalité s'est séparée de quatre policiers. Le Tribunal cantonal vaudois confirme, selon un arrêt rapporté en février 2026, le licenciement immédiat d'un policier, qu'il juge proportionné. Le 2 juillet 2026, il annule ceux de deux autres policiers: il juge leurs messages graves, mais estime que la Municipalité a trop tardé à leur signifier leur licenciement. Un troisième licenciement est annulé pour le même motif, selon un arrêt rapporté en septembre 2026. La Municipalité a recouru au Tribunal fédéral contre la décision de juillet; le municipal chargé de la police, Pierre-Antoine Hildbrand, annonce en septembre qu'il lui proposera de faire de même pour ce troisième cas. Le 27 octobre 2026, la Municipalité présente les premières mesures de la réforme de la police.",
     "status": "ongoing",
     "confidence_score": "0.9",
     "key_facts": [
-      "Découverte révélée publiquement le 15 août 2025",
-      "Jusqu'à huit policiers suspendus, enquêtes pénales ouvertes",
-      "Junod évoque un 'problème de discrimination systémique' et un nécessaire 'changement de culture'",
-      "Bras de fer entre la Ville et le syndicat de police; un agent réintégré"
+      "Messages rendus publics par la Municipalité le 25 août 2025",
+      "Huit policiers suspendus; un agent réintégré en octobre 2025; la Municipalité s'est séparée de quatre policiers",
+      "En octobre 2025, le Ministère public examinait encore si le contenu des messages constituait une infraction pénale",
+      "Junod parle de «racisme systémique» et veut «changer la culture policière»",
+      "L'AFPL demande en octobre 2025 que la Municipalité se retire du dossier",
+      "Le Tribunal cantonal confirme un licenciement immédiat (arrêt rapporté en février 2026), puis en annule deux le 2 juillet 2026 et un autre (arrêt rapporté en septembre 2026), jugeant que la Municipalité a trop tardé",
+      "Recours de la Municipalité au Tribunal fédéral contre la décision de juillet 2026"
     ],
-    "source_url": ["https://www.rts.ch/info/regions/vaud/2025/article/lausanne-8-policiers-suspendus-pour-messages-racistes-le-syndic-reagit-28985660.html", "https://www.letemps.ch/suisse/vaud/quatre-policiers-lausannois-sont-suspendus-pour-des-propos-racistes", "https://lecourrier.ch/2025/09/01/police-lausannoise-quatre-nouvelles-suspensions/"]
+    "source_url": [
+      "https://www.rts.ch/info/regions/vaud/2025/article/lausanne-8-policiers-suspendus-pour-messages-racistes-le-syndic-reagit-28985660.html",
+      "https://www.letemps.ch/suisse/vaud/quatre-policiers-lausannois-sont-suspendus-pour-des-propos-racistes",
+      "https://lecourrier.ch/2025/09/01/police-lausannoise-quatre-nouvelles-suspensions/",
+      "https://www.rts.ch/info/regions/vaud/2025/article/scandale-whatsapp-bras-de-fer-entre-policiers-et-autorites-a-lausanne-29025237.html",
+      "https://www.rts.ch/info/regions/vaud/2025/article/policiers-lausannois-suspendus-la-majorite-conteste-un-agent-reintegre-29030463.html",
+      "https://www.letemps.ch/suisse/vaud/les-licenciements-de-deux-policiers-lausannois-annules-par-le-tribunal-cantonal",
+      "https://www.bluewin.ch/fr/infos/suisse/deux-policiers-lausannois-ne-devraient-pas-tre-licenci-s-li.3519997",
+      "https://lecourrier.ch/2026/10/27/la-police-lausannoise-entame-sa-mue/",
+      "https://www.bluewin.ch/fr/infos/suisse/messages-racistes-et-sexistes-sur-whatsapp-un-policier-lausannois-licencie--li.3113847",
+      "https://latele.ch/articles/groupes-whatsapp-la-justice-dit-non-a-un-nouveau-licenciement"
+    ]
   },
   {
     "id": "pol-institutions-culturelles",
     "title": "Crises de gouvernance dans les institutions culturelles subventionnées",
     "period": "2021-2024",
     "category": "governance_institutional",
-    "description": "Plusieurs institutions culturelles lausannoises subventionnées (Béjart Ballet Lausanne, Opéra de Lausanne, HEMU-Conservatoire, festival BDFIL) ont été secouées par des révélations sur des problèmes de management, des relations de travail conflictuelles et des accusations de harcèlement. Le syndic Grégoire Junod, en charge de la culture et présidant ou siégeant dans plusieurs conseils de fondation (dont la présidence ad intérim du Béjart Ballet), a été critiqué sur la gouvernance de ces institutions. Il a contesté tout 'dégât d'image' pour Lausanne tout en annonçant un renforcement des contrôles (audits RH, cellule anti-harcèlement).",
-    "status": "addressed",
+    "description": "Plusieurs institutions culturelles lausannoises subventionnées (Béjart Ballet Lausanne, Opéra de Lausanne, HEMU-Conservatoire, festival BDFIL) ont été secouées par des révélations sur des problèmes de management, des relations de travail conflictuelles et, au Béjart Ballet, des cas de harcèlement sexuel relevés par un audit. Le syndic Grégoire Junod, en charge de la culture et présidant ou siégeant dans plusieurs conseils de fondation (dont la présidence ad intérim de celui du Béjart Ballet en juin 2024), a été critiqué sur la gouvernance de ces institutions. En juin 2021, la Ville avait annoncé un renforcement des contrôles (audits RH tous les quatre ans, cellule externe de confiance pour les cas de harcèlement). En juillet 2022, Junod a contesté «totalement» qu'il y ait un «dégât d'image» pour Lausanne.",
+    "status": "political",
     "confidence_score": "0.85",
     "key_facts": [
       "Crises au Béjart Ballet, à l'Opéra de Lausanne, au Conservatoire et à BDFIL",
-      "Junod a assuré la présidence ad intérim du Conseil de fondation du Béjart Ballet",
-      "Béjart Ballet en difficulté financière (perte d'environ 1 million sur un budget de 10 millions)",
-      "La Ville a annoncé des audits RH réguliers et une cellule indépendante anti-harcèlement"
+      "Junod était président ad intérim du Conseil de fondation du Béjart Ballet en juin 2024",
+      "Béjart Ballet en difficulté financière en juin 2024: perte d'un million de francs sur un budget de dix millions selon la RTS, chiffre que le directeur n'a pas confirmé",
+      "La Ville a annoncé en juin 2021 des audits RH réguliers et une cellule indépendante anti-harcèlement"
     ],
-    "source_url": ["https://www.letemps.ch/culture/institutions-culturelles-conteste-totalement-quil-y-ait-un-degat-dimage-lausanne", "https://www.rts.ch/info/regions/vaud/13086134-gregoire-junod-la-culture-lausannoise-ne-se-porte-pas-du-tout-mal.html", "https://www.swissinfo.ch/fre/lausanne-renforce-la-surveillance-de-ses-institutions-culturelles/46706894"]
+    "source_url": [
+      "https://www.letemps.ch/culture/institutions-culturelles-conteste-totalement-quil-y-ait-un-degat-dimage-lausanne",
+      "https://www.rts.ch/info/regions/vaud/13086134-gregoire-junod-la-culture-lausannoise-ne-se-porte-pas-du-tout-mal.html",
+      "https://www.swissinfo.ch/fre/lausanne-renforce-la-surveillance-de-ses-institutions-culturelles/46706894",
+      "https://www.letemps.ch/culture/a-lausanne-le-ballet-bejart-en-difficulte-financiere",
+      "https://www.rts.ch/info/regions/vaud/12814831-lavenir-du-bejart-ballet-lausanne-continue-dinquieter.html"
+    ]
   },
   {
     "id": "pol-ssp-misogynie",
@@ -42,6 +62,8 @@
     "key_facts": [
       "Junod accuse le syndicat SSP de misogynie selon 24 heures"
     ],
-    "source_url": ["https://www.24heures.ch/lausanne-gregoire-junod-accuse-le-syndicat-ssp-de-misogynie-570832377741"]
+    "source_url": [
+      "https://www.24heures.ch/lausanne-gregoire-junod-accuse-le-syndicat-ssp-de-misogynie-570832377741"
+    ]
   }
 ]

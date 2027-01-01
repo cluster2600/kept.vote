@@ -4,14 +4,14 @@
     "title": "School-camp parental contributions dispute (Klassenlager/Schullager)",
     "period": "2019",
     "category": "education_policy_dispute",
-    "description": "Following a 2017 Federal Court ruling limiting how much parents can be charged for mandatory school camps, the Basel Young Socialists (Juso) and parents accused education director Cramer of charging up to CHF 25 per child per day rather than the lower amount they argued the ruling required, and the Juso threatened legal action and called for his resignation if he did not implement the decision. Cramer argued the ruling concerned the canton of Thurgau and that Basel-Stadt's situation differed; the canton later increased the camp budget to safeguard ski camps.",
-    "status": "resolved",
+    "description": "Following a 2017 Federal Court ruling limiting how much parents can be charged for mandatory school camps, the Basel Young Socialists (Juso) and parents accused education director Cramer of charging up to CHF 25 per child per day rather than the lower amount they argued the ruling required, and the Juso threatened legal action and called for his resignation if he did not implement the decision. Cramer argued the ruling concerned the canton of Thurgau and that Basel-Stadt's situation differed. The CHF 25 rate came from his department's own response to the ruling: in September 2018, a year before the dispute, it had asked parliament for about CHF 440,000 more so that the parents' share of a five-day ski camp could fall from CHF 300-350 to CHF 125.",
+    "status": "political",
     "confidence_score": "0.85",
     "key_facts": [
       "Triggered by a 2017 Federal Court ruling on maximum parental contributions for compulsory school events.",
       "Basel Young Socialists (Juso) threatened a complaint and demanded Cramer's resignation if he did not comply.",
       "Cramer defended the canton's approach, arguing the ruling applied to a different cantonal starting point.",
-      "The canton later raised the camp budget by roughly CHF 440,000 to protect ski camps."
+      "In September 2018, before the dispute, his department had asked for roughly CHF 440,000 more to cut the parents' share and protect ski camps."
     ],
     "source_url": [
       "https://www.bzbasel.ch/basel/basel-stadt/nach-basler-schullager-eklat-linke-und-eltern-setzen-regierungsrat-cramer-unter-druck-ld.1398115",
@@ -22,21 +22,24 @@
   {
     "id": "cc-pol-2",
     "title": "Biozentrum cost overruns - parliamentary inquiry (PUK) criticism and conflict-of-interest concern",
-    "period": "2022",
+    "period": "2022-2026",
     "category": "oversight_governance",
-    "description": "A parliamentary investigation commission (PUK) of the Grosser Rat sharply criticised the Basel-Stadt government and the university council over the troubled new building of the University of Basel's Biozentrum, where costs rose from an originally budgeted figure of around CHF 330 million to roughly CHF 430 million and the building was delivered years late. The PUK report found insufficient planning, neglected supervisory duties and an unclear cost-overrun process, and flagged as problematic that the education director (Cramer) simultaneously sat on the university council and was represented in the project's steering bodies. The government, of which Cramer was a member, rejected the PUK's reservations and argued oversight had been guaranteed; the late timing of its response angered MPs across the parties.",
-    "status": "concluded",
+    "description": "A parliamentary investigation commission (PUK) of the Grosser Rat sharply criticised the Basel-Stadt government and the university council over the troubled new building of the University of Basel's Biozentrum, where costs exceeded the budget of around CHF 330 million by roughly CHF 100 million (the government's later figure was CHF 92 million more, a total of CHF 419.6 million) and the building was delivered years late. The PUK report found insufficient planning, neglected supervisory duties and an unclear cost-overrun process, and saw a conflict of interest in the education directors of both cantons sitting on the university council. It criticised in particular the steering committee, chaired by the Basel-Stadt education director (Cramer from 2017; construction had begun in 2014), for handling its information and control rights and duties carelessly. The government, of which Cramer was a member, rejected the PUK's reservations and argued oversight had been guaranteed; the late timing of its response angered MPs across the parties. In December 2026, as parliament closed its review, members of all groups again criticised the government for not admitting failures of oversight; finance director Tanja Soland conceded mistakes and said the government had learned important lessons.",
+    "status": "political",
     "confidence_score": "0.8",
     "key_facts": [
       "PUK final report presented September 2022 after about two and a half years of work.",
-      "Costs rose from roughly CHF 330 million to about CHF 430 million; the building was delivered years late.",
-      "PUK flagged the education director's dual role on the university council and in project steering as a structural conflict of interest.",
-      "The criticism targeted the government and university council collectively rather than Cramer personally; the government rejected the reservations."
+      "The building cost roughly CHF 100 million more than budgeted (CHF 92 million more, a total of CHF 419.6 million, in the government's later figure) and was delivered years late.",
+      "The PUK saw a conflict of interest in the education directors of both cantons sitting on the university council.",
+      "The PUK criticised the steering committee in particular; Cramer was a member from 2017 and, as education director, its chair. The government rejected the reservations."
     ],
     "source_url": [
       "https://www.bs.ch/nm/2022-puk-biozentrum-legt-ihren-schlussbericht-zum-neubauprojekt-biozentrum-vor-gr.html",
       "https://www.bazonline.ch/basler-regierungsrat-und-universitaetsrat-ernten-massive-kritik-182513414038",
-      "https://www.bzbasel.ch/basel/basel-stadt/biozentrum-basler-regierung-reagiert-mit-unverstaendnis-auf-kritik-ld.2360432"
+      "https://www.bzbasel.ch/basel/basel-stadt/biozentrum-basler-regierung-reagiert-mit-unverstaendnis-auf-kritik-ld.2360432",
+      "https://www.grosserrat.bs.ch/dokumente/100402/000000402728.pdf",
+      "https://www.bzbasel.ch/basel/basel-stadt/biozentrum-nachwehen-eines-bauskandals-nun-stichelt-die-basler-regierung-zurueck-ld.2693757",
+      "https://www.bzbasel.ch/basel/basel-stadt/basel-live-ticker-zur-sitzung-des-grossen-rats-am-9-dezember-ld.4281446"
     ]
   },
   {
@@ -44,35 +47,41 @@
     "title": "Abuse allegations at the Ballettschule Theater Basel - departmental safeguarding response",
     "period": "2022-2023",
     "category": "safeguarding_oversight",
-    "description": "After dozens of former students of the Ballettschule Theater Basel reported years of humiliation, inappropriate behaviour and harmful training methods, Cramer's education department came under scrutiny for its supervision of the canton-funded competitive-sport/dance training. In response, Cramer announced that the affected ballet/dance schools (BTB and Basel Dance Academy) would have to adopt a code of conduct and set up an independent reporting office (Meldestelle) as a condition of continued cooperation with the canton. The allegations concern the schools and individual staff; Cramer himself is not accused of wrongdoing, and the item reflects his role as supervising minister.",
-    "status": "measures_implemented",
+    "description": "After more than 30 students of the Ballettschule Theater Basel told the press of years of humiliation, inappropriate behaviour and harmful training methods, Cramer's education department came under scrutiny for its supervision of the canton-funded competitive-sport/dance training. In response, Cramer announced that the affected ballet/dance schools (BTB and Basel Dance Academy) would have to adopt a code of conduct and set up an independent reporting office (Meldestelle) as a condition of continued cooperation with the canton. The allegations of abuse concern the schools and individual staff, not Cramer; the school's director and board at first rejected the accounts, then the board suspended the director and announced an independent investigation. Asked in parliament whether the canton had met its duty of supervision, Cramer said there was no indication of failings by the cantonal offices. In May 2023 parliament's control committee (GPK) said it had the impression that the students had fallen between two stools because cantonal responsibilities were split. It noted that the outside investigation, which confirmed that some of the students questioned had been belittled and put under pressure about body shape and weight, had not covered the canton's role, and said it would have expected the government to publish the report at least in anonymised form. Cantonal guidelines in force since September 2023 require schools such as the BTB to set up or join an independent reporting office.",
+    "status": "political",
     "confidence_score": "0.78",
     "key_facts": [
-      "Numerous former students reported abuse and misconduct spanning years at the Ballettschule Theater Basel.",
+      "More than 30 students told the press of years of humiliation at the Ballettschule Theater Basel; an outside investigation confirmed that some of the students questioned had been belittled.",
       "Cramer's education department required affected schools to adopt a code of conduct and an independent reporting office.",
-      "The allegations are directed at the schools and individual staff, not at Cramer personally."
+      "The allegations of abuse are directed at the schools and individual staff, not at Cramer; the GPK criticised the split of responsibilities within the canton."
     ],
     "source_url": [
       "https://www.bzbasel.ch/basel/basel-stadt/missstaende-nach-missbrauchsfaellen-im-ballett-basler-regierungsrat-fordert-eine-unabhaengige-meldestelle-ld.2445392",
-      "https://www.srf.ch/news/schweiz/schuldirektorin-freigestellt-massive-vorwuerfe-von-schuelerinnen-der-ballettschule-theater-basel"
+      "https://www.srf.ch/news/schweiz/schuldirektorin-freigestellt-massive-vorwuerfe-von-schuelerinnen-der-ballettschule-theater-basel",
+      "https://grosserrat.bs.ch/dokumente/100404/000000404897.pdf",
+      "https://grosserrat.bs.ch/dokumente/100407/000000407010.pdf"
     ]
   },
   {
     "id": "cc-pol-4",
     "title": "Loosening of housing protection (Wohnschutz) - criticism from tenants' association",
-    "period": "2025",
+    "period": "2025-2026",
     "category": "policy_controversy",
-    "description": "Cramer's partial revision of the housing-protection ordinance, intended to ease minor and energy-efficiency renovations and clear a renovation backlog, drew criticism from the Basel tenants' association (Mieterverband), which warned the changes would allow higher rent increases and threatened to launch new popular initiatives. Property owners and parts of the political centre-right welcomed the move. Cramer pointed to a sharp rise in applications after the easing as evidence the corrections were taking effect.",
+    "description": "Cramer's partial revision of the housing-protection ordinance, intended to ease minor and energy-efficiency renovations and clear a renovation backlog, drew criticism from the Basel tenants' association (Mieterverband), which warned the changes would allow higher rent increases and threatened to launch new popular initiatives. The homeowners' and real-estate associations called it progress on a small scale that did not go far enough. The revision took effect on 1 November 2025; that month it was reported that the tenants' association had filed a court complaint against it. In January 2026 the association criticised the maximum rent increases approved in four renovation projects, mostly CHF 250 to 400 a month. On 28 November 2026 it launched a popular initiative for a cantonal fund of CHF 150 to 500 million a year for ecological renovations, which the homeowners', real-estate and trade associations sharply criticised. Cramer pointed to a sharp rise in applications after the easing as evidence the corrections were taking effect.",
     "status": "ongoing",
     "confidence_score": "0.8",
     "key_facts": [
-      "The tenants' association (Mieterverband) threatened new popular initiatives against the relaxation.",
+      "The tenants' association (Mieterverband) threatened new popular initiatives in June 2025 and launched one on 28 November 2026.",
       "Cramer framed the change as targeting the renovation backlog and energy-efficiency upgrades.",
       "Applications under the ordinance reportedly rose by about 40 percent after the easing."
     ],
     "source_url": [
       "https://www.bzbasel.ch/basel/basel-stadt/wohnschutz-basler-mieterverband-droht-conradin-cramer-mit-neuen-volksinitiativen-ld.2784430",
-      "https://www.bazonline.ch/basel-40-prozent-mehr-gesuche-nach-wohnschutz-225944367019"
+      "https://www.bazonline.ch/basel-40-prozent-mehr-gesuche-nach-wohnschutz-225944367019",
+      "https://www.srf.ch/news/schweiz/wohnschutz-in-staedten-basler-regierung-lockert-wohnschutz-fuer-mehr-oeko-sanierungen",
+      "https://www.bzbasel.ch/basel/basel-stadt/basel-mieterverband-fordert-milliardenfonds-gegen-mietaufschlaege-ld.4275889",
+      "https://www.bzbasel.ch/basel/basel-stadt/basel-mieterverband-zieht-gegen-lockerungen-beim-wohnschutz-vor-gericht-ld.4049247",
+      "https://www.bzbasel.ch/basel/baselland/basel-mietzins-erhoehungen-sorgen-fuer-empoerung-ld.4111548"
     ]
   }
 ]

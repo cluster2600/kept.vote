@@ -2,57 +2,44 @@
   {
     "id": "pol-basishilfe-sanspapiers",
     "title": "Basishilfe for Sans-Papiers ruled unlawful",
-    "period": "2021–2025",
+    "period": "2021–2026",
     "category": "Social policy / legality of municipal action",
-    "description": "Golta's Social Department introduced the 'wirtschaftliche Basishilfe', distributing cash-equivalent support to undocumented migrants via aid organisations. Bourgeois parties (notably the FDP) argued this amounted to a parallel welfare system violating federal and cantonal law and circumventing mandatory reporting of welfare recipients to migration authorities. The FDP filed a supervisory complaint with the district council (Bezirksrat), which upheld it; the cantonal government (Regierungsrat) later reached the same conclusion that the cash payments were unlawful. The city parliament voted narrowly (62 to 58) to challenge the cantonal decision before the administrative court.",
-    "status": "Documented; ruled unlawful by administrative bodies, litigation pursued",
+    "description": "In 2021 Golta's Social Department launched the 'wirtschaftliche Basishilfe', a pilot that paid money through aid organisations to undocumented migrants and to other people in need who did not claim social assistance. The city council had set aside CHF 2 million for 18 months. On a supervisory complaint by the FDP, the district council (Bezirksrat) stopped the pilot in December 2021, finding that it defeated the legal duty to report welfare payments to the migration authorities. The decision became final in early 2022 because the city missed the appeal deadline, an error for which the head of the city chancellery (Stadtkanzlei) took responsibility. In 2023 the left-wing majority of the city parliament relaunched the scheme, as two pilot projects, with credits of CHF 5.4 million in total. The Bezirksrat (October 2024) and the cantonal government (Regierungsrat, June 2025) found it unlawful. Golta said the cantonal government had an unduly restricted view of municipal autonomy and hoped that a court would rule. The parliament voted 62 to 58 to go to the administrative court (Verwaltungsgericht), which dismissed its appeal in a ruling published on 27 July 2026: municipalities have no power to create their own subsistence aid for groups of foreigners. When it was published, the ruling could still be appealed to the Federal Supreme Court. The proceedings concerned the city's powers, not personal wrongdoing by Golta.",
+    "status": "judicial",
     "confidence_score": "high",
     "key_facts": [
-      "City council approved roughly CHF 2 million for an 18-month pilot.",
-      "FDP supervisory complaint to the Bezirksrat was upheld; the project was ordered stopped.",
-      "The Regierungsrat confirmed the cash payments were unlawful.",
+      "City council approved roughly CHF 2 million for the 18-month pilot of 2021; CHF 88,776 had been paid out when it ended.",
+      "FDP supervisory complaint to the Bezirksrat was upheld in December 2021; the pilot was ordered stopped.",
+      "The city parliament relaunched the scheme in 2023 with credits of CHF 5.4 million; the Bezirksrat (October 2024) and the Regierungsrat (June 2025) found it unlawful.",
       "Authorities cited circumvention of the duty to report foreign welfare recipients to the Migration Office.",
-      "The city parliament voted 62–58 to take the case to the administrative court."
+      "The city parliament voted 62–58 in July 2025 to take the case to the administrative court, which dismissed the appeal in a ruling published on 27 July 2026."
     ],
     "source_url": [
       "https://www.srf.ch/news/schweiz/bezirksrat-stoppt-basishilfe-zuerich-muss-finanzielle-hilfen-fuer-sans-papiers-einstellen",
       "https://www.nzz.ch/zuerich/entscheid-liegt-vor-bargeldzahlungen-an-sans-papiers-in-zuerich-widerrechtlich-ld.1890402",
       "https://www.nzz.ch/zuerich/zuercher-stadtparlament-akzeptiert-entscheid-des-kantons-zur-basishilfe-nicht-ld.1892680",
-      "https://www.limmattalerzeitung.ch/limmattal/zuerich/wirtschaftliche-basishilfe-zweite-schlappe-fuer-stadt-zuerich-regierungsrat-ist-gegen-geld-fuer-sans-papiers-ld.2788123"
+      "https://www.limmattalerzeitung.ch/limmattal/zuerich/wirtschaftliche-basishilfe-zweite-schlappe-fuer-stadt-zuerich-regierungsrat-ist-gegen-geld-fuer-sans-papiers-ld.2788123",
+      "https://www.swissinfo.ch/ger/verwaltungsgericht-lehnt-z%c3%bcrcher-basishilfe-f%c3%bcr-sans-papiers-ab/91803561",
+      "https://www.nzz.ch/zuerich/peinlicher-lapsus-zuerich-verschlaeft-bei-basishilfe-rekursfrist-ld.1668200",
+      "https://www.nzz.ch/zuerich/zuerich-nun-muss-der-regierungsrat-ueber-die-basishilfe-entscheiden-ld.1857283"
     ]
   },
   {
     "id": "pol-anwaltskosten-auslaender",
     "title": "City pays lawyers for foreign welfare recipients",
-    "period": "2024",
+    "period": "2025",
     "category": "Social policy / public spending",
-    "description": "Under Golta the City of Zurich decided to cover legal-representation costs for foreign social-welfare recipients. Bourgeois parties, notably the FDP, sharply criticised the move, drawing parallels to earlier contested aid projects associated with Golta. Critics framed it as ideologically driven spending; the Social Department defended it as ensuring access to legal protection.",
-    "status": "Documented; politically contested",
+    "description": "In February 2025 the City of Zurich's Social Department under Golta presented a pilot project that pays for legal advice and a lawyer, up to the cantonal administrative court, for social-welfare recipients from countries outside the EU and the Schengen area who face measures under immigration law. The city set aside CHF 325,000 over three years, paid to the association Freiplatzaktion Zürich. The SVP said that a 'new group of victims' was being created and supported with taxpayers' money, and that higher-ranking law was being undermined by the back door; the FDP was sceptical and recalled the contested Basishilfe. A commentary in the NZZ accused Golta of pursuing his own migration-policy agenda. Golta said the aim was to ensure fair proceedings, because people with good chances missed deadlines or did not reach the right offices.",
+    "status": "political",
     "confidence_score": "medium",
     "key_facts": [
-      "The city agreed to fund lawyers for foreign welfare recipients.",
-      "The FDP and other bourgeois critics objected, recalling earlier Golta-linked aid schemes.",
-      "Critics characterised the measure as ideological redistribution of public money."
+      "The city agreed to fund legal help for foreign welfare recipients facing immigration-law measures: CHF 325,000 over three years, for about 25 cases a year.",
+      "The SVP and the FDP objected; the FDP recalled the earlier Basishilfe scheme.",
+      "An NZZ commentary, not a party, described the measure as Golta imposing his ideology with other people's money."
     ],
     "source_url": [
       "https://www.nzz.ch/zuerich/die-stadt-zuerich-bezahlt-auslaendischen-sozialhilfebezuegern-jetzt-den-anwalt-bei-der-fdp-kommen-ungute-erinnerungen-an-fruehere-hilfsprojekte-raphael-goltas-auf-ld.1869491",
       "https://www.nzz.ch/meinung/der-zuercher-sp-stadtrat-raphael-golta-verteilt-wieder-einmal-fremdes-geld-und-setzt-seine-eigene-ideologie-durch-ld.1870379"
-    ]
-  },
-  {
-    "id": "pol-rekursfrist-lapsus",
-    "title": "Missed appeal deadline in Basishilfe procedure",
-    "period": "2021",
-    "category": "Administrative procedure",
-    "description": "In the Basishilfe dispute, the City of Zurich's Social Department under Golta missed a procedural appeal deadline (Rekursfrist), an administrative lapse that drew critical press coverage and was described as embarrassing for the city.",
-    "status": "Documented",
-    "confidence_score": "medium",
-    "key_facts": [
-      "The city failed to meet an appeal deadline in the basic-assistance procedure.",
-      "The lapse was reported critically as a procedural failure by the Social Department."
-    ],
-    "source_url": [
-      "https://www.nzz.ch/zuerich/peinlicher-lapsus-zuerich-verschlaeft-bei-basishilfe-rekursfrist-ld.1668200"
     ]
   }
 ]

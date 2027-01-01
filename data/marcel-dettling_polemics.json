@@ -2,25 +2,37 @@
   {
     "id": "1",
     "title": "'Climate warming is not bad for farmers' / 'witch hunt' remarks",
-    "description": "In an interview with NZZ am Sonntag shortly before his election as SVP president, Dettling said global warming was 'not bad' for farmers and called blaming humans for climate change 'a new form of witch hunt'. The statements drew sharp criticism, with scientists and political opponents contesting them and questioning his suitability for the post.",
+    "description": "In an interview with NZZ am Sonntag shortly before his election as SVP president, Dettling said global warming was 'not bad' for farmers and called blaming humans for climate change 'a new form of witch hunt'. According to SRF the statements met with incomprehension on social media, including among fellow politicians, and ETH climate scientist Reto Knutti contested them, saying that today's climate change is practically 100 per cent human-caused. In the same interview Dettling said that humans, like all living beings, have an influence on the climate and that the question is how large it is.",
     "date": "2024-02",
     "category": "Controversial statement / climate",
-    "source_url": ["https://www.nzz.ch/schweiz/neuer-svp-praesident-marcel-dettling-im-interview-ueber-den-klimawandel-und-europa-ld.1814592", "https://www.tagesanzeiger.ch/bald-svp-chef-marcel-dettling-klimaerwaermung-nicht-schlecht-734041980509", "https://www.srf.ch/news/schweiz/marcel-dettling-und-das-klima-experte-widerspricht-klimaaussagen-des-kuenftigen-svp-praesidenten"]
+    "source_url": [
+      "https://www.nzz.ch/schweiz/neuer-svp-praesident-marcel-dettling-im-interview-ueber-den-klimawandel-und-europa-ld.1814592",
+      "https://www.tagesanzeiger.ch/bald-svp-chef-marcel-dettling-klimaerwaermung-nicht-schlecht-734041980509",
+      "https://www.srf.ch/news/schweiz/marcel-dettling-und-das-klima-experte-widerspricht-klimaaussagen-des-kuenftigen-svp-praesidenten"
+    ],
+    "status": "political"
   },
   {
     "id": "2",
     "title": "Accusation of administrative 'abuse' during the 10-million campaign",
-    "description": "During the campaign on the SVP's '10-million Switzerland' initiative, Dettling accused the federal administration of 'total abuse', after an internal protocol from the migration secretariat surfaced, arguing that civil servants should not engage in campaign activity. The episode was reported in the press.",
-    "date": "2025",
+    "description": "In June 2026, during the campaign on the SVP's '10-million Switzerland' initiative, Blick reported on an internal protocol of the State Secretariat for Migration (SEM) in which a section head said she would welcome it if staff informed their families and friends about the initiative, and which added that accepting it 'to send a signal' was 'not advisable'. Dettling called this 'total abuse', said civil servants do not engage in voting propaganda and asked her to withdraw her instructions and apologise to the staff. The SEM defended the section head, conceded that the last sentence was unfortunately worded because it could be read as a recommendation, and said its management makes no voting recommendations.",
+    "date": "2026-06",
     "category": "Political dispute / institutions",
-    "source_url": ["https://www.blick.ch/politik/familie-und-freunde-aufklaeren-jans-beamtin-ruft-zum-anti-svp-kampf-auf-id22005234.html"]
+    "source_url": [
+      "https://www.blick.ch/politik/familie-und-freunde-aufklaeren-jans-beamtin-ruft-zum-anti-svp-kampf-auf-id22005234.html"
+    ],
+    "status": "political"
   },
   {
     "id": "3",
     "title": "'Cities overrun rural regions' framing after referendum defeat",
-    "description": "After voters rejected the '10-million Switzerland' initiative, Dettling said 'Switzerland has nothing to celebrate today' and criticised cities for dominating opinion formation and 'erasing' rural Switzerland, drawing commentary about urban-rural polarisation.",
-    "date": "2025",
+    "description": "After voters rejected the '10-million Switzerland' initiative on 14 June 2026 with 54.8% No votes, Dettling said 'Switzerland has nothing to celebrate today' and criticised cities for dominating opinion formation and 'erasing' rural Switzerland.",
+    "date": "2026-06",
     "category": "Controversial framing / urban-rural divide",
-    "source_url": ["https://weltwoche.ch/daily/svp-praesident-dettling-staedte-ueberfahren-laendliche-regionen/", "https://www.swissinfo.ch/ger/schweizer-politik/resultat-abstimmung-keine-10-millionen-schweiz/91567054"]
+    "source_url": [
+      "https://weltwoche.ch/daily/svp-praesident-dettling-staedte-ueberfahren-laendliche-regionen/",
+      "https://www.swissinfo.ch/ger/schweizer-politik/resultat-abstimmung-keine-10-millionen-schweiz/91567054"
+    ],
+    "status": "political"
   }
 ]

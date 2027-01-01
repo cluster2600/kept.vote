@@ -47,12 +47,12 @@
     "title": "Disagreement with President Aoun over the central bank governor",
     "period": "March 2025",
     "category": "political",
-    "description": "On 27 March 2025 the cabinet appointed asset manager Karim Souaid as governor of the Banque du Liban, the first permanent governor since Riad Salameh's term ended in 2023, by 17 votes out of 24. Salam voted against: he said he had 'voiced reservations over his appointment, along with a number of ministers' for 'a host of reasons', including 'keenness on protecting depositors' rights and preserving the state's assets', and said any governor must follow the government's policy of a new IMF programme, bank restructuring and protection of depositors. Naharnet reported a clash between Salam and President Joseph Aoun, who backed Souaid, ahead of the vote; critics quoted by Al Jazeera questioned Souaid's ties to the banking sector.",
+    "description": "On 27 March 2025 the cabinet appointed asset manager Karim Souaid as governor of the Banque du Liban, the first permanent governor since Riad Salameh's term ended in 2023, by 17 votes out of 24. Salam did not support the appointment (he and six ministers abstained, according to MTV): he said he had 'voiced reservations over his appointment, along with a number of ministers' for 'a host of reasons', including 'keenness on protecting depositors' rights and preserving the state's assets', and said any governor must follow the government's policy of a new IMF programme, bank restructuring and protection of depositors. Naharnet reported a clash between Salam and President Joseph Aoun, who backed Souaid, ahead of the vote; critics quoted by Al Jazeera questioned Souaid's ties to the banking sector.",
     "status": "resolved",
     "confidence_score": 0.85,
     "key_facts": [
-      "27 March 2025: Souaid appointed with 17 of 24 votes; Salam and several ministers opposed",
-      "Salam: 'The governor … must commit from today to the financial policies of our reformist government'",
+      "27 March 2025: Souaid appointed with 17 of 24 votes; Salam and six ministers abstained, according to MTV",
+      "Salam: 'Any governor must abide by the financial policy of our reformist government'",
       "In 2026 the central bank and the government continued to differ over the bank resolution law"
     ],
     "source_url": [
@@ -85,58 +85,63 @@
   {
     "id": "nawaf-salam-pol-raouche-rock",
     "title": "Hezbollah defies a ban on projecting images onto Raouché Rock",
-    "period": "September 2025",
+    "period": "September – October 2025",
     "category": "political",
-    "description": "On 25 September 2025, at a commemoration of the killing of Hezbollah leaders Hassan Nasrallah and Hashem Safieddine, supporters projected their portraits onto Beirut's Raouché Rock, although the Beirut governor's permit for the gathering explicitly barred illuminating the landmark; security forces did not intervene. Salam called it 'a clear violation' and a 'new lapse' by the organisers, cancelled his appointments the next day to follow the case, and instructed the interior, justice and defence ministers to arrest and prosecute those responsible. Hezbollah supporters ran a campaign of insults against him on social media.",
-    "status": "resolved",
+    "description": "On 25 September 2025, at a commemoration of the killing of Hezbollah leaders Hassan Nasrallah and Hashem Safieddine, supporters projected their portraits onto Beirut's Raouché Rock, although the Beirut governor's permit for the gathering explicitly barred illuminating the landmark; security forces did not intervene. Salam called it 'a clear violation' and a 'new lapse' by the organisers, cancelled his appointments the next day to follow the case, and instructed the interior, justice and defence ministers to arrest and prosecute those responsible. A Hezbollah representative told AFP that the organisers had requested permission only for the gathering and considered the light show covered by 'freedom of expression'. On 6 October 2025 the cabinet suspended the licence of the Hezbollah-linked Rissalat association, which had obtained the permit, pending the end of the investigation. Hezbollah supporters ran a campaign of insults against Salam on social media.",
+    "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
       "The permit capped attendance at 500 and banned lighting the rock from land, sea or air",
       "26 September 2025: emergency ministerial meeting at the Grand Serail condemns 'a clear breach of the permit'",
-      "Cassation public prosecutor Jamal Hajjar issued search and investigation notices against two individuals over the projection"
+      "Cassation public prosecutor Jamal Hajjar issued search and investigation notices against two individuals over the projection; on 6 October 2025 the cabinet suspended the Rissalat association's licence pending the investigation"
     ],
     "source_url": [
       "https://today.lorientlejour.com/article/1478718/hezbollah-supporters-commemorate-nasrallah-and-safieddine-raouche-rocks-illuminated-with-their-images.html",
       "https://www.arabnews.com/node/2616885",
-      "https://today.lorientlejour.com/article/1479389/raouche-projection-search-and-investigation-notices-issued-against-two-individuals.html"
+      "https://today.lorientlejour.com/article/1479389/raouche-projection-search-and-investigation-notices-issued-against-two-individuals.html",
+      "https://naharnet.com/stories/en/315687-cabinet-suspends-hezbollah-ngo-keeps-army-report-on-disarmament-confidential",
+      "https://www.thenationalnews.com/news/mena/2025/10/07/lebanese-government-suspends-hezbollah-linked-ngo-after-beirut-rock-light-up"
     ]
   },
   {
     "id": "nawaf-salam-pol-financial-gap-bill",
     "title": "Opposition to the 'financial gap' bill on depositors' losses",
-    "period": "December 2025 – October 2026",
+    "period": "December 2025 – present",
     "category": "economy",
-    "description": "The draft law approved by the cabinet on 26 December 2025, by 13 votes to 9, allocates the losses of the 2019 financial collapse between the state, the central bank, commercial banks and depositors. Banking officials said it placed too heavy a burden on banks, while a lawyer for the Depositors Union told Al Jazeera it let banks 'off fairly easily' and shifted most of the burden to the state, adding that the IMF itself asked 'how can you make depositors pay before bankers?'. Salam defended the bill as 'not ideal' but 'a realistic and fair step on the path to restoring rights'.",
+    "description": "The draft law approved by the cabinet on 26 December 2025, by 13 votes to 9, allocates the losses of the 2019 financial collapse between the state, the central bank, commercial banks and depositors. Banking officials said it placed too heavy a burden on banks, while Al Jazeera wrote that bankers and banks 'get off fairly easily' and that the state would bear most of the burden; a lawyer who is a member of the Depositors Union told it that the IMF was saying 'how can you make depositors pay before bankers?'. Salam defended the bill as 'not ideal' but 'a realistic and fair step on the path to restoring rights'. In mid-November 2026 parliament had still not voted on it, and the IMF said further work was needed on the strategy for restructuring the banks.",
     "status": "ongoing",
     "confidence_score": 0.8,
     "key_facts": [
       "26 December 2025: bill approved 13–9 and sent to parliament",
       "Deposits up to $100,000 to be repaid over four years; larger balances partly in bonds backed by central-bank assets",
-      "September 2026: the bill is still pending; the Finance Minister says an IMF programme depends on it"
+      "September 2026: the Finance Minister says a full IMF programme depends on the bill; November 2026: parliament has still not voted on it"
     ],
     "source_url": [
       "https://english.aawsat.com/business/5223467-lebanese-cabinet-approves-draft-law-financial-crisis-losses",
       "https://www.aljazeera.com/news/2025/12/30/what-is-lebanons-gap-law-that-attempts-to-end-the-financial-crisis",
-      "https://english.aawsat.com/arab-world/5323708-lebanon-hopes-new-staff-level-agreement-imf"
+      "https://english.aawsat.com/arab-world/5323708-lebanon-hopes-new-staff-level-agreement-imf",
+      "https://www.naharnet.com/stories/en/323779-imf-says-more-work-needed-on-lebanon-reforms"
     ]
   },
   {
     "id": "nawaf-salam-pol-election-postponement",
     "title": "Expatriate-vote dispute and the two-year postponement of the parliamentary election",
-    "period": "October 2025 – March 2026",
+    "period": "October 2025 – April 2026",
     "category": "elections",
-    "description": "Ahead of the May 2026 election, Salam's government and the Lebanese Forces-led camp wanted expatriates to vote for all 128 MPs in their home districts, while Speaker Nabih Berri refused to put the amendment on parliament's agenda, leaving the 2017 law's six seats for a diaspora constituency unimplemented; Salam said in February 2026 that the issue required legislation and that only parliament could postpone the election. After the war began, parliament voted on 9 March 2026, by 76 to 41 with four abstentions, to extend its term by two years to 31 May 2028, on a proposal put forward by Berri. The Lebanese Forces, the Free Patriotic Movement, the Kataeb and others had sought a shorter delay; Michel Moawad called the vote a 'massacre … against democracy and the Constitution', and several blocs appealed to the Constitutional Council. Analysts at the Carnegie Endowment noted the extended parliament will elect the next president.",
+    "description": "Ahead of the May 2026 election, Salam's government and the Lebanese Forces-led camp wanted expatriates to vote for all 128 MPs in their home districts, while Speaker Nabih Berri refused to put the amendment on parliament's agenda, leaving the 2017 law's six seats for a diaspora constituency unimplemented; Salam said in February 2026 that the issue required legislation and that only parliament could postpone the election. After the war began, parliament voted on 9 March 2026, by 76 to 41 with four abstentions, to extend its term by two years to 31 May 2028, on a proposal put forward by Berri. The Lebanese Forces, the Free Patriotic Movement, the Kataeb and others had sought a shorter delay; Michel Moawad called the vote a 'massacre … against democracy and the Constitution', and several blocs appealed to the Constitutional Council, which unanimously rejected the appeals on 7 April 2026 while stressing that the extension should be shortened if circumstances permit. An analyst at the Carnegie Endowment noted that, with a two-year extension, it is the next parliament, not the extended one, that will elect the next president.",
     "status": "political",
     "confidence_score": 0.85,
     "key_facts": [
       "February 2026: Salam says the government is ready to hold elections on schedule",
       "9 March 2026: two-year extension adopted 76–41",
-      "11 March 2026: appeals filed with the Constitutional Council"
+      "11 March 2026: appeals filed with the Constitutional Council, which unanimously rejects them on 7 April 2026"
     ],
     "source_url": [
       "https://today.lorientlejour.com/article/1495866/salam-send-expatriate-voting-issue-back-to-parliament-only-authority-empowered-to-postpone-elections.html",
       "https://carnegieendowment.org/middle-east/diwan/2026/03/lebanons-parliament-extends-its-term-under-fire",
-      "https://today.lorientlejour.com/article/1498612/postponement-of-parliamentary-elections-christian-parties-appeal-to-constitutional-council.html"
+      "https://today.lorientlejour.com/article/1498612/postponement-of-parliamentary-elections-christian-parties-appeal-to-constitutional-council.html",
+      "https://www.idea.int/democracytracker/report/lebanon/march-2026",
+      "https://www.mtv.com.lb/news/1678304"
     ]
   },
   {
@@ -144,7 +149,7 @@
     "title": "Ban on Hezbollah's military activities as the 2026 war begins",
     "period": "March 2026 – present",
     "category": "security / war",
-    "description": "On 2 March 2026 Hezbollah fired rockets and drones at Israel, saying it was avenging the killing of Iran's supreme leader Ali Khamenei in the US–Israeli strikes two days earlier. Israel responded with massive airstrikes and a ground invasion. After an emergency cabinet meeting, Salam announced 'the immediate prohibition of all of Hezbollah's security and military activities, considering them to be outside the law', ordered the army to prevent launches from Lebanese territory, and asked the US and France to obtain a halt to Israeli attacks; according to a source close to the government, two Amal ministers and one Hezbollah minister approved the decision. Salam later told Asharq Al-Awsat that Lebanon could have avoided the conflict 'were it not for the strategic error committed by Hezbollah'. According to Lebanese authorities, more than 4,300 people had been killed in Lebanon by Israeli attacks by September 2026. The government also imposed visas on Iranian visitors, which Salam attributed to intelligence on Revolutionary Guards operations that could harm Lebanon's security.",
+    "description": "On 2 March 2026 Hezbollah fired rockets and drones at Israel, saying it was avenging the killing of Iran's supreme leader Ali Khamenei in the US–Israeli strikes two days earlier. Israel responded with massive airstrikes and a ground invasion. After an emergency cabinet meeting, Salam announced 'the immediate prohibition of all of Hezbollah's security and military activities, considering them to be outside the law', ordered the army to prevent launches from Lebanese territory, and asked the US and France to obtain a halt to Israeli attacks; according to a source close to the government, two Amal ministers and one Hezbollah minister approved the decision. Salam later told Asharq Al-Awsat that Lebanon could have avoided the conflict 'were it not for the strategic error committed by Hezbollah'. According to Lebanese authorities, more than 4,300 people had been killed in Lebanon by Israeli attacks by September 2026. The government also imposed visas on Iranian visitors, which Salam attributed to intelligence on Revolutionary Guards operations that could harm Lebanon's security. Hezbollah refuses to recognise the ban, which its MP Hassan Fadlallah called 'null and void', and it demanded its reversal during the street protests it began on 1 December 2026 over the referral of an explosives case to the Judicial Council; on 25 December President Joseph Aoun said he was willing to engage in dialogue without conditions but ruled out reversing the government's decisions.",
     "status": "political",
     "confidence_score": 0.8,
     "key_facts": [
@@ -156,7 +161,9 @@
     "source_url": [
       "https://naharnet.com/stories/en/318707-cabinet-bans-hezbollah-military-activities-demands-group-to-hand-over-arms",
       "https://english.aawsat.com/arab-world/5248648-salam-asharq-al-awsat-we-refuse-tie-lebanon%E2%80%99s-fate-iran%E2%80%99s-interests",
-      "https://english.aawsat.com/node/5323705"
+      "https://english.aawsat.com/node/5323705",
+      "https://www.naharnet.com/stories/en/323121-fadlallah-says-seized-explosives-for-fighting-israel-denies-assassination-plans",
+      "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
     ]
   },
   {
@@ -164,7 +171,7 @@
     "title": "Expulsion of Iran's ambassador, who refused to leave",
     "period": "March – October 2026",
     "category": "foreign policy",
-    "description": "On 24 March 2026 the Foreign Ministry, under Minister Youssef Raggi, withdrew its approval of Iran's ambassador Mohammad Reza Sheibani, declared him persona non grata and ordered him to leave by 29 March, citing 'Tehran's violation of diplomatic norms', after Beirut accused Iran's Revolutionary Guards of commanding Hezbollah's operations in the war; Israeli Foreign Minister Gideon Sa'ar welcomed the decision. Hezbollah and Amal opposed the decision, and their four ministers boycotted a cabinet session in protest. Sheibani remained in Beirut and in August 2026 General Security granted him a six-month residency permit 'on a normal basis', which Raggi said violated 'a final and binding sovereign decision by the Lebanese state'.",
+    "description": "On 24 March 2026 the Foreign Ministry, under Minister Youssef Raggi, withdrew its approval of Iran's ambassador Mohammad Reza Sheibani, declared him persona non grata and ordered him to leave by 29 March, citing 'Tehran's violation of diplomatic norms', after Beirut accused Iran's Revolutionary Guards of commanding Hezbollah's operations in the war; Israeli Foreign Minister Gideon Sa'ar welcomed the decision. Hezbollah and Amal opposed the decision, and their four ministers boycotted a cabinet session in protest. Sheibani remained in Beirut and in August 2026 General Security granted him a six-month residency permit as an ordinary Iranian resident, not as a diplomat, according to security officials quoted by The National. The week before, Raggi had said that his continued presence was 'in direct violation of a final and binding sovereign decision by the Lebanese state'.",
     "status": "ongoing",
     "confidence_score": 0.8,
     "key_facts": [
@@ -181,44 +188,53 @@
   {
     "id": "nawaf-salam-pol-israel-talks-framework",
     "title": "Direct negotiations with Israel and the June 2026 framework agreement",
-    "period": "April – October 2026",
+    "period": "April 2026 – present",
     "category": "foreign policy / Israel",
-    "description": "Salam's government took part in direct talks with Israel that began in Washington on 14 April 2026, described by Al Jazeera as the first direct negotiations between the two states since 1983, and led to a framework agreement signed on 26 June 2026 by the two countries' ambassadors in the presence of US Secretary of State Marco Rubio. It links a phased Israeli withdrawal, starting with 'pilot zones', to the disarmament of Hezbollah and provides for working groups towards a peace and security agreement; Salam has presented it as the path to 'the complete Israeli withdrawal from Lebanese territory'. Hezbollah leader Naim Qassem called it 'humiliating, shameful and a surrender of sovereignty' and said the government was legitimising Israel's occupation; Hezbollah MP Hassan Fadlallah said enforcing it by force would lead to 'civil war'. Hezbollah supporters blocked the airport road on the night of the signing. Israeli officials have said further withdrawals depend on results, not a timetable. In September 2026 Salam asked Washington for a clear timetable and a verification mechanism.",
+    "description": "Salam's government took part in direct talks with Israel that began in Washington on 14 April 2026, described by Al Jazeera as the first direct negotiations between the two states since 1983, and led to a framework agreement signed on 26 June 2026 by the two countries' ambassadors in the presence of US Secretary of State Marco Rubio. It links a phased Israeli withdrawal, starting with 'pilot zones', to the disarmament of Hezbollah and provides for working groups towards a peace and security agreement; Salam has presented it as the path to 'a complete Israeli withdrawal from Lebanese territory'. Hezbollah leader Naim Qassem called it 'humiliating, shameful and a surrender of sovereignty' and said the government was legitimising Israel's occupation; Hezbollah MP Hassan Fadlallah said enforcing it by force would lead to 'civil war'. Hezbollah supporters blocked the airport road on the night of the signing. Israeli officials have said further withdrawals depend on results, not a timetable. In September 2026 Salam asked Washington for a clear timetable and a verification mechanism. The talks stalled for months, Israel saying that the Lebanese army was not doing enough to disarm Hezbollah and Lebanese officials that Israel was not keeping to its side of the agreement, and restarted on 10 December 2026 with a virtual military session, the first such meeting since October; at the end of December Al Jazeera reported that little progress had been made and that Israel continued to occupy southern Lebanon.",
     "status": "ongoing",
     "confidence_score": 0.8,
     "key_facts": [
       "14 April 2026: first round of direct talks in Washington",
       "26 June 2026: framework agreement signed at the State Department",
       "27 June 2026: Hezbollah rejects the agreement; a prosecutor orders security forces to prevent riots",
-      "28 September 2026: Israel has withdrawn from one of three pilot zones"
+      "21 July 2026: the Lebanese army deploys in Zawtar al-Gharbiyeh, one of three 'pilot zone' villages, after Israeli forces withdrew from the area (Al Jazeera); late September 2026: implementation of the agreement has stalled (Asharq Al-Awsat)"
     ],
     "source_url": [
       "https://www.aljazeera.com/news/2026/4/14/israel-and-lebanon-hold-rare-talks-in-washington-dc-amid-iran-war",
       "https://www.aljazeera.com/news/2026/6/27/hezbollah-rejects-israel-lebanon-agreement-as-israeli-attacks-hit-south",
       "https://www.timesofisrael.com/annex-in-israel-lebanon-deal-assures-idf-freedom-of-action-in-security-zone-source/",
-      "https://today.lorientlejour.com/article/1548926/salam-calls-for-establishing-clear-timeline-to-implement-framework-agreement-after-meeting-rubio.html"
+      "https://today.lorientlejour.com/article/1548926/salam-calls-for-establishing-clear-timeline-to-implement-framework-agreement-after-meeting-rubio.html",
+      "https://english.aawsat.com/node/5323705",
+      "https://www.naharnet.com/stories/en/324333-lebanon-israel-hold-virtual-military-talks",
+      "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace",
+      "https://www.aljazeera.com/news/2026/7/20/lebanons-military-starts-pilot-zone-takeover-in-south"
     ]
   },
   {
     "id": "nawaf-salam-pol-dahr-al-baidar-explosives",
     "title": "Seizure of an explosives truck at Dahr al-Baidar",
-    "period": "October 2026",
+    "period": "October 2026 – present",
     "category": "security / judicial",
-    "description": "In early October 2026 (5 October according to L'Orient-Le Jour, 8 October according to AFP) security forces stopped a vehicle heading to Beirut at the Dahr al-Baidar checkpoint on the Bekaa–Beirut highway carrying 780 kg of explosives, including 250 kg of TNT and 250 kg of C4, according to judicial officials quoted by AP; the two men arrested admitted belonging to Hezbollah, according to a judicial source cited by Asharq Al-Awsat. Salam called it a 'criminal operation' and said the government would pursue 'all those involved … and those behind them'. Hezbollah MP Hassan Fadlallah said the explosives belonged to the group and were intended for use against Israel, and demanded their return and the release of those arrested. Justice Minister Adel Nassar proposed referring the case to the Judicial Council, the special court for crimes against state security; on 20 October a judge summoned two Hezbollah officials for questioning, and Hezbollah MPs accused Salam of submitting to foreign 'dictates' after he called for the arrest of all those involved in possessing and transporting illegal weapons. Salam is not a party to the case, which is at the investigation stage. Those arrested and summoned are presumed innocent.",
+    "description": "In early October 2026 (5 October according to L'Orient-Le Jour, 8 October according to AFP) security forces stopped a vehicle heading to Beirut at the Dahr al-Baidar checkpoint on the Bekaa–Beirut highway carrying 780 kg of explosives, including 250 kg of TNT and 250 kg of C4, according to judicial officials quoted by AP; the two men arrested admitted belonging to Hezbollah, according to a judicial source cited by Asharq Al-Awsat. Salam called it a 'criminal operation' and said the government would pursue 'all those involved … and those behind them'. Hezbollah MP Hassan Fadlallah said the explosives belonged to the group and were intended for use against Israel, and demanded their return and the release of those arrested. Justice Minister Adel Nassar proposed referring the case to the Judicial Council, the special court for crimes against state security; on 20 October a judge summoned two Hezbollah officials for questioning, and Hezbollah MPs accused Salam of submitting to foreign 'dictates' after he called for the arrest of all those involved in possessing and transporting illegal weapons. On 22 October the cabinet postponed the referral until the investigations were completed; on 30 October the government commissioner to the Military Court charged 13 people. On 1 December the cabinet referred the case to the Judicial Council, Hezbollah's two ministers walking out, and on 10 December an investigating judge was appointed. Hezbollah called the referral an 'unjust decision' and its supporters have held street protests since; Salam said that 'no pressures were exerted' on the government and that more shipments of explosives had been discovered. Salam is not a party to the case, which is at the investigation stage. Those arrested, summoned and charged are presumed innocent.",
     "status": "judicial",
     "confidence_score": 0.7,
     "key_facts": [
       "780 kg of explosives seized at the Dahr al-Baidar checkpoint; two suspected Hezbollah members arrested",
       "Hezbollah acknowledges ownership through MP Hassan Fadlallah",
       "20 October 2026: judicial summonses for two Hezbollah officials (AFP)",
-      "Proposed referral to the Judicial Council not decided by the cabinet as of 22 October 2026"
+      "30 October 2026: 13 people charged; 1 December 2026: cabinet refers the case to the Judicial Council; 10 December 2026: investigating judge appointed"
     ],
     "source_url": [
       "https://www.timesofisrael.com/lebanon-vows-probe-after-security-forces-seize-truck-packed-with-explosives/",
       "https://naharnet.com/stories/en/323220-judicial-warrants-issued-for-two-hezbollah-officials-in-explosives-case",
       "https://today.lorientlejour.com/article/1551287/salam-wants-wider-investigation-in-hezbollah-explosives-case.html",
       "https://today.lorientlejour.com/article/1550633/explosives-capable-of-blowing-up-entire-neighborhood-nassar-wants-to-refer-case-to-court-of-justice.html",
-      "https://english.aawsat.com/arab-world/5328581-lebanese-judiciary-widens-probe-hezbollah-explosives-shipment"
+      "https://english.aawsat.com/arab-world/5328581-lebanese-judiciary-widens-probe-hezbollah-explosives-shipment",
+      "https://www.naharnet.com/stories/en/323293-geagea-in-the-same-boat-with-aoun-and-salam-as-cabinet-defers-explosives-case",
+      "https://www.naharnet.com/stories/en/323446-13-charged-in-hezbollah-explosives-case",
+      "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council",
+      "https://www.naharnet.com/stories/en/324338-naji-al-dahdah-officially-named-judicial-investigator-in-dahr-al-baidar-case",
+      "https://www.naharnet.com/stories/en/324212-salam-says-bust-of-more-explosives-prompted-quick-referral-to-judicial-council"
     ]
   }
 ]

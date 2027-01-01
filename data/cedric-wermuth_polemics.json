@@ -1,26 +1,37 @@
 [
   {
     "id": "1",
-    "title": "Cannabis joint during a 2008 National Council debate",
-    "description": "In 2008, while taking part in a debate on cannabis legalisation, Wermuth (then a JUSO figure) smoked a joint to demonstrate support for decriminalisation, an act that drew media attention and criticism.",
+    "title": "Cannabis joint lit at a 2008 SP delegates' assembly",
+    "description": "In 2008, as Juso president, Wermuth lit a cannabis joint at the lectern during a delegates' assembly of SP Switzerland, in a discussion about a constitutional amendment to legalise cannabis. The act made headlines. In 2019 he said he had not expected naive actions of his youth to shape his image for so long.",
     "date": "2008",
     "category": "Political stunt / controversy",
-    "source_url": ["https://en.wikipedia.org/wiki/C%C3%A9dric_Wermuth"]
+    "source_url": [
+      "https://www.aargauerzeitung.ch/aargau/kanton-aargau/als-linker-will-cedric-wermuth-das-stockli-aufmischen-ld.1384045",
+      "https://www.thelocal.ch/20111207/1965/"
+    ],
+    "status": "political"
   },
   {
     "id": "2",
-    "title": "Term-limit exemption controversy within SP Aargau",
-    "description": "SP Aargau applies internal term limits for its mandates; the party granted Wermuth exemptions to run again for the National Council, which commentators and critics described as preferential treatment.",
-    "date": "2023",
+    "title": "Exemptions from SP Aargau's 12-year term limit",
+    "description": "SP Aargau limits its mandates to 12 years unless two thirds of the delegates decide otherwise. They let Wermuth, a National Councillor since 2011, stand again in August 2022 (without a dissenting vote) and, for the 2027 election, in April 2026 (87 of 95 delegates). In 2022 the Juso agreed but said the party should not forget to give young candidates realistic places on its lists. In 2026 Wermuth said nobody should sit in the National Council for ever, but that for him the seat was tied to the party co-presidency.",
+    "date": "2022-2026",
     "category": "Party-internal / governance",
-    "source_url": ["https://www.srf.ch/news/schweiz/erneute-amtszeit-erlaubt-cedric-wermuth-darf-erneut-fuer-den-nationalrat-kandidieren", "https://www.aargauerzeitung.ch/aargau/kanton-aargau/wahlen-2023-sp-aargau-nominiert-gabriela-suter-einstimmig-fuer-staenderat-und-macht-ausnahme-fuer-cedric-wermuth-ld.2329092"]
+    "source_url": [
+      "https://www.srf.ch/news/schweiz/erneute-amtszeit-erlaubt-cedric-wermuth-darf-erneut-fuer-den-nationalrat-kandidieren",
+      "https://www.aargauerzeitung.ch/aargau/kanton-aargau/wahlen-2023-sp-aargau-nominiert-gabriela-suter-einstimmig-fuer-staenderat-und-macht-ausnahme-fuer-cedric-wermuth-ld.2329092"
+    ],
+    "status": "political"
   },
   {
     "id": "3",
     "title": "'Verkackt' attack on FDP federal councillors over EU negotiations",
-    "description": "At an SP delegates' assembly in May 2021, Wermuth sharply attacked FDP federal councillors over the handling of the EU framework-agreement negotiations using blunt language, drawing media commentary.",
+    "description": "At an SP delegates' assembly in May 2021, Wermuth sharply attacked FDP federal councillors over the handling of the EU framework-agreement negotiations, saying that the Free Democrats' diplomacy and its federal councillors had 'richtig verkackt' (a crude expression for 'badly botched') the opportunity.",
     "date": "2021-05-08",
     "category": "Political rhetoric",
-    "source_url": ["https://www.bzbasel.ch/news-service/inland-schweiz/delegiertenversammlung-sp-ld.2134750"]
+    "source_url": [
+      "https://www.bzbasel.ch/news-service/inland-schweiz/delegiertenversammlung-sp-ld.2134750"
+    ],
+    "status": "political"
   }
 ]
