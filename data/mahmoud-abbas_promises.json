@@ -68,24 +68,42 @@
   {
     "id": "mahmoud-abbas-promise-2021-elections",
     "title": "Hold legislative elections on 22 May 2021 and a presidential election on 31 July 2021",
-    "description": "By decree of 15 January 2021 Abbas called the first legislative and presidential elections since 2005–2006, to be followed by Palestinian National Council elections. Fatah, Hamas and other factions agreed on the arrangements, including an electoral court, and 93% of eligible voters in the West Bank and Gaza registered, according to the Central Elections Commission.",
+    "description": "By decree of 15 January 2021 Abbas called the first legislative and presidential elections since 2005–2006, to be followed by Palestinian National Council elections. Fatah, Hamas and other factions agreed on the arrangements, including an electoral court, and the Central Elections Commission counted 2,546,449 people eligible to vote in the legislative elections.",
     "date_made": "2021-01-15",
     "category": "Elections / democracy",
     "status": "broken",
     "confidence_score": 0.95,
-    "reasoning": "On 29 April 2021 Abbas postponed the elections indefinitely without setting a new date, citing Israel's refusal to allow Palestinians in East Jerusalem to vote. Hamas called it a 'coup', the EU called it 'deeply disappointing', and the leaders of two breakaway Fatah lists said he feared defeat; analysts quoted by Al Jazeera say he avoids elections for fear of losing to Hamas. Neither vote was held.",
+    "reasoning": "On 29 April 2021 Abbas postponed the elections without setting a new date, citing Israel's refusal to allow Palestinians in East Jerusalem to vote. Hamas called it 'a coup against the path of national partnership and consensus' and said the real reasons were not related to Jerusalem; the EU's foreign policy chief Josep Borrell called it 'deeply disappointing'. Analysts quoted by Al Jazeera say he avoids elections for fear of losing to Hamas. Neither vote was held.",
     "key_evidence": [
       "15 January 2021: decree calling legislative (22 May) and presidential (31 July) elections",
-      "2 March 2021: 2.6 million of 2.8 million eligible voters registered (CEC)",
-      "29 April 2021: indefinite postponement, citing East Jerusalem",
-      "June 2021 PCPSR poll: 69% wanted elections soon even without Israeli approval in East Jerusalem"
+      "16 February 2021: voter registration closes; the CEC counts 2,546,449 people eligible to vote in the legislative elections",
+      "29 April 2021: indefinite postponement, citing East Jerusalem"
     ],
     "source_url": [
+      "https://www.aljazeera.com/news/2021/1/15/palestinian-authority-announces-legislative-presidential-polls",
+      "https://www.aljazeera.com/news/2021/4/30/palestinian-factions-reject-abbas-decision-to-delay-polls",
+      "https://english.aawsat.com/home/article/2947616/eu-palestinian-election-delay-deeply-disappointing",
       "https://en.wikipedia.org/wiki/Next_Palestinian_presidential_election",
       "https://en.wikipedia.org/wiki/Next_Palestinian_legislative_election",
       "https://www.aljazeera.com/news/2024/11/30/explainer-why-has-palestinian-authoritys-mahmoud-abbas-nominated-his-successor",
-      "https://www.britannica.com/biography/Mahmoud-Abbas"
-    ]
+      "https://www.britannica.com/biography/Mahmoud-Abbas",
+      "https://www.elections.ps/tabid/1127/language/en-US/Default.aspx",
+      "https://www.elections.ps/tabid/1128/language/ar-PS/Default.aspx",
+      "https://www.aljazeera.com/news/2021/2/9/palestinian-factions-agree-on-long-delayed-elections"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2027-01-01",
+      "commitment": "https://www.aljazeera.com/news/2021/1/15/palestinian-authority-announces-legislative-presidential-polls",
+      "outcome": "https://www.aljazeera.com/news/2021/4/30/palestinian-factions-reject-abbas-decision-to-delay-polls",
+      "deadline": "2021-07-31",
+      "corrections": [
+        {
+          "date": "2027-01-01",
+          "note": "Removes an opinion poll, which the site does not use as evidence, and a claim about two Fatah lists that only Wikipedia supported; replaces the voter registration figures with those of the election commission; adds direct sources for the decree and the postponement."
+        }
+      ]
+    }
   },
   {
     "id": "mahmoud-abbas-promise-elections-within-year-after-war",
@@ -113,19 +131,18 @@
   },
   {
     "id": "mahmoud-abbas-promise-2026-national-elections",
-    "title": "Make 2026 'the year of Palestinian democracy': Legislative Council elections on 28 November 2026 and a presidential election in early 2027",
-    "description": "Abbas branded 2026 'the year of Palestinian democracy'. After decreeing direct elections to the PLO's Palestinian National Council for 1 November 2026, he announced in June 2026 a presidential election for early 2027 and on 9 July 2026 set the first Legislative Council elections in 20 years for 28 November 2026 in the West Bank, East Jerusalem and Gaza. He repeated the pledge of elections at Fatah's eighth conference in May 2026.",
+    "title": "Make 2026 the year of Palestinian democracy: Legislative Council elections on 28 November 2026 and a presidential election in early 2027",
+    "description": "Abbas publicly promised that 2026 would be the year for Palestinian democracy. After decreeing direct elections to the PLO's Palestinian National Council for 1 November 2026, he announced in June 2026 a presidential election for early 2027 and on 9 July 2026 set the first Legislative Council elections in 20 years for 28 November 2026 in the West Bank, East Jerusalem and Gaza. He repeated the pledge of elections at Fatah's eighth conference in May 2026.",
     "date_made": "2026-07-09",
     "category": "Elections / democracy",
     "status": "broken",
     "confidence_score": 0.9,
-    "reasoning": "Candidate registration for the legislative elections opened on 26 September 2026, but on 10 October 2026 Abbas issued a decree cancelling the November vote and setting legislative and presidential elections together for 11 September 2027. The PLO Executive Committee cited Israeli restrictions, including on election materials and observers in Gaza; sources from several factions told The National the delay was linked to a national dialogue in Egypt, and Reuters reported that Fatah and Hamas leaders had agreed in Cairo to postpone. Whether the PNC elections of 1 November 2026 will go ahead could not be confirmed.",
+    "reasoning": "Candidate registration for the legislative elections opened on 26 September 2026, but on 10 October 2026 Abbas issued a decree cancelling the November vote and setting legislative and presidential elections together for 11 September 2027. The PLO Executive Committee cited Israeli restrictions, including on election materials and observers in Gaza; sources from several factions told The National the delay was linked to a national dialogue in Egypt, and two Palestinian officials told Reuters that Fatah and Hamas leaders had agreed in Cairo to postpone. No report was found that the PNC elections set for 1 November 2026 took place; 200 of that council's 350 seats were to be filled by the winners of the postponed legislative elections.",
     "key_evidence": [
       "February 2026: decree calling PNC elections for 1 November 2026",
       "June 2026: presidential election announced for early 2027",
       "9 July 2026: decree setting legislative elections for 28 November 2026",
-      "10 October 2026: decree postponing legislative and presidential elections to 11 September 2027",
-      "August 2026 PCPSR poll: 44% did not expect the elections to take place as scheduled; 79% wanted Abbas to resign"
+      "10 October 2026: decree postponing legislative and presidential elections to 11 September 2027"
     ],
     "source_url": [
       "https://www.timesofisrael.com/palestinian-authoritys-abbas-calls-first-ever-direct-plo-parliament-elections/",
@@ -134,8 +151,26 @@
       "https://www.thenationalnews.com/news/2026/10/08/highly-anticipated-palestinian-elections-likely-to-be-postponed-sources-say/",
       "https://www.aljazeera.com/news/2026/10/10/abbas-postpones-palestinian-legislative-elections-to-september-2027",
       "https://en.wikipedia.org/wiki/Next_Palestinian_legislative_election",
-      "https://www.jpost.com/middle-east/article-911222"
-    ]
+      "https://www.jpost.com/middle-east/article-911222",
+      "https://www.elections.ps/tabid/1312/language/ar-PS/Default.aspx",
+      "https://www.idea.int/democracytracker/report/palestine/june-2026",
+      "https://www.thenationalnews.com/news/mena/2026/02/03/mahmoud-abbas-announces-unprecedented-plo-parliamentary-elections/",
+      "https://www.aljazeera.com/news/2026/5/17/son-of-palestinian-president-mahmoud-abbas-elected-to-top-fatah-body",
+      "https://www.jpost.com/middle-east/article-909876"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2027-01-01",
+      "commitment": "https://www.aljazeera.com/news/2026/7/9/palestinian-legislative-elections-set-for-november-28",
+      "outcome": "https://www.aljazeera.com/news/2026/10/10/abbas-postpones-palestinian-legislative-elections-to-september-2027",
+      "deadline": "2026-11-28",
+      "corrections": [
+        {
+          "date": "2027-01-01",
+          "note": "Removes an opinion poll, which the site does not use as evidence; updates what is known of the National Council elections and adds sources. Verdict unchanged."
+        }
+      ]
+    }
   },
   {
     "id": "mahmoud-abbas-promise-2026-local-elections",
@@ -206,12 +241,12 @@
   {
     "id": "mahmoud-abbas-promise-pa-reform-programme",
     "title": "Reform the Palestinian Authority (governance, public finances, anti-corruption)",
-    "description": "In his June 2025 letter to Macron and the Saudi crown prince, Abbas reaffirmed his commitment to reform the PA; he pledged reforms again in his September 2025 UN address and at Fatah's eighth conference in May 2026. The EU tied a three-year package of about €1.6 billion, announced in April 2025, to a reform agenda with benchmarks that the EU says include the eradication of corruption and a smaller public sector; the Trump plan and UN Security Council Resolution 2803 make the PA's return to Gaza conditional on completing its reform programme.",
+    "description": "In his June 2025 letter to Macron and the Saudi crown prince, Abbas reaffirmed his commitment to reform the PA; he pledged reforms again in his September 2025 UN address and at Fatah's eighth conference in May 2026. The EU tied a three-year package of about €1.6 billion, announced in April 2025, to progress on reforms in fiscal sustainability, democratic governance, private-sector development and public services; the Trump plan and UN Security Council Resolution 2803 make the PA's return to Gaza conditional on completing its reform programme.",
     "date_made": "2025-06-09",
     "category": "Governance / anti-corruption",
     "status": "in_progress",
     "confidence_score": 0.6,
-    "reasoning": "Several measures have been taken: the prisoner-payment decree, the firing of the finance minister over illicit payments, the draft interim constitution, new election laws and the April 2026 local elections. But the EU programme runs to December 2026, the European official quoted by The Times of Israel said EU money remained linked to reform benchmarks, national elections were postponed, and critics (Mustafa Barghouti; Israel's foreign minister) say reforms have not been implemented and power remains concentrated in the presidency. In an August 2026 poll by the Palestinian Center for Policy and Survey Research (cited by Wikipedia), 9% named fighting corruption as the top priority.",
+    "reasoning": "Several measures have been taken: the prisoner-payment decree, the firing of the finance minister for continuing some payments under the old prisoner-payment system, the draft interim constitution, new election laws and the April 2026 local elections. But the EU programme runs to 2027, the EU said in October 2026 that its continued support goes hand in hand with progress on reforms, and national elections were postponed to September 2027. Mustafa Barghouti says 'everything is concentrated in the hands of the executive authority'; Israel's foreign minister says the reforms 'were never implemented'. The United States and Israel say payments to prisoners and families have not really ended; the PA says that system has been reformed. On 29 December 2026 Prime Minister Mohammad Mustafa described reform as a continuing effort.",
     "key_evidence": [
       "April 2025: EU €1.6 billion package linked to PA reforms",
       "June 2025: letter reaffirming commitment to reform the PA",
@@ -226,8 +261,29 @@
       "https://commonslibrary.parliament.uk/research-briefings/cbp-10492/",
       "https://www.aljazeera.com/news/2026/10/10/abbas-postpones-palestinian-legislative-elections-to-september-2027",
       "https://en.wikipedia.org/wiki/Next_Palestinian_legislative_election",
-      "https://www.jpost.com/middle-east/article-911222"
-    ]
+      "https://www.jpost.com/middle-east/article-911222",
+      "https://north-africa-middle-east-gulf.ec.europa.eu/news/commission-announces-multiannual-programme-palestinian-recovery-and-resilience-worth-eu16-billion-2025-04-14_en",
+      "https://israelpolicyforum.org/2026/07/27/finalizing-the-pas-prisoner-and-martyr-payments-reform/",
+      "https://www.thenationalnews.com/news/mena/2026/02/11/interim-palestinian-constitution-could-bolster-bid-for-statehood-experts-say/",
+      "https://www.idea.int/democracytracker/report/palestine/june-2026",
+      "https://english.aawsat.com/arab-world/5284415-palestinian-leader-abbas-announces-presidential-election-early-2027",
+      "https://www.aljazeera.com/news/2026/5/17/son-of-palestinian-president-mahmoud-abbas-elected-to-top-fatah-body",
+      "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/annonce-du-report-des-elections-legislatives-et-presidentielles-palestiniennes",
+      "https://www.jpost.com/middle-east/article-911703",
+      "https://english.wafa.ps/Pages/Details/178249"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2027-01-01",
+      "commitment": "https://www.arabnews.com/node/2604005/middle-east",
+      "outcome": "https://www.aljazeera.com/news/2026/10/10/abbas-postpones-palestinian-legislative-elections-to-september-2027",
+      "corrections": [
+        {
+          "date": "2027-01-01",
+          "note": "Removes an opinion poll, which the site does not use as evidence; corrects the period of the EU programme (2025 to 2027), separates the critics' statements, adds the Palestinian Authority's answer and sources. Verdict unchanged."
+        }
+      ]
+    }
   },
   {
     "id": "mahmoud-abbas-promise-gaza-governance",

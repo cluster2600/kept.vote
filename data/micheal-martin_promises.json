@@ -183,16 +183,32 @@
     "category": "Defence / neutrality",
     "status": "in_progress",
     "confidence_score": 0.85,
-    "reasoning": "The Defence (Amendment) Bill 2026, which removes the requirement for UN approval, passed second stage in the Dáil by 79 votes to 71 on 21 October 2026, with committee stage expected the following month and Seanad stages still to come. Martin says the change keeps 'alive the Irish tradition of peacekeeping' and does not affect neutrality; the opposition parties oppose it and call for a referendum. It is not yet law.",
+    "reasoning": "The Defence (Amendment) Bill 2026, which removes the requirement for UN approval, passed second stage in the Dáil by 79 votes to 71 on 21 October 2026. In December 2026 the Dáil approved it by 89 votes to 76 and the Seanad passed it by 33 votes to 17. President Catherine Connolly then referred it to the Supreme Court, which is examining section 21; the hearing is set for 27 and 28 January 2027 and the decision is due by 21 February. Martin says the change keeps 'alive the Irish tradition of peacekeeping' and does not affect neutrality; the opposition parties oppose it and call for a referendum. As of 1 January 2027 it is not law.",
     "key_evidence": [
       "Irish Examiner, 15 January 2025: 'Reform of the triple lock legislation in keeping with the existing policy of active military neutrality'",
-      "Irish Times and TheJournal, 21 October 2026: Bill passed second stage 79–71"
+      "Irish Times and TheJournal, 21 October 2026: Bill passed second stage 79–71",
+      "TheJournal, December 2026: approved by the Dáil by 89 votes to 76 and passed by the Seanad by 33 votes to 17",
+      "TheJournal, 23 December 2026: the President refers the Bill to the Supreme Court, which is asked to look at section 21"
     ],
     "source_url": [
       "https://www.irishexaminer.com/news/politics/arid-41554486.html",
       "https://www.irishtimes.com/politics/2026/10/21/triple-lock-bill-introduced-in-dail-amid-opposition-anger-over-curtailed-debate/",
-      "https://www.thejournal.ie/dail-triple-lock-neutrality-7200380-Oct2026/"
-    ]
+      "https://www.thejournal.ie/dail-triple-lock-neutrality-7200380-Oct2026/",
+      "https://www.thejournal.ie/council-of-state-president-catherine-connolly-triple-lock-bill-7262962-Dec2026/",
+      "https://www.thejournal.ie/supreme-court-triple-lock-7268560-Dec2026/"
+    ],
+    "review": {
+      "kind": "automated",
+      "date": "2027-01-01",
+      "commitment": "https://www.irishexaminer.com/news/politics/arid-41554486.html",
+      "outcome": "https://www.thejournal.ie/supreme-court-triple-lock-7268560-Dec2026/",
+      "corrections": [
+        {
+          "date": "2027-01-01",
+          "note": "Adds the final votes of both Houses and the referral to the Supreme Court in December 2026."
+        }
+      ]
+    }
   },
   {
     "id": "micheal-martin-promise-occupied-territories",
