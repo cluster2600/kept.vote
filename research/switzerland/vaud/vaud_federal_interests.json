@@ -1,0 +1,1274 @@
+{
+ "as_of_corpus": "2026-10-22",
+ "source": "research/switzerland/persons.jsonl + interests.jsonl (OpenParlData CHE, district Vaud, active=true, hors Guy Parmelin passé au Conseil fédéral)",
+ "note": "Intérêts déclarés au sens LParl art.11; le nom d'organisation est stocké dans le champ 'de' du corpus. 'Conseil d'administration' dans organe = siège CA au sens strict.",
+ "persons": [
+  {
+   "fullname": "Benoît Gaillard",
+   "chamber": "Conseil national",
+   "party_fr": "SOC",
+   "parlament_id_external": "15004",
+   "openparldata_person_id": 16953,
+   "interests_declared": [
+    {
+     "organisation": "ASLOCA Régions",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10979"
+    },
+    {
+     "organisation": "Fondation Les Urbaines",
+     "role": "Président(e)",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10980"
+    },
+    {
+     "organisation": "Association de soutien au lait équitable (ASLE)",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10981"
+    },
+    {
+     "organisation": "Groupe CGN SA",
+     "role": "Président(e)",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17929"
+    },
+    {
+     "organisation": "Commission fédérale du logement",
+     "role": "Membre",
+     "type_entite": "Commission fédérale",
+     "organe": "Aucune indication",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17930"
+    }
+   ]
+  },
+  {
+   "fullname": "Brenda Tuosto",
+   "chamber": "Conseil national",
+   "party_fr": "PSS",
+   "parlament_id_external": "10825",
+   "openparldata_person_id": 18704,
+   "interests_declared": []
+  },
+  {
+   "fullname": "Brigitte Crottaz",
+   "chamber": "Conseil national",
+   "party_fr": "SOC",
+   "parlament_id_external": "4219",
+   "openparldata_person_id": 21686,
+   "interests_declared": [
+    {
+     "organisation": "Fédération suisse des patients, section romande",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17170"
+    },
+    {
+     "organisation": "FAIRMED",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17171"
+    },
+    {
+     "organisation": "Coopérative du logement d'Epalinges, représentation de la Municipalité",
+     "role": "Délégué(e)",
+     "type_entite": "Société coopérative",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17172"
+    },
+    {
+     "organisation": "Biopôle SA, représentation de la Municipalité",
+     "role": "Délégué(e)",
+     "type_entite": "Société anonyme",
+     "organe": "Administration",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17173"
+    },
+    {
+     "organisation": "Les Engagés pour la Santé",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17174"
+    }
+   ]
+  },
+  {
+   "fullname": "Céline Weber",
+   "chamber": "Conseil national",
+   "party_fr": "pvl",
+   "parlament_id_external": "4323",
+   "openparldata_person_id": 21788,
+   "interests_declared": [
+    {
+     "organisation": "FCLC Forum Climatique de la Côte",
+     "role": "Vice-président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17642"
+    },
+    {
+     "organisation": "Alliance suisse pour une agriculture sans génie génétique",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17643"
+    },
+    {
+     "organisation": "SIA Société suisse des ingénieurs et des architectes",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22466"
+    },
+    {
+     "organisation": "Conférence romande de la formation continue",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité directeur",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22467"
+    },
+    {
+     "organisation": "Réseaux Thermiques Suisses",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22468"
+    }
+   ]
+  },
+  {
+   "fullname": "Daniel Ruch",
+   "chamber": "Conseil national",
+   "party_fr": "PLR",
+   "parlament_id_external": "4329",
+   "openparldata_person_id": 21793,
+   "interests_declared": [
+    {
+     "organisation": "Kiwanis Club Oron-Jorat",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Aucune indication",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17684"
+    },
+    {
+     "organisation": "Secours d’Hiver Vaud",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17685"
+    },
+    {
+     "organisation": "Syndic de la commune de Corcelles-le-Jorat",
+     "role": "Aucune indication",
+     "type_entite": "Aucune indication",
+     "organe": "Aucune indication",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22480"
+    },
+    {
+     "organisation": "Groupement forestier Broye-Jorat, Carrouge",
+     "role": "Vice-président(e)",
+     "type_entite": "Association",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22481"
+    },
+    {
+     "organisation": "Entreprise forestière Daniel Ruch SA, Carrouge",
+     "role": "Président(e)",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22482"
+    },
+    {
+     "organisation": "Coopérative Bois-énergie Broye-Jorat, Carrouge",
+     "role": "Vice-président(e)",
+     "type_entite": "Société coopérative",
+     "organe": "Comité directeur",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22483"
+    },
+    {
+     "organisation": "La Forestière, Echandens",
+     "role": "Vice-président(e)",
+     "type_entite": "Association",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22484"
+    }
+   ]
+  },
+  {
+   "fullname": "Isabelle Chappuis",
+   "chamber": "Conseil national",
+   "party_fr": "M-E",
+   "parlament_id_external": "10817",
+   "openparldata_person_id": 18696,
+   "interests_declared": [
+    {
+     "organisation": "Study Center Gerzensee (SNB)",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17789"
+    },
+    {
+     "organisation": "MIDUCA SA",
+     "role": "Administrateur/trice",
+     "type_entite": "Société anonyme",
+     "organe": "Aucune indication",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17790"
+    },
+    {
+     "organisation": "Fédération suisse de protection civile",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17791"
+    },
+    {
+     "organisation": "Swiss Aeropole",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/32157"
+    }
+   ]
+  },
+  {
+   "fullname": "Jacqueline de Quattro",
+   "chamber": "Conseil national",
+   "party_fr": "PLR",
+   "parlament_id_external": "4257",
+   "openparldata_person_id": 21721,
+   "interests_declared": [
+    {
+     "organisation": "Fondation Suisse du Scoutisme, Bâle",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/8636"
+    },
+    {
+     "organisation": "Allianz Sicherheit Schweiz",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17356"
+    },
+    {
+     "organisation": "Fédération suisse du tourisme FST",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17357"
+    },
+    {
+     "organisation": "AEE Dachverband der Wirtschaft für erneuerbare Energien und Energieeffizienz",
+     "role": "Vice-président(e)",
+     "type_entite": "Association",
+     "organe": "Comité directeur",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/19949"
+    },
+    {
+     "organisation": "Securitas SA",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/19950"
+    },
+    {
+     "organisation": "Fédération suisse de judo et ju-jitsu",
+     "role": "Vice-président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/19951"
+    }
+   ]
+  },
+  {
+   "fullname": "Jacques Nicolet",
+   "chamber": "Conseil national",
+   "party_fr": "UDC",
+   "parlament_id_external": "4168",
+   "openparldata_person_id": 21635,
+   "interests_declared": [
+    {
+     "organisation": "Société coopérative de l'abattoir régional d'Orbe, Orbe",
+     "role": "Président(e)",
+     "type_entite": "Société coopérative",
+     "organe": "Comité directeur",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18305"
+    },
+    {
+     "organisation": "ADNV Association pour le Développement du Nord Vaudois",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité directeur central",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18306"
+    },
+    {
+     "organisation": "regio.garantie Romandie",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18307"
+    },
+    {
+     "organisation": "ASSAF (Association suisse pour un secteur agroalimentaire fort)",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18308"
+    }
+   ]
+  },
+  {
+   "fullname": "Jean Tschopp",
+   "chamber": "Conseil national",
+   "party_fr": "SOC",
+   "parlament_id_external": "10827",
+   "openparldata_person_id": 18706,
+   "interests_declared": [
+    {
+     "organisation": "Fondation Protection de l'enfance Suisse",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/20050"
+    },
+    {
+     "organisation": "Parti socialiste vaudois",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité directeur",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/20051"
+    },
+    {
+     "organisation": "Maison des Jeunes",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/20052"
+    },
+    {
+     "organisation": "Association Espace de soutien et de prévention (ESPAS) - abus sexuels",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/20053"
+    },
+    {
+     "organisation": "Initiative pour une sauvegarde du patrimoine naturel et des ressources \"Initiative Sauvons le Mormont\"",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/20054"
+    },
+    {
+     "organisation": "Discuss It",
+     "role": "Conseiller/ère",
+     "type_entite": "Association",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/32117"
+    },
+    {
+     "organisation": "Inclusion Handicap",
+     "role": "Vice-président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/36212"
+    }
+   ]
+  },
+  {
+   "fullname": "Jessica Jaccoud",
+   "chamber": "Conseil national",
+   "party_fr": "SOC",
+   "parlament_id_external": "10820",
+   "openparldata_person_id": 18699,
+   "interests_declared": [
+    {
+     "organisation": "Membre du comité de l'ASLOCA Suisse",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10707"
+    },
+    {
+     "organisation": "Membre du comité de l'ASLOCA Vaud",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10708"
+    },
+    {
+     "organisation": "Membre du comité de l'ASLOCA Régions",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10709"
+    },
+    {
+     "organisation": "Membre du Conseil d'administration de la Compagnie du chemin de fer Nyon-St-Cergue-Morez SA",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17800"
+    },
+    {
+     "organisation": "Femmes socialistes suisses",
+     "role": "Co-Président(e)",
+     "type_entite": "Association",
+     "organe": "Aucune indication",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/31472"
+    }
+   ]
+  },
+  {
+   "fullname": "Laurent Wehrli",
+   "chamber": "Conseil national",
+   "party_fr": "PLR",
+   "parlament_id_external": "4194",
+   "openparldata_person_id": 21661,
+   "interests_declared": [
+    {
+     "organisation": "GSMN Suisse SA, Genolier",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/8534"
+    },
+    {
+     "organisation": "Association des Amis Musées Morges",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/11635"
+    },
+    {
+     "organisation": "Fête fédérale des jeunes tireurs 2025 - Chablais valaisan et vaudois",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17017"
+    },
+    {
+     "organisation": "Fondation MOB GoldenPass Historique, Montreux",
+     "role": "Président(e)",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17018"
+    },
+    {
+     "organisation": "Haute Ecole de Santé Vaud, Lausanne",
+     "role": "Membre",
+     "type_entite": "Etablissement de droit public",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17019"
+    },
+    {
+     "organisation": "Chemin de fer-musée Blonay-Chamby",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Conseil d'administration",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17037"
+    },
+    {
+     "organisation": "Helvetas, Swiss Intercooperation, Zürich",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17038"
+    },
+    {
+     "organisation": "Fondation Caux Initiative et Changement",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17039"
+    },
+    {
+     "organisation": "Montreux Jazz Festival",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17040"
+    },
+    {
+     "organisation": "Pro Senectute Suisse, Zürich",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17041"
+    },
+    {
+     "organisation": "Ecole professionnelle des métiers de bouche de Montreux",
+     "role": "Membre",
+     "type_entite": "Etablissement de droit public",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17042"
+    },
+    {
+     "organisation": "Pro Senectute Vaud, Lausanne",
+     "role": "Président(e)",
+     "type_entite": "Fondation",
+     "organe": "Direction/Comité directeur",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17043"
+    },
+    {
+     "organisation": "Organisation des Suisses de l'Etranger, Berne",
+     "role": "Vice-président(e)",
+     "type_entite": "Fondation",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17044"
+    },
+    {
+     "organisation": "Commission consultative cantonale de défense incendie - Vaud",
+     "role": "Membre",
+     "type_entite": "Commission",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17045"
+    },
+    {
+     "organisation": "Campus pour la démocratie – Fondation Dialogue, Berne",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17046"
+    },
+    {
+     "organisation": "Helvetia Latina, Berne",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17047"
+    },
+    {
+     "organisation": "Commission suisse pour l'UNESCO",
+     "role": "Membre",
+     "type_entite": "Commission",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17048"
+    },
+    {
+     "organisation": "Fédération suisse des casinos",
+     "role": "Vice-président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18365"
+    },
+    {
+     "organisation": "Fondation du Château de Chillon, Veytaux",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18366"
+    },
+    {
+     "organisation": "Institut de traumatologie et d'orthopédie du Léman - ITOLS SA",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18367"
+    },
+    {
+     "organisation": "Fédération suisse des sapeurs-pompiers, Gümligen",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité central",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18368"
+    },
+    {
+     "organisation": "Abilis SA, Köniz",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18369"
+    },
+    {
+     "organisation": "Montreux Oberland bernois (MOB), 1820 Montreux",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18370"
+    },
+    {
+     "organisation": "CIMR Invest Immo ",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil de surveillance",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/19958"
+    },
+    {
+     "organisation": "Glion Institute of Higher Education - GIHE",
+     "role": "Membre",
+     "type_entite": "Société à responsabilité limitée",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/19959"
+    },
+    {
+     "organisation": "Conseil de politique sociale du Canton de Vaud, Lausanne",
+     "role": "Président(e)",
+     "type_entite": "Aucune indication",
+     "organe": "Aucune indication",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/19960"
+    },
+    {
+     "organisation": "CGN Belle Epoque SA, Lausanne",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/19978"
+    },
+    {
+     "organisation": "ARTISET Suisse Berne",
+     "role": "Co-Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/19979"
+    },
+    {
+     "organisation": "Montreux Oberland Bernois (MOB), 1820 Montreux",
+     "role": "Président(e)",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/27710"
+    },
+    {
+     "organisation": "Fête cantonale des chanteurs vaudois",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/31360"
+    },
+    {
+     "organisation": "Conseil de la Confrérie des Vignerons",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/31997"
+    },
+    {
+     "organisation": "Fondation Solidarité avec le Monde",
+     "role": "Membre",
+     "type_entite": "Fondation de droit public",
+     "organe": "Patronat",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/33192"
+    }
+   ]
+  },
+  {
+   "fullname": "Léonore Porchet",
+   "chamber": "Conseil national",
+   "party_fr": "VER",
+   "parlament_id_external": "4280",
+   "openparldata_person_id": 21745,
+   "interests_declared": [
+    {
+     "organisation": "Fondation Vallotton",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17433"
+    },
+    {
+     "organisation": "RoMédCo, Lausanne",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17434"
+    },
+    {
+     "organisation": "Santé Sexuelle Suisse, Lausanne",
+     "role": "Président(e)",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17435"
+    },
+    {
+     "organisation": "Murs à dessins",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17436"
+    },
+    {
+     "organisation": "EyesUp",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17437"
+    },
+    {
+     "organisation": "LABOR",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17438"
+    },
+    {
+     "organisation": "Fondation SAPA, archives suisses des arts de la scène",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17440"
+    },
+    {
+     "organisation": "Diabète Vaud, Lausanne",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/19999"
+    },
+    {
+     "organisation": "Réseau Santé Région Lausanne",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Assemblée générale",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/20000"
+    },
+    {
+     "organisation": "Travail.Suisse, Bern",
+     "role": "Vice-président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/20001"
+    }
+   ]
+  },
+  {
+   "fullname": "Michaël Buffat",
+   "chamber": "Conseil national",
+   "party_fr": "UDC",
+   "parlament_id_external": "4156",
+   "openparldata_person_id": 21623,
+   "interests_declared": [
+    {
+     "organisation": "Etablissement Cantonal d'Assurance ECA",
+     "role": "Administrateur/trice",
+     "type_entite": "Fondation de droit public",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18241"
+    }
+   ]
+  },
+  {
+   "fullname": "Olivier Feller",
+   "chamber": "Conseil national",
+   "party_fr": "RAD",
+   "parlament_id_external": "4077",
+   "openparldata_person_id": 21546,
+   "interests_declared": [
+    {
+     "organisation": "EXPERTsuisse",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/16747"
+    },
+    {
+     "organisation": "Service d'information pour les transports publics (LITRA), Berne",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité directeur",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/16748"
+    },
+    {
+     "organisation": "GastroSuisse, Zürich",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/16749"
+    },
+    {
+     "organisation": "OuestRail, Monthey",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/16750"
+    },
+    {
+     "organisation": "Plateforme vaudoise du bois, Nyon",
+     "role": "Membre",
+     "type_entite": "Aucune indication",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/16751"
+    },
+    {
+     "organisation": "Chambre suisse des arts et métiers",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Aucune indication",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/16752"
+    },
+    {
+     "organisation": "Propriétaires Services SA, Lausanne",
+     "role": "Directeur/Directrice",
+     "type_entite": "Société anonyme",
+     "organe": "Aucune indication",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18089"
+    },
+    {
+     "organisation": "Chambre vaudoise immobilière",
+     "role": "Directeur/Directrice",
+     "type_entite": "Association",
+     "organe": "Direction",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18090"
+    },
+    {
+     "organisation": "Fédération romande immobilière, Lausanne",
+     "role": "Secrétaire",
+     "type_entite": "Association",
+     "organe": "Aucune indication",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18091"
+    },
+    {
+     "organisation": "Swissstaffing",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/32829"
+    },
+    {
+     "organisation": "Nexus",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/34031"
+    },
+    {
+     "organisation": "Priorité Liberté ",
+     "role": "Membre",
+     "type_entite": "Aucune indication",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/34032"
+    }
+   ]
+  },
+  {
+   "fullname": "Pascal Broulis",
+   "chamber": "Conseil des Etats",
+   "party_fr": "PLR",
+   "parlament_id_external": "10805",
+   "openparldata_person_id": 18682,
+   "interests_declared": [
+    {
+     "organisation": "Fondation Anita et Werner Damm-Etienne",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10580"
+    },
+    {
+     "organisation": "Fondation de l'Ecole Suisse d’archéologies en Grèce Lausanne",
+     "role": "Président(e)",
+     "type_entite": "Fondation",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10586"
+    },
+    {
+     "organisation": "OUESTRAIL",
+     "role": "Vice-président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10589"
+    },
+    {
+     "organisation": "Organe de conciliation et d'arbitrage de l'Etat de Vaud",
+     "role": "Membre suppléant",
+     "type_entite": "Aucune indication",
+     "organe": "Aucune indication",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10590"
+    },
+    {
+     "organisation": "Y-Parc Swiss Technopole SA  Yverdon-les-Bains",
+     "role": "Président(e)",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17750"
+    },
+    {
+     "organisation": "Retraites populaires Lausanne",
+     "role": "Membre",
+     "type_entite": "Etablissement de droit public",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17751"
+    },
+    {
+     "organisation": "ELCA SA Lausanne ",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17752"
+    },
+    {
+     "organisation": "Restoroute de Bavois SA Bavois",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17753"
+    },
+    {
+     "organisation": "Fédération du Transjuralpin",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/31265"
+    },
+    {
+     "organisation": "Travys SA Yverdon-les-Bains",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/32030"
+    },
+    {
+     "organisation": "Movidis SA Yverdon-les-Bains",
+     "role": "Membre",
+     "type_entite": "Société anonyme",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/33706"
+    }
+   ]
+  },
+  {
+   "fullname": "Pierre-Yves Maillard",
+   "chamber": "Conseil des Etats",
+   "party_fr": "PSS",
+   "parlament_id_external": "491",
+   "openparldata_person_id": 21850,
+   "interests_declared": [
+    {
+     "organisation": "Retraites populaires, Lausanne",
+     "role": "Administrateur/trice",
+     "type_entite": "Etablissement de droit public",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/8997"
+    },
+    {
+     "organisation": "Movendo, Bern",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité directeur",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17720"
+    },
+    {
+     "organisation": "Union syndicale suisse, Berne",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Aucune indication",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22502"
+    }
+   ]
+  },
+  {
+   "fullname": "Raphaël Mahaim",
+   "chamber": "Conseil national",
+   "party_fr": "VERT-E-S",
+   "parlament_id_external": "4327",
+   "openparldata_person_id": 185,
+   "interests_declared": [
+    {
+     "organisation": "Fédération suisse des entreprises (faîtière des entreprises progressistes)",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité directeur",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17671"
+    },
+    {
+     "organisation": "Centre culturel des Terreaux, Lausanne",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17672"
+    },
+    {
+     "organisation": "Interprofession agricole Greencare Suisse (accueil de personnes sur les domaines agricoles)",
+     "role": "Co-Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17681"
+    },
+    {
+     "organisation": "Aqua Viva",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Patronat",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17682"
+    },
+    {
+     "organisation": "Fondation Cité radieuse, Echichens",
+     "role": "Membre",
+     "type_entite": "Fondation",
+     "organe": "Conseil de fondation",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17683"
+    },
+    {
+     "organisation": "Dettes Conseil Suisse",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/22479"
+    }
+   ]
+  },
+  {
+   "fullname": "Samuel Bendahan",
+   "chamber": "Conseil national",
+   "party_fr": "SOC",
+   "parlament_id_external": "4213",
+   "openparldata_person_id": 21681,
+   "interests_declared": [
+    {
+     "organisation": "Société coopérative de construction et d'habitation Le Bled, Lausanne",
+     "role": "Membre",
+     "type_entite": "Société coopérative",
+     "organe": "Administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/17142"
+    },
+    {
+     "organisation": "ATE Association transports et environnement Vaud",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17143"
+    },
+    {
+     "organisation": "Fédération Suisse des Entreprises",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17144"
+    },
+    {
+     "organisation": "BSC Association",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/18410"
+    },
+    {
+     "organisation": "Bio-Vector Sàrl, Lonay",
+     "role": "Associé(e)",
+     "type_entite": "Société à responsabilité limitée",
+     "organe": "Conseil d'administration",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18411"
+    },
+    {
+     "organisation": "ATE Association transports et environnement Suisse",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité central",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18412"
+    },
+    {
+     "organisation": "OSEO Suisse",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18413"
+    },
+    {
+     "organisation": "Fédération Suisse Lire et Ecrire",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Rémunérée",
+     "source_url": "https://api.openparldata.ch/v1/interests/18414"
+    }
+   ]
+  },
+  {
+   "fullname": "Sophie Michaud Gigon",
+   "chamber": "Conseil national",
+   "party_fr": "VERT-E-S",
+   "parlament_id_external": "4278",
+   "openparldata_person_id": 21742,
+   "interests_declared": [
+    {
+     "organisation": "Swiss E-Mobility",
+     "role": "Membre",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/35253"
+    },
+    {
+     "organisation": "Groupe parlementaire hôtellerie et restauration GastroSuisse",
+     "role": "Consultant/e specialisé/e",
+     "type_entite": "Aucune indication",
+     "organe": "Comité consultatif",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/35254"
+    }
+   ]
+  },
+  {
+   "fullname": "Sylvain Freymond",
+   "chamber": "Conseil national",
+   "party_fr": "UDC",
+   "parlament_id_external": "10835",
+   "openparldata_person_id": 18715,
+   "interests_declared": [
+    {
+     "organisation": "réseau écologique des Monods",
+     "role": "Président(e)",
+     "type_entite": "Association",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/10784"
+    },
+    {
+     "organisation": "société coopérative de la fromagerie du Pied du Jura",
+     "role": "Membre",
+     "type_entite": "Société coopérative",
+     "organe": "Comité",
+     "payment": "Bénévole",
+     "source_url": "https://api.openparldata.ch/v1/interests/17838"
+    }
+   ]
+  },
+  {
+   "fullname": "Yvan Pahud",
+   "chamber": "Conseil national",
+   "party_fr": "UDC",
+   "parlament_id_external": "10840",
+   "openparldata_person_id": 18718,
+   "interests_declared": []
+  }
+ ]
+}
