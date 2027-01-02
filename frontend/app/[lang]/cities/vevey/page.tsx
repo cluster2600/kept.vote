@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import PlaceBlocks, { tx, type PlaceContext } from "@/components/PlaceBlocks";
+import PlaceBlocks, { PhotoView, tx, type PlaceContext } from "@/components/PlaceBlocks";
 import { getDictionary } from "../../dictionaries";
 import { VEVEY, placeLang, placeUi } from "@/lib/places";
 import { isLocale, localePath } from "@/lib/i18n/config";
@@ -58,6 +58,14 @@ export default async function VeveyPage({ params }: Props) {
             {fmt(dict.election.asOf, { date: formatDate(VEVEY.updated, lang) ?? VEVEY.updated })}
           </p>
         </section>
+
+        <div className="mb-6 grid grid-cols-3 gap-4">
+          {VEVEY.photos.map((photo, i) => (
+            <div key={photo.src} className={i === 0 ? "col-span-2" : ""}>
+              <PhotoView photo={photo} ctx={ctx} eager shape="h-48 sm:h-80 lg:h-96" />
+            </div>
+          ))}
+        </div>
 
         <dl className="grid grid-cols-2 gap-4 rounded-xl border border-slate-200 bg-white p-5 shadow-xs md:grid-cols-5">
           {VEVEY.figures.map((f, i) => (

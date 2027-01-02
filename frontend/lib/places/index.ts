@@ -43,6 +43,19 @@ export interface Vote {
   noVotes: Text;
 }
 
+/** A freely licensed photo, cropped and compressed into public/places/. */
+export interface Photo {
+  src: string;
+  w: number;
+  h: number;
+  text: Text;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  /** The photo's page on Wikimedia Commons. */
+  page: string;
+}
+
 export type PromiseState = "kept" | "partly" | "in_progress" | "not_kept" | "unclear";
 
 export type Block =
@@ -58,6 +71,7 @@ export type Block =
   | { t: "charts"; items: Block[] }
   | { t: "columns"; columns: Block[][] }
   | { t: "details"; title: Text; blocks: Block[] }
+  | { t: "photos"; items: Photo[] }
   | { t: "say" | "list"; items: Text[] };
 
 export type Chart =
@@ -70,6 +84,7 @@ export interface Place {
   title: Text;
   intro: Text;
   notes: Text[];
+  photos: Photo[];
   figures: { value: Text; text: Text }[];
   sections: { id: string; nav: Text; title: Text; blocks: Block[] }[];
   footer: Text;
@@ -88,6 +103,7 @@ const UI = {
     cost: "Cost",
     costSource: "Source for the cost",
     document: "document",
+    photo: "Photo",
     sections: "Sections",
     more: (n: number) => `Show ${n} more`,
     yes: "Yes",
@@ -112,6 +128,7 @@ const UI = {
     cost: "Coût",
     costSource: "Source pour le coût",
     document: "document",
+    photo: "Photo",
     sections: "Rubriques",
     more: (n: number) => `Afficher ${n} de plus`,
     yes: "Oui",

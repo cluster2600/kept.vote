@@ -1,4 +1,4 @@
-import type { Bar, Block, Card, Chart, Place, PlaceUi, PromiseState, Source, Text, Vote } from "@/lib/places";
+import type { Bar, Block, Card, Chart, Photo, Place, PlaceUi, PromiseState, Source, Text, Vote } from "@/lib/places";
 
 /** What every block needs: the texts' language, labels and chart data. */
 export interface PlaceContext {
@@ -136,6 +136,14 @@ function BlockView({ block: b, ctx }: { block: Block; ctx: PlaceContext }) {
           <PlaceBlocks blocks={b.blocks} ctx={ctx} />
         </details>
       );
+    case "photos":
+      return (
+        <div className={`mt-4 grid gap-4 ${PHOTO_COLUMNS[b.items.length] ?? "sm:grid-cols-2"}`}>
+          {b.items.map((photo) => (
+            <PhotoView key={photo.src} photo={photo} ctx={ctx} shape={b.items.length === 1 ? "aspect-[3/2] sm:aspect-[7/3]" : "aspect-[3/2]"} />
+          ))}
+        </div>
+      );
     case "say":
       return (
         <div className="mt-4 max-w-3xl space-y-2 rounded-md bg-sky-50 px-4 py-3 text-sm leading-relaxed text-sky-900 ring-1 ring-inset ring-sky-600/20">
@@ -155,6 +163,41 @@ function BlockView({ block: b, ctx }: { block: Block; ctx: PlaceContext }) {
         </ul>
       );
   }
+}
+
+const PHOTO_COLUMNS: Record<number, string> = { 1: "", 4: "grid-cols-2 lg:grid-cols-4" };
+
+/** A photo with its caption, author and license, as the licenses ask. */
+export function PhotoView({ photo: p, ctx, shape, eager }: { photo: Photo; ctx: PlaceContext; shape: string; eager?: boolean }) {
+  const text = tx(p.text, ctx.lang);
+  const link = "underline decoration-slate-300 underline-offset-2 hover:text-slate-700";
+  return (
+    <figure className="min-w-0">
+      {/* A plain <img>: the files are already cropped and compressed static assets. */}
+      <img
+        src={p.src}
+        alt={text}
+        width={p.w}
+        height={p.h}
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+        className={`w-full rounded-xl bg-slate-200 object-cover ${shape}`}
+      />
+      <figcaption className="mt-1.5 text-xs leading-relaxed text-slate-700">
+        {text}.
+        <span className="block text-[11px] text-slate-500">
+          {ctx.ui.photo + ctx.ui.colon}
+          <a href={p.page} target="_blank" rel="noopener noreferrer" className={link}>
+            {p.author}
+          </a>
+          ,{" "}
+          <a href={p.licenseUrl} target="_blank" rel="noopener noreferrer license" className={link}>
+            {p.license}
+          </a>
+        </span>
+      </figcaption>
+    </figure>
+  );
 }
 
 /** Publisher names, each linked to its document or documents. */
