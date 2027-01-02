@@ -1,0 +1,36 @@
+[
+  {
+    "id": "party-pvl-vevey-president",
+    "item": "Vert'libéraux Vevey / Le Centre - Les Vert'Libéraux: president",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "The town lists Béatrice Jequier Steiner as president of Le Centre - Les Vert'Libéraux; the party's own Vevey page gives the same person as president of PVL Vevey.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/partis-politiques",
+      "https://riviera.pvl.swiss/vevey/"
+    ]
+  },
+  {
+    "id": "town-commission-cat",
+    "item": "Municipal commission on spatial planning (Aménagement du territoire, CAT): member",
+    "type": "Public mandate",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Seat held for the Le Centre - Vert'Libéraux group. The town's list still marks it 'non élue' (not a councillor), although the town's directory now lists Béatrice Jequier as a councillor.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/municipalite/commissions-municipales"
+    ]
+  },
+  {
+    "id": "int-sige",
+    "item": "SIGE, Service intercommunal de gestion (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey (substitute), listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

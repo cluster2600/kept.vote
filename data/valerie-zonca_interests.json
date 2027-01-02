@@ -1,0 +1,36 @@
+[
+  {
+    "id": "grand-conseil",
+    "item": "Grand Conseil of Vaud: member (Les Vert·e·s)",
+    "type": "Public mandate",
+    "period": "2022 –",
+    "status": "current",
+    "detail": "Member of the standing committees on petitions and on information systems, as listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/624940"
+    ]
+  },
+  {
+    "id": "gc-group-deputy-leader",
+    "item": "Les Vert·e·s: deputy leader of the group in the Grand Conseil",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Stated on two pages of Les Vert·e·s. The start date is not given.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/valerie-zonca-a-la-municipalite-de-vevey",
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/nos-candidat-es-2027"
+    ]
+  },
+  {
+    "id": "summit-foundation",
+    "item": "Summit Foundation: member, in charge of the Lake Geneva clean-ups on the Riviera",
+    "type": "Association",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Stated by Valérie Zonca on the page of Les Vert·e·s. The page does not mention a seat on the foundation's board.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/nos-candidat-es-2027"
+    ]
+  }
+]

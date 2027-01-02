@@ -1,0 +1,24 @@
+[
+  {
+    "id": "int-cetv",
+    "item": "CETV, school council of Vevey",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  },
+  {
+    "id": "int-sige",
+    "item": "SIGE, Service intercommunal de gestion (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

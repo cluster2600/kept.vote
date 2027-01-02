@@ -1,0 +1,48 @@
+[
+  {
+    "id": "int-vl-president",
+    "item": "Vevey Libre",
+    "type": "Party office",
+    "period": "11.2022 –, 02.01.2027",
+    "status": "current",
+    "detail": "President of the movement.",
+    "source_url": [
+      "https://vevey-libre.ch/2022/11/12/anne-francine-simonin-reprend-la-presidence-de-vevey-libre/",
+      "https://vevey-libre.ch/presentation/comite/",
+      "https://www.vevey.ch/vie-politique/partis-politiques"
+    ]
+  },
+  {
+    "id": "int-council-president",
+    "item": "Presidency of the Conseil communal of Vevey",
+    "type": "Public mandate",
+    "period": "01.07.2021 – 30.06.2022",
+    "status": "former",
+    "detail": "President of the council.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/confrerie-des-presidents"
+    ]
+  },
+  {
+    "id": "int-ciehl",
+    "item": "Management committee of the Communauté intercommunale d'équipements du Haut-Léman (CIEHL)",
+    "type": "Representation of the town",
+    "period": "31.12.2025",
+    "status": "former",
+    "detail": "Delegate of the Conseil communal of Vevey, listed in the town's annual report for 2025.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "int-hep",
+    "item": "Council of the Haute école pédagogique (HEP), Lausanne",
+    "type": "Public mandate",
+    "period": "06.2021",
+    "status": "former",
+    "detail": "Member of the council, according to Vevey Libre in June 2021.",
+    "source_url": [
+      "https://vevey-libre.ch/2021/06/10/anne-francine-simonin-est-elue-premiere-citoyenne-de-la-ville-de-vevey/"
+    ]
+  }
+]

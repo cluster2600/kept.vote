@@ -1,0 +1,58 @@
+[
+  {
+    "id": "council-president-2011",
+    "item": "President of the Conseil communal of Vevey",
+    "type": "Public mandate",
+    "period": "01.07.2011 – 30.06.2012",
+    "status": "former",
+    "detail": "Listed by the town among the former presidents of the council.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/confrerie-des-presidents"
+    ]
+  },
+  {
+    "id": "sige-codir",
+    "item": "Service intercommunal de gestion (SIGE): member of the management committee (comité de direction)",
+    "type": "Representation of the town",
+    "period": "2026–2031",
+    "status": "current",
+    "detail": "Seat held for the town as a member of the executive.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-07/Organigramme%202026-2031%20Ville%20de%20Vevey%29.pdf"
+    ]
+  },
+  {
+    "id": "plr-committee",
+    "item": "PLR.Les Libéraux-Radicaux Vevey: member of the party committee",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed on the page of the local party's committee.",
+    "source_url": [
+      "https://www.plr-vevey.ch/notre-parti/comite"
+    ]
+  },
+  {
+    "id": "plr-group-leader",
+    "item": "Leader of the PLR group in the Conseil communal",
+    "type": "Party office",
+    "period": "10.2018",
+    "status": "former",
+    "detail": "Le Temps of 12 October 2018 gives this function. The sources do not give the start and end dates.",
+    "source_url": [
+      "https://www.letemps.ch/suisse/vevey-sest-enfoncee-crise"
+    ]
+  },
+  {
+    "id": "vevey-riviera-basket",
+    "item": "Vevey Riviera Basket: president from 1999 to 2006, honorary member",
+    "type": "Association",
+    "period": "1999–2006",
+    "status": "former",
+    "detail": "Declared by Patrick Bertschy in the council in December 2021. The newspaper Riviera Chablais gives the years as president and reported in December 2025 that Patrick Bertschy had been appointed co-president of a new club, Vevey Basket.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2022-02/PV10-11_02-09.12.2021.pdf",
+      "https://riviera-chablais.ch/nous-voulons-relancer-le-basket-veveysan/"
+    ]
+  }
+]

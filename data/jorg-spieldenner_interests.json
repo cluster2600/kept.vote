@@ -1,0 +1,24 @@
+[
+  {
+    "id": "int-cfama",
+    "item": "Commission fédérale des analyses, moyens et appareils (CFAMA)",
+    "type": "Public mandate",
+    "period": "01.2026",
+    "status": "current",
+    "detail": "Sits on this federal commission, according to Vevey Libre.",
+    "source_url": [
+      "https://vevey-libre.ch/2026/01/26/jorg-spieldenner-souhaite-une-vision-strategique-pour-les-generations-fugures/"
+    ]
+  },
+  {
+    "id": "int-cat",
+    "item": "Municipal commission on land-use planning (Aménagement du territoire / CAT), Vevey",
+    "type": "Public mandate",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Member for Vevey Libre.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/municipalite/commissions-municipales"
+    ]
+  }
+]

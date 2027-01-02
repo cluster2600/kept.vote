@@ -1,0 +1,35 @@
+[
+  {
+    "id": "town-commission-fedd",
+    "item": "Fonds communal pour l'énergie et le développement durable (FEDD): member of the municipal commission",
+    "type": "Public mandate",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Member for the communal council on the commission of the town's energy and sustainable development fund.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/municipalite/commissions-municipales"
+    ]
+  },
+  {
+    "id": "sige-council-2021",
+    "item": "SIGE, Service intercommunal de gestion: delegate to the intercommunal council",
+    "type": "Public mandate",
+    "period": "31.12.2025",
+    "status": "former",
+    "detail": "Variable delegate of the communal council of Vevey in the previous legislature.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "int-sige",
+    "item": "SIGE, Service intercommunal de gestion (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey (substitute), listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

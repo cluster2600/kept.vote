@@ -1,0 +1,35 @@
+[
+  {
+    "id": "law-free-library",
+    "law_name": "Free municipal library",
+    "year": "2023",
+    "area": "Culture",
+    "description": "The municipal library has been free of charge since January 2023, according to the town's annual report. On 6 October 2022 Alexandra Melchior told the communal council that the executive wanted to open the question of making the library completely free. Her 2026 election page presents it as an example of fair access to culture.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/communes/vevey/elections-2026/candidat%C2%B7es-municipalite",
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2022-11/PV07_06.10.2022.pdf"
+    ]
+  },
+  {
+    "id": "law-bus-shelters",
+    "law_name": "Art project in the town's bus shelters",
+    "year": 2024,
+    "area": "Culture",
+    "description": "Part of the town's 2024-2026 strategy for works of art in urban space. In the sitting of 2 May 2024 a councillor said that Alexandra Melchior called it a flagship project of the term and put its cost at CHF 90,000; she announced that it would be set up within weeks.",
+    "source_url": [
+      "https://www.vevey.ch/conseilcommunal/download.asp?d=5518"
+    ]
+  },
+  {
+    "id": "law-cctv-2025",
+    "law_name": "Video surveillance around the station (préavis 03/2025)",
+    "year": 2025,
+    "area": "Security",
+    "description": "Proposal of the executive for CHF 799,700, carried by Gabriela Kämpf with Alexandra Melchior and Vincent Imhof. Rejected in the referendum of 29 June 2025 by 3,008 votes to 1,888.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2025-05/p03_2025_Demande%20credit%20799%20700.-%20dispositif%20videosurveillance_Reponse%20postulat%20A.%20Iamartino_Insecurite%20Gare.pdf",
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  }
+]

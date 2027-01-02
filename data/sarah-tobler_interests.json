@@ -1,0 +1,37 @@
+[
+  {
+    "id": "party-plr-group-leader",
+    "item": "PLR group in the communal council: group leader",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed as group leader by the party and by the town.",
+    "source_url": [
+      "https://www.plr-vevey.ch/notre-parti/conseil-communal",
+      "https://www.vevey.ch/vie-politique/partis-politiques"
+    ]
+  },
+  {
+    "id": "party-plr-committee",
+    "item": "PLR Vevey: member of the section committee",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "One of the eleven committee members on the party's page, as leader of the council group. The law firm's undated page still gives the office of section secretary; the party's page names another person in that office.",
+    "source_url": [
+      "https://www.plr-vevey.ch/notre-parti/comite",
+      "https://tp-avocats.ch/nos-avocats/"
+    ]
+  },
+  {
+    "id": "town-commission-cat",
+    "item": "Municipal commission on spatial planning (Aménagement du territoire, CAT): substitute member",
+    "type": "Public mandate",
+    "period": "2026–2031",
+    "status": "current",
+    "detail": "Substitute for the PLR members of the communal council.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/municipalite/commissions-municipales"
+    ]
+  }
+]

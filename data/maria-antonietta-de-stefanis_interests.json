@@ -1,0 +1,24 @@
+[
+  {
+    "id": "int-apero",
+    "item": "A.P.E.RO. (neighbourhood association, Place Robin, Vevey)",
+    "type": "Association",
+    "period": "03.2026",
+    "status": "current",
+    "detail": "Member of the committee, according to the PS Vevey list of candidates.",
+    "source_url": [
+      "https://ps-vevey.ch/liste-numero-2/"
+    ]
+  },
+  {
+    "id": "int-scrutatrice",
+    "item": "Bureau of the Conseil communal of Vevey",
+    "type": "Public mandate",
+    "period": "2026–2027",
+    "status": "current",
+    "detail": "Elected teller (scrutatrice) on 10 June 2026, tacitly. The minutes use the first name Maria Antonia.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf"
+    ]
+  }
+]

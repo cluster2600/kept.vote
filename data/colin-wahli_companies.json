@@ -1,0 +1,37 @@
+[
+  {
+    "id": "company-wahli-grano-mate",
+    "entity": "Grano Maté, Vevey (drinks)",
+    "role": "Helps to run the business (registered role not checked)",
+    "period": "2020 –",
+    "status": "current",
+    "detail": "Small Vevey maker of maté drinks, launched in 2020. Le Temps described Colin Wahli's part in the business in October 2021, and Colin Wahli speaks of it as 'we' on the party's candidate page (read on 2 January 2027). Legal form and shares not known.",
+    "source_url": [
+      "https://www.letemps.ch/gastronomie-vin/grano-mate-sodas-veveysans-gout-sudamericain",
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/nos-candidat-es-2027",
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/648076"
+    ]
+  },
+  {
+    "id": "company-wahli-solaire-riviera",
+    "entity": "Coopérative Solaire Riviera",
+    "role": "Took part in launching or developing the cooperative, by own account (board seat not confirmed)",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Cooperative for local solar power. Named by Colin Wahli on the party's candidate page for 2027. The source does not say whether Colin Wahli sits on the board.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/nos-candidat-es-2027"
+    ]
+  },
+  {
+    "id": "company-wahli-voie-48",
+    "entity": "Coopérative Voie 48",
+    "role": "Took part in launching or developing the cooperative, by own account (board seat not confirmed)",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Cooperative that offers affordable premises to artists, craftspeople and small local businesses. Named by Colin Wahli on the party's candidate page for 2027. The source does not say whether Colin Wahli sits on the board.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/nos-candidat-es-2027"
+    ]
+  }
+]

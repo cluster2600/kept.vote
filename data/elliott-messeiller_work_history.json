@@ -1,0 +1,25 @@
+[
+  {
+    "id": "work-council",
+    "role": "Member of the communal council (Conseil communal)",
+    "organization": "Town of Vevey",
+    "start_date": "2026",
+    "end_date": null,
+    "description": "Term 2026–2031, for décroissance alternatives (da.).",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/conseilleres-et-conseillers/messeiller-elliott"
+    ]
+  },
+  {
+    "id": "work-data-analyst",
+    "role": "Data analyst (occupation listed at 31 December 2025)",
+    "organization": "Employer not named by the source",
+    "start_date": null,
+    "end_date": null,
+    "description": "Occupation printed in the town's 2025 management report, in the list of council members at 31 December 2025. The town's directory gives no occupation (2 January 2027).",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ],
+    "category": "undated"
+  }
+]

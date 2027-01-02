@@ -1,0 +1,82 @@
+[
+  {
+    "id": "int-group-copresident",
+    "item": "Group Ensemble à Gauche et POP in the Grand Conseil: co-president",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Parliamentary group EP.",
+    "source_url": [
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/612412"
+    ]
+  },
+  {
+    "id": "int-petitions-chair",
+    "item": "Commission thématique des pétitions of the Grand Conseil: chair",
+    "type": "Public mandate",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Chair of the cantonal parliament's petitions committee.",
+    "source_url": [
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/612412",
+      "https://www.decroissance-alternatives.ch/ec-2026/programme-2026/programme-2026-vevey/"
+    ]
+  },
+  {
+    "id": "int-gc-committees",
+    "item": "Grand Conseil: member of the Commission des institutions et des droits politiques, the Commission de présentation and the enlarged bureau",
+    "type": "Public mandate",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "As shown on the Grand Conseil page.",
+    "source_url": [
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/612412"
+    ]
+  },
+  {
+    "id": "int-cvaj",
+    "item": "Centre vaudois d'aide à la jeunesse (CVAJ): committee member",
+    "type": "Association",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Named on the association's own page. No source says the seat is held for the town or the canton.",
+    "source_url": [
+      "https://cvaj.ch/a-propos/",
+      "https://www.decroissance-alternatives.ch/ec-2026/programme-2026/programme-2026-vevey/"
+    ]
+  },
+  {
+    "id": "int-clamerie",
+    "item": "La Clamerie, participatory literary stage: co-founder",
+    "type": "Association",
+    "period": "2026",
+    "detail": "Legal form and present role not found.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-03/Liste%20des%20candidats%20%C3%A0%20la%20Municiaplit%C3%A9%202e%20tour%20-%2029.03.2026_0.pdf",
+      "https://www.decroissance-alternatives.ch/ec-2026/programme-2026/programme-2026-vevey/"
+    ]
+  },
+  {
+    "id": "int-sige-substitute",
+    "item": "Service intercommunal de gestion (SIGE), intercommunal council: substitute delegate",
+    "type": "Representation of the town",
+    "period": "31.12.2025",
+    "detail": "Listed in the town's 2025 annual report. Elodie Lopez is not in the SIGE delegation shown on the council's page for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf",
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ],
+    "status": "former"
+  },
+  {
+    "id": "int-cetv",
+    "item": "CETV, school council of Vevey",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

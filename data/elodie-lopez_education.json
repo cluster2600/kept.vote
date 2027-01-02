@@ -1,0 +1,21 @@
+[
+  {
+    "id": "edu-lausanne",
+    "institution": "University in Lausanne",
+    "field": "Arts and humanities (Lettres)",
+    "detail": "Listed as a student in Lettres in the town's 2020 annual report. Degree and dates not given in the sources.",
+    "source_url": [
+      "https://www.decroissance-alternatives.ch/ec-2026/programme-2026/programme-2026-vevey/",
+      "https://www.vevey.ch/sites/default/files/2022-09/RapportGestion_2020_TailleReduite.pdf"
+    ]
+  },
+  {
+    "id": "edu-teacher-training",
+    "institution": "Teacher training (institution not named)",
+    "field": "French, upper secondary level",
+    "detail": "Under way in early 2026 according to the party's election programme.",
+    "source_url": [
+      "https://www.decroissance-alternatives.ch/ec-2026/programme-2026/programme-2026-vevey/"
+    ]
+  }
+]

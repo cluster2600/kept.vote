@@ -1,0 +1,36 @@
+[
+  {
+    "id": "asloca-vaud-committee",
+    "item": "ASLOCA Vaud (tenants' association): committee, with a consultative vote",
+    "type": "Association",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Sits on the cantonal committee with a consultative vote, beside the staff post.",
+    "source_url": [
+      "https://vaud.asloca.ch/structure-asloca-vaud"
+    ]
+  },
+  {
+    "id": "party-ps-copresident-2021",
+    "item": "PS Vevey: co-president of the party section",
+    "type": "Party office",
+    "period": "03.2021",
+    "status": "former",
+    "detail": "The ballot of the Parti socialiste veveysan says 'co-president of the PS'. Later pages name other people as president.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-01/Bulletins%20-%20Candidats%20au%20Conseil%20communal%20-%207%20mars%202021.pdf",
+      "https://www.vevey.ch/vie-politique/partis-politiques"
+    ]
+  },
+  {
+    "id": "council-tax-appeals-2021",
+    "item": "Communal tax appeals committee (Commission de recours en matière d'impôts communaux): member",
+    "type": "Public mandate",
+    "period": "31.12.2025",
+    "status": "former",
+    "detail": "Seat in the previous legislature. The report spells the name 'Rillet'.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  }
+]

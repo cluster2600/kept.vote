@@ -1,0 +1,37 @@
+[
+  {
+    "id": "party-plr-vevey-vice-president",
+    "item": "PLR Vevey: vice-president of the section",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed by the party as vice-president of the Vevey section.",
+    "source_url": [
+      "https://www.plr-vevey.ch/notre-parti/conseil-communal?tx_wngfeusers_members%5Baction%5D=showModal&tx_wngfeusers_members%5Bcontroller%5D=User&tx_wngfeusers_members%5Buser%5D=13787&type=20170330&cHash=64709d96ed863e068c37ba6992177594",
+      "https://www.plr-vevey.ch/notre-parti/comite"
+    ]
+  },
+  {
+    "id": "council-deputy-scrutineer-2026",
+    "item": "Communal council of Vevey: deputy scrutineer (scrutateur suppléant)",
+    "type": "Public mandate",
+    "period": "2026–2027",
+    "status": "current",
+    "detail": "Elected unopposed at the installation session of 10 June 2026, on the proposal of the PLR group.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf",
+      "https://www.vevey.ch/vie-politique/conseil-communal"
+    ]
+  },
+  {
+    "id": "int-asr",
+    "item": "ASR, Association Sécurité Riviera (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "solaire-riviera",
+    "entity": "Société coopérative solaire Riviera",
+    "role": "Member of the board (administrateur)",
+    "period": "02.2026",
+    "status": "current",
+    "detail": "Cooperative founded in 2022 and based in Vevey that develops renewable energy. The seat is stated by Vevey Libre, which does not say whether it is held privately or for the town.",
+    "source_url": [
+      "https://vevey-libre.ch/2026/01/01/pascal-molliat-veut-poursuivre-son-action-pour-un-service-public-efficient/",
+      "https://vevey-libre.ch/wp-content/uploads/2026/02/journal2026.pdf",
+      "https://solaireriviera.ch/"
+    ]
+  },
+  {
+    "id": "logements-modernes",
+    "entity": "S.I. Logements Modernes SA",
+    "role": "Member of the board (administrateur)",
+    "period": "01.01.2026",
+    "status": "current",
+    "detail": "Property company. The seat is stated by Vevey Libre, and North Data, a website on company registers, names Pascal Molliat with this company. In 2020 the town listed a seat on this board for a member of its executive; the sources do not say whether Pascal Molliat sits for the town or privately.",
+    "source_url": [
+      "https://vevey-libre.ch/2026/01/01/pascal-molliat-veut-poursuivre-son-action-pour-un-service-public-efficient/",
+      "https://www.vevey.ch/sites/default/files/2022-09/RapportGestion_2020_TailleReduite.pdf",
+      "https://www.northdata.com/Baud,%20Pascal,%20Vevey"
+    ]
+  },
+  {
+    "id": "fas-board",
+    "entity": "Fondation des Arts et Spectacles de Vevey (theatres)",
+    "role": "Member of the foundation board, without signature",
+    "period": "12.2026 –",
+    "status": "current",
+    "detail": "Entry in the commercial register published on 18 December 2026. The entry does not say whether the seat is held for the town.",
+    "source_url": [
+      "https://business-monitor.ch/fr/companies/289015-fondation-des-arts-et-spectacles-de-vevey/shab-fosc"
+    ]
+  },
+  {
+    "id": "town-3",
+    "entity": "CICG, Compagnie industrielle et commerciale du Gaz SA",
+    "role": "Auditor of the accounts, financial years 2021-2022 to 2024-2025",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-6",
+    "entity": "Harivest, Société coopérative de constructions et d'habitations",
+    "role": "Board of directors",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-7",
+    "entity": "Société coopérative d'habitation Charmontey",
+    "role": "Board of directors",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  }
+]

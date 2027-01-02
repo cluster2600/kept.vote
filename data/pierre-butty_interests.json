@@ -1,0 +1,58 @@
+[
+  {
+    "id": "int-avivo",
+    "item": "AVIVO Vaud (association of pensioners)",
+    "type": "Association",
+    "period": "2026",
+    "status": "current",
+    "detail": "Head of communication, according to the PS Vevey list; member of the editorial committee of the association's magazine (issue 3/2026).",
+    "source_url": [
+      "https://ps-vevey.ch/liste-numero-2/",
+      "https://caritas-regio.ch/media/vdDownloads/AVIVO-2026-03.pdf"
+    ]
+  },
+  {
+    "id": "int-marches",
+    "item": "Marchés folkloriques (Vevey)",
+    "type": "Association",
+    "period": "03.2026",
+    "status": "current",
+    "detail": "Co-commissioner (co-commissaire), according to the PS Vevey list.",
+    "source_url": [
+      "https://ps-vevey.ch/liste-numero-2/"
+    ]
+  },
+  {
+    "id": "int-deputy-secretary",
+    "item": "Secretariat of the Conseil communal of Vevey",
+    "type": "Public mandate",
+    "period": "2026–2031",
+    "status": "current",
+    "detail": "Elected deputy secretary on 10 June 2026, tacitly.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf"
+    ]
+  },
+  {
+    "id": "int-council-president",
+    "item": "Presidency of the Conseil communal of Vevey",
+    "type": "Public mandate",
+    "period": "01.07.2017 – 30.06.2018",
+    "status": "former",
+    "detail": "President of the council.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/confrerie-des-presidents"
+    ]
+  },
+  {
+    "id": "int-ciehl",
+    "item": "CIEHL, Communauté intercommunale d'équipements du Haut-Léman",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

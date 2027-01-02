@@ -1,0 +1,35 @@
+[
+  {
+    "id": "int-gay-promove",
+    "item": "Promove (economic promotion of the region): committee member, representing the communes",
+    "type": "Representation of the town",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed as representative of the communes and member of the executive of Vevey.",
+    "source_url": [
+      "https://promove.ch/fr/qui-sommes-nous"
+    ]
+  },
+  {
+    "id": "int-gay-avivo",
+    "item": "AVIVO, section Vevey et environs: president",
+    "type": "Association",
+    "period": "01.2026 –",
+    "status": "current",
+    "detail": "Listed in January 2026 and on 2 January 2027; the start date is not stated. Nothing read presents this as a seat held for the town.",
+    "source_url": [
+      "https://avivo-vaud.ch/sections/",
+      "https://ps-vevey.ch/johanne-saskia-gay/"
+    ]
+  },
+  {
+    "id": "int-gay-ps-vevey",
+    "item": "Parti socialiste Vevey: vice-president",
+    "type": "Party office",
+    "period": "09.2025",
+    "detail": "No source read says when the office began or whether she still holds it.",
+    "source_url": [
+      "https://riviera-chablais.ch/yvan-luccarini-en-arret-maladie/"
+    ]
+  }
+]

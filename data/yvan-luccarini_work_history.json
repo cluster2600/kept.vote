@@ -1,0 +1,89 @@
+[
+  {
+    "id": "work-syndic-vevey",
+    "role": "Syndic (mayor) of Vevey",
+    "organization": "Ville de Vevey",
+    "start_date": "2021-07-01",
+    "end_date": "2026-06-30",
+    "description": "Head of the seven-member executive for the 2021-2026 term, in charge of the general secretariat, human resources, finance and information systems. Left office at the end of the term.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2023-02/R%C3%A9partition%20services%202021-2026.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2021-09/PV04-assermentation%202021-2026_09.06.2021.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-11_16_PV05-06_sign%C3%A9%20%28ID%207285789%29.pdf"
+    ]
+  },
+  {
+    "id": "work-municipal-vevey",
+    "role": "Member of the executive (municipal)",
+    "organization": "Ville de Vevey",
+    "start_date": "2020-08-01",
+    "end_date": "2021-06-30",
+    "description": "Joined the executive after the by-election of 12 July 2020, in charge of finance and the economy and of youth, family, education and sport.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2020-07/CP-repartition-dicasteres-Vevey-13-07-2020.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2021-09/PV04-assermentation%202021-2026_09.06.2021.pdf"
+    ]
+  },
+  {
+    "id": "work-grand-conseil",
+    "role": "Member of the cantonal parliament (député)",
+    "organization": "Grand Conseil du canton de Vaud",
+    "start_date": "2017",
+    "end_date": "2021",
+    "description": "Elected on 30 April 2017 for Décroissance-Alternatives / Ensemble à gauche; sat on standing committees including the Commission de gestion. Resigned in 2021; the successor was sworn in on 4 May 2021.",
+    "source_url": [
+      "https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/2012-2017/Stat_elec_GC_30.04.17_nouveaux_deputes_elus.pdf",
+      "https://www.vd.ch/actualites/actualite/news/14880i-assermention-le-mardi-4-mai-2021",
+      "https://www.decroissance-alternatives.ch/2020/07/01/lexperience-necessaire/"
+    ]
+  },
+  {
+    "id": "work-moins",
+    "role": "Administrator and typesetter; co-founder",
+    "organization": "Moins!, journal romand d'écologie politique",
+    "start_date": null,
+    "description": "Declared as professional activity in the Grand Conseil register of interests dated 8 July 2019; a 25 % post in July 2020. Start and end dates not found; the sources read do not show whether the work continues.",
+    "source_url": [
+      "https://www.vd.ch/fileadmin/user_upload/organisation/gc/lmgc/registres_interets_deputes/Luccarini-280233.pdf",
+      "https://www.decroissance-alternatives.ch/2020/07/01/mon-parcours-de-vie-et-mes-qualifications/",
+      "https://www.decroissance-alternatives.ch/2025/11/25/da-propose-quatre-candidatures-pour-la-municipalite-de-vevey/"
+    ],
+    "category": "undated"
+  },
+  {
+    "id": "work-food-shop",
+    "role": "Shop employee (30 %)",
+    "organization": "Shop selling fresh local produce (name not given)",
+    "start_date": null,
+    "description": "Part-time job held after the 2011 election, according to his own account of July 2020. Exact dates not given.",
+    "source_url": [
+      "https://www.decroissance-alternatives.ch/2020/07/01/mon-parcours-de-vie-et-mes-qualifications/"
+    ],
+    "category": "undated"
+  },
+  {
+    "id": "work-printing",
+    "role": "Self-employed digital printer",
+    "organization": "Own business, shared workshop in Vevey",
+    "start_date": "2001",
+    "end_date": "2011",
+    "description": "About ten years of self-employment in digital printing after moving to Vevey in July 2001. Years are approximate.",
+    "source_url": [
+      "https://www.decroissance-alternatives.ch/2020/07/01/mon-parcours-de-vie-et-mes-qualifications/",
+      "https://www.decroissance-alternatives.ch/ec-2026/programme-2026/programme-2026-vevey/"
+    ]
+  },
+  {
+    "id": "work-billiard-hall",
+    "role": "Co-manager and co-owner",
+    "organization": "Commercial billiard hall (name not given)",
+    "start_date": null,
+    "end_date": "2001",
+    "description": "Ran the hall with a partner for six years, then sold his share before moving to Vevey in July 2001. The end year is approximate.",
+    "source_url": [
+      "https://www.decroissance-alternatives.ch/2020/07/01/mon-parcours-de-vie-et-mes-qualifications/",
+      "https://www.decroissance-alternatives.ch/ec-2026/programme-2026/programme-2026-vevey/"
+    ],
+    "category": "undated"
+  }
+]

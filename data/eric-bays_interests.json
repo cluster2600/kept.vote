@@ -1,0 +1,59 @@
+[
+  {
+    "id": "int-petit-robin",
+    "item": "Le Petit Robin (quarterly newspaper)",
+    "type": "Association",
+    "period": "10.2024, 12.2025",
+    "status": "current",
+    "detail": "Editor-in-chief.",
+    "source_url": [
+      "https://vevey-libre.ch/2025/12/28/eric-bays-sengage-pour-conserver-une-ville-a-taille-humaine/",
+      "https://vevey-libre.ch/2024/10/07/conseil-communal-eric-bays-succede-a-mickael-bertschy/"
+    ]
+  },
+  {
+    "id": "int-confrerie",
+    "item": "Confrérie du Vevey-Sports",
+    "type": "Association",
+    "period": "10.2024, 12.2025",
+    "status": "current",
+    "detail": "Member of the committee.",
+    "source_url": [
+      "https://vevey-libre.ch/2025/12/28/eric-bays-sengage-pour-conserver-une-ville-a-taille-humaine/",
+      "https://vevey-libre.ch/2024/10/07/conseil-communal-eric-bays-succede-a-mickael-bertschy/"
+    ]
+  },
+  {
+    "id": "int-vl-committee",
+    "item": "Vevey Libre",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Member of the committee.",
+    "source_url": [
+      "https://vevey-libre.ch/presentation/comite/"
+    ]
+  },
+  {
+    "id": "int-asr",
+    "item": "ASR, Association Sécurité Riviera (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  },
+  {
+    "id": "int-sige",
+    "item": "SIGE, Service intercommunal de gestion (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey (substitute), listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

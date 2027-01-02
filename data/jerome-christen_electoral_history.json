@@ -1,0 +1,103 @@
+[
+  {
+    "id": "election-christen-grand-conseil-2027",
+    "election": "Grand Conseil du canton de Vaud",
+    "date": "2027-02-28",
+    "role_sought": "Member of the cantonal parliament",
+    "result": "Candidate (vote not yet held on 2 January 2027)",
+    "detail": "On the list Les Libres Riviera.",
+    "source_url": [
+      "https://vevey-libre.ch/2026/12/28/cinq-candidatures-vevey-libre-au-grand-conseil/"
+    ]
+  },
+  {
+    "id": "elec-council-2026",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2026-03-08",
+    "role_sought": "Seat on the communal council",
+    "result": "Seat won",
+    "detail": "796 votes, place 3 on the list “VEVEY LIBRE”, which won 10 seats.",
+    "source_url": [
+      "https://vevey.ch/sites/default/files/2026-03/Elections%20Conseil%20communal%20Vevey%202026.pdf"
+    ]
+  },
+  {
+    "id": "election-christen-2021",
+    "election": "Municipalité de Vevey, first round",
+    "date": "2021-03-07",
+    "role_sought": "Member of the executive (Municipalité)",
+    "result": "Not re-elected",
+    "detail": "14th place in the first round, as reported by Le Temps.",
+    "source_url": [
+      "https://www.letemps.ch/suisse/vevey-ecartelee-entre-gauche-radicale-droite-traditionnelle"
+    ]
+  },
+  {
+    "id": "elec-council-2021",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2021-03-07",
+    "role_sought": "Seat on the communal council",
+    "result": "Seat won",
+    "detail": "703 votes, place 2 on the list “Vevey Libre”, which won 9 seats.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-cc-vevey-07-03-2021.pdf"
+    ]
+  },
+  {
+    "id": "election-christen-grand-conseil-2017",
+    "election": "Grand Conseil du canton de Vaud",
+    "date": "2017",
+    "role_sought": "Member of the cantonal parliament",
+    "result": "Seat won again",
+    "source_url": [
+      "https://vevey-libre.ch/2017/05/07/notre-municipal-depute-jerome-christen-est-reelu-au-grand-conseil-vaudois/"
+    ]
+  },
+  {
+    "id": "election-christen-2016",
+    "election": "Municipalité de Vevey, second round",
+    "date": "2016-03",
+    "role_sought": "Member of the executive (Municipalité)",
+    "result": "Seat won again",
+    "vote_share": "38.20%",
+    "detail": "1,509 votes, second of the five elected. Figures as published by the party Vevey Libre on 22 March 2016.",
+    "source_url": [
+      "https://vevey-libre.ch/2016/03/22/2447/"
+    ]
+  },
+  {
+    "id": "election-christen-2015",
+    "election": "Municipalité de Vevey, by-election",
+    "date": "2015-07-05",
+    "role_sought": "Member of the executive (Municipalité)",
+    "result": "Seat won",
+    "vote_share": "34.18%",
+    "detail": "1,197 votes against 1,190 for Yvan Luccarini, a margin of 7. The party's report of 9 July 2015 says 'Sunday', that is 5 July.",
+    "source_url": [
+      "https://vevey-libre.ch/2015/07/09/jerome-christen-fait-son-retour-a-la-municipalite-de-vevey/"
+    ]
+  },
+  {
+    "id": "election-christen-2011",
+    "election": "Municipalité de Vevey, second round",
+    "date": "2011-04-03",
+    "role_sought": "Member of the executive (Municipalité)",
+    "result": "Not re-elected",
+    "detail": "Behind Etienne Rivier by 66 votes. In the first round Jérôme Christen had 918 votes.",
+    "source_url": [
+      "https://vevey-libre.ch/2011/04/03/vevey-libre-na-plus-de-municipal/",
+      "https://vevey-libre.ch/2011/03/14/elections-premier-tour-lheure-des-comptes-pour-vevey-libre/"
+    ]
+  },
+  {
+    "id": "election-christen-2006",
+    "election": "Municipalité de Vevey",
+    "date": "2006-04-02",
+    "role_sought": "Member of the executive (Municipalité)",
+    "result": "Seat won",
+    "detail": "1,548 votes, as published by the party Vevey Libre.",
+    "source_url": [
+      "https://vevey-libre.ch/2006/04/02/jerome-christen-elu-a-la-municipalite/"
+    ]
+  }
+]

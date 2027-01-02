@@ -1,0 +1,59 @@
+[
+  {
+    "id": "el-kampf-2026-r2",
+    "election": "Municipalité de Vevey, second round",
+    "date": "2026-03-29",
+    "role_sought": "Member of the executive",
+    "result": "Elected, 7th and last seat",
+    "vote_share": "41.26%",
+    "detail": "1,925 votes.",
+    "source_url": [
+      "https://vevey.ch/deuxieme-tour-des-elections-communales-2026-resultats"
+    ]
+  },
+  {
+    "id": "el-kampf-2026-r1",
+    "election": "Municipalité de Vevey, first round",
+    "date": "2026-03-08",
+    "role_sought": "Member of the executive",
+    "result": "5th, went to the second round",
+    "vote_share": "34.19%",
+    "detail": "1,999 votes.",
+    "source_url": [
+      "https://www.vevey.ch/elections-communales-2026-resultats-du-1er-tour-de-lelection-la-municipalite"
+    ]
+  },
+  {
+    "id": "el-kampf-2021-r2",
+    "election": "Municipalité de Vevey, second round",
+    "date": "2021-03-28",
+    "role_sought": "Member of the executive",
+    "result": "Elected, 4th",
+    "vote_share": "46.28%",
+    "detail": "2,247 votes.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-mun-vevey-28-03-2021.pdf.pdf"
+    ]
+  },
+  {
+    "id": "el-kampf-2021-r1",
+    "election": "Municipalité de Vevey, first round",
+    "date": "2021-03-07",
+    "role_sought": "Member of the executive",
+    "result": "4th, went to the second round",
+    "source_url": [
+      "https://www.letemps.ch/suisse/vevey-ecartelee-entre-gauche-radicale-droite-traditionnelle"
+    ]
+  },
+  {
+    "id": "el-kampf-2019-cn",
+    "election": "Conseil national, canton of Vaud",
+    "date": "2019-10",
+    "role_sought": "Member of the Conseil national",
+    "result": "Candidate; the source read does not give the result",
+    "detail": "On the list Ensemble à Gauche.",
+    "source_url": [
+      "https://www.decroissance-alternatives.ch/wp-content/uploads/2019/09/EaG-EF2019-Tabloid-final-web.pdf"
+    ]
+  }
+]

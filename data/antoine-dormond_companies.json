@@ -1,0 +1,25 @@
+[
+  {
+    "id": "strates-paysage",
+    "entity": "strates paysage - Dormond architecture du paysage",
+    "role": "Own practice (landscape architecture)",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Practice under Antoine Dormond's name, based in Vevey. Its legal form is not given by the pages read.",
+    "source_url": [
+      "https://www.strates-paysage.ch/",
+      "https://promove.ch/fr/node/6007/pdf"
+    ]
+  },
+  {
+    "id": "town-5",
+    "entity": "Société coopérative d'habitation de la Valsainte",
+    "role": "Member",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  }
+]

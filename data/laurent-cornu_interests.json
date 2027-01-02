@@ -1,0 +1,38 @@
+[
+  {
+    "id": "association-ferc-president",
+    "item": "Fédération romande du carrelage (FeRC), the tiling trade federation of French-speaking Switzerland: president",
+    "type": "Association",
+    "period": "2021, 2023",
+    "status": "former",
+    "detail": "President according to the 2021 ballot paper and the federation's magazine (first issue of 2023). The federation's list of 25 November 2026 gives another president.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-01/Bulletins%20-%20Candidats%20au%20Conseil%20communal%20-%207%20mars%202021.pdf",
+      "https://ferc.ch/wp-content/uploads/2026/01/CarrelageRomand_2023-1.pdf",
+      "https://ferc.ch/wp-content/uploads/2026/11/ListeMembres-Comites-et-commissions.pdf"
+    ]
+  },
+  {
+    "id": "association-ferc-commissions",
+    "item": "Fédération romande du carrelage (FeRC): permanent guest of the central committee and member of two commissions",
+    "type": "Association",
+    "period": "25.11.2026",
+    "status": "current",
+    "detail": "Listed as permanent guest among the governing bodies, as the federation's representative in the development and quality commission, and as member for Vaud in the higher vocational training section.",
+    "source_url": [
+      "https://ferc.ch/wp-content/uploads/2026/11/ListeMembres-Comites-et-commissions.pdf"
+    ]
+  },
+  {
+    "id": "party-plr-vevey-riviera-committee",
+    "item": "PLR Vaud, Vevey-Riviera district branch (sous-arrondissement): committee member",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed by the cantonal party and on the party's card for the councillor.",
+    "source_url": [
+      "https://www.plr-vd.ch/parti/arrondissements-et-sections/arrondissement-riviera-pays-denhaut/sous-arrondissement-vevey-riviera",
+      "https://www.plr-vevey.ch/notre-parti/conseil-communal?tx_wngfeusers_members%5Baction%5D=showModal&tx_wngfeusers_members%5Bcontroller%5D=User&tx_wngfeusers_members%5Buser%5D=13773&type=20170330&cHash=911f59538387278c0b7681a54eae7ac7"
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "work-council",
+    "role": "Member of the communal council (Conseil communal)",
+    "organization": "Town of Vevey",
+    "start_date": "2026",
+    "end_date": null,
+    "description": "Term 2026–2031, for the PLR (Liberals). Committees on 2 January 2027: management committee (substitute).",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/conseilleres-et-conseillers/iamartino-sica-anna",
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  },
+  {
+    "id": "work-iamartino-commune",
+    "role": "Administrative assistant and case manager, technical department",
+    "organization": "A neighbouring commune (not named by the source)",
+    "start_date": "2016",
+    "end_date": null,
+    "description": "According to the party's presentation of the candidate in autumn 2026. Anna Iamartino-Sica had held administrative posts in several communes of the region since 2014.",
+    "source_url": [
+      "https://www.plr-vevey.ch/votations-elections/election-complementaire-municipalite/anna-parcours-engagements"
+    ]
+  },
+  {
+    "id": "work-iamartino-family-business",
+    "role": "Co-founder and co-director, in charge of administration",
+    "organization": "Family business in the region (not named by the source)",
+    "start_date": "1994",
+    "end_date": "2019",
+    "description": "According to the party's presentation of the candidate.",
+    "source_url": [
+      "https://www.plr-vevey.ch/votations-elections/election-complementaire-municipalite/anna-parcours-engagements"
+    ]
+  },
+  {
+    "id": "work-iamartino-notaries",
+    "role": "Secretary to notaries",
+    "organization": "Notary's office in Vevey (not named by the source)",
+    "start_date": null,
+    "end_date": "1996",
+    "description": "After an apprenticeship in another notary's office in Vevey.",
+    "source_url": [
+      "https://www.plr-vevey.ch/votations-elections/election-complementaire-municipalite/anna-parcours-engagements"
+    ],
+    "category": "undated"
+  }
+]

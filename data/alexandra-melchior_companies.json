@@ -1,0 +1,69 @@
+[
+  {
+    "id": "int-fas-ended",
+    "entity": "Fondation des Arts et Spectacles de Vevey (theatres)",
+    "role": "Foundation board",
+    "period": "09.2021 – 12.2026",
+    "status": "former",
+    "detail": "Seat held for the town. The commercial register notice of 18 December 2026 records the departure.",
+    "source_url": [
+      "https://business-monitor.ch/fr/companies/289015-fondation-des-arts-et-spectacles-de-vevey/shab-fosc",
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-2",
+    "entity": "Fondation du Conservatoire de Musique et Ecole de jazz Montreux-Vevey-Riviera",
+    "role": "Foundation board",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-3",
+    "entity": "Fondation du Septembre Musical Montreux-Vevey",
+    "role": "Foundation board",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-8",
+    "entity": "Fondation du Musée suisse de l'appareil photographique",
+    "role": "Foundation board",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-9",
+    "entity": "Fondation Musée de l'Alimentation « Alimentarium »",
+    "role": "Foundation board",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-10",
+    "entity": "Fondation Vevey Ville d'Images",
+    "role": "Foundation board",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  }
+]

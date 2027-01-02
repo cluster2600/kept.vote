@@ -1,0 +1,47 @@
+[
+  {
+    "id": "party-ps-president",
+    "item": "PS Vevey: president of the party section",
+    "type": "Party office",
+    "period": "03.2026",
+    "status": "former",
+    "detail": "On 2 January 2027 the town's page on political parties names another person as president of the section.",
+    "source_url": [
+      "https://ps-vevey.ch/liste-numero-2/",
+      "https://www.vevey.ch/vie-politique/partis-politiques"
+    ]
+  },
+  {
+    "id": "delegate-asi",
+    "item": "ASI: delegate",
+    "type": "Association",
+    "period": "03.2026",
+    "status": "reported",
+    "detail": "The party's page gives only the abbreviation, beside the occupation of nurse.",
+    "source_url": [
+      "https://ps-vevey.ch/liste-numero-2/"
+    ]
+  },
+  {
+    "id": "asr-council-2021",
+    "item": "Sécurité Riviera: delegate to the intercommunal council",
+    "type": "Public mandate",
+    "period": "31.12.2025",
+    "status": "former",
+    "detail": "Delegate of Vevey in the previous legislature, without a seat in the communal council at that time.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "int-asr",
+    "item": "ASR, Association Sécurité Riviera (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey (group leader), listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

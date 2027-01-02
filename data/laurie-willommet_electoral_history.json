@@ -1,0 +1,63 @@
+[
+  {
+    "id": "el-willommet-2026-syndique",
+    "election": "Syndique of Vevey, 2026-2031",
+    "date": "2026-04",
+    "role_sought": "Syndique",
+    "result": "Elected tacitly",
+    "detail": "Reported on 8 April 2026. In office since 1 July 2026.",
+    "source_url": [
+      "https://riviera-chablais.ch/endosser-ce-role-prouve-aux-filles-et-aux-femmes-que-cette-place-est-la-leur/",
+      "https://riviera-chablais.ch/syndicature-il-reste-trois-cases-a-remplir/"
+    ]
+  },
+  {
+    "id": "el-willommet-2026-r2",
+    "election": "Municipalité de Vevey, second round",
+    "date": "2026-03-29",
+    "role_sought": "Member of the executive",
+    "result": "Elected, 1st",
+    "vote_share": "57.03%",
+    "detail": "2,661 votes.",
+    "source_url": [
+      "https://vevey.ch/deuxieme-tour-des-elections-communales-2026-resultats"
+    ]
+  },
+  {
+    "id": "el-willommet-2026-r1",
+    "election": "Municipalité de Vevey, first round",
+    "date": "2026-03-08",
+    "role_sought": "Member of the executive",
+    "result": "1st, went to the second round",
+    "vote_share": "47.31%",
+    "detail": "2,766 votes, on the joint list of the Vert·e·s and the Parti socialiste. The absolute majority was 2,924 votes; no candidate reached it.",
+    "source_url": [
+      "https://www.vevey.ch/elections-communales-2026-resultats-du-1er-tour-de-lelection-la-municipalite"
+    ]
+  },
+  {
+    "id": "el-willommet-2021-r2",
+    "election": "Municipalité de Vevey, second round",
+    "date": "2021-03-28",
+    "role_sought": "Member of the executive",
+    "result": "Elected, 2nd",
+    "vote_share": "49.04%",
+    "detail": "2,381 votes.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-mun-vevey-28-03-2021.pdf.pdf"
+    ]
+  },
+  {
+    "id": "el-willommet-2021-r1",
+    "election": "Municipalité de Vevey, first round",
+    "date": "2021-03-07",
+    "role_sought": "Member of the executive",
+    "result": "8th, went to the second round",
+    "vote_share": "19.79%",
+    "source_url": [
+      "https://www.letemps.ch/suisse/vevey-ecartelee-entre-gauche-radicale-droite-traditionnelle",
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-mun-vevey-07-03-2021.pdf"
+    ],
+    "detail": "1,105 votes."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "el-2026-r2",
+    "election": "Election of the Municipalité of Vevey, second round",
+    "date": "2026-03-29",
+    "role_sought": "Member of the executive",
+    "result": "Seat won",
+    "vote_share": "42.99%",
+    "detail": "2,006 votes, fifth of the seven elected.",
+    "source_url": [
+      "https://vevey.ch/deuxieme-tour-des-elections-communales-2026-resultats",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf"
+    ]
+  },
+  {
+    "id": "el-2026-r1",
+    "election": "Election of the Municipalité of Vevey, first round",
+    "date": "2026-03-08",
+    "role_sought": "Member of the executive",
+    "result": "Not elected in the first round",
+    "vote_share": "32.23%",
+    "detail": "1,884 votes; the absolute majority was 2,924.",
+    "source_url": [
+      "https://www.vevey.ch/elections-communales-2026-resultats-du-1er-tour-de-lelection-la-municipalite"
+    ]
+  },
+  {
+    "id": "el-2015-r2",
+    "election": "By-election to the Municipalité of Vevey, second round",
+    "date": "2015-07-05",
+    "role_sought": "Member of the executive",
+    "result": "No seat won",
+    "opponent": "Jérôme Christen (elected), Yvan Luccarini",
+    "detail": "1,112 votes, against 1,197 for Jérôme Christen and 1,190 for Yvan Luccarini.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2020-08/pv-election-communale-vevey-05-07-2015.pdf"
+    ]
+  },
+  {
+    "id": "el-2015-r1",
+    "election": "By-election to the Municipalité of Vevey, first round",
+    "date": "2015-06-14",
+    "role_sought": "Member of the executive",
+    "result": "Not elected (second of five); stayed in the race",
+    "vote_share": "24.21%",
+    "detail": "848 votes. The seat was vacant after the resignation of a Socialist member.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2020-08/pv-election-communale-vevey-14-06-2015.pdf",
+      "https://www.letemps.ch/suisse/vevey-espere-sortir-tete-dechets"
+    ]
+  }
+]

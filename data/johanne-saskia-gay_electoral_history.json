@@ -1,0 +1,27 @@
+[
+  {
+    "id": "el-gay-2026-r2",
+    "election": "Municipalité de Vevey, second round",
+    "date": "2026-03-29",
+    "role_sought": "Member of the executive",
+    "result": "Elected, 3rd",
+    "vote_share": "51.2%",
+    "detail": "2,389 votes. She was replaced on the Conseil communal on 3 June 2026 because she had been elected to the executive.",
+    "source_url": [
+      "https://vevey.ch/deuxieme-tour-des-elections-communales-2026-resultats",
+      "https://www.vevey.ch/sites/default/files/2026-06/DE%20STEFANIS%20Maria%20Antonia_remplacement%20GAY%20Johanna-Saskia%20%28ID%207248608%29_0.pdf"
+    ]
+  },
+  {
+    "id": "el-gay-2026-r1",
+    "election": "Municipalité de Vevey, first round",
+    "date": "2026-03-08",
+    "role_sought": "Member of the executive",
+    "result": "3rd, went to the second round",
+    "vote_share": "39.53%",
+    "detail": "2,311 votes, on the joint list of the Vert·e·s and the Parti socialiste.",
+    "source_url": [
+      "https://www.vevey.ch/elections-communales-2026-resultats-du-1er-tour-de-lelection-la-municipalite"
+    ]
+  }
+]

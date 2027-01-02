@@ -1,0 +1,27 @@
+[
+  {
+    "id": "work-council",
+    "role": "Member of the communal council (Conseil communal)",
+    "organization": "Town of Vevey",
+    "start_date": "2026",
+    "end_date": null,
+    "description": "Term 2026–2031, for the PLR (Liberals). Committees on 2 January 2027: environment and energy committee.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/conseilleres-et-conseillers/furst-pierre-alexandre",
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  },
+  {
+    "id": "work-electrical-engineer",
+    "role": "Self-employed electrical engineer (as listed in 2021)",
+    "organization": "Own activity",
+    "start_date": null,
+    "end_date": null,
+    "description": "Occupation printed on the official ballot paper for the council election of 7 March 2021. The town's directory now says engineer with a university of applied sciences degree (ingénieur HES), without a firm.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-01/Bulletins%20-%20Candidats%20au%20Conseil%20communal%20-%207%20mars%202021.pdf",
+      "https://www.vevey.ch/vie-politique/conseil-communal/conseilleres-et-conseillers/furst-pierre-alexandre"
+    ],
+    "category": "undated"
+  }
+]

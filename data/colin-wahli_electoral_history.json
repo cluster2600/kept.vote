@@ -1,0 +1,47 @@
+[
+  {
+    "id": "election-wahli-grand-conseil-2027",
+    "election": "Grand Conseil du canton de Vaud",
+    "date": "2027-02-28",
+    "role_sought": "Member of the cantonal parliament",
+    "result": "Candidate (vote not yet held on 2 January 2027)",
+    "detail": "Chosen by the general assembly of Les Vert·e·s Riviera - Pays-d'Enhaut on 8 October 2026.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/nos-candidat-es-2027"
+    ]
+  },
+  {
+    "id": "election-wahli-grand-conseil-2026",
+    "election": "Grand Conseil du canton de Vaud, vacant seat",
+    "date": "2026-08",
+    "role_sought": "Member of the cantonal parliament",
+    "result": "Took over the seat of a member who resigned",
+    "detail": "The office of the Grand Conseil checked the election on 13 August 2026. Colin Wahli replaced Vincent Bonvin in the group of Les Vert·e·s, without a new popular vote.",
+    "source_url": [
+      "https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/2022-2027/26_PAR_22_RC.pdf",
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/648076"
+    ]
+  },
+  {
+    "id": "elec-council-2026",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2026-03-08",
+    "role_sought": "Seat on the communal council",
+    "result": "Seat won",
+    "detail": "725 votes, place 6 on the list “Les Vert·e·s de Vevey”, which won 10 seats.",
+    "source_url": [
+      "https://vevey.ch/sites/default/files/2026-03/Elections%20Conseil%20communal%20Vevey%202026.pdf"
+    ]
+  },
+  {
+    "id": "elec-council-2021",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2021-03-07",
+    "role_sought": "Seat on the communal council",
+    "result": "Seat won",
+    "detail": "1,159 votes, place 2 on the list “Les Vert·e·s et les Jeunes Vert·e·s de Vevey”, which won 13 seats.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-cc-vevey-07-03-2021.pdf"
+    ]
+  }
+]

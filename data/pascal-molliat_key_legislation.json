@@ -1,0 +1,45 @@
+[
+  {
+    "id": "leg-cad",
+    "law_name": "Postulate « Continuons à développer le CAD pour un approvisionnement énergétique local à Vevey »",
+    "year": "2019",
+    "area": "Energy",
+    "description": "As a councillor, asked for the district heating network to be developed further. Sent to the executive on 14 November 2019 with three votes against and four abstentions.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2020-11/PV08-14-11-2019.pdf"
+    ]
+  },
+  {
+    "id": "leg-solar",
+    "law_name": "Framework credit for solar plants on communal buildings (préavis 05/2023)",
+    "year": "2023",
+    "area": "Energy",
+    "description": "CHF 1.4 million to build photovoltaic plants on the town's buildings, defended in the council by Pascal Molliat and adopted on 16 March 2023 with one abstention. One of the plants, on the theatre Le Reflet, was put into service on 5 December 2025.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2023-09/PV02_16.03.2023.pdf",
+      "https://vevey-libre.ch/2025/12/21/une-nouvelle-centrale-solaire-photovoltaique-a-vu-le-jour-a-vevey/"
+    ]
+  },
+  {
+    "id": "leg-housing",
+    "law_name": "Housing policy and rules for allocating affordable homes (préavis 05/2025)",
+    "year": "2025",
+    "area": "Housing",
+    "description": "Prepared with Gabriela Kämpf, the member of the executive in charge of housing, according to Vevey Libre. Adopted as amended by the council on 27 March 2025, unanimously.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2025-05/PV02-27.03.2025_D%C3%A9finitif%20%28ID%207051282%29.pdf",
+      "https://vevey-libre.ch/2026/03/29/logement-a-prix-abordables-une-collaboration-qui-porte-ses-fruits/"
+    ]
+  },
+  {
+    "id": "leg-regie",
+    "law_name": "Management of the town's buildings brought back in house",
+    "year": "2021-2026",
+    "area": "Communal property",
+    "description": "Creation of a department for buildings, property management and energy, and return of the management of the town's property to the administration. Pascal Molliat described this in the council on 16 March 2023; Vevey Libre, his party, lists it in his record and counts more than 200 buildings.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2023-09/PV02_16.03.2023.pdf",
+      "https://vevey-libre.ch/bilan-municipal/"
+    ]
+  }
+]

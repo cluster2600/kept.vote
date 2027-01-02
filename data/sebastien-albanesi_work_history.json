@@ -1,0 +1,26 @@
+[
+  {
+    "id": "work-council",
+    "role": "Elected to the communal council (Conseil communal)",
+    "organization": "Town of Vevey",
+    "start_date": "2026",
+    "end_date": null,
+    "description": "Elected on 8 March 2026 for the term 2026–2031, for the PLR (Liberals). Listed as a councillor by the party; the town's directory did not show the name on 2 January 2027.",
+    "source_url": [
+      "https://www.plr-vevey.ch/notre-parti/conseil-communal"
+    ]
+  },
+  {
+    "id": "work-wine-sales",
+    "role": "Wine sales (commercial en vins)",
+    "organization": "Employer not named by the source",
+    "start_date": null,
+    "end_date": null,
+    "description": "Occupation printed in the town's 2025 management report, in the list of councillors at 31 December 2025, and already on the official ballot for the election of 7 March 2021.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf",
+      "https://www.vevey.ch/sites/default/files/2021-01/Bulletins%20-%20Candidats%20au%20Conseil%20communal%20-%207%20mars%202021.pdf"
+    ],
+    "category": "undated"
+  }
+]

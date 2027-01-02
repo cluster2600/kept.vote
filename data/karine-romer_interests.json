@@ -1,0 +1,24 @@
+[
+  {
+    "id": "int-vl-group",
+    "item": "Vevey Libre group in the Conseil communal of Vevey",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Co-president of the group, with Jérôme Christen.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/partis-politiques"
+    ]
+  },
+  {
+    "id": "int-cetv",
+    "item": "CETV, school council of Vevey",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

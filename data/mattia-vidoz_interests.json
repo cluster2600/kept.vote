@@ -1,0 +1,25 @@
+[
+  {
+    "id": "group-lcvl-president",
+    "item": "Le Centre - Vert'Libéraux group in the communal council: group president",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed by the town and by the party.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/partis-politiques",
+      "https://riviera.pvl.swiss/vevey/"
+    ]
+  },
+  {
+    "id": "town-commission-cat",
+    "item": "Municipal commission on spatial planning (Aménagement du territoire, CAT): member",
+    "type": "Public mandate",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Seat held for the Le Centre - Vert'Libéraux group.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/municipalite/commissions-municipales"
+    ]
+  }
+]

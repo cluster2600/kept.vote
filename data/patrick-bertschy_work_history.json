@@ -1,0 +1,28 @@
+[
+  {
+    "id": "work-landscaper",
+    "role": "Landscaper (paysagiste)",
+    "organization": "Employer or own company not named by the sources",
+    "start_date": null,
+    "end_date": null,
+    "category": "undated",
+    "description": "Occupation printed on the ballot papers of 7 March 2021 and 29 March 2026. Neither names an employer or a company, and no source says whether the work goes on alongside the executive office.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-03/Liste%20des%20candidats%20%C3%A0%20la%20Municiaplit%C3%A9%202e%20tour%20-%2029.03.2026_0.pdf",
+      "https://www.vevey.ch/sites/default/files/2021-01/Bulletins%20-%20Candidats%20au%20Conseil%20communal%20-%207%20mars%202021.pdf"
+    ]
+  },
+  {
+    "id": "work-municipalite",
+    "role": "Member of the executive (municipal): public works, green spaces, maintenance and vineyards",
+    "organization": "Municipalité de Vevey (executive)",
+    "start_date": "2026-07-01",
+    "end_date": null,
+    "category": "Public office",
+    "description": "Sworn in on 10 June 2026 for the term from 1 July 2026 to 30 June 2031.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-07/Organigramme%202026-2031%20Ville%20de%20Vevey%29.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf"
+    ]
+  }
+]

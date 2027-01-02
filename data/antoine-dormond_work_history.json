@@ -1,0 +1,43 @@
+[
+  {
+    "id": "work-strates-paysage",
+    "role": "Landscape architect HES FSAP, own practice",
+    "organization": "strates paysage - Dormond architecture du paysage, Vevey",
+    "start_date": null,
+    "end_date": null,
+    "category": "undated",
+    "description": "Practice in landscape architecture, permaculture and land-use planning. Its website was online on 2 January 2027. The sources do not give the start date, nor the share of time it takes alongside the executive office.",
+    "source_url": [
+      "https://www.strates-paysage.ch/",
+      "https://promove.ch/fr/node/6007/pdf",
+      "https://www.vevey.ch/sites/default/files/2026-03/Liste%20des%20candidats%20%C3%A0%20la%20Municiaplit%C3%A9%202e%20tour%20-%2029.03.2026_0.pdf"
+    ]
+  },
+  {
+    "id": "work-project-manager",
+    "role": "Project manager in landscape architecture and urban planning",
+    "organization": "Employer not named by the source",
+    "start_date": null,
+    "end_date": null,
+    "category": "undated",
+    "description": "Described on the page of Les Vert·e·s as professional practice. The text was written before the election to the executive and the page gives neither the employer nor the dates.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/communes/vevey/elu-e-s"
+    ]
+  },
+  {
+    "id": "work-municipalite",
+    "role": "Member of the executive (municipal): urban planning and mobility; vice-syndic",
+    "organization": "Municipalité de Vevey (executive)",
+    "start_date": "2021-07",
+    "end_date": null,
+    "category": "Public office",
+    "description": "In office since the 2021-2026 term, with the vice-presidency in 2021-2022. Vice-syndic in the term from 1 July 2026 to 30 June 2031, with the same portfolio.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2023-02/R%C3%A9partition%20services%202021-2026.pdf",
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-mun-vevey-28-03-2021.pdf.pdf",
+      "https://www.vevey.ch/sites/default/files/2026-07/Organigramme%202026-2031%20Ville%20de%20Vevey%29.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf"
+    ]
+  }
+]

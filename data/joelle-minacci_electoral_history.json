@@ -1,0 +1,45 @@
+[
+  {
+    "id": "election-minacci-grand-conseil-2027",
+    "election": "Grand Conseil du canton de Vaud",
+    "date": "2027-02-28",
+    "role_sought": "Member of the cantonal parliament",
+    "result": "Candidate (vote not yet held on 2 January 2027)",
+    "source_url": [
+      "https://www.decroissance-alternatives.ch/2026/12/29/la-solidarite-pas-lausterite/"
+    ]
+  },
+  {
+    "id": "elec-council-2026",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2026-03-08",
+    "role_sought": "Seat on the communal council",
+    "result": "Seat won",
+    "detail": "1,418 votes, place 3 on the list “décroissance alternatives (da.)”, which won 20 seats.",
+    "source_url": [
+      "https://vevey.ch/sites/default/files/2026-03/Elections%20Conseil%20communal%20Vevey%202026.pdf"
+    ]
+  },
+  {
+    "id": "election-minacci-grand-conseil-2022",
+    "election": "Grand Conseil du canton de Vaud, sub-constituency of Vevey",
+    "date": "2022",
+    "role_sought": "Member of the cantonal parliament",
+    "result": "Seat won",
+    "source_url": [
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/624915",
+      "https://www.decroissance-alternatives.ch/2022/02/14/nos-candidatures-au-grand-conseil-en-2022/"
+    ]
+  },
+  {
+    "id": "elec-council-2021",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2021-03-07",
+    "role_sought": "Seat on the communal council",
+    "result": "Seat won",
+    "detail": "1,447 votes, place 5 on the list “décroissance alternatives (da.)”, which won 23 seats.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-cc-vevey-07-03-2021.pdf"
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "council-vice-president-2026",
+    "item": "Communal council of Vevey: second vice-president",
+    "type": "Public mandate",
+    "period": "2026–2027",
+    "status": "current",
+    "detail": "Elected unopposed at the installation session of 10 June 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf"
+    ]
+  },
+  {
+    "id": "party-pvl-riviera-finance",
+    "item": "Vert'libéraux Riviera - Pays-d'Enhaut: member of the party bureau, in charge of finances",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "",
+    "detail": "Listed on the page of the regional party's bureau (read on 2 January 2027), which still describes the situation before July 2026.",
+    "source_url": [
+      "https://riviera.pvl.swiss/politique/themes/accueil-de-jour-des-enfants/"
+    ]
+  },
+  {
+    "id": "sige-council-2021",
+    "item": "SIGE, Service intercommunal de gestion: delegate to the intercommunal council",
+    "type": "Public mandate",
+    "period": "31.12.2025",
+    "status": "former",
+    "detail": "Variable delegate of Vevey in the previous legislature; the report marks the seat 'non élu' (not a member of the communal council at the time).",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "int-sige",
+    "item": "SIGE, Service intercommunal de gestion (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

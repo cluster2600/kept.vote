@@ -1,0 +1,40 @@
+[
+  {
+    "id": "work-council",
+    "role": "Member of the communal council (Conseil communal)",
+    "organization": "Town of Vevey",
+    "start_date": "2026",
+    "end_date": null,
+    "description": "Term 2026–2031, for décroissance alternatives (da.). Committees on 2 January 2027: finance committee and committee on real-estate operations (Fonds d'urbanisme).",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/conseilleres-et-conseillers/chiffelle-pierre",
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  },
+  {
+    "id": "work-chiffelle-lawyer",
+    "role": "Lawyer (avocat)",
+    "organization": "Law practice (name of the firm not confirmed)",
+    "start_date": null,
+    "end_date": null,
+    "description": "Listed as a lawyer in the town's directory on 2 January 2027, and already practising in 2001. A question in the Grand Conseil, answered in September 2014, says that Pierre Chiffelle became counsel to the Fondation Franz Weber and the association Helvetia Nostra after leaving the government: this is work for clients, and the source names no board seat.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/conseilleres-et-conseillers/chiffelle-pierre",
+      "https://www.letemps.ch/suisse/pierre-chiffelle-daccord-rever-conseil-detat-syndicature-ville-vevey",
+      "https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/2012-2017/12_INT_071_Texte_CE.pdf"
+    ],
+    "category": "undated"
+  },
+  {
+    "id": "work-chiffelle-conseil-etat",
+    "role": "Member of the cantonal government (conseiller d'Etat), Socialist",
+    "organization": "Conseil d'Etat du canton de Vaud",
+    "start_date": "2002",
+    "end_date": "2004-08-03",
+    "description": "Elected on 17 March 2002. Resigned with immediate effect on 3 August 2004.",
+    "source_url": [
+      "https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/2012-2017/12_INT_071_Texte_CE.pdf",
+      "https://www.letemps.ch/suisse/affaibli-pierre-chiffelle-adieux-emouvants-collegues-gouvernement-vaudois"
+    ]
+  }
+]

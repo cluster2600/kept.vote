@@ -1,0 +1,52 @@
+[
+  {
+    "id": "work-ms-society",
+    "role": "Communications and project officer",
+    "organization": "Société suisse de la sclérose en plaques",
+    "start_date": null,
+    "end_date": null,
+    "category": "undated",
+    "description": "Communications and events. The sources give no start date, and do not say whether the job continues after the move to the executive in January 2027.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/valerie-zonca-a-la-municipalite-de-vevey",
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/nos-candidat-es-2027",
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/624940"
+    ]
+  },
+  {
+    "id": "work-photographer",
+    "role": "Independent photographer",
+    "organization": "Own activity",
+    "start_date": null,
+    "end_date": null,
+    "category": "undated",
+    "description": "Second activity alongside the communications job, listed by Les Vert·e·s and the Socialist Party in 2026.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/valerie-zonca-a-la-municipalite-de-vevey",
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/nos-candidat-es-2027",
+      "https://ps-vevey.ch/valerie-zonca-a-la-municipalite-le-20-decembre/"
+    ]
+  },
+  {
+    "id": "work-montreux-jazz",
+    "role": "Event organisation",
+    "organization": "Montreux Jazz Festival",
+    "start_date": null,
+    "category": "undated",
+    "description": "Former job, before the Société suisse de la sclérose en plaques. The source gives no dates.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/valerie-zonca-a-la-municipalite-de-vevey"
+    ]
+  },
+  {
+    "id": "work-solidar",
+    "role": "International cooperation",
+    "organization": "Solidar Suisse",
+    "start_date": null,
+    "category": "undated",
+    "description": "Former job, before the Montreux Jazz Festival. The source gives neither the dates nor the exact function.",
+    "source_url": [
+      "https://vert-e-s-vd.ch/riviera-paysdenhaut/valerie-zonca-a-la-municipalite-de-vevey"
+    ]
+  }
+]

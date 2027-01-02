@@ -1,0 +1,21 @@
+[
+  {
+    "id": "edu-hes",
+    "institution": "University of applied sciences (HES); school not named by the sources",
+    "qualification": "Engineer HES",
+    "field": "Management engineering and electrical engineering",
+    "source_url": [
+      "https://vevey-libre.ch/2026/01/01/pascal-molliat-veut-poursuivre-son-action-pour-un-service-public-efficient/",
+      "https://www.vevey.ch/sites/default/files/2026-03/Liste%20des%20candidats%20%C3%A0%20la%20Municiaplit%C3%A9%202e%20tour%20-%2029.03.2026_0.pdf"
+    ]
+  },
+  {
+    "id": "edu-cfc",
+    "institution": "Vocational training; school not named by the source",
+    "qualification": "CFC (federal vocational certificate) as an automation technician, and a technical maturité",
+    "field": "Automation",
+    "source_url": [
+      "https://vevey-libre.ch/2026/01/01/pascal-molliat-veut-poursuivre-son-action-pour-un-service-public-efficient/"
+    ]
+  }
+]

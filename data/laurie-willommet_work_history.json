@@ -1,0 +1,42 @@
+[
+  {
+    "id": "work-willommet-teacher",
+    "role": "Teacher (enseignement)",
+    "organization": "Employer not stated; substitute teaching in the schools of Vevey during her studies",
+    "start_date": null,
+    "end_date": "2021",
+    "description": "Worked with pupils with difficulties. She was still a teacher when elected to the executive in 2021. No source read names the school, the employer or the starting year.",
+    "source_url": [
+      "https://ps-vevey.ch/laurie-willommet/",
+      "https://riviera-chablais.ch/endosser-ce-role-prouve-aux-filles-et-aux-femmes-que-cette-place-est-la-leur/",
+      "https://www.vevey.ch/sites/default/files/2021-01/Bulletins%20-%20Candidats%20au%20Conseil%20communal%20-%207%20mars%202021.pdf"
+    ],
+    "category": "undated"
+  },
+  {
+    "id": "work-syndique",
+    "role": "Syndique (mayor) of Vevey: municipal secretariat, family, education, sport and youth",
+    "organization": "Municipalité de Vevey (executive)",
+    "start_date": "2026-07-01",
+    "end_date": null,
+    "category": "Public office",
+    "description": "Term from 1 July 2026 to 30 June 2031. Portfolio as of 1 September 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/R%C3%A9partition%20services%202026-2031_01.09.2026.pdf",
+      "https://riviera-chablais.ch/endosser-ce-role-prouve-aux-filles-et-aux-femmes-que-cette-place-est-la-leur/",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf"
+    ]
+  },
+  {
+    "id": "work-municipale",
+    "role": "Member of the executive: family, education and sport",
+    "organization": "Municipalité de Vevey (executive)",
+    "start_date": "2021-07",
+    "end_date": "2026-06-30",
+    "category": "Public office",
+    "description": "Term 2021–2026, with the vice-presidency in 2022–2023.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2023-02/R%C3%A9partition%20services%202021-2026.pdf"
+    ]
+  }
+]

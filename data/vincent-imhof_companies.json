@@ -1,0 +1,58 @@
+[
+  {
+    "id": "co-eco-soluce",
+    "entity": "Eco-Soluce Sàrl",
+    "role": "Own company (function not stated)",
+    "period": "06.2026",
+    "status": "current",
+    "detail": "Private activity, not a seat for the town. North Data, a website on company registers, links Vincent Imhof to Eco-Soluce Sàrl; the page we read does not give the function.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-11_16_PV05-06_sign%C3%A9%20%28ID%207285789%29.pdf",
+      "https://www.northdata.com/Busset,%20Vincent,%20Vevey"
+    ]
+  },
+  {
+    "id": "town-2",
+    "entity": "VMCV SA (bus company Vevey-Montreux-Chillon-Villeneuve)",
+    "role": "Board of directors",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-5",
+    "entity": "Société coopérative des Pléiades",
+    "role": "Board of directors",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-6",
+    "entity": "Fondation pour l'équipement touristique de la Riviera",
+    "role": "Foundation board",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "town-15",
+    "entity": "Fondation Riviera Noël",
+    "role": "Foundation board",
+    "period": "31.12.2025",
+    "status": "",
+    "detail": "Seat held for the town, as a member of its executive, on 31 December 2025 (town's annual report). We found no published list for the term that began in July 2026.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  }
+]

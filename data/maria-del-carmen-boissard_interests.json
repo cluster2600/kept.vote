@@ -1,0 +1,25 @@
+[
+  {
+    "id": "party-plr-vevey-committee",
+    "item": "PLR Vevey: committee member",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed by the party on its committee page and on the councillor's card (as Maria Boissard).",
+    "source_url": [
+      "https://www.plr-vevey.ch/notre-parti/conseil-communal?tx_wngfeusers_members%5Baction%5D=showModal&tx_wngfeusers_members%5Bcontroller%5D=User&tx_wngfeusers_members%5Buser%5D=19130&type=20170330&cHash=081f1c1d70211032d96e89f91ed71c8a",
+      "https://www.plr-vevey.ch/notre-parti/comite"
+    ]
+  },
+  {
+    "id": "int-sige",
+    "item": "SIGE, Service intercommunal de gestion (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

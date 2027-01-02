@@ -1,0 +1,75 @@
+[
+  {
+    "id": "elec-gc-2027",
+    "election": "Grand Conseil of Vaud, sub-district of Vevey",
+    "date": "2027-02-28",
+    "role_sought": "Member of the cantonal parliament",
+    "result": "Candidate (vote pending on 2 January 2027)",
+    "detail": "Presented by Les Vert'libéraux Riviera - Pays-d'Enhaut.",
+    "source_url": [
+      "https://riviera.pvl.swiss/elections-cantonales-2027/",
+      "https://www.decroissance-alternatives.ch/2026/12/29/la-solidarite-pas-lausterite/"
+    ]
+  },
+  {
+    "id": "elec-mun-2026",
+    "election": "Executive (Municipalité) of Vevey, second round",
+    "date": "2026-03-29",
+    "role_sought": "Member of the executive",
+    "result": "Not re-elected",
+    "vote_share": "40.61 %",
+    "detail": "1,895 votes, 30 short of the last seat. First round on 8 March 2026: 1,910 votes, 32.67 %.",
+    "source_url": [
+      "https://vevey.ch/deuxieme-tour-des-elections-communales-2026-resultats",
+      "https://www.vevey.ch/elections-communales-2026-resultats-du-1er-tour-de-lelection-la-municipalite",
+      "https://latele.ch/articles/a-vevey-la-gauche-reste-majoritaire-retour-du-plr"
+    ]
+  },
+  {
+    "id": "elec-council-2026",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2026-03-08",
+    "role_sought": "Seat on the communal council",
+    "result": "Seat won",
+    "detail": "942 votes, place 1 on the list “Les Vert'libéraux - Le Centre”, which won 6 seats.",
+    "source_url": [
+      "https://vevey.ch/sites/default/files/2026-03/Elections%20Conseil%20communal%20Vevey%202026.pdf"
+    ]
+  },
+  {
+    "id": "elec-mun-2021",
+    "election": "Executive (Municipalité) of Vevey, second round",
+    "date": "2021-03-28",
+    "role_sought": "Member of the executive",
+    "result": "Seat won",
+    "vote_share": "46.24 %",
+    "detail": "2,245 votes. First round on 7 March 2021: 932 votes, 16.69 %.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-mun-vevey-28-03-2021.pdf.pdf",
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-mun-vevey-07-03-2021.pdf"
+    ]
+  },
+  {
+    "id": "elec-council-2021",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2021-03-07",
+    "role_sought": "Seat on the communal council",
+    "result": "Seat won",
+    "detail": "783 votes, place 1 on the list “Alliance Centriste Veveysanne”, which won 5 seats.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-cc-vevey-07-03-2021.pdf"
+    ]
+  },
+  {
+    "id": "elec-cc-2016",
+    "election": "Communal council of Vevey",
+    "date": "2016-02-28",
+    "role_sought": "Member of the communal council (Conseil communal)",
+    "result": "Seat won",
+    "detail": "950 votes, thirteenth on the PLR list (21 seats). According to a speech in the council minutes of June 2026, he had entered the council in 2015 for the PLR and moved to the Vert'libéraux in 2020.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2020-08/pv-election-communale-cc-vevey-28-02-2016.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-11_16_PV05-06_sign%C3%A9%20%28ID%207285789%29.pdf"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "party-eav-copresident",
+    "item": "En Avant Vevey !: co-president of the party",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "The town's page on political parties lists Alban Limani as one of the two co-presidents of En Avant Vevey !",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/partis-politiques"
+    ]
+  },
+  {
+    "id": "group-eav-president",
+    "item": "En Avant Vevey ! group in the communal council: group president",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed by the town as president of the En Avant Vevey ! group in the communal council.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/partis-politiques"
+    ]
+  }
+]

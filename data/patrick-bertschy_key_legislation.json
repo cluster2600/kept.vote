@@ -1,0 +1,47 @@
+[
+  {
+    "id": "leg-ecoute",
+    "law_name": "Cross-party motion, turned into a postulate: « Soyons à l'écoute des veveysannes et des veveysans »",
+    "year": "2025",
+    "area": "Parking",
+    "description": "Text on parking rules submitted for the PLR and other groups. In June 2025 the council accepted it as a postulate, against the conclusion of its committee. The town's 2025 report says that parking rules were then changed in some areas, with free parking on Sundays and public holidays for 180 places.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2025-09/PV04_05-12_19.06.2025%20%28ID%207110019%29_0.pdf",
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "leg-trees",
+    "law_name": "Postulate « Agir sans attendre pour notre bien... et pas seulement... »",
+    "year": "2024",
+    "area": "Trees in the city",
+    "description": "Text on felled trees that had not been replaced near the place Robin. In December 2024 the vote was tied at 34 to 34 and the council president's vote decided in favour of the postulate. On 7 May 2026 it was still on the list of pending texts.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2024-10/PV06_05.09.2024.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2025-02/PV09-10_05-12.12.2024_0.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-06/PV03-07.05.2026-Sign%C3%A9.pdf"
+    ]
+  },
+  {
+    "id": "leg-climat-preemption",
+    "law_name": "Postulate « Climat et préemption… »",
+    "year": "2022",
+    "area": "Communal buildings and energy renovation",
+    "description": "Postulate debated in June 2022 on matching what the town spends on purchases by pre-emption with spending on the renovation of its own buildings. The council sent it to the executive with one vote against and two abstentions. On 7 May 2026 it was still on the list of pending texts.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2022-09/PV04-5_16-23.06.2022.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-06/PV03-07.05.2026-Sign%C3%A9.pdf"
+    ]
+  },
+  {
+    "id": "leg-plan-dessus-vote",
+    "law_name": "Request for a popular vote on paid parking in Plan-Dessus (préavis 19/2024)",
+    "year": "2024",
+    "area": "Parking",
+    "description": "On 13 June 2024 the council adopted the credit for parking meters by 44 to 29 with 2 abstentions. Patrick Bertschy then asked the council to put the decision to the voters; the council refused. A referendum was held after signatures were collected, and voters refused the credit on 24 November 2024 by 3,001 to 2,282.",
+    "source_url": [
+      "https://vevey.ch/sites/default/files/council-meeting/minutes-session/2024-09/PV04-5_13-20.06.2024.pdf",
+      "https://www.vevey.ch/sites/default/files/2025-07/Rapport%20de%20gestion_2024.pdf"
+    ]
+  }
+]

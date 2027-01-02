@@ -1,0 +1,37 @@
+[
+  {
+    "id": "party-plr-vevey-president",
+    "item": "PLR Vevey: president of the section",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed as president by the party and on the town's page on political parties.",
+    "source_url": [
+      "https://www.plr-vevey.ch/notre-parti/conseil-communal?tx_wngfeusers_members%5Baction%5D=showModal&tx_wngfeusers_members%5Bcontroller%5D=User&tx_wngfeusers_members%5Buser%5D=13783&type=20170330&cHash=77aac7ac6504f96fb8fde3c10bcd169a",
+      "https://www.vevey.ch/vie-politique/partis-politiques"
+    ]
+  },
+  {
+    "id": "party-femmes-plr-vaud",
+    "item": "Femmes PLR Vaud (women's branch of the cantonal party): committee member",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed by the cantonal party and on the party's card for the councillor.",
+    "source_url": [
+      "https://www.plr-vd.ch/parti/arrondissements-et-sections/femmes-plr-vaud",
+      "https://www.plr-vevey.ch/notre-parti/conseil-communal?tx_wngfeusers_members%5Baction%5D=showModal&tx_wngfeusers_members%5Bcontroller%5D=User&tx_wngfeusers_members%5Buser%5D=13783&type=20170330&cHash=77aac7ac6504f96fb8fde3c10bcd169a"
+    ]
+  },
+  {
+    "id": "int-cetv",
+    "item": "CETV, school council of Vevey",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey, listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]

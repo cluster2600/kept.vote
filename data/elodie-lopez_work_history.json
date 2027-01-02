@@ -1,0 +1,78 @@
+[
+  {
+    "id": "work-council",
+    "role": "Member of the communal council (Conseil communal)",
+    "organization": "Town of Vevey",
+    "start_date": "2026",
+    "end_date": null,
+    "description": "Term 2026–2031, for décroissance alternatives (da.). Committees on 2 January 2027: management committee.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/conseilleres-et-conseillers/lopez-elodie",
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  },
+  {
+    "id": "work-grand-conseil",
+    "role": "Member of the cantonal parliament (députée)",
+    "organization": "Grand Conseil du canton de Vaud",
+    "start_date": "2021-05-04",
+    "end_date": null,
+    "description": "Sworn in on 4 May 2021 in place of Yvan Luccarini, who had resigned; elected in 2022.",
+    "source_url": [
+      "https://www.vd.ch/actualites/actualite/news/14880i-assermention-le-mardi-4-mai-2021",
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/612412"
+    ]
+  },
+  {
+    "id": "work-teacher",
+    "role": "Teacher (enseignante)",
+    "organization": "School not named in the sources",
+    "start_date": null,
+    "end_date": null,
+    "description": "Occupation given on the ballot paper of March 2026 and by the party in December 2026. In early 2026 she was training to teach French at upper secondary level.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-03/Liste%20des%20candidats%20%C3%A0%20la%20Municiaplit%C3%A9%202e%20tour%20-%2029.03.2026_0.pdf",
+      "https://www.decroissance-alternatives.ch/2026/12/29/la-solidarite-pas-lausterite/",
+      "https://www.decroissance-alternatives.ch/ec-2026/programme-2026/programme-2026-vevey/"
+    ],
+    "category": "undated"
+  },
+  {
+    "id": "work-federal-administration",
+    "role": "Employee (post not named)",
+    "organization": "Federal administration, Berne",
+    "start_date": null,
+    "end_date": null,
+    "description": "Ended by November 2025, when the party described her as a trainee teacher after a period in the federal administration. Office and dates not given.",
+    "source_url": [
+      "https://www.decroissance-alternatives.ch/2025/11/25/da-propose-quatre-candidatures-pour-la-municipalite-de-vevey/",
+      "https://www.decroissance-alternatives.ch/ec-2026/programme-2026/programme-2026-vevey/"
+    ],
+    "category": "undated"
+  },
+  {
+    "id": "work-autour-du-monde",
+    "role": "Coordinator",
+    "organization": "Association Autour du Monde",
+    "start_date": null,
+    "end_date": null,
+    "description": "Stated by Elodie Lopez in the council's budget debate of December 2025, with the remark that the job had ended. Exact dates not given.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-02/2025-12-04-11_PV%2009-10_sign%C3%A9.pdf"
+    ],
+    "category": "undated"
+  },
+  {
+    "id": "work-scientific-collaborator",
+    "role": "Scientific collaborator (humanities and social sciences)",
+    "organization": "Employer not named in the sources",
+    "start_date": null,
+    "description": "Occupation on the council ballot of 2021 and in the town's 2025 annual report; still shown by the Grand Conseil page on 2 January 2027, although the ballot paper of 2026 says teacher.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-01/Bulletins%20-%20Candidats%20au%20Conseil%20communal%20-%207%20mars%202021.pdf",
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf",
+      "https://www.vd.ch/gc/depute-e-s/membre-du-grand-conseil/membre/612412"
+    ],
+    "category": "undated"
+  }
+]

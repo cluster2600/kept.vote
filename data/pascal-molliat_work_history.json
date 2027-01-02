@@ -1,0 +1,43 @@
+[
+  {
+    "id": "work-independent",
+    "role": "Construction manager (gestion de travaux), self-employed",
+    "organization": "Self-employed; business name not given by the sources",
+    "start_date": null,
+    "end_date": null,
+    "category": "undated",
+    "description": "Vevey Libre wrote on 1 January 2026 that Pascal Molliat reorganised these professional activities after the 2021 election to give priority to the executive office. The ballot paper of 29 March 2026 prints « directeur de travaux FVE ».",
+    "source_url": [
+      "https://vevey-libre.ch/2026/01/01/pascal-molliat-veut-poursuivre-son-action-pour-un-service-public-efficient/",
+      "https://www.vevey.ch/sites/default/files/2026-03/Liste%20des%20candidats%20%C3%A0%20la%20Municiaplit%C3%A9%202e%20tour%20-%2029.03.2026_0.pdf",
+      "https://www.vevey.ch/sites/default/files/2021-01/Bulletins%20-%20Candidats%20au%20Conseil%20communal%20-%207%20mars%202021.pdf"
+    ]
+  },
+  {
+    "id": "work-energy",
+    "role": "Engineer in energy management and distribution",
+    "organization": "Employer not named by the sources",
+    "start_date": null,
+    "category": "undated",
+    "description": "Several years, before becoming self-employed. This work has ended; the sources give no dates.",
+    "source_url": [
+      "https://vevey-libre.ch/2026/01/01/pascal-molliat-veut-poursuivre-son-action-pour-un-service-public-efficient/",
+      "https://vevey-libre.ch/notre-candidat-au-2eme-tour-de-la-municipalite/"
+    ]
+  },
+  {
+    "id": "work-municipalite",
+    "role": "Member of the executive (municipal): finance, buildings, property management and energy; vice-syndic",
+    "organization": "Municipalité de Vevey (executive)",
+    "start_date": "2021-07",
+    "end_date": null,
+    "category": "Public office",
+    "description": "Buildings, property management and energy since the 2021-2026 term, with the vice-presidency in 2025-2026. Vice-syndic in the term from 1 July 2026 to 30 June 2031, with finance added to the portfolio.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2023-02/R%C3%A9partition%20services%202021-2026.pdf",
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-mun-vevey-28-03-2021.pdf.pdf",
+      "https://www.vevey.ch/sites/default/files/2026-07/Organigramme%202026-2031%20Ville%20de%20Vevey%29.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf"
+    ]
+  }
+]

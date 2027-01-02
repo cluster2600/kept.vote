@@ -1,0 +1,70 @@
+[
+  {
+    "id": "da-president",
+    "item": "décroissance alternatives (da.): president",
+    "type": "Party office",
+    "period": "27.11.2026",
+    "status": "current",
+    "detail": "Entered as president in the cantonal register of political parties.",
+    "source_url": [
+      "https://www.vd.ch/etat-droit-finances/votations-et-elections/registre-cantonal-des-partis-politiques/decroissance-alternatives"
+    ]
+  },
+  {
+    "id": "da-group-copresident",
+    "item": "décroissance alternatives group in the communal council of Vevey: co-president",
+    "type": "Party office",
+    "period": "02.01.2027",
+    "status": "current",
+    "detail": "Listed on the town's page of political parties.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/partis-politiques"
+    ]
+  },
+  {
+    "id": "council-president-2023",
+    "item": "Communal council of Vevey: president",
+    "type": "Public mandate",
+    "period": "01.07.2023 – 30.06.2024",
+    "status": "former",
+    "detail": "One-year presidency of the council.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/confrerie-des-presidents"
+    ]
+  },
+  {
+    "id": "school-council-2021",
+    "item": "Conseil d'établissement of the Vevey schools (CETV): delegate of the communal council, vice-president",
+    "type": "Public mandate",
+    "period": "2021–2026",
+    "status": "former",
+    "detail": "Delegate of the communal council, still listed at 31 December 2025; vice-president in 2025. Not in the delegation presented on 10 June 2026 for 2026-2031.",
+    "source_url": [
+      "https://www.decroissance-alternatives.ch/election-complementaire-2026-a-vevey/programme/",
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf",
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2026-09/2026-06-10_PV04%20sign%C3%A9_Installation%20autorit%C3%A9s%202026-2031%20%28ID%207285778%29.pdf"
+    ]
+  },
+  {
+    "id": "town-commission-lake-2021",
+    "item": "Municipal commission on the lake (Lac): substitute member",
+    "type": "Public mandate",
+    "period": "31.12.2025",
+    "status": "former",
+    "detail": "Substitute for the décroissance alternatives group of the communal council; listed at 31 December 2025.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2026-09/Rapport%20de%20gestion%202025.pdf"
+    ]
+  },
+  {
+    "id": "int-sige",
+    "item": "SIGE, Service intercommunal de gestion (intercommunal council)",
+    "type": "Public mandate",
+    "period": "",
+    "status": "current",
+    "detail": "Delegate of the communal council of Vevey (substitute), listed on 2 January 2027.",
+    "source_url": [
+      "https://www.vevey.ch/vie-politique/conseil-communal/commissions-permanentes-et-delegations"
+    ]
+  }
+]
