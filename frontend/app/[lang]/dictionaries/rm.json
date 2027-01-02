@@ -81,7 +81,9 @@
       "work": "Carriera professiunala",
       "education": "Furmaziun",
       "legislation": "Legislaziun impurtanta",
-      "honors": "Onurificenzas e distincziuns"
+      "honors": "Onurificenzas e distincziuns",
+      "boards": "Cussegls d'administraziun, fundaziuns ed interpresas",
+      "mandates": "Auters mandats"
     }
   },
   "finances": {
@@ -309,6 +311,7 @@
   "town": {
     "title": "Vevey: empermischuns, finanzas e votaziuns d'ina citad",
     "homeCta": "Vesair il dossier",
-    "languages": "Questa pagina exista mo per englais e franzos. Vus legis la versiun englaisa."
+    "languages": "Questa pagina exista mo per englais e franzos. Vus legis la versiun englaisa.",
+    "members": "Vevey: executiva e cussegl communal"
   }
 }

@@ -81,7 +81,9 @@
       "work": "Karriär",
       "education": "Utbildning",
       "legislation": "Viktig lagstiftning",
-      "honors": "Utmärkelser och hedersbetygelser"
+      "honors": "Utmärkelser och hedersbetygelser",
+      "boards": "Styrelser, stiftelser och företag",
+      "mandates": "Andra uppdrag"
     }
   },
   "finances": {
@@ -309,6 +311,7 @@
   "town": {
     "title": "Vevey: en stads löften, ekonomi och omröstningar",
     "homeCta": "Se dossiern",
-    "languages": "Sidan finns bara på engelska och franska. Du läser den engelska versionen."
+    "languages": "Sidan finns bara på engelska och franska. Du läser den engelska versionen.",
+    "members": "Vevey: stadens styrelse och kommunfullmäktige"
   }
 }

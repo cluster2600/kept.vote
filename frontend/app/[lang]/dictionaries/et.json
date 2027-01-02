@@ -81,7 +81,9 @@
       "work": "Töökogemus",
       "education": "Haridus",
       "legislation": "Olulised õigusaktid",
-      "honors": "Autasud ja tunnustused"
+      "honors": "Autasud ja tunnustused",
+      "boards": "Juhatused, sihtasutused ja ettevõtted",
+      "mandates": "Muud mandaadid"
     }
   },
   "finances": {
@@ -309,6 +311,7 @@
   "town": {
     "title": "Vevey: ühe linna lubadused, rahandus ja hääletused",
     "homeCta": "Vaata ülevaadet",
-    "languages": "See leht on olemas ainult inglise ja prantsuse keeles. Loete ingliskeelset versiooni."
+    "languages": "See leht on olemas ainult inglise ja prantsuse keeles. Loete ingliskeelset versiooni.",
+    "members": "Vevey: linnavalitsus ja volikogu"
   }
 }

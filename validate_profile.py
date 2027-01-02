@@ -276,7 +276,10 @@ def check_section(slug: str, section: str, report: Report) -> None:
             except ValueError as exc:
                 report.error(f"{where}: {exc}")
         held = section == "promises" and isinstance(record.get("review"), dict) and record["review"].get("kind") == "hold"
-        for field in sorted(required - ({"status", "confidence_score"} if held else set())):
+        # A job whose start no source gives: say so instead of inventing a date.
+        undated = section == "work_history" and record.get("category") == "undated"
+        optional = {"status", "confidence_score"} if held else {"start_date"} if undated else set()
+        for field in sorted(required - optional):
             if record.get(field) in (None, "", []):
                 report.legacy(f"{where}: missing '{field}'")
         sources = _sources(record.get("source_url"))

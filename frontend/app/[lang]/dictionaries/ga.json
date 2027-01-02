@@ -87,7 +87,9 @@
       "work": "Stair oibre",
       "education": "Oideachas",
       "legislation": "Príomhreachtaíocht",
-      "honors": "Onóracha agus gradaim"
+      "honors": "Onóracha agus gradaim",
+      "boards": "Boird, fondúireachtaí agus cuideachtaí",
+      "mandates": "Sainorduithe eile"
     }
   },
   "finances": {
@@ -330,6 +332,7 @@
   "town": {
     "title": "Vevey: gealltanais, airgeadas agus vótaí baile",
     "homeCta": "Féach an sainchomhad",
-    "languages": "Níl an leathanach seo ar fáil ach i mBéarla agus i bhFraincis. Tá an leagan Béarla á léamh agat."
+    "languages": "Níl an leathanach seo ar fáil ach i mBéarla agus i bhFraincis. Tá an leagan Béarla á léamh agat.",
+    "members": "Vevey: feidhmeannas agus comhairle an bhaile"
   }
 }

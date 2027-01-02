@@ -50,6 +50,7 @@ import { getDictionary } from "../../dictionaries";
 import { isLocale, localePath } from "@/lib/i18n/config";
 import { countryName, fmt, languageName, plural, rich } from "@/lib/i18n/format";
 import { alternatesFor } from "@/lib/i18n/metadata";
+import { LOCAL_IDS } from "@/lib/places/people";
 
 export const dynamic = "force-dynamic";
 
@@ -122,7 +123,12 @@ export default async function PoliticianPage({ params }: Props) {
   const counts = tally(promises);
   const code = countryCodeOf(politician);
   const country = (code && countryName(code, lang)) || politician.country;
-  const officeLabel = politician.office ? dict.office[politician.office] : null;
+  // A town's councillors are not "legislators" of the country: their role says it.
+  const local = LOCAL_IDS.has(politician.id);
+  const officeLabel =
+    politician.office && (!local || politician.office === "mayor")
+      ? dict.office[politician.office]
+      : null;
   // Profile text is written in one language (`content_lang`) and may be
   // machine-translated into the UI locale at build time. Say which: a reader
   // has to know whether the words in front of them are the sourced original
@@ -149,6 +155,14 @@ export default async function PoliticianPage({ params }: Props) {
       >
         {dict.politician.back}
       </Link>
+      {local && (
+        <Link
+          href={`${localePath(lang, "/cities/vevey")}#elected`}
+          className="mt-2 block text-sm font-medium text-blue-600 hover:text-blue-700"
+        >
+          {dict.town.members} →
+        </Link>
+      )}
 
       {/* Hero: identity + overall promise track record */}
       <div className="mt-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
@@ -253,6 +267,7 @@ export default async function PoliticianPage({ params }: Props) {
           </p>
         )}
 
+        {(!local || promises.length > 0) && (
         <div className="mt-5">
           <div className="mb-2 flex items-center justify-between">
             <span className="text-xs font-semibold uppercase tracking-wide text-slate-500">
@@ -272,6 +287,7 @@ export default async function PoliticianPage({ params }: Props) {
             showLegend
           />
         </div>
+        )}
       </div>
 
       {/* Tabbed, navigable profile (client) */}
@@ -281,6 +297,7 @@ export default async function PoliticianPage({ params }: Props) {
         textLang={textLang}
         politicianName={politician.name}
         countryCode={code}
+        local={local}
         promises={promises}
         workHistory={workHistory}
         education={education}

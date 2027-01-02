@@ -81,7 +81,9 @@
       "work": "Beruflicher Werdegang",
       "education": "Ausbildung",
       "legislation": "Wichtige Gesetze",
-      "honors": "Ehrungen und Auszeichnungen"
+      "honors": "Ehrungen und Auszeichnungen",
+      "boards": "Verwaltungsräte, Stiftungen und Unternehmen",
+      "mandates": "Weitere Mandate"
     }
   },
   "finances": {
@@ -309,6 +311,7 @@
   "town": {
     "title": "Vevey: Versprechen, Finanzen und Abstimmungen einer Stadt",
     "homeCta": "Zum Dossier",
-    "languages": "Diese Seite gibt es nur auf Englisch und Französisch. Sie lesen die englische Fassung."
+    "languages": "Diese Seite gibt es nur auf Englisch und Französisch. Sie lesen die englische Fassung.",
+    "members": "Vevey: Stadtregierung und Gemeinderat"
   }
 }

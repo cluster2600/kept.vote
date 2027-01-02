@@ -85,7 +85,9 @@
       "work": "Profesijná dráha",
       "education": "Vzdelanie",
       "legislation": "Kľúčové zákony",
-      "honors": "Vyznamenania a ocenenia"
+      "honors": "Vyznamenania a ocenenia",
+      "boards": "Správne rady, nadácie a spoločnosti",
+      "mandates": "Ďalšie mandáty"
     }
   },
   "finances": {
@@ -323,6 +325,7 @@
   "town": {
     "title": "Vevey: sľuby, financie a hlasovania jedného mesta",
     "homeCta": "Zobraziť prehľad",
-    "languages": "Táto stránka je dostupná iba v angličtine a francúzštine. Čítate anglickú verziu."
+    "languages": "Táto stránka je dostupná iba v angličtine a francúzštine. Čítate anglickú verziu.",
+    "members": "Vevey: vedenie mesta a zastupiteľstvo"
   }
 }

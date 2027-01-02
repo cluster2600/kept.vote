@@ -83,7 +83,9 @@
       "work": "Parcurs profesional",
       "education": "Studii",
       "legislation": "Principalele acte legislative",
-      "honors": "Decorații și distincții"
+      "honors": "Decorații și distincții",
+      "boards": "Consilii de administrație, fundații și societăți",
+      "mandates": "Alte mandate"
     }
   },
   "finances": {
@@ -316,6 +318,7 @@
   "town": {
     "title": "Vevey: promisiunile, finanțele și votările unui oraș",
     "homeCta": "Vezi dosarul",
-    "languages": "Această pagină există doar în engleză și franceză. Citiți versiunea în engleză."
+    "languages": "Această pagină există doar în engleză și franceză. Citiți versiunea în engleză.",
+    "members": "Vevey: executivul și consiliul local"
   }
 }

@@ -83,7 +83,9 @@
       "work": "Profesionalni put",
       "education": "Obrazovanje",
       "legislation": "Ključni zakoni",
-      "honors": "Odlikovanja i priznanja"
+      "honors": "Odlikovanja i priznanja",
+      "boards": "Upravni odbori, zaklade i tvrtke",
+      "mandates": "Ostali mandati"
     }
   },
   "finances": {
@@ -316,6 +318,7 @@
   "town": {
     "title": "Vevey: obećanja, financije i glasovanja jednog grada",
     "homeCta": "Pogledajte dosje",
-    "languages": "Ova stranica dostupna je samo na engleskom i francuskom. Čitate englesku verziju."
+    "languages": "Ova stranica dostupna je samo na engleskom i francuskom. Čitate englesku verziju.",
+    "members": "Vevey: gradska vlast i gradsko vijeće"
   }
 }

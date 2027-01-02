@@ -85,7 +85,9 @@
       "work": "Kariera zawodowa",
       "education": "Wykształcenie",
       "legislation": "Kluczowe ustawy",
-      "honors": "Odznaczenia i wyróżnienia"
+      "honors": "Odznaczenia i wyróżnienia",
+      "boards": "Rady nadzorcze, fundacje i spółki",
+      "mandates": "Inne mandaty"
     }
   },
   "finances": {
@@ -323,6 +325,7 @@
   "town": {
     "title": "Vevey: obietnice, finanse i głosowania miasta",
     "homeCta": "Zobacz dossier",
-    "languages": "Ta strona jest dostępna tylko po angielsku i francusku. Czytasz wersję angielską."
+    "languages": "Ta strona jest dostępna tylko po angielsku i francusku. Czytasz wersję angielską.",
+    "members": "Vevey: władze wykonawcze i rada miejska"
   }
 }

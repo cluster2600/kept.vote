@@ -83,7 +83,9 @@
       "work": "Percorso professionale",
       "education": "Formazione",
       "legislation": "Principali atti legislativi",
-      "honors": "Onorificenze e riconoscimenti"
+      "honors": "Onorificenze e riconoscimenti",
+      "boards": "Consigli d'amministrazione, fondazioni e società",
+      "mandates": "Altri mandati"
     }
   },
   "finances": {
@@ -316,6 +318,7 @@
   "town": {
     "title": "Vevey: promesse, finanze e votazioni di una città",
     "homeCta": "Vai al dossier",
-    "languages": "Questa pagina esiste solo in inglese e francese. State leggendo la versione inglese."
+    "languages": "Questa pagina esiste solo in inglese e francese. State leggendo la versione inglese.",
+    "members": "Vevey: esecutivo e consiglio comunale"
   }
 }

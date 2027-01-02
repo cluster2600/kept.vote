@@ -83,7 +83,9 @@
       "work": "Percurso profissional",
       "education": "Formação",
       "legislation": "Legislação relevante",
-      "honors": "Condecorações e distinções"
+      "honors": "Condecorações e distinções",
+      "boards": "Conselhos de administração, fundações e empresas",
+      "mandates": "Outros mandatos"
     }
   },
   "finances": {
@@ -316,6 +318,7 @@
   "town": {
     "title": "Vevey: promessas, finanças e votações de uma cidade",
     "homeCta": "Ver o dossiê",
-    "languages": "Esta página só existe em inglês e francês. Está a ler a versão inglesa."
+    "languages": "Esta página só existe em inglês e francês. Está a ler a versão inglesa.",
+    "members": "Vevey: executivo e conselho municipal"
   }
 }

@@ -81,7 +81,9 @@
       "work": "Work history",
       "education": "Education",
       "legislation": "Key legislation",
-      "honors": "Honors & distinctions"
+      "honors": "Honors & distinctions",
+      "boards": "Boards, foundations and companies",
+      "mandates": "Other mandates"
     }
   },
   "finances": {
@@ -309,6 +311,7 @@
   "town": {
     "title": "Vevey: a town's promises, money and votes",
     "homeCta": "See the dossier",
-    "languages": "This page is available in English and French only. You are reading the English version."
+    "languages": "This page is available in English and French only. You are reading the English version.",
+    "members": "Vevey: executive and communal council"
   }
 }

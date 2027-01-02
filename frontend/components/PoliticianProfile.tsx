@@ -32,6 +32,7 @@ import KeyLegislationSection from "@/components/KeyLegislationSection";
 import HonorsSection from "@/components/HonorsSection";
 import PolemicsSection from "@/components/PolemicsSection";
 import JusticeSection from "@/components/JusticeSection";
+import Mandates from "@/components/Mandates";
 import SourcesSection from "@/components/SourcesSection";
 import PromisesTab, { type PromiseView } from "@/components/PromisesTab";
 import PoliticianTabs, { type TabDef } from "@/components/PoliticianTabs";
@@ -39,6 +40,9 @@ import PoliticianTabs, { type TabDef } from "@/components/PoliticianTabs";
 export interface PoliticianProfileProps extends I18nProps, TextLangProps {
   politicianName: string;
   countryCode: string | null;
+  /** Holds office in a town, not in the country. Boards and mandates are then
+   *  part of the career: no declaration of assets or interests exists. */
+  local: boolean;
   promises: PromiseWithVerification[];
   workHistory: WorkHistoryItem[];
   education: EducationItem[];
@@ -74,6 +78,7 @@ export default function PoliticianProfile(props: PoliticianProfileProps) {
     textLang,
     politicianName,
     countryCode,
+    local,
     promises,
     workHistory,
     education,
@@ -99,14 +104,14 @@ export default function PoliticianProfile(props: PoliticianProfileProps) {
     education.length +
     electoral.length +
     legislation.length +
-    honors.length;
+    honors.length +
+    (local ? companies.length + interests.length : 0);
   const financesCount =
     finances.length +
     netWorth.length +
     stocks.length +
     realEstate.length +
-    companies.length +
-    interests.length;
+    (local ? 0 : companies.length + interests.length);
 
   const activePromises = promises.filter(p => p.review?.kind !== "hold");
   const held = promises.filter(p => p.review?.kind === "hold");
@@ -168,14 +173,30 @@ export default function PoliticianProfile(props: PoliticianProfileProps) {
   }
 
   if (shown.has("background")) {
+    const elections = (
+      <Sub title={bg.electoral} show={electoral.length > 0}>
+        <ElectoralHistory items={electoral} {...i18n} />
+      </Sub>
+    );
     panels.background = (
       <div className="space-y-10">
-        <Sub title={bg.electoral} show={electoral.length > 0}>
-          <ElectoralHistory items={electoral} {...i18n} />
-        </Sub>
+        {!local && elections}
         <Sub title={bg.work} show={workHistory.length > 0}>
           <WorkHistoryTimeline items={workHistory} {...i18n} />
         </Sub>
+        <Sub title={bg.boards} show={local && companies.length > 0}>
+          <Mandates
+            items={companies.map((c) => ({ ...c, body: c.entity }))}
+            {...i18n}
+          />
+        </Sub>
+        <Sub title={bg.mandates} show={local && interests.length > 0}>
+          <Mandates
+            items={interests.map((m) => ({ ...m, body: m.item, role: m.type }))}
+            {...i18n}
+          />
+        </Sub>
+        {local && elections}
         <Sub title={bg.education} show={education.length > 0}>
           <EducationSection items={education} {...i18n} />
         </Sub>

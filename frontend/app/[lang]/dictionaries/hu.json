@@ -81,7 +81,9 @@
       "work": "Szakmai pályafutás",
       "education": "Tanulmányok",
       "legislation": "Fontosabb jogszabályok",
-      "honors": "Kitüntetések és elismerések"
+      "honors": "Kitüntetések és elismerések",
+      "boards": "Igazgatóságok, alapítványok és cégek",
+      "mandates": "Egyéb megbízatások"
     }
   },
   "finances": {
@@ -309,6 +311,7 @@
   "town": {
     "title": "Vevey: egy város ígéretei, pénzügyei és szavazásai",
     "homeCta": "A dosszié megtekintése",
-    "languages": "Ez az oldal csak angolul és franciául érhető el. Ön az angol változatot olvassa."
+    "languages": "Ez az oldal csak angolul és franciául érhető el. Ön az angol változatot olvassa.",
+    "members": "Vevey: városvezetés és képviselő-testület"
   }
 }

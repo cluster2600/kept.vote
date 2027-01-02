@@ -81,7 +81,9 @@
       "work": "Työhistoria",
       "education": "Koulutus",
       "legislation": "Keskeinen lainsäädäntö",
-      "honors": "Kunniamerkit ja tunnustukset"
+      "honors": "Kunniamerkit ja tunnustukset",
+      "boards": "Hallitukset, säätiöt ja yritykset",
+      "mandates": "Muut luottamustehtävät"
     }
   },
   "finances": {
@@ -309,6 +311,7 @@
   "town": {
     "title": "Vevey: kaupungin lupaukset, talous ja äänestykset",
     "homeCta": "Katso kooste",
-    "languages": "Tämä sivu on saatavilla vain englanniksi ja ranskaksi. Luet englanninkielistä versiota."
+    "languages": "Tämä sivu on saatavilla vain englanniksi ja ranskaksi. Luet englanninkielistä versiota.",
+    "members": "Vevey: kaupunginhallitus ja valtuusto"
   }
 }

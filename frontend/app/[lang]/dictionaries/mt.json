@@ -87,7 +87,9 @@
       "work": "Esperjenza tax-xogħol",
       "education": "Edukazzjoni",
       "legislation": "Leġiżlazzjoni ewlenija",
-      "honors": "Unuri u distinzjonijiet"
+      "honors": "Unuri u distinzjonijiet",
+      "boards": "Bordijiet, fondazzjonijiet u kumpaniji",
+      "mandates": "Mandati oħra"
     }
   },
   "finances": {
@@ -330,6 +332,7 @@
   "town": {
     "title": "Vevey: il-wegħdiet, il-finanzi u l-votazzjonijiet ta' belt",
     "homeCta": "Ara d-dossier",
-    "languages": "Din il-paġna teżisti biss bl-Ingliż u bil-Franċiż. Qed taqra l-verżjoni Ingliża."
+    "languages": "Din il-paġna teżisti biss bl-Ingliż u bil-Franċiż. Qed taqra l-verżjoni Ingliża.",
+    "members": "Vevey: l-eżekuttiv u l-kunsill lokali"
   }
 }

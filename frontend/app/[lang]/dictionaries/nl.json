@@ -81,7 +81,9 @@
       "work": "Loopbaan",
       "education": "Opleiding",
       "legislation": "Belangrijke wetgeving",
-      "honors": "Onderscheidingen en eerbewijzen"
+      "honors": "Onderscheidingen en eerbewijzen",
+      "boards": "Raden van bestuur, stichtingen en bedrijven",
+      "mandates": "Andere mandaten"
     }
   },
   "finances": {
@@ -309,6 +311,7 @@
   "town": {
     "title": "Vevey: beloften, financiën en stemmingen van een stad",
     "homeCta": "Bekijk het dossier",
-    "languages": "Deze pagina bestaat alleen in het Engels en het Frans. U leest de Engelse versie."
+    "languages": "Deze pagina bestaat alleen in het Engels en het Frans. U leest de Engelse versie.",
+    "members": "Vevey: stadsbestuur en gemeenteraad"
   }
 }

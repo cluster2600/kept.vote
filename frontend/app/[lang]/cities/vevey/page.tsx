@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PlaceBlocks, { PhotoView, tx, type PlaceContext } from "@/components/PlaceBlocks";
 import { getDictionary } from "../../dictionaries";
+import PlacePeople from "@/components/PlacePeople";
 import { VEVEY, placeLang, placeUi } from "@/lib/places";
+import { VEVEY_PEOPLE } from "@/lib/places/people";
 import { isLocale, localePath } from "@/lib/i18n/config";
 import { countryName, fmt, formatDate } from "@/lib/i18n/format";
 import { alternatesFor } from "@/lib/i18n/metadata";
@@ -97,6 +99,7 @@ export default async function VeveyPage({ params }: Props) {
               {t(s.title)}
             </h2>
             <PlaceBlocks blocks={s.blocks} ctx={ctx} />
+            {s.id === "elected" && <PlacePeople groups={VEVEY_PEOPLE} lang={lang} shown={shown} />}
           </section>
         ))}
 

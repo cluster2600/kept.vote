@@ -83,7 +83,9 @@
       "work": "Darba pieredze",
       "education": "Izglītība",
       "legislation": "Nozīmīgākie tiesību akti",
-      "honors": "Apbalvojumi un goda nosaukumi"
+      "honors": "Apbalvojumi un goda nosaukumi",
+      "boards": "Valdes, fondi un uzņēmumi",
+      "mandates": "Citi mandāti"
     }
   },
   "finances": {
@@ -316,6 +318,7 @@
   "town": {
     "title": "Veveja: pilsētas solījumi, finanses un balsojumi",
     "homeCta": "Skatīt dosjē",
-    "languages": "Šī lapa ir pieejama tikai angļu un franču valodā. Jūs lasāt angļu versiju."
+    "languages": "Šī lapa ir pieejama tikai angļu un franču valodā. Jūs lasāt angļu versiju.",
+    "members": "Vevē: pilsētas izpildvara un dome"
   }
 }

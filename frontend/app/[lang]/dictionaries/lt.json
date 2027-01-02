@@ -85,7 +85,9 @@
       "work": "Darbo patirtis",
       "education": "Išsilavinimas",
       "legislation": "Svarbiausi teisės aktai",
-      "honors": "Apdovanojimai ir garbės vardai"
+      "honors": "Apdovanojimai ir garbės vardai",
+      "boards": "Valdybos, fondai ir įmonės",
+      "mandates": "Kiti mandatai"
     }
   },
   "finances": {
@@ -323,6 +325,7 @@
   "town": {
     "title": "Vevė: miesto pažadai, finansai ir balsavimai",
     "homeCta": "Žiūrėti dosjė",
-    "languages": "Šis puslapis yra tik anglų ir prancūzų kalbomis. Skaitote anglišką versiją."
+    "languages": "Šis puslapis yra tik anglų ir prancūzų kalbomis. Skaitote anglišką versiją.",
+    "members": "Vevė: miesto vykdomoji valdžia ir taryba"
   }
 }

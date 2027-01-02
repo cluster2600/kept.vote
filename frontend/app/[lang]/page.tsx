@@ -19,6 +19,7 @@ import { intlLocale, isLocale, localePath, type Locale } from "@/lib/i18n/config
 import { countryName, fmt, plural } from "@/lib/i18n/format";
 import { alternatesFor } from "@/lib/i18n/metadata";
 import { EUROPE_CODES } from "@/lib/map/europe";
+import { LOCAL_IDS } from "@/lib/places/people";
 
 export const dynamic = "force-dynamic";
 
@@ -186,12 +187,19 @@ export default async function HomePage({ params, searchParams }: Props) {
                       </p>
                     )}
                     <ul className="grid gap-4 sm:grid-cols-2">
-                      {g.politicians.map((p) => (
-                        <li key={p.id}>
-                          <PoliticianCard politician={p} lang={lang} dict={dict} />
-                        </li>
-                      ))}
+                      {g.politicians
+                        .filter((p) => !LOCAL_IDS.has(p.id))
+                        .map((p) => (
+                          <li key={p.id}>
+                            <PoliticianCard politician={p} lang={lang} dict={dict} />
+                          </li>
+                        ))}
                     </ul>
+                    <LocalList
+                      politicians={g.politicians.filter((p) => LOCAL_IDS.has(p.id))}
+                      lang={lang}
+                      dict={dict}
+                    />
                   </section>
                 ))}
               </div>
@@ -199,6 +207,43 @@ export default async function HomePage({ params, searchParams }: Props) {
           </>
         )}
       </section>
+    </div>
+  );
+}
+
+/** Members of a town's council and executive: a name and a party each, so that
+ *  a hundred of them do not hide the country's politicians. */
+function LocalList({
+  politicians,
+  lang,
+  dict,
+}: {
+  politicians: PoliticianSummary[];
+  lang: Locale;
+  dict: Dictionary;
+}) {
+  if (politicians.length === 0) return null;
+  return (
+    <div className="mt-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+      <h4 className="flex items-baseline gap-2 font-semibold text-slate-900">
+        {dict.town.members}
+        <span className="text-sm font-normal text-slate-600">
+          {plural(dict.home.politicianCount, politicians.length, lang)}
+        </span>
+      </h4>
+      <ul className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
+        {politicians.map((p) => (
+          <li key={p.id}>
+            <Link
+              href={localePath(lang, `/politicians/${p.id}`)}
+              className="font-medium text-blue-600 hover:text-blue-700"
+            >
+              {p.name}
+            </Link>
+            {p.party && <span className="block text-xs text-slate-600">{p.party}</span>}
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
