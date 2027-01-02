@@ -1,0 +1,35 @@
+[
+  {
+    "id": "elec-council-2026",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2026-03-08",
+    "role_sought": "Communal councillor",
+    "result": "Elected to the communal council",
+    "detail": "1,233 votes. Third of the 19 candidates elected on the Socialist Party list.",
+    "source_url": [
+      "https://vevey.ch/sites/default/files/2026-03/Elections%20Conseil%20communal%20Vevey%202026.pdf"
+    ]
+  },
+  {
+    "id": "elec-presidency-2025",
+    "election": "Presidency of the communal council of Vevey, 2025–2026",
+    "date": "2025-06-12",
+    "role_sought": "President of the communal council",
+    "result": "Elected without opponent, by acclamation",
+    "detail": "Put forward by the Socialist group. The council chooses its president for one year.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/council-meeting/minutes-session/2025-09/PV04_05-12_19.06.2025%20%28ID%207110019%29_0.pdf"
+    ]
+  },
+  {
+    "id": "elec-council-2021",
+    "election": "Communal elections in Vevey, communal council",
+    "date": "2021-03-07",
+    "role_sought": "Communal councillor",
+    "result": "Elected to the communal council",
+    "detail": "804 votes. Fourth of the 12 candidates elected on the Socialist Party list.",
+    "source_url": [
+      "https://www.vevey.ch/sites/default/files/2021-03/pv-election-communale-cc-vevey-07-03-2021.pdf"
+    ]
+  }
+]
